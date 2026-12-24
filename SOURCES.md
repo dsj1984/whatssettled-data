@@ -23,6 +23,13 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Two tables of the paper, version 2. Checked 2026-12-24
 - **Kept here:** formula, group, outcome, symmetry
 
+## ChronOntology
+
+- **Credit:** ChronOntology, German Archaeological Institute (DAI)
+- **Home:** <https://chronontology.dainst.org/>
+- **License:** CC-BY-4.0. Stated on every page. Names, places and dates only, not its descriptions. Checked 2026-12-24
+- **Kept here:** title, places, span
+
 ## Clay Mathematics Institute
 
 - **Credit:** Clay Mathematics Institute
@@ -55,6 +62,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/>
 - **Kept here:** title, notices, publisher
 
+## crypto-status
+
+- **Credit:** crypto-status contributors
+- **Home:** <https://github.com/quacktheplanet/crypto-status>
+- **License:** CC0-1.0. The data is CC0. Its code is MIT and is not used. Checked 2026-12-24
+- **Terms:** <https://github.com/quacktheplanet/crypto-status/blob/main/LICENSE>
+- **Kept here:** title, algorithm, aliases, use, publisher, positions, quantum_vulnerable
+
 ## What's Settled curation
 
 - **Credit:** What's Settled, from the pages each entry links to
@@ -77,6 +92,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Checked 2026-12-23
 - **Terms:** <https://github.com/teorth/erdosproblems/blob/main/LICENSE>
 - **Kept here:** title, comments, formal_note, formal_state, formal_updated, formal_url, informal_note, informal_state, informal_updated, oeis, prize, status, table_row, tags
+
+## FDA
+
+- **Credit:** U.S. Food and Drug Administration, lists of accelerated approvals
+- **Home:** <https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-24
+- **Terms:** <https://www.fda.gov/about-fda/about-website/website-policies>
+- **Kept here:** title, drug, indication, approved_on, decided_on, group, list, trials_due, sold
 
 ## FORRT library of repeat studies
 
@@ -102,6 +125,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Copies from:** `flora`
 - **Kept here:** title, descriptions
+
+## Gene Curation Coalition
+
+- **Credit:** The Gene Curation Coalition (GenCC) and its member groups, thegencc.org
+- **Home:** <https://thegencc.org/>
+- **License:** CC0-1.0. It asks for credit to GenCC and the groups. Checked 2026-12-24
+- **Terms:** <https://thegencc.org/robots.txt>
+- **Kept here:** title, date, disease, disease_id, gene, gene_id, group, inheritance, inheritance_id, opens, verdict
 
 ## Hugging Face model cards
 
@@ -160,6 +191,13 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://nca5.climate.us/robots.txt>
 - **Kept here:** title, chapter, message, text, ratings
 
+## ngcc.dev
+
+- **Credit:** ngcc.dev, maintained by Markku-Juhani O. Saarinen
+- **Home:** <https://ngcc.dev/>
+- **License:** None stated. No license stated. Names, finding numbers, severities, dates and links only. No text of a finding. Checked 2026-12-24
+- **Kept here:** title, candidate, primitive, family, findings
+
 ## Open Problems in Quantum Mechanics
 
 - **Credit:** Open Problems in Quantum Mechanics, by Jean-Philippe Bruneton, CC BY 4.0
@@ -191,6 +229,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Checked 2026-12-24
 - **Terms:** <https://palomar-registry.org/about.html>
 - **Kept here:** title, authors, commit, project_path, published_at, repository, status, theorem_names, trust, version
+
+## PeriodO
+
+- **Credit:** PeriodO and the authors of each definition
+- **Home:** <https://perio.do/en/>
+- **License:** CC0-1.0. Its data is in the public domain, as its home page says. Checked 2026-12-24
+- **Terms:** <https://perio.do/en/>
+- **Kept here:** title, places, area, by, year, work, span
+
+## PQShield Signatures Zoo
+
+- **Credit:** PQShield and Thom Wiggers, NIST PQC Signatures Zoo
+- **Home:** <https://pqshield.github.io/nist-sigs-zoo/>
+- **License:** CC-BY-SA-4.0. Names, flags, numbers and links only. The wording of its notes is never stored. Checked 2026-12-24
+- **Terms:** <https://github.com/PQShield/nist-sigs-zoo/blob/main/LICENSE.md>
+- **Kept here:** title, ngcc, primitive, category, version, version_date, sets, broken_sets, broken, warning, code_findings, papers, programmes
 
 ## QIQCOP Zoo
 
