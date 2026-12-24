@@ -36,7 +36,12 @@
   {
    "id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
    "reserved_usd": 1.949916,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-24T14:05:09.451Z",
+    "input_tokens": 131512,
+    "output_tokens": 6198,
+    "usd": 0.32500399999999996
+   },
    "submitted_at": "2026-12-24T13:52:36.320Z"
   }
  ],
@@ -46,38 +51,58 @@
  "leads": [
   {
    "abstract": "We give an elementary proof that every positive rational number $a/b$ with $b$ squarefree is a finite sum of distinct unit fractions $1/n$, where each $n$ is a product of two distinct primes (Erdős Problem #306). After a reduction to small targets, we take a single complete bipartite graph between the primes in $(y^2,2y^2]$, together with $2$ and the primes of $b$, and a tuned initial segment of the primes in $(y^8,y^9]$, and show that some subgraph has reciprocal sum congruent to $a/b$ modulo $1$; the small total mass then forces equality. Writing the number of such subgraphs as a finite Fourier sum, we sort the frequencies into three cases using a table indexed by the two sides of the graph. The small integer frequencies give a positive main term, and all other frequencies are negligible by a divisor-counting argument and a no-wrap-around form of the Chinese remainder theorem. The only inputs about primes are Chebyshev-type bounds. The circle-method framework comes from Tang's Lean development, which gave the first proof; our construction removes its anchor-synchronisation step. The proof has been formalised in Lean 4, apart from a cited inequality of Ramanujan. This work is a human-AI collaboration: AI tools contributed substantially to the construction, the experiments and the writing.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "13 pages. Lean 4/Mathlib formalisation included as ancillary files (anc/lean)",
    "paper_id": "arxiv:2609.32140",
    "problem_id": "P306",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give an elementary proof that every positive rational number $a/b$ with $b$ squarefree is a finite sum of distinct unit fractions $1/n$, where each $n$ is a product of two distinct primes (Erdős Problem #306).",
+    "statement_ids": [
+     "S884"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Unit fractions with semiprime denominators: an elementary proof of Erdős Problem #306"
   },
   {
    "abstract": "Let $F$ be the set of positive cube-full integers. We prove that, for every $\\varepsilon>0$, there is a reduced residue class in which $F+F+F$ has upper relative density at most $\\varepsilon$. Consequently, the positive integers not representable as sums of at most three cube-full numbers have positive lower natural density. This proves the infinitude assertion in Erdős Problem \\#940 for $r=3$. The argument combines a cubic-character estimate with a truncation of the parametrisation by the canonical 4-full part.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "",
    "paper_id": "arxiv:2609.35772",
    "problem_id": "P940",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Consequently, the positive integers not representable as sums of at most three cube-full numbers have positive lower natural density. This proves the infinitude assertion in Erdős Problem \\#940 for $r=3$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "A density deficit for sums of three cube-full numbers"
   },
   {
    "abstract": "Call a set $A$ of positive integers admissible if, whenever $a_1\\cdots a_r=b_1\\cdots b_s$ with $a_1,\\dots,a_r$ distinct elements of $A$ and $b_1,\\dots,b_s$ distinct elements of $A$, necessarily $r=s$. Erdős asked whether admissible sets can have density $1-\\varepsilon$ for every $\\varepsilon>0$, and whether $\\{1,\\dots,N\\}$ always contains an admissible subset of size $(1-o(1))N$. For the variant in which repetitions are allowed both questions were answered negatively by Erdős, Ruzsa and Sárközy and by Granville and Soundararajan; for products of distinct elements, the first question was answered only recently (with density bound $7/8$), and the second has remained open. We show that every admissible $A\\subseteq\\{1,\\dots,N\\}$ satisfies $\\sum_{a\\in A}1/a\\le\\tfrac12\\log N+(\\log\\log N+2)^2$, and that there is an absolute constant $η>0$ such that every admissible $A\\subseteq\\{1,\\dots,N\\}$ has $|A|<(1-η)N$ for all large $N$. Both questions therefore have negative answers. The proofs are elementary; the second rests on a coupling that replaces the largest divisor of an integer composed of small primes, which avoids the divisor-function losses inherent in counting quotients along a multiplication table. Both negative answers are formally verified in Lean 4 against the statements of the Formal Conjectures project.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "6 pages. Lean 4 formalization: https://github.com/daizisheng/erdos-786",
    "paper_id": "arxiv:2609.37471",
    "problem_id": "P786",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "there is an absolute constant $η>0$ such that every admissible $A\\subseteq\\{1,\\dots,N\\}$ has $|A|<(1-η)N$ for all large $N$. Both questions therefore have negative answers.",
+    "statement_ids": [
+     "S2276",
+     "S2277"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "A negative answer to Erdős Problem #786"
   },
   {
@@ -178,14 +203,19 @@
   },
   {
    "abstract": "For a finite forest $F$ let $i_k(F)$ be the number of independent sets of $F$ with $k$ vertices. Zhang and Li proved that the sequence $i_0(F),i_1(F),\\dots,i_{α(F)}(F)$ is unimodal for every finite forest $F$, which answers Erdős Problem 993. We give a second proof. It starts from their decomposition relative to a fixed independent set and from the bounds of Zhang and Li and of Fang, Lu, Nevo, Yao and Zheng that confine a valley of the sequence to an explicit window of ranks. For a forest with at least $25$ vertices, one moment argument excludes a valley at every rank of the window: at the activity where the hard-core mean equals the rank, the size of a random independent set is a mixture of binomial laws over an independent set of maximum weight, a valley is a moment inequality for this mixture, and it is excluded by duality given three bounds that hold for every forest, on the variance of the number of free vertices and on its Laplace transforms, and on the variance ratio. The variance bound is proved by hand up to finitely many interval checks and the other two bounds are verified by computer on finite interval-arithmetic coverings; on the resulting parameter domain a valley is excluded by exact tests on finitely many rational boxes while the mean number of free vertices is below an explicit starting mean between $19$ and $50$, and above it by one inequality, with explicit constants, for the fibers of a weighted valley kernel, proved by hand up to a finite list of explicit checks and averaged over the mixture. Forests with at most $24$ vertices are treated by exact counting, by hand except for exact rational evaluations of two explicit formulas at $43$ parameter triples. No forest is enumerated. A formal proof of the theorem in Lean 4 accompanies the paper.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "81 pages, 0 figures. Provisional manuscript being rewritten before journal submission. A Lean 4 formalization is described in Section 8. Supplementary data and code are available at the fixed GitHub revision cited in Section 7. Substantial AI contributions are disclosed",
    "paper_id": "arxiv:2610.07943",
    "problem_id": "P993",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Zhang and Li proved that the sequence $i_0(F),i_1(F),\\dots,i_{α(F)}(F)$ is unimodal for every finite forest $F$, which answers Erdős Problem 993. We give a second proof.",
+    "statement_ids": [],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Unimodality of Forest Independence Polynomials"
   },
   {
@@ -286,14 +316,21 @@
   },
   {
    "abstract": "We resolve Erdős Problem #522, posed in 1961, by proving that for random Littlewood polynomials the proportion of zeros in the closed unit disk converges almost surely to $1/2$. More generally, for partial sums of random power series with i.i.d. coefficients that are bounded, nondegenerate, and centrally symmetric, real Gaussian, or circular complex Gaussian, we prove that the proportion of zeros in the disk of radius $1+x/n$ converges almost surely to $\\frac12(1+\\coth x-1/x)$, uniformly in $x\\in\\mathbb{R}$. Thus almost all zeros lie at distance $O(1/n)$ from the unit circle. For random Littlewood polynomials, even with arbitrary dependence between degrees, the convergence at the unit circle holds at the almost-sure rate $O(n^{-1/4}\\sqrt{\\log n})$. We establish a law-of-the-iterated-logarithm criterion for dependent sequences and, for real Gaussian coefficients, obtain the sharp law of the iterated logarithm over all integer degrees, variance and cross-degree covariance asymptotics, quantitative central limit theorems, joint Gaussian limits, and increment bounds. For symmetric coefficient laws with bounded density and all moments finite, the number of zeros in the closed unit disk has variance $(c_G+κ_4/12)n+O_ξ(n^{399/400})$, and for random signs the constant is $c_G-1/6$. Thus the radial law is universal, while the fluctuations depend on the coefficient law through its fourth cumulant $κ_4$. All our main results are formally verified in Lean 4, and our proof of Erdős Problem #522 has been accepted as a solution to its formal statement in Google DeepMind's Formal Conjectures project.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "82 pages, 4 figures, 2 tables. Lean 4 proofs of all main results and the data behind the figures and tables at https://github.com/chreia/erdos-522",
    "paper_id": "arxiv:2610.11324",
    "problem_id": "P522",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We resolve Erdős Problem #522, posed in 1961, by proving that for random Littlewood polynomials the proportion of zeros in the closed unit disk converges almost surely to $1/2$.",
+    "statement_ids": [
+     "S1515"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Universal Radial Laws for Random Polynomials: Erdős Problem #522 and Non-Universal Fluctuations"
   },
   {
@@ -442,12 +479,12 @@
   },
   {
    "abstract": "Let $h(x)$ be the number of pairs $1\\le a<b<x$ with $\\gcd(a,b)=1$ and $σ(a)=σ(b)$. Erdős Problem #824 asks whether $h(x)>x^{2-o(1)}$. By an argument of Pollack and Pomerance, this follows if for every fixed $δ>0$ there are $y^{1-o(1)}$ primes $p\\le5y$ with $p+1$ free of prime factors exceeding $y^δ$. We write this implication out with explicit parameters and formalize it in Lean 4. We then check that the argument of the recent OpenAI preprint \"Weighted dilation graphs, smooth shifted primes and totient fibers\", which claims the corresponding statement for $p-1$, applies to $p+1$ after a change of sign in two of its sections. Consequently $h(x)=x^{2-o(1)}$, conditionally on the correctness of that preprint, which has not been refereed and whose main new estimates we have not independently verified.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "4 pages. Lean 4 formalization of the conditional lower bound available at https://github.com/daizisheng/erdos-824",
    "paper_id": "arxiv:2610.15674",
    "problem_id": "P824",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "number",
    "stage": "read",
    "title": "Coprime pairs with equal sum of divisors, assuming smooth shifted primes"
@@ -550,14 +587,19 @@
   },
   {
    "abstract": "We present short proofs for the main parts of the recently completed solution of Erdős Problem 506, which asks for the minimum number of distinct circles determined by a finite planar point set that is neither collinear nor concyclic. An inversion argument and a seven-point line lemma show that eight points determine at least $17$ circles, and an explicit configuration attains this bound. A single argument combining Melchior's inequality with Langer's incidence bound establishes the sharp formula for every $n\\ge15$. The proofs give concise alternatives to longer arguments in the recent literature; the remaining finite cases are cited separately.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "6 pages, 2 figures",
    "paper_id": "arxiv:2610.18918",
    "problem_id": "P506",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "A single argument combining Melchior's inequality with Langer's incidence bound establishes the sharp formula for every $n\\ge15$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Short Proofs for the Minimum Number of Determined Circles"
   },
   {
@@ -610,14 +652,21 @@
   },
   {
    "abstract": "We give a negative answer to the second question of Erdős Problem #1117: can the number $ν_f(r)$ of maximum-modulus points of a nonzero, non-monomial entire function on $|z|=r$ tend to infinity as $r\\to\\infty$? Write $f(z)=z^m g(z)$ with $g(0)\\ne0$, and let $k$ be the first positive exponent with a nonzero coefficient in the Taylor expansion of $g$. We prove that $\\{r>0:ν_f(r)>2k\\}$ is locally finite in $(0,\\infty)$, and that the constant $2k$ is sharp. In particular, $\\liminf_{r\\to\\infty}ν_f(r)\\le2k<\\infty$, without a growth assumption. The proof combines finite local parametrizations of a logarithmic-derivative correspondence with analytic continuation and a local description of stationary points.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "",
    "paper_id": "arxiv:2610.15067",
    "problem_id": "P1117",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give a negative answer to the second question of Erdős Problem #1117: can the number $ν_f(r)$ of maximum-modulus points of a nonzero, non-monomial entire function on $|z|=r$ tend to infinity as $r\\to\\infty$?",
+    "statement_ids": [
+     "S3274"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Maximum-modulus points on concentric circles"
   },
   {
@@ -631,18 +680,6 @@
    "rule": "name",
    "stage": "read",
    "title": "A New Bound for the Gauss Circle Problem"
-  },
-  {
-   "abstract": "Erdős Problem 1154 asks whether every number in $[0,1]$ occurs as the Hausdorff dimension of a subring or subfield of $\\mathbb{R}$. We prove that a subring of $\\mathbb{R}$ closed under binary interleaving has Hausdorff dimension either zero or one. Consequently, every Turing ideal and its associated subfield satisfy the same dichotomy.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "7 pages, no figures",
-   "paper_id": "arxiv:2608.18955",
-   "problem_id": "P1154",
-   "reading": null,
-   "retried": false,
-   "rule": "number",
-   "stage": "read",
-   "title": "A Zero--One Law for Subrings of the Reals Closed under Binary Interleaving"
   },
   {
    "abstract": "We prove that for every choice of five positive masses the planar five-body problem has finitely many central configurations up to similarity. This settles Smale's sixth problem for five bodies in the plane. Albouy and Kaloshin proved it for masses outside a closed algebraic subset of codimension two. We follow their method. Infinitely many central configurations would give an algebraic curve of complex solutions. At the places at infinity of the curve the valuations of the mutual distances must balance. We determine the possible valuation vectors at all positive masses, together with the mass conditions under which each can occur. We treat limits in which four bodies form a cluster of zero potential energy by expanding the potential, which is constant along the curve, at a place. This excludes, at every positive mass, one of the two diagrams in which such clusters occur, and part of the other. The same expansion excludes one further diagram at every positive mass. What remains is an exact analysis, by computer algebra, of the sets of mass conditions that can hold together at positive masses. Exact rational certificates show that the balance fails under each of them, except on a few one-parameter families of masses, which we treat separately. On the rays through $(1,4,4,4,4)$ and $(1,1,4,4,4)$ the certificates do not apply. On the first ray they cannot apply: there the complex equations have a continuum of solutions, as Albouy and Kaloshin observed. On these rays we count the real central configurations: there are 306 and 294 up to orientation-preserving similarity. The certificates, the programs that check them and a proof of the theorem in the Lean proof assistant are available.",
@@ -742,14 +779,19 @@
   },
   {
    "abstract": "We determine the size Ramsey number of a two-component star forest versus an arbitrary star forest. Let $q,a,b,n_1,\\ldots,n_q$ be positive integers with $a\\ge b$ and $n_1\\ge\\cdots\\ge n_q$. We prove that \\[ \\begin{split} \\rhat\\left(K_{1,a}\\sq K_{1,b}, \\bigsqcup_{i=1}^{q}K_{1,n_i}\\right) ={}&(a+n_1-1) +\\sum_{i=1}^{q-1}\\max\\{a+n_{i+1}-1,b+n_i-1\\}\\\\ &+(b+n_q-1). \\end{split} \\] This proves the conjecture of Burr, Erdős, Faudree, Rousseau and Schelp (Erdős Problem~\\#561) in the case where one of the two star forests has exactly two components. The formula holds without any restriction on the parity of the star sizes. The proof combines vertex deletion, iterated matching deletion, and Lovász's factor theorem.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "",
    "paper_id": "arxiv:2610.25958",
    "problem_id": "P561",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "This proves the conjecture of Burr, Erdős, Faudree, Rousseau and Schelp (Erdős Problem~\\#561) in the case where one of the two star forests has exactly two components.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Size Ramsey numbers of star forests with two components on one side"
   },
   {
@@ -982,14 +1024,19 @@
   },
   {
    "abstract": "We prove that every set $\\mathcal{B}\\subseteq\\mathbb{Z}_{\\ge0}$ for which $\\mathbb{P}+\\mathcal{B}$ contains all sufficiently large integers satisfies $B(X)\\gg\\log X\\log\\log X$, where $B(X)=\\#(\\mathcal{B}\\cap[0,X])$ and the implied constant is absolute. This proves a quantitative form of Ruzsa's Conjecture 2 and gives a negative answer to the $O(\\log X)$ question in Erdős Problem 32. The bound follows from a more general result: for an arbitrary set $\\mathcal{B}\\subseteq\\mathbb{Z}_{\\ge0}$ and sufficiently large $X$, we construct a block of $\\lfloor c\\log X\\log\\log X/(B(X)+1)\\rfloor$ consecutive integers in $[X/2,X]$ outside $\\mathbb{P}+\\mathcal{B}$, provided this length is positive. As an application, we obtain $G_{\\mathcal R}(X)\\gg\\log\\log X$ for the longest block in $[1,X]$ containing no Romanoff number $p+2^n$, improving the bound $G_{\\mathcal R}(X)\\gg\\log\\log X/\\log\\log\\log X$ of Kalmynin and Konyagin. The argument also applies to $p+a^n$ for every fixed integer $a\\ge2$. The key step is a lemma on large shifts, proved using truncated products of divisor sums and the removal of auxiliary primes dividing differences of shifts.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "32 pages. Substantially revised and expanded version of \"A lower bound for additive complements to the primes\", with a new title. Includes a detailed proof of a large-shift lemma and new results on gaps between Romanoff numbers",
    "paper_id": "arxiv:2610.14127",
    "problem_id": "P32",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "This proves a quantitative form of Ruzsa's Conjecture 2 and gives a negative answer to the $O(\\log X)$ question in Erdős Problem 32.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Additive complements to the primes and large gaps between Romanoff numbers"
   },
   {
@@ -1210,14 +1257,21 @@
   },
   {
    "abstract": "We classify triangles that can be tiled only into a square number of congruent triangles, settling Erdős Problem 633.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "33 pages, 18 figures",
    "paper_id": "arxiv:2604.03609",
    "problem_id": "P633",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We classify triangles that can be tiled only into a square number of congruent triangles, settling Erdős Problem 633.",
+    "statement_ids": [
+     "S1819"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Solution of Erdős Problem 633"
   },
   {
@@ -1305,23 +1359,6 @@
    "title": "Hilbert's 17th problem for symmetric functions: undecidability and a counterexample"
   },
   {
-   "abstract": "For $c>0$ let $f_c(n)$ be the largest size of a set $A\\subseteq\\{1,\\dots,\\lfloor cn\\rfloor\\}$ such that $n$ is not a sum of distinct elements of $A$. Erdős and Graham asked whether $f_c(n)$ depends on $n$ in an irregular way (Erdős Problem \\#361). We prove that $f_c(n)=\\lfloor cn\\rfloor-\\lceil n/2\\rceil$ for $c\\ge 1$, while for $0<c<1$ the ratio $f_c(n)/n$ has $\\limsup$ equal to $c/2$, attained along odd $n$, and, along the integers $n$ whose least non-divisor equals a prime power $q$, tends to \\[ \\max\\Bigl\\{\\frac cq,\\; c-\\frac12+\\frac{1-c}{q}\\Bigr\\} \\qquad\\text{whenever } 2^{q-2}\\min\\{c,1-c\\}\\le 1 . \\] Consequently $f_c(n)/n$ converges if and only if $c\\ge1$; for $0<c<1$ it has at least two limit points, and arbitrarily many as $c\\to0^+$ or $c\\to1^-$. For $c=1/2$ the set of limit points is exactly $\\{1/6,1/4\\}$. The upper bounds follow from an inverse theorem of independent interest: if $s\\ge1$, $q$ is the least positive integer not dividing $s$, and $\\varepsilon>0$, then every $A\\subseteq\\{1,\\dots,E\\}$ with $|A|\\ge E/q+\\varepsilon T$ has a subset summing to $sT$, uniformly for all sufficiently large $T$ and all $E\\le sT/2^{q-2}$. For $s=2$, this extends Alon's theorem on subsets of $\\{1,\\dots,N\\}$ with no subset sum equal to $2N$. The results for $c\\ge1$ and the $\\limsup$, as well as the limits and the inverse theorem for $q\\in\\{2,3\\}$, have been formalized and machine-checked in the Lean~4 proof assistant.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "16 pages, 1 figure, Lean verification",
-   "paper_id": "arxiv:2611.17205",
-   "problem_id": "P361",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove that $f_c(n)=\\lfloor cn\\rfloor-\\lceil n/2\\rceil$ for $c\\ge 1$, while for $0<c<1$ the ratio $f_c(n)/n$ has $\\limsup$ equal to $c/2$, attained along odd $n$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Forbidden subset sums in a linear range: an inverse theorem and the Erdős-Graham irregularity problem"
-  },
-  {
    "abstract": "Recently, OpenAI proved that Hilbert's Tenth Problem over the field $\\mathbb Q$ of rational numbers has a negative solution. Motivated by this work, G. Conant et al. showed that $\\mathbb Z$ is diophantine over $\\mathbb Q$, i.e., there is an integer-coefficient polynomial $F(x,y_1,\\ldots,y_n)$ such that for any $x\\in\\mathbb Q$ we have $$ x\\in\\mathbb Z\\quad\\iff \\exists\\,y_1,\\ldots,y_{n}\\in\\mathbb Q\\ [F(x,y_1,\\ldots,y_{n})=0].$$ They constructed such a polynomial $F$ with $°F=4$ and $n=221$.In this paper, we prove the existence of such a polynomial $F$ with $n=26$. We also show that $16$ existential unknowns suffice under the $abc$-conjecture.",
    "batch_id": null,
    "comments": "39 pages. Reduce 28 variables to 26 variables, and add Theorem 1.2",
@@ -1332,25 +1369,6 @@
    "rule": "name",
    "stage": "read",
    "title": "$\\mathbb Z$ is diophantine over $\\mathbb Q$ with 26 unknowns"
-  },
-  {
-   "abstract": "We resolve Erdős Problem~521 by proving that the normalized real-root count $N_n/\\log n$ of Rademacher polynomials almost surely has no limit. More generally, consider the Kac polynomials \\[ P_n(x)=\\sum_{j=0}^{n}ξ_jx^j \\] with i.i.d.\\ real coefficients of mean zero, variance one, and a finite absolute exponential moment. Let $N_n$ denote the number of distinct real roots of $P_n$. We prove that, almost surely, \\[ \\liminf_{n\\to\\infty}\\frac{N_n}{\\log n}=\\frac1π, \\qquad \\limsup_{n\\to\\infty}\\frac{N_n}{\\log n}=\\frac1π+C_*, \\] and the set of subsequential limits is exactly \\[ \\left[\\frac1π,\\;\\frac1π+C_*\\right]. \\] Here $C_*>1/π$ is a constant uniquely determined by an equation. The lower-limit identity remains valid under the weaker assumption that $\\mathbb{E}|ξ_0|^{2+δ}<\\infty$ for some $δ>0$.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "49 pages, no figure",
-   "paper_id": "arxiv:2611.16157",
-   "problem_id": "P521",
-   "reading": {
-    "conditional": false,
-    "quote": "We resolve Erdős Problem~521 by proving that the normalized real-root count $N_n/\\log n$ of Rademacher polynomials almost surely has no limit.",
-    "statement_ids": [
-     "S1514"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "The limit point set of real roots of random polynomials: a resolution of erdős problem 521"
   },
   {
    "abstract": "Using quartic Gauss sums in place of the cubic Gauss sums in OpenAI's original proof, we prove that the Dedekind $ζ$-function $ζ_{\\mathbb Q(i)}(s)$ of $\\mathbb Q(i)$ has no zeros in the half-plane $\\Re s>599/600$, thereby obtaining the same zero-free half-plane for the Riemann $ζ$-function.We obtain the upper bound for the smoothed sum by applying Poisson summation twice and using the functional equation of the quartic Kubota series of angular weight $1$.In the Mellin representation, a zero-density bound for the family of quartic characters controls the terms from nonprincipal characters,and a residue and a lattice average over fourth powers give the main term.",
@@ -2145,44 +2163,6 @@
    "title": "A proof of Markel's S3 conjecture"
   },
   {
-   "abstract": "For nodes $-1\\le x_1<\\dots<x_n\\le 1$ let $\\ell_1,\\dots,\\ell_n$ be the fundamental polynomials of Lagrange interpolation and $I=\\int_{-1}^1\\sum_k\\ell_k^2\\,dx$. Erdős, Szabados, Varma and Vértesi proved $2-O((\\log n)^2/n)\\le\\min I\\le 2-2/(2n-1)$ and asked whether $\\min I=2-(1+o(1))/n$ (Erdős Problem #1131). We show that the answer is negative and determine the second term: $\\min I=2-(c_*+o(1))/n$ with $c_*=Γ(1/4)^4/(16π^2)=1.0942\\ldots$, the constant that Brutman and Toledano obtained by numerical extrapolation. Moreover $\\min I>2-5/n$ for every $n\\ge3$. The upper bound comes from the Gauss-Lobatto nodes of the weight $(1-x^2)^{1/4}$. More generally, the Gauss and Gauss-Lobatto nodes of every generalized Jacobi weight $w$ with a $C^2$ factor satisfy $I=2-Λ[w]/n+o(1/n)$ for an explicit functional $Λ$ whose maximum $c_*$ is attained only at $w=(1-x^2)^{1/4}$. For the lower bound we express the deficit of an arbitrary node system through its Prüfer phases and a comparison with Gauss-Jacobi nodes, and pass to the limit in exact identities for the Legendre coefficients of the polynomials whose squared norms make up the deficit. The reversed node polynomials converge to an outer function, which selects a lift of the limit phase, and an exact formula for the resulting quadratic functional gives $\\limsup n(2-I)\\le c_*-D\\le c_*$, where $D\\ge0$ is an explicit double integral that vanishes only for the extremal phase. Hence the phases of all asymptotic minimizers converge to those of the nodes of $(1-x^2)^{1/4}$.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "168 pages. v2: author order and author addresses updated. Ancillary files contain the programs that reproduce the numerical claims",
-   "paper_id": "arxiv:2612.04889",
-   "problem_id": "P1131",
-   "reading": {
-    "conditional": false,
-    "quote": "We show that the answer is negative and determine the second term: $\\min I=2-(c_*+o(1))/n$ with $c_*=Γ(1/4)^4/(16π^2)=1.0942\\ldots$, the constant that Brutman and Toledano obtained by numerical extrapolation.",
-    "statement_ids": [
-     "S3323"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Sharp Asymptotics for an Extremal Problem of Erdős on Lagrange Interpolation"
-  },
-  {
-   "abstract": "Erdős Problem #881 asks whether every minimal asymptotic basis $A$ of order $k$ has an infinite $B\\subseteq A$ such that $A\\setminus B$ is a basis of order $k+1$. We prove that the answer is negative for $k=17$: there is such an $A$, with $0\\in A$, for which no infinite $B\\subseteq A$ leaves a basis of order $18$. The exact-sum version is verified in Lean 4 with no sorry; since $0\\in A$, a short argument on paper gives the at-most version. The construction is expected to extend to every $k\\ge 13$; this is work in progress and is not claimed here. If it holds, it leaves $3\\le k\\le 12$ open.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "11 pages. Lean 4 proof: https://github.com/max-otc/crx-erdos-881, registered on Palomar as PALOMAR-2026-12-03-000121; Formal Conjectures pull request #9223",
-   "paper_id": "arxiv:2612.07791",
-   "problem_id": "P881",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove that the answer is negative for $k=17$: there is such an $A$, with $0\\in A$, for which no infinite $B\\subseteq A$ leaves a basis of order $18$.",
-    "statement_ids": [
-     "S2563"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Erdős Problem #881 has a negative answer at order 17"
-  },
-  {
    "abstract": "In October 2026, OpenAI released two preprints \\cite{openai-brennan,openai-kraetzer}, establishing Brennan's celebrated conjecture~\\cite{brennan,brennan2} and disproving Kraetzer's more general $t^2/4$ conjecture at $t=-1$ \\cite{kraetzer, kraetzer-thesis}. While checking these results, we observed that much of the original argument was redundant and arrived at a drastically shorter proof of a significantly stronger statement. The purpose of this note is to give a concise presentation of the argument. In this particular case, the human-AI interaction was fruitful and quite satisfactory. Hoping that similar interactions will prove equally fruitful in other areas of mathematics, we paraphrase Rick Blaine: {\\em ``AI, we hope this is the beginning of a beautiful friendship.''}",
    "batch_id": null,
    "comments": "v2: expanded the proof. Added complete proof of strict inequality",
@@ -2255,25 +2235,6 @@
    "title": "Rota's basis conjecture in dimension and characteristic $p$"
   },
   {
-   "abstract": "Let $F(N)$ be the largest size of a subset of $\\{1,\\dots,N\\}$ containing no triple $\\{n,2n,3n\\}$. Graham, Spencer and Witsenhausen showed in 1977 that $F(N)/N$ converges to a limit $ρ$, given by a series over the $3$-smooth numbers whose terms involve $τ(t)$, the least number of points meeting every corner $\\{(a,b),(a+1,b),(a,b+1)\\}$ of the staircase $\\{(a,b)\\in\\mathbb{N}^2: 2^a3^b\\le t\\}$. Chung, Erdős and Graham proposed a three-colour formula for $τ(t)$ and asked whether it always holds; it fails first at $t=1536$. We prove a corrected formula: for every real $t\\ge0$, $τ(t)=\\min_{c\\in\\{0,1,2\\}}(N_c(t)-γ_c(t))$, where $N_c(t)$ is the number of points with $a+2b\\equiv c \\pmod 3$ and $γ_c(t)\\in\\{0,1\\}$ is a correction determined by the first four row lengths of the staircase. Consequently the limit in the first part of Erdős Problem 168 is given by an explicit series, $ρ=0.80096575500655898909\\ldots$. Geometrically, some minimum cover is a colour class modified by at most one of two local changes at the right boundary. The proof is an induction on $t$; its main new ingredient is an elementary packing of disjoint corners that bounds covers containing a full colour class of the bottom row. The results, including the finite base of the induction, are formalized in Lean 4 with Mathlib. The irrationality of $ρ$, asked in the second part of the problem, remains open.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "28 pages, 10 figures. Lean 4 formalization: https://github.com/daizisheng/erdos-168 (release v1.0)",
-   "paper_id": "arxiv:2612.11149",
-   "problem_id": "P168",
-   "reading": {
-    "conditional": false,
-    "quote": "Consequently the limit in the first part of Erdős Problem 168 is given by an explicit series, $ρ=0.80096575500655898909\\ldots$.",
-    "statement_ids": [
-     "S503"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "An exact formula for the density of sets without $\\{n,2n,3n\\}$"
-  },
-  {
    "abstract": "For every $k\\ge\\lceil n/2\\rceil$, any $n$ bases of an $n$-dimensional vector space over a field of characteristic zero can be arranged into $kn$ transversal bases that use each input vector exactly $k$ times. More generally each basis may be replaced by $k$ independently chosen bases, and every arriving basis is placed irrevocably, in any adaptive order, in a prescribed cyclic interval of $n$ outputs. The same holds, on destinations fixed in advance, in every positive characteristic outside a finite set of primes depending only on $n$. In characteristic zero, multiplicity two suffices, again online, in almost every even rank and in every rank from $p-2$ to $p+4$ around each odd prime $p$. In the covered odd ranks $n\\ge3$, two is the least online multiplicity over $\\mathbb C$. For regular matroids, a nonzero Alon-Tarsi count in even order $m$ gives Rota's basis conjecture in ranks $m$ and $m+1$. Hence the Alon-Tarsi conjecture implies Rota's basis conjecture for every regular matroid, including all graphic and cographic matroids. Known counts give every rank through $121$, and ranks $q$ and $q+2$ for every odd prime $q$. Regular matroids also have balanced twofold arrangements in almost every rank of either parity, and in rank $n\\ge3$ one transversal basis through any prescribed element can be used $k$ times in a balanced arrangement for every $k\\ge\\lceil(n-1)/2\\rceil$. In every rank $n$ in characteristic zero, let $P$ be the largest prime at most $n+1$. After any $P-1$ vectors of each basis are prescribed, there are $n$ transversal bases that contain all of them, use each input vector at most twice and cover at least $n^2-(n-1)(n+1-P)$ of the $n^2$ input vectors.",
    "batch_id": null,
    "comments": "120 pages, 22 figures; includes ancillary files",
@@ -2284,25 +2245,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Linear saturation for Rota's basis conjecture in every rank, and two copies in almost every even rank"
-  },
-  {
-   "abstract": "We give a negative answer to Erdős Problem~881 for every integer $k\\ge3$. For each such $k$ we construct an asymptotic basis $A$ of least order $k$ such that no infinite subset of $A$ can be removed while leaving an asymptotic basis of order $k+1$. In fact, every positive integer is a sum of at most $k$ elements of $A$, and every infinite subset of $A$ contains a three-element set $D$ such that infinitely many positive integers cannot be written as sums of at most $k+1$ elements of $A\\setminus D$. Together with Lee's result for $k=2$, this shows that $3$ is the least order for which the answer is negative.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.11282",
-   "problem_id": "P881",
-   "reading": {
-    "conditional": false,
-    "quote": "We give a negative answer to Erdős Problem~881 for every integer $k\\ge3$.",
-    "statement_ids": [
-     "S2563"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Infinite deletions from asymptotic bases"
   },
   {
    "abstract": "Let $r(a)$ denote the supremum of the distance from a prescribed zero $a\\in[0,1]$ to the nearest critical point, taken over all complex polynomials of degree at least two whose zeros lie in the closed unit disk. Recently, Miller conjectured the existence of a universal constant $c>0$ such that $r(a)\\leq 1-ca(1-a)$ for all $a\\in[0,1]$. In this paper, we give a positive answer to this conjecture. Our approach combines weak convergence of normalized zero and critical-point counting measures, the Grace--Walsh--Szegő coincidence theorem, local holomorphic parametrizations, and an exact expansion involving elementary symmetric functions. In particular, we establish a uniform positive gap on compact subintervals of $(0,1)$ and prove the endpoint estimates $\\liminf_{a\\downarrow 0}\\frac{1-r(a)}{a}\\geq\\frac{1}{2}$ and $\\liminf_{a\\uparrow 1}\\frac{1-r(a)}{1-a}>0$. These results establish Miller's quadratic refinement uniformly over all polynomial degrees, leaving open the determination of the optimal constant.",
@@ -2689,25 +2631,6 @@
    "title": "Quasinilpotent Counterexamples to the Invariant Subspace Problem on Reflexive $L^{p}$ Spaces"
   },
   {
-   "abstract": "We prove that a subset of $\\mathbb{R}^d$, $d\\geq 2$, all of whose pairwise distances lie in a fixed finitely generated subfield of $\\mathbb{R}$, is contained in a real algebraic hypersurface. In particular, there is no dense subset of $\\mathbb{R}^2$ whose pairwise distances are all rational, answering a question of Ulam and Erdős. Along the way, we give an explicit projective model of the variety of points at prescribed distances from $n$ given points, realizing it as a $(\\mathbb{Z}/2\\mathbb{Z})^n$-cover of a smooth quadric with only ordinary double points, and compute its canonical class.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.20755",
-   "problem_id": "P212",
-   "reading": {
-    "conditional": false,
-    "quote": "In particular, there is no dense subset of $\\mathbb{R}^2$ whose pairwise distances are all rational, answering a question of Ulam and Erdős.",
-    "statement_ids": [
-     "S626"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "On Rational Distance Sets in Euclidean Space (Erdos Problem 212)"
-  },
-  {
    "abstract": "We prove that every second Neumann eigenfunction on a bounded simply connected Lipschitz domain in a complete orientable Riemannian surface of nonpositive Gaussian curvature has no interior critical point. Consequently, both its maximum and minimum are attained only on the boundary, thereby verifying the strict hot spots conjecture for this class of domains. The key step is to establish a strict two-multiplier inequality on the disk by combining a weighted orthogonality argument with Hörmander's weighted $L^2$ estimate. To overcome the lack of global $H^2$ regularity, we apply the inequality on scaled disks and use compactness only for the zero-boundary corrections.",
    "batch_id": null,
    "comments": "17 pages",
@@ -2766,23 +2689,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Almost-Positioned numerical semigroups"
-  },
-  {
-   "abstract": "Let $\\mathrm{ex}(Q_n,C_4)$ be the maximum number of edges in a four-cycle-free subgraph of the $n$-dimensional hypercube. We give computer-assisted proofs that $\\mathrm{ex}(Q_7,C_4)=304$, that $\\mathrm{ex}(Q_8,C_4)=682$, and that the edge Turán density $\\lim_{n\\to\\infty}\\mathrm{ex}(Q_n,C_4)/(n2^{n-1})$ is less than $0.59088405$, improving Baber's $0.60318$. In dimension seven, counting three-stars on intersecting faces reduces the upper bound to a single inequality on the six-cube. In dimension eight, we distribute the contributions of missing edges among empty squares. Exact bounds on local counts and propositional refutations of the remaining local configurations exclude a graph with $683$ edges. For the asymptotic bound in Erdős's hypercube problem, we use flag algebra inequalities on coordinate faces and bound the contribution of high-scoring seven-dimensional faces through their rooted extension frequencies.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "Erdos Problem #86: C4-Free Subgraphs of Hypercubes. This version includes extremal bounds for Q7, Q8 and an improved asymptotic density bound. Code and certificates are available at https://github.com/zhelizhou/hypercube-c4",
-   "paper_id": "arxiv:2611.27284",
-   "problem_id": "P86",
-   "reading": {
-    "conditional": false,
-    "quote": "the edge Turán density $\\lim_{n\\to\\infty}\\mathrm{ex}(Q_n,C_4)/(n2^{n-1})$ is less than $0.59088405$, improving Baber's $0.60318$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "$C_4$-Free Subgraphs of Hypercubes: A Density Bound and Exact Turán Numbers for $Q_7$ and $Q_8$"
   },
   {
    "abstract": "In 2021, Agler and McCarthy proposed a remarkable two-step program for proving the celebrated Krzyż conjecture. The first step, an entropy inequality for polynomials with all their zeros on the unit circle, was established by Lei and the author. We complete the program by establishing a quantitative full degree theorem. More precisely, if $f(z)=\\sum_{k=0}^{\\infty}a_kz^k$ is a singular inner function whose singular measure is supported on $m<n$ points, then $$ |a_n|\\le \\frac{2}{e}-\\frac{1}{15}\\left(1-\\frac{m}{n}\\right). $$ As a consequence, we prove the Krzyż conjecture in full generality and characterize all cases of equality. A Lean 4 formalization of the main results is also provided.",
@@ -2941,25 +2847,6 @@
    "title": "A Proof of the Erdős Matching Conjecture for Large Matchings via Sharp Tail Probability for Sums of i.i.d. Nonnegative Random Variables"
   },
   {
-   "abstract": "We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erdős problem #398): for $n\\in\\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\\in\\{4,5,7\\}$. For any solution $n!+1=m^2$ with $n\\ge 15$ and $m>0$, the proof applies a recently formalized degree-six cyclic spectral height inequality twice, in opposite orientations, to the consecutive coprime factors $(m-1)/2$ and $(m+1)/2$ of $n!/4$. Summing both orientations removes any dependence on how prime powers distribute between the two factors and, without factoring $m$, forces $n<10^6$ via elementary primorial and binomial bounds. A modular certificate checked inside the Lean kernel excludes every integer $n$ with $8\\le n<10^6$. The complete classification depends only on Lean's three standard axioms, with no additional hypotheses.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "9 pages. Lean 4 formalization available at https://github.com/Tariolle/brocard-ramanujan",
-   "paper_id": "arxiv:2612.26449",
-   "problem_id": "P398",
-   "reading": {
-    "conditional": false,
-    "quote": "We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erdős problem #398): for $n\\in\\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\\in\\{4,5,7\\}$.",
-    "statement_ids": [
-     "S1174"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "A Lean Proof of the Brocard-Ramanujan Conjecture"
-  },
-  {
    "abstract": "For a graph $G$, let $ν(G)$ and $τ(G)$ denote the maximum number of edge-disjoint triangles in $G$ and the minimum size of an edge set intersecting every triangle of $G$, respectively. In 1981, Tuza conjectured that $τ(G)\\le 2ν(G)$ for every graph $G$. In this paper, we prove that $τ(G)\\le \\frac65ν(G)$ for every complete 4-partite graph $G$ with $|V(G)|\\geq 6$. Moreover, the constant $\\frac{6}{5}$ is best possible, with equality attained by $K_{2,2,2,1}$ and $K_{3,3,3,1}$.",
    "batch_id": null,
    "comments": "16 pages, 5 tables",
@@ -3044,23 +2931,6 @@
    "title": "Zagier's central period conjecture and determination of eigenforms by fixed quadratic twists"
   },
   {
-   "abstract": "For real $c>0$ and a positive integer $n$, let $F_c(n)$ be the largest size of a set $A \\subseteq \\{1,\\dots,\\lfloor cn\\rfloor\\}$ no subset of which sums to $n$. Answering a question of Erdős and Graham (Erdős Problem #361), we prove that $F_c(n) = nΓ_n(c) + o(n)$, where for $0<c<1$ the coefficient $Γ_n(c)$ is given explicitly in terms of $c$, the least positive integer not dividing $n$ and the least prime not dividing $n$, while $Γ_n(c) = c-1/2$ for $c \\ge 1$. We also show that $F_c(n) \\ge nΓ_n(c) - 2$ for all $c$ and $n$. For fixed $c$ the coefficient $Γ_n(c)$ is periodic in $n$ with an explicit minimal period, giving the limiting distribution of $F_c(n)/n$. A single round of the arithmetic removal lemma, applied to boundedly many equations, reduces the upper bound to an extremal problem for admissible families, that is, closed additive monoids in $[0,\\infty)\\times G$ avoiding a point $(1,ν)$. We solve this problem exactly for every finite abelian group $G$ and every cutoff $0<d\\le1/2$: the extremal value, a supremum over admissible families, equals the largest of the values given by three explicit constructions. The proof tracks a monoid together with its safe points, those whose reflection about the target lies outside the monoid, and inducts on $|G|$ along kernels of prime order. Kneser's theorem in cylinder quotients and a window inequality for the one-dimensional problem supply the basic estimates, and finite checks in exact rational arithmetic settle finitely many explicit comparisons. The main theorem, its corollaries and the extremal theorem for finite abelian groups have been formally verified in Lean 4, following the structure of the proof given here and using only Lean's standard axioms.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "105 pages, 3 figures. Ancillary files: Python scripts (standard library, exact rational arithmetic) for the finite checks, with the certificate data of Appendix B and recorded outputs. Lean 4 formalization: https://github.com/daizisheng/erdos-361",
-   "paper_id": "arxiv:2612.28414",
-   "problem_id": "P361",
-   "reading": {
-    "conditional": false,
-    "quote": "Answering a question of Erdős and Graham (Erdős Problem #361), we prove that $F_c(n) = nΓ_n(c) + o(n)$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "An asymptotic formula for subset sums avoiding a prescribed value, with an extremal theorem on finite abelian groups"
-  },
-  {
    "abstract": "We give two alternative proofs of Artin holomorphy and the extended Riemann hypothesis for Dedekind zeta functions and finite-order Hecke $L$-functions. Both use an interval inequality for Frobenius correlations that we derive from OpenAI's tensor theory. In the first proof, Gaussian tests place the nontrivial zeros of Dedekind zeta functions on the critical line, and a nonnegative character test rules out poles of the individual Artin factors there. In the second, positivity of a Laplace transform gives the critical line, and a two-phase residue calculation rules out poles on it. We also give a mean square criterion for holomorphy in terms of Dirichlet coefficients. For a totally real $A_5$-extension of $\\mathbb{Q}$, we determine which of the two degree-three Artin $L$-functions vanishes at each of the first $92$ conjugate pairs of nontrivial zeros of their product.",
    "batch_id": null,
    "comments": "Comments are welcome. Interestingly, this paper provides another proof of ERH via Frobenius correlations, more details, see a companion paper here: https://hexagonmath.org/2612.02752v1",
@@ -3071,25 +2941,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications"
-  },
-  {
-   "abstract": "In 1996, Chen, Erdős and Staton considered the following natural question: how many edges in an $n$-vertex graph force the existence of a cycle with as many chords as it has vertices? In this paper, we resolve this problem up to an absolute constant factor. Let $f(n)$ be the maximum number of edges in an $n$-vertex graph in which every cycle has more vertices than chords. We prove that \\[ f(n)=Θ\\left(\\frac{\\mathcal{A}(n)}{\\log\\mathcal{A}(n)}\\right)n, \\] where $\\mathcal{A}(n)$ is the inverse Ackermann function. Our lower bound disproves the natural conjecture that $f(n)=O(n)$, while our upper bound improves the bound of $O(\\log^8 n)n$ due to Draganić, Methuku, Munhá Correia and Sudakov.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "Erdős Problem #642",
-   "paper_id": "arxiv:2612.28629",
-   "problem_id": "P642",
-   "reading": {
-    "conditional": false,
-    "quote": "Our lower bound disproves the natural conjecture that $f(n)=O(n)$, while our upper bound improves the bound of $O(\\log^8 n)n$ due to Draganić, Methuku, Munhá Correia and Sudakov.",
-    "statement_ids": [
-     "S1840"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Cycles with many chords: an inverse Ackermann bound"
   },
   {
    "abstract": "We show that the Borsuk conjecture holds for subsets of the vertices of the cube $\\{-1,0,1\\}^n$ in dimensions $7$ and $8$: every subset with at least two points can be partitioned into $n+1$ parts of smaller diameter. Previously this was known for $n\\le 6$. For every squared diameter and every number of zero coordinates of a vertex of the set we construct a finite family of supersets that covers all relevant sets up to isometries of the cube, and verify by computer that the diameter graphs of these supersets are $(n+1)$-colourable. For $n=8$ the hardest cases are split according to the type of a diametral edge at a vertex with the fewest zero coordinates and are solved by a parallel cube-and-conquer enumeration with the SAT solver kissat and a local search; all colourings are checked independently.",
@@ -3344,25 +3195,6 @@
    "title": "Euclidean Tensor Geometry and Diversity Theory"
   },
   {
-   "abstract": "For graphs $G$ and $H$, the Ramsey number $R(G,H)$ is the least integer $N$ such that every red-blue edge-coloring of $K_N$ contains a red copy of $G$ or a blue copy of $H$. Write $K(m_1,\\ldots,m_s)$ for the complete multipartite graph with part sizes $m_1,\\ldots,m_s$. We give a short proof of Erdős Problem 550: for fixed integers $s\\ge 2$ and $1\\le m_1\\le\\cdots\\le m_s$, every sufficiently large tree $T_n$ on $n$ vertices satisfies $R(K(m_1,\\ldots,m_s),T_n)\\le (s-1)(R(K(m_1,m_2),T_n)-1)+m_1$.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "9 pages",
-   "paper_id": "arxiv:2612.34365",
-   "problem_id": "P550",
-   "reading": {
-    "conditional": false,
-    "quote": "We give a short proof of Erdős Problem 550: for fixed integers $s\\ge 2$ and $1\\le m_1\\le\\cdots\\le m_s$, every sufficiently large tree $T_n$ on $n$ vertices satisfies $R(K(m_1,\\ldots,m_s),T_n)\\le (s-1)(R(K(m_1,m_2),T_n)-1)+m_1$.",
-    "statement_ids": [
-     "S1592"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "A short proof of Erdős Problem 550"
-  },
-  {
    "abstract": "Motivated by the polynomial Szemerédi theorem of Bergelson and Leibman, we study polynomial and real-analytic variants of the Erdős similarity problem. We show that if a sequence $A=(a_n)$ decreases strictly to zero and has positive Assouad dimension, then there exists a compact set $E\\subset[0,1]$ of measure arbitrarily close to one containing no tail of $(f(a_n))$ for any real-analytic function $f$ defined and nonconstant near zero. For polynomials, a weaker gap condition suffices, yielding a deterministic proof of a theorem of Kolountzakis on the Erdős similarity conjecture. For every integer $d\\geq1$ and infinite sets $A_1,\\ldots,A_{d+2}\\subset\\mathbb R$, we construct a compact set $E\\subset[0,1]$ of measure arbitrarily close to one containing no image of $A_1+\\cdots+A_{d+2}$ under any nonconstant polynomial of degree at most $d$. If each summand has a finite accumulation point, we also obtain a closed $1$-periodic set with the same property and measure arbitrarily close to one in every unit interval. For $d=1$, it gives a new deterministic proof of Bourgain's theorem on sums of three infinite sets, bypassing his integral criterion and general metric entropy estimates.",
    "batch_id": null,
    "comments": "23 pages",
@@ -3435,52 +3267,16 @@
    "title": "A Gaussian lower bound construction for the sum-difference constant"
   },
   {
-   "abstract": "An antichain in $[t]^n=\\{0,\\dots,t-1\\}^n$ is a set of pairwise incomparable vectors. For $t=2$, counting antichains is Dedekind's problem, solved asymptotically by Korshunov; for $t=3$ the asymptotics are due to Jenssen, Park and Sarantis. We determine their number $α([t]^n)$ up to a factor $1+\\varepsilon$ with $|\\varepsilon|\\le e^{-n/3}$, uniformly for $3\\le t\\le n/(C_0\\log^4 n)$ with an absolute constant $C_0$: it is $2^{\\ell}$ (or $2^{\\ell+1}$ when $(t-1)n$ is odd) times the exponential of a truncated cluster expansion, where $\\ell$ is the size of a middle layer. Hence $\\log_2α([t]^n)=(1+2^{-Θ(n)})\\ell$ in this range, as suggested by Falgas-Ravry, Räty and Tomon. The proof combines graph containers, the cluster expansion and normalized matching flows.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "46 pages, 1 figure. Ancillary scripts included",
-   "paper_id": "arxiv:2612.37176",
-   "problem_id": "P497",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The number of antichains in $[t]^n$"
-  },
-  {
-   "abstract": "In 1986, Lovasz and Plummer proposed the Lovasz--Plummer conjecture in their monograph \\textit{Matching Theory} [Ann. Discrete Math. 29 (1986)] : for every fixed integer $r\\geq3$, the number of perfect matchings in an $r$-regular matching-covered graph admits a uniform exponential lower bound of the number of vertices. The cubic case of this conjecture was settled by Esperet et al. [Adv. Math. 227 (2011), 1646--1664]. In this paper, we construct counterexamples for every $r\\geq 4$. Specifically, for every fixed integer $r\\geq 4$, we construct a sequence of $r$-regular simple matching-covered graphs $G_m$ whose orders tend to infinity and whose numbers of perfect matchings satisfy $M(G_m)=\\exp\\!\\left(Θ_r\\!\\left(\\sqrt{|V(G_m)|}\\right)\\right)$. Thus, for $r\\geq 4$, such a uniform exponential lower bound does not hold for all $r$-regular matching-covered graphs.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.37189",
-   "problem_id": "P2266",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A family of counterexamples to the Lovasz Plummer conjecture with minimum degree at least 4"
-  },
-  {
    "abstract": "Let \\(P\\in\\ZZ[x]\\) be nonconstant, with no fixed prime divisor and \\(r\\) distinct irreducible factors over \\(\\QQ\\). We construct an exponential sum with rational frequencies and evaluate it at every integer \\(n\\) with \\(P(n)\\ne0\\). Summed in order of increasing denominator, the series has a finite positive limit exactly when \\(P(n)\\) has \\(r\\) distinct prime divisors. For simultaneous prime values, the truncated sums yield an upper bound of the order predicted by Bateman--Horn. We characterize the conjectured asymptotic by an interchange of limits. For \\(x^2+1\\), localized sums on the circle give separate criteria for the infinitude of prime values and for the full asymptotic formula.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "",
    "paper_id": "arxiv:2612.37578",
    "problem_id": "P2144",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "name",
    "stage": "read",
    "title": "An Exponential Sum Theory of the Bateman--Horn Conjecture"
-  },
-  {
-   "abstract": "In this paper we investigate the lonely runner conjecture for $q\\ge 3$ runners and for which the solution to loneliness is a rational time in $(0,1)$ with denominator $pq$ for a large prime $p$. The study was motivated by an algorithm Rosenfeld introduced recently, which sparked considerable activity and produced affirmative results for the conjecture in the case of 8 to 13 runners. We restrict to runners with speeds that represent units modulo $pq$, except for the reference stationary runner with speed $0$. The main result is that, as $p$ increases, the average number of rational times in $(0,1)\\cap \\frac1{pq}\\mathbb Z$, for which $j\\le q-1$ runners lie within arc-length $1/q$ from the stationary runner is asymptotically equivalent to $2^j p/q^{j-1}$. If these arithmetic mean values are attained, the stationary runner will be lonely at a rational time with denominator $pq$. Consequently, we conjecture that for sufficiently large $p$, even if the non-stationary runners do not represent units modulo $pq$ but have common gcd one, then there is a time of denominator $pq$ for which the stationary runner is lonely. This also has an impact in improving the algorithms used for resolving the conjecture for 8-13 runners.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.37624",
-   "problem_id": "P2264",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Loneliness time with particular denominator"
   },
   {
    "abstract": "A continuous-time quantum walk on a graph admits uniform mixing if, at some time, the walk started at a vertex is equally likely to be found at every vertex. Ahmadi, Belk, Tamon and Wendler conjectured that $C_3$ and $C_4$ are the only cycles with this property. We prove two results. First, for every even $n\\ge 6$ and every time $t$, some vertex of $C_n$ has probability differing from $1/n$ by at least $1/n^2$. Hence no even cycle other than $C_4$ admits uniform or $\\varepsilon$-uniform mixing; this settles the cycles $C_{4a^2}$ with $a\\ge 2$, the only even cycles other than $C_4$ for which $\\varepsilon$-uniform mixing had not been ruled out. The same bound holds for every bipartite circulant Hamiltonian with real weights. Second, we give an independent proof of a recent theorem of Ye: assuming Schanuel's conjecture, no cycle $C_n$ with $n\\ge 5$ admits uniform mixing, so the conjecture of Ahmadi et al. follows from Schanuel's conjecture. For $n\\ge 26$ our proof combines Schanuel's conjecture with a norm estimate in cyclotomic fields; the odd cycles with $5\\le n\\le 25$ are handled by explicit certificates that track extreme monomials of the polynomials involved. Both theorems are formalized in Lean 4 with Mathlib, with Schanuel's conjecture as an explicit hypothesis.",
@@ -3495,147 +3291,82 @@
    "title": "Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture"
   },
   {
-   "abstract": "Virtual equivalence classes have played an important role in the study of definable violations of the continuum hypothesis. In particular, these are central in various (positive) results about the topological Vaught's conjecture. More recently, these have been used to study Borel reducibility. We present here a short introduction to virtual equivalence classes, with an emphasis on these applications.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.37955",
-   "problem_id": "P2371",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Virtual equivalence classes, Vaught's conjecture, and Borel reducibility"
-  },
-  {
    "abstract": "We prove that for some absolute $c>0$ and every sufficiently large $T$, at least $T^c$ squarefree composites $n\\le T$ have an odd number of prime factors and satisfy $p^2-1\\mid n-p$ for every prime $p\\mid n$. In particular $p-1\\mid n-1$ and $p+1\\mid n+1$ simultaneously. This answers a question of H.~C. Williams and gives infinitely many Carmichael numbers of order two. We can require all these integers to pass the strong and enhanced Baillie--PSW tests and to refute Agrawal's conjecture simultaneously for any fixed finite set of primes $r\\equiv1\\pmod4$. We also refute the variant proposed by Agrawal, Kayal and Saxena with $r>\\log_2 n$. For each fixed $A\\ge1$ we obtain infinitely many pairs of a Williams number $n$ and a prime $r$ with $r>(\\log_2 n)^A$, $n^2\\equiv-1\\pmod r$ and $(X-1)^n\\equiv X^n-1\\pmod{n,X^r-1}$. We select $r$ as a common divisor of $p^2+1$ for many candidate factors $p$ and use interchangeable products to prescribe residues modulo several divisors of a single $p+1$. The analytic inputs include Hughes's comparison theorem for one shifted prime and OpenAI's extended Riemann hypothesis theorem. For Popovych's additional congruence we give an exact order criterion and a conditional construction.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "49 pages. This version adds counterexamples to Agrawal's conjecture for $r>\\log_2 n$. An earlier version appeared on December 20, 2026 at https://hexagonmath.org/2612.04961v2",
    "paper_id": "arxiv:2612.38104",
    "problem_id": "P2132",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "name",
    "stage": "read",
    "title": "Infinitely many Williams numbers"
   },
   {
-   "abstract": "The Koukoulopoulos--Maynard Theorem, formerly known as the Duffin--Schaeffer Conjecture, gives a zero-full dichotomy for the approximation of irrational numbers by reduced fractions for arbitrary approximation functions. In this article, we disprove the inhomogeneous analogue of the Duffin--Schaeffer Conjecture, introduced by Ramírez, in its strongest possible form: for every non-zero real inhomogeneous parameter, there exists an approximation function that violates the conjectured dichotomy.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "10 pages",
-   "paper_id": "arxiv:2612.38673",
-   "problem_id": "P999",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A complete disproof of the inhomogeneous Duffin-Schaeffer conjecture"
-  },
-  {
    "abstract": "The recently announced proofs of the extended Riemann hypothesis by Alpöge and collaborators and by OpenAI measure placed tensors by geometric functionals and need one arithmetic estimate for one such functional. We study what the geometric axioms give, how the two theories are connected, and what OpenAI's proofs of several conjectures have in common. Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen's spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open. Alpöge's preorder coincides with OpenAI's on integral tensors, and his functionals and OpenAI's local functionals at finite places are instances of one definition. For a given functional, the upper-bound form of OpenAI's product inequality implies Alpöge's estimate for its restriction to rational tensors; this does not prove that such a functional exists. A positive answer to an open comparison problem for spectral points on nine points would give Alpöge's input from any functional satisfying his axioms. In OpenAI's proofs of this hypothesis, the $abc$ conjecture, the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer rank equality and Beal's conjecture, arithmetic tensor geometry supplies a product inequality between local and global functionals, applied to tensor powers with errors uniform in their size; the arithmetic constructions differ. It occurs in four forms, which the known implications do not arrange in one order of strength. Results on the axioms, the preorders and the square are formalized in Lean, partly relative to Alpöge's development; the comparison across the proofs is an analysis of the sources.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.39031",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI"
-  },
-  {
-   "abstract": "The recently announced proofs of the extended Riemann hypothesis by Alpöge and collaborators and by OpenAI measure placed tensors by geometric functionals and need one arithmetic estimate for one such functional. We study what the geometric axioms give, how the two theories are connected, and what OpenAI's proofs of several conjectures have in common. Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen's spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open. Alpöge's preorder coincides with OpenAI's on integral tensors, and his functionals and OpenAI's local functionals at finite places are instances of one definition. For a given functional, the upper-bound form of OpenAI's product inequality implies Alpöge's estimate for its restriction to rational tensors; this does not prove that such a functional exists. A positive answer to an open comparison problem for spectral points on nine points would give Alpöge's input from any functional satisfying his axioms. In OpenAI's proofs of this hypothesis, the $abc$ conjecture, the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer rank equality and Beal's conjecture, arithmetic tensor geometry supplies a product inequality between local and global functionals, applied to tensor powers with errors uniform in their size; the arithmetic constructions differ. It occurs in four forms, which the known implications do not arrange in one order of strength. Results on the axioms, the preorders and the square are formalized in Lean, partly relative to Alpöge's development; the comparison across the proofs is an analysis of the sources.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "",
    "paper_id": "arxiv:2612.39031",
    "problem_id": "P2130",
    "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI"
-  },
-  {
-   "abstract": "The recently announced proofs of the extended Riemann hypothesis by Alpöge and collaborators and by OpenAI measure placed tensors by geometric functionals and need one arithmetic estimate for one such functional. We study what the geometric axioms give, how the two theories are connected, and what OpenAI's proofs of several conjectures have in common. Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen's spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open. Alpöge's preorder coincides with OpenAI's on integral tensors, and his functionals and OpenAI's local functionals at finite places are instances of one definition. For a given functional, the upper-bound form of OpenAI's product inequality implies Alpöge's estimate for its restriction to rational tensors; this does not prove that such a functional exists. A positive answer to an open comparison problem for spectral points on nine points would give Alpöge's input from any functional satisfying his axioms. In OpenAI's proofs of this hypothesis, the $abc$ conjecture, the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer rank equality and Beal's conjecture, arithmetic tensor geometry supplies a product inequality between local and global functionals, applied to tensor powers with errors uniform in their size; the arithmetic constructions differ. It occurs in four forms, which the known implications do not arrange in one order of strength. Results on the axioms, the preorders and the square are formalized in Lean, partly relative to Alpöge's development; the comparison across the proofs is an analysis of the sources.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "",
-   "paper_id": "arxiv:2612.39031",
-   "problem_id": "P2145",
-   "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "name",
    "stage": "read",
    "title": "The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI"
   },
   {
    "abstract": "Fleischner conjectured that every uniquely hamiltonian graph has vertex connectivity at most three, and Thomassen asked whether the minimum degree of uniquely hamiltonian graphs is bounded by an absolute constant. For every integer $k \\ge 2$, we construct triangle-free uniquely hamiltonian graphs with vertex connectivity and minimum degree both equal to $k$. This disproves Fleischner's conjecture and answers Thomassen's question in the negative. In contrast, planar uniquely hamiltonian graphs must contain vertices of small degree. Bondy and Jackson conjectured that every such graph has at least two vertices of degree two. We prove this conjecture.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "",
    "paper_id": "arxiv:2612.39501",
    "problem_id": "P2023",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "For every integer $k \\ge 2$, we construct triangle-free uniquely hamiltonian graphs with vertex connectivity and minimum degree both equal to $k$. This disproves Fleischner's conjecture and answers Thomassen's question in the negative.",
+    "statement_ids": [
+     "S5326"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Connectivity and planarity in uniquely hamiltonian graphs"
   },
   {
-   "abstract": "We give a complete solution to the inverse Galois problem for del Pezzo surfaces of degree 1 over finite fields.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "11 pages, comments welcome!",
-   "paper_id": "arxiv:2612.39525",
-   "problem_id": "P2239",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Del Pezzo surfaces of degree 1 over finite fields"
-  },
-  {
    "abstract": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $Δ(G)\\ge 9$ satisfies $χ(G)\\le\\max\\{ω(G),Δ(G)-1\\}$. The main step is to partition a $K_9$-free graph of maximum degree at most nine into two $4$-colorable subgraphs. We do this by exchanging vertices between the parts. We choose the exchanges so that a return to an earlier $5$-critical subgraph would give an edge cut of size at most three in another $5$-critical graph. The exceptional case reduces to a list coloring problem on eleven vertices. We obtained our first Lean proof independently of Wang. The proof given here combines ideas from his endgame with ours.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "35 pages, 2 figures. Appendix C gives a four-page proof skeleton. Links to both Lean 4 proofs are included",
    "paper_id": "arxiv:2612.39535",
    "problem_id": "P2018",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $Δ(G)\\ge 9$ satisfies $χ(G)\\le\\max\\{ω(G),Δ(G)-1\\}$.",
+    "statement_ids": [
+     "S5301"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A partition proof of the Borodin-Kostochka conjecture"
   },
   {
    "abstract": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "8 pages, Formalised in Lean (https://doi.org/10.5281/zenodo.25565337), comments welcome",
-   "paper_id": "arxiv:2612.39753",
-   "problem_id": "P2261",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem"
-  },
-  {
-   "abstract": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
-   "comments": "8 pages, Formalised in Lean (https://doi.org/10.5281/zenodo.25565337), comments welcome",
-   "paper_id": "arxiv:2612.39753",
-   "problem_id": "P495",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem"
-  },
-  {
-   "abstract": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
-   "batch_id": "msgbatch_01NLMyYo5e9XFPoi9ZyGaJBN",
+   "batch_id": null,
    "comments": "8 pages, Formalised in Lean (https://doi.org/10.5281/zenodo.25565337), comments welcome",
    "paper_id": "arxiv:2612.39753",
    "problem_id": "P512",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem"
   }
  ],

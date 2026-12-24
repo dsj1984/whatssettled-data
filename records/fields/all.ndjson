@@ -1,3 +1,22 @@
+{"id":"business","parent_id":null,"name":"Business and management","scheme_code":null,"openalex_id":"fields/14","tier":"empirical"}
+{"id":"business/accounting","parent_id":"business","name":"Accounting","scheme_code":null,"openalex_id":"subfields/1402","tier":"empirical"}
+{"id":"business/business-and-international-management","parent_id":"business","name":"Business and International Management","scheme_code":null,"openalex_id":"subfields/1403","tier":"empirical"}
+{"id":"business/industrial-relations","parent_id":"business","name":"Industrial relations","scheme_code":null,"openalex_id":"subfields/1410","tier":"empirical"}
+{"id":"business/management-information-systems","parent_id":"business","name":"Management Information Systems","scheme_code":null,"openalex_id":"subfields/1404","tier":"empirical"}
+{"id":"business/management-of-technology-and-innovation","parent_id":"business","name":"Management of Technology and Innovation","scheme_code":null,"openalex_id":"subfields/1405","tier":"empirical"}
+{"id":"business/marketing","parent_id":"business","name":"Marketing","scheme_code":null,"openalex_id":"subfields/1406","tier":"empirical"}
+{"id":"business/organizational-behavior-and-human-resource-management","parent_id":"business","name":"Organizational Behavior and Human Resource Management","scheme_code":null,"openalex_id":"subfields/1407","tier":"empirical"}
+{"id":"business/strategy-and-management","parent_id":"business","name":"Strategy and Management","scheme_code":null,"openalex_id":"subfields/1408","tier":"empirical"}
+{"id":"business/tourism-leisure-and-hospitality-management","parent_id":"business","name":"Tourism, Leisure and Hospitality Management","scheme_code":null,"openalex_id":"subfields/1409","tier":"empirical"}
+{"id":"decision-sciences","parent_id":null,"name":"Decision sciences","scheme_code":null,"openalex_id":"fields/18","tier":"empirical"}
+{"id":"decision-sciences/general-decision-sciences","parent_id":"decision-sciences","name":"General Decision Sciences","scheme_code":null,"openalex_id":"subfields/1800","tier":"empirical"}
+{"id":"decision-sciences/information-systems-and-management","parent_id":"decision-sciences","name":"Information Systems and Management","scheme_code":null,"openalex_id":"subfields/1802","tier":"empirical"}
+{"id":"decision-sciences/management-science-and-operations-research","parent_id":"decision-sciences","name":"Management Science and Operations Research","scheme_code":null,"openalex_id":"subfields/1803","tier":"empirical"}
+{"id":"decision-sciences/statistics-probability-and-uncertainty","parent_id":"decision-sciences","name":"Statistics, Probability and Uncertainty","scheme_code":null,"openalex_id":"subfields/1804","tier":"empirical"}
+{"id":"economics","parent_id":null,"name":"Economics and finance","scheme_code":null,"openalex_id":"fields/20","tier":"empirical"}
+{"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
+{"id":"economics/finance","parent_id":"economics","name":"Finance","scheme_code":null,"openalex_id":"subfields/2003","tier":"empirical"}
+{"id":"economics/general-economics-econometrics-and-finance","parent_id":"economics","name":"General Economics, Econometrics and Finance","scheme_code":null,"openalex_id":"subfields/2000","tier":"empirical"}
 {"id":"mathematics","parent_id":null,"name":"Mathematics","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"mathematics/abstract-harmonic-analysis","parent_id":"mathematics","name":"Abstract harmonic analysis","scheme_code":"43","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/algebraic-geometry","parent_id":"mathematics","name":"Algebraic geometry","scheme_code":"14","openalex_id":null,"tier":"formal"}
@@ -48,3 +67,32 @@
 {"id":"mathematics/special-functions","parent_id":"mathematics","name":"Special functions","scheme_code":"33","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/statistical-mechanics","parent_id":"mathematics","name":"Statistical mechanics","scheme_code":"82","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/topological-groups-and-lie-groups","parent_id":"mathematics","name":"Topological groups and Lie groups","scheme_code":"22","openalex_id":null,"tier":"formal"}
+{"id":"psychology","parent_id":null,"name":"Psychology","scheme_code":null,"openalex_id":"fields/32","tier":"empirical"}
+{"id":"psychology/applied-psychology","parent_id":"psychology","name":"Applied Psychology","scheme_code":null,"openalex_id":"subfields/3202","tier":"empirical"}
+{"id":"psychology/clinical-psychology","parent_id":"psychology","name":"Clinical Psychology","scheme_code":null,"openalex_id":"subfields/3203","tier":"empirical"}
+{"id":"psychology/cognitive-neuroscience","parent_id":"psychology","name":"Cognitive Neuroscience","scheme_code":null,"openalex_id":"subfields/2805","tier":"empirical"}
+{"id":"psychology/developmental-and-educational-psychology","parent_id":"psychology","name":"Developmental and Educational Psychology","scheme_code":null,"openalex_id":"subfields/3204","tier":"empirical"}
+{"id":"psychology/experimental-and-cognitive-psychology","parent_id":"psychology","name":"Experimental and Cognitive Psychology","scheme_code":null,"openalex_id":"subfields/3205","tier":"empirical"}
+{"id":"psychology/social-psychology","parent_id":"psychology","name":"Social Psychology","scheme_code":null,"openalex_id":"subfields/3207","tier":"empirical"}
+{"id":"social-sciences","parent_id":null,"name":"Social sciences","scheme_code":null,"openalex_id":"fields/33","tier":"empirical"}
+{"id":"social-sciences/anthropology","parent_id":"social-sciences","name":"Anthropology","scheme_code":null,"openalex_id":"subfields/3314","tier":"empirical"}
+{"id":"social-sciences/archeology","parent_id":"social-sciences","name":"Archeology","scheme_code":null,"openalex_id":"subfields/3302","tier":"empirical"}
+{"id":"social-sciences/communication","parent_id":"social-sciences","name":"Communication","scheme_code":null,"openalex_id":"subfields/3315","tier":"empirical"}
+{"id":"social-sciences/cultural-studies","parent_id":"social-sciences","name":"Cultural Studies","scheme_code":null,"openalex_id":"subfields/3316","tier":"empirical"}
+{"id":"social-sciences/demography","parent_id":"social-sciences","name":"Demography","scheme_code":null,"openalex_id":"subfields/3317","tier":"empirical"}
+{"id":"social-sciences/development","parent_id":"social-sciences","name":"Development","scheme_code":null,"openalex_id":"subfields/3303","tier":"empirical"}
+{"id":"social-sciences/education","parent_id":"social-sciences","name":"Education","scheme_code":null,"openalex_id":"subfields/3304","tier":"empirical"}
+{"id":"social-sciences/gender-studies","parent_id":"social-sciences","name":"Gender Studies","scheme_code":null,"openalex_id":"subfields/3318","tier":"empirical"}
+{"id":"social-sciences/geography-planning-and-development","parent_id":"social-sciences","name":"Geography, Planning and Development","scheme_code":null,"openalex_id":"subfields/3305","tier":"empirical"}
+{"id":"social-sciences/health","parent_id":"social-sciences","name":"Health","scheme_code":null,"openalex_id":"subfields/3306","tier":"empirical"}
+{"id":"social-sciences/human-factors-and-ergonomics","parent_id":"social-sciences","name":"Human Factors and Ergonomics","scheme_code":null,"openalex_id":"subfields/3307","tier":"empirical"}
+{"id":"social-sciences/law","parent_id":"social-sciences","name":"Law","scheme_code":null,"openalex_id":"subfields/3308","tier":"empirical"}
+{"id":"social-sciences/library-and-information-sciences","parent_id":"social-sciences","name":"Library and Information Sciences","scheme_code":null,"openalex_id":"subfields/3309","tier":"empirical"}
+{"id":"social-sciences/life-span-and-life-course-studies","parent_id":"social-sciences","name":"Life-span and Life-course Studies","scheme_code":null,"openalex_id":"subfields/3319","tier":"empirical"}
+{"id":"social-sciences/linguistics-and-language","parent_id":"social-sciences","name":"Linguistics and Language","scheme_code":null,"openalex_id":"subfields/3310","tier":"empirical"}
+{"id":"social-sciences/political-science-and-international-relations","parent_id":"social-sciences","name":"Political Science and International Relations","scheme_code":null,"openalex_id":"subfields/3320","tier":"empirical"}
+{"id":"social-sciences/public-administration","parent_id":"social-sciences","name":"Public Administration","scheme_code":null,"openalex_id":"subfields/3321","tier":"empirical"}
+{"id":"social-sciences/safety-research","parent_id":"social-sciences","name":"Safety Research","scheme_code":null,"openalex_id":"subfields/3311","tier":"empirical"}
+{"id":"social-sciences/sociology-and-political-science","parent_id":"social-sciences","name":"Sociology and Political Science","scheme_code":null,"openalex_id":"subfields/3312","tier":"empirical"}
+{"id":"social-sciences/transportation","parent_id":"social-sciences","name":"Transportation","scheme_code":null,"openalex_id":"subfields/3313","tier":"empirical"}
+{"id":"social-sciences/urban-studies","parent_id":"social-sciences","name":"Urban Studies","scheme_code":null,"openalex_id":"subfields/3322","tier":"empirical"}

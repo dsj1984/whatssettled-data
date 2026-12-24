@@ -273,63 +273,343 @@
 {"problem_id":"P250","alias":"Erdos250.erdos_250","norm":"erdos250 erdos 250","kind":"lean_name"}
 {"problem_id":"P2520","alias":"WrittenOnTheWallII.GraphConjecture72.conjecture72","norm":"writtenonthewallii graphconjecture72 conjecture72","kind":"lean_name"}
 {"problem_id":"P2528","alias":"WrittenOnTheWallII.GraphConjecture96.conjecture96","norm":"writtenonthewallii graphconjecture96 conjecture96","kind":"lean_name"}
+{"problem_id":"P2529","alias":"Xie et al. (2009)","norm":"xie et al 2009","kind":"name"}
 {"problem_id":"P253","alias":"Erdős 253","norm":"erdos 253","kind":"external_id"}
+{"problem_id":"P2531","alias":"Zimmerman and Mattia (2001)","norm":"zimmerman and mattia 2001","kind":"name"}
+{"problem_id":"P2537","alias":"10.1002/(sici)1099-0836(199909/10)8:5<296::aid-bse212>3.0.co;2-n","norm":"10 1002 sici 1099 0836 199909 10 8 5 296 aid bse212 3 0 co 2 n","kind":"external_id"}
+{"problem_id":"P2539","alias":"Walker et al. (1998)","norm":"walker et al 1998","kind":"name"}
+{"problem_id":"P2544","alias":"10.1002/acp.1692","norm":"10 1002 acp 1692","kind":"external_id"}
+{"problem_id":"P2552","alias":"Zeng et al. (2022)","norm":"zeng et al 2022","kind":"name"}
+{"problem_id":"P2555","alias":"10.1002/bdm.656","norm":"10 1002 bdm 656","kind":"external_id"}
+{"problem_id":"P2559","alias":"Bishop (2005)","norm":"bishop 2005","kind":"name"}
 {"problem_id":"P256","alias":"Erdos256.erdos_256.variants.bourgain_chang","norm":"erdos256 erdos 256 variants bourgain chang","kind":"lean_name"}
 {"problem_id":"P256","alias":"Erdos256.erdos_256.variants.sqrt_two_mul_lt_f","norm":"erdos256 erdos 256 variants sqrt two mul lt f","kind":"lean_name"}
+{"problem_id":"P2563","alias":"10.1002/ejsp.2219","norm":"10 1002 ejsp 2219","kind":"external_id"}
+{"problem_id":"P2569","alias":"Rynes et al. (2002)","norm":"rynes et al 2002","kind":"name"}
+{"problem_id":"P2570","alias":"10.1002/imhj.21653","norm":"10 1002 imhj 21653","kind":"external_id"}
+{"problem_id":"P2587","alias":"Stinson and Dallery (2023)","norm":"stinson and dallery 2023","kind":"name"}
+{"problem_id":"P2590","alias":"10.1002/jcop.21511","norm":"10 1002 jcop 21511","kind":"external_id"}
+{"problem_id":"P2594","alias":"10.1002/jip.55","norm":"10 1002 jip 55","kind":"external_id"}
+{"problem_id":"P2599","alias":"Van Ryzin (2013)","norm":"van ryzin 2013","kind":"name"}
+{"problem_id":"P2603","alias":"Christensen et al. (2018)","norm":"christensen et al 2018","kind":"name"}
+{"problem_id":"P2613","alias":"10.1002/smj.3354","norm":"10 1002 smj 3354","kind":"external_id"}
+{"problem_id":"P2617","alias":"10.1002/soej.12223","norm":"10 1002 soej 12223","kind":"external_id"}
+{"problem_id":"P2628","alias":"10.1007/978-3-031-76332-8_21","norm":"10 1007 978 3 031 76332 8 21","kind":"external_id"}
+{"problem_id":"P2633","alias":"Räty and Snellman (1998)","norm":"raty and snellman 1998","kind":"name"}
+{"problem_id":"P2637","alias":"10.1007/s10508-009-9559-6","norm":"10 1007 s10508 009 9559 6","kind":"external_id"}
 {"problem_id":"P264","alias":"Erdos264.erdos_264.parts.i","norm":"erdos264 erdos 264 parts i","kind":"lean_name"}
 {"problem_id":"P264","alias":"Erdos264.erdos_264.variants.ko_tao_neg","norm":"erdos264 erdos 264 variants ko tao neg","kind":"lean_name"}
+{"problem_id":"P2655","alias":"10.1007/s10803-013-1829-4","norm":"10 1007 s10803 013 1829 4","kind":"external_id"}
+{"problem_id":"P2656","alias":"10.1007/s10803-020-04478-4","norm":"10 1007 s10803 020 04478 4","kind":"external_id"}
+{"problem_id":"P2657","alias":"10.1007/s10803-024-06383-6","norm":"10 1007 s10803 024 06383 6","kind":"external_id"}
 {"problem_id":"P267","alias":"Erdos267.erdos_267.variants.specialization_pow_two","norm":"erdos267 erdos 267 variants specialization pow two","kind":"lean_name"}
+{"problem_id":"P2672","alias":"10.1007/s11145-010-9282-7","norm":"10 1007 s11145 010 9282 7","kind":"external_id"}
+{"problem_id":"P2687","alias":"10.1007/s12110-004-1010-z","norm":"10 1007 s12110 004 1010 z","kind":"external_id"}
+{"problem_id":"P2687","alias":"Shackelford et al. (2004)","norm":"shackelford et al 2004","kind":"name"}
+{"problem_id":"P2689","alias":"Nadelhoffer and Feltz (2008)","norm":"nadelhoffer and feltz 2008","kind":"name"}
+{"problem_id":"P2698","alias":"10.1007/s40617-018-00314-5","norm":"10 1007 s40617 018 00314 5","kind":"external_id"}
+{"problem_id":"P2710","alias":"Griffin and Tversky (1992)","norm":"griffin and tversky 1992","kind":"name"}
+{"problem_id":"P2712","alias":"Ross et al. (1977)","norm":"ross et al 1977","kind":"name"}
+{"problem_id":"P2719","alias":"Broussard and Wagner (1988)","norm":"broussard and wagner 1988","kind":"name"}
+{"problem_id":"P2721","alias":"Güth et al. (1982)","norm":"guth et al 1982","kind":"name"}
+{"problem_id":"P2726","alias":"10.1016/0883-9026(91)90005-x","norm":"10 1016 0883 9026 91 90005 x","kind":"external_id"}
+{"problem_id":"P2734","alias":"Eskenazi et al. (2016)","norm":"eskenazi et al 2016","kind":"name"}
 {"problem_id":"P274","alias":"Erdos274.erdos_274","norm":"erdos274 erdos 274","kind":"lean_name"}
+{"problem_id":"P2745","alias":"10.1016/j.bodyim.2015.01.001","norm":"10 1016 j bodyim 2015 01 001","kind":"external_id"}
+{"problem_id":"P2746","alias":"10.1016/j.brainres.2005.11.046","norm":"10 1016 j brainres 2005 11 046","kind":"external_id"}
+{"problem_id":"P2750","alias":"Luck and Lipp (2015)","norm":"luck and lipp 2015","kind":"name"}
+{"problem_id":"P2764","alias":"10.1016/j.cognition.2004.01.007","norm":"10 1016 j cognition 2004 01 007","kind":"external_id"}
+{"problem_id":"P2766","alias":"Abrams et al. (2008)","norm":"abrams et al 2008","kind":"name"}
+{"problem_id":"P2770","alias":"Greene et al. (2009)","norm":"greene et al 2009","kind":"name"}
+{"problem_id":"P2776","alias":"Lai and Poletiek (2011)","norm":"lai and poletiek 2011","kind":"name"}
+{"problem_id":"P2778","alias":"Young and Saxe (2011)","norm":"young and saxe 2011","kind":"name"}
+{"problem_id":"P2783","alias":"10.1016/j.cognition.2013.02.008","norm":"10 1016 j cognition 2013 02 008","kind":"external_id"}
+{"problem_id":"P2801","alias":"10.1016/j.compedu.2013.12.004","norm":"10 1016 j compedu 2013 12 004","kind":"external_id"}
+{"problem_id":"P2817","alias":"10.1016/j.econedurev.2014.10.007","norm":"10 1016 j econedurev 2014 10 007","kind":"external_id"}
+{"problem_id":"P2819","alias":"Zangger and Widmer (2020)","norm":"zangger and widmer 2020","kind":"name"}
 {"problem_id":"P282","alias":"Erdős 282","norm":"erdos 282","kind":"external_id"}
+{"problem_id":"P2821","alias":"10.1016/j.evolhumbehav.2005.01.002","norm":"10 1016 j evolhumbehav 2005 01 002","kind":"external_id"}
+{"problem_id":"P2822","alias":"10.1016/j.evolhumbehav.2005.06.002","norm":"10 1016 j evolhumbehav 2005 06 002","kind":"external_id"}
 {"problem_id":"P283","alias":"Erdos283.erdos_283","norm":"erdos283 erdos 283","kind":"lean_name"}
 {"problem_id":"P285","alias":"Erdos285.erdos_285.variants.lb","norm":"erdos285 erdos 285 variants lb","kind":"lean_name"}
+{"problem_id":"P2859","alias":"10.1016/j.jecp.2012.06.013","norm":"10 1016 j jecp 2012 06 013","kind":"external_id"}
+{"problem_id":"P2869","alias":"10.1016/j.jesp.2008.03.012","norm":"10 1016 j jesp 2008 03 012","kind":"external_id"}
+{"problem_id":"P2871","alias":"10.1016/j.jesp.2009.05.003","norm":"10 1016 j jesp 2009 05 003","kind":"external_id"}
+{"problem_id":"P2876","alias":"DeVoe and House (2012)","norm":"devoe and house 2012","kind":"name"}
 {"problem_id":"P288","alias":"Erdos288.erdos_288.variants.exists_k_gt_2","norm":"erdos288 erdos 288 variants exists k gt 2","kind":"lean_name"}
+{"problem_id":"P2891","alias":"Donovan and Priester (2017)","norm":"donovan and priester 2017","kind":"name"}
+{"problem_id":"P2906","alias":"Honig and Karlsson (2004)","norm":"honig and karlsson 2004","kind":"name"}
+{"problem_id":"P2911","alias":"Martin et al. (2013)","norm":"martin et al 2013","kind":"name"}
+{"problem_id":"P2915","alias":"Zhao et al. (2007)","norm":"zhao et al 2007","kind":"name"}
+{"problem_id":"P2927","alias":"Ahmed and Hammarstedt (2008)","norm":"ahmed and hammarstedt 2008","kind":"name"}
+{"problem_id":"P2928","alias":"Beland and Murphy (2016)","norm":"beland and murphy 2016","kind":"name"}
+{"problem_id":"P2931","alias":"10.1016/j.learninstruc.2014.08.004","norm":"10 1016 j learninstruc 2014 08 004","kind":"external_id"}
 {"problem_id":"P294","alias":"Erdos294.erdos_294.variants.erdos_graham_upper","norm":"erdos294 erdos 294 variants erdos graham upper","kind":"lean_name"}
+{"problem_id":"P2945","alias":"10.1016/j.neuron.2008.07.005","norm":"10 1016 j neuron 2008 07 005","kind":"external_id"}
+{"problem_id":"P2948","alias":"Ranzini et al. (2009)","norm":"ranzini et al 2009","kind":"name"}
+{"problem_id":"P2949","alias":"Bakker et al. (2015)","norm":"bakker et al 2015","kind":"name"}
+{"problem_id":"P2974","alias":"Rabeyron and Watt (2010)","norm":"rabeyron and watt 2010","kind":"name"}
 {"problem_id":"P298","alias":"Erdos298.erdos_298","norm":"erdos298 erdos 298","kind":"lean_name"}
+{"problem_id":"P2982","alias":"10.1016/j.paid.2020.110232","norm":"10 1016 j paid 2020 110232","kind":"external_id"}
+{"problem_id":"P2984","alias":"Blötner and Mokros (2023)","norm":"blotner and mokros 2023","kind":"name"}
+{"problem_id":"P2996","alias":"10.1016/j.respol.2023.104762","norm":"10 1016 j respol 2023 104762","kind":"external_id"}
+{"problem_id":"P3000","alias":"Ochsenfeld (2016)","norm":"ochsenfeld 2016","kind":"name"}
+{"problem_id":"P3007","alias":"10.1016/j.visres.2006.11.013","norm":"10 1016 j visres 2006 11 013","kind":"external_id"}
+{"problem_id":"P3009","alias":"10.1016/j.visres.2009.01.006","norm":"10 1016 j visres 2009 01 006","kind":"external_id"}
+{"problem_id":"P3012","alias":"10.1016/j.worlddev.2015.10.037","norm":"10 1016 j worlddev 2015 10 037","kind":"external_id"}
+{"problem_id":"P3021","alias":"10.1016/s0022-4359(00)00035-x","norm":"10 1016 s0022 4359 00 00035 x","kind":"external_id"}
+{"problem_id":"P3044","alias":"10.1017/epi.2013.23","norm":"10 1017 epi 2013 23","kind":"external_id"}
+{"problem_id":"P3044","alias":"Beebe and Shea (2013)","norm":"beebe and shea 2013","kind":"name"}
+{"problem_id":"P3052","alias":"10.1017/s0003055418000485","norm":"10 1017 s0003055418000485","kind":"external_id"}
+{"problem_id":"P3053","alias":"Stauffer (2021)","norm":"stauffer 2021","kind":"name"}
+{"problem_id":"P3062","alias":"10.1017/s0007123413000422","norm":"10 1017 s0007123413000422","kind":"external_id"}
 {"problem_id":"P307","alias":"Erdős 307","norm":"erdos 307","kind":"external_id"}
 {"problem_id":"P307","alias":"Erdos307.erdos_307.variants.coprime_one_notMem","norm":"erdos307 erdos 307 variants coprime one notmem","kind":"lean_name"}
+{"problem_id":"P3084","alias":"Yang and Lyster (2010)","norm":"yang and lyster 2010","kind":"name"}
+{"problem_id":"P3096","alias":"Lee and Briggs (2020)","norm":"lee and briggs 2020","kind":"name"}
+{"problem_id":"P3099","alias":"10.1017/s1366728916000547","norm":"10 1017 s1366728916000547","kind":"external_id"}
+{"problem_id":"P3100","alias":"Corbin et al. (2010)","norm":"corbin et al 2010","kind":"name"}
+{"problem_id":"P3108","alias":"Ihme and Tausendpfund (2017)","norm":"ihme and tausendpfund 2017","kind":"name"}
+{"problem_id":"P3126","alias":"Fisher and Fyrberg (1994)","norm":"fisher and fyrberg 1994","kind":"name"}
+{"problem_id":"P3133","alias":"10.1037/0021-843x.112.2.228","norm":"10 1037 0021 843x 112 2 228","kind":"external_id"}
+{"problem_id":"P3134","alias":"10.1037/0021-843x.115.4.798","norm":"10 1037 0021 843x 115 4 798","kind":"external_id"}
 {"problem_id":"P314","alias":"Erdős 314","norm":"erdos 314","kind":"external_id"}
+{"problem_id":"P3149","alias":"Snyder et al. (1977)","norm":"snyder et al 1977","kind":"name"}
 {"problem_id":"P315","alias":"Erdos315.erdos_315","norm":"erdos315 erdos 315","kind":"lean_name"}
 {"problem_id":"P319","alias":"Erdős 319","norm":"erdos 319","kind":"external_id"}
+{"problem_id":"P3193","alias":"10.1037/0022-3514.94.1.48","norm":"10 1037 0022 3514 94 1 48","kind":"external_id"}
+{"problem_id":"P3194","alias":"Amodio et al. (2008)","norm":"amodio et al 2008","kind":"name"}
+{"problem_id":"P3212","alias":"10.1037/0022-3514.94.5.871","norm":"10 1037 0022 3514 94 5 871","kind":"external_id"}
+{"problem_id":"P3213","alias":"Kay et al. (2008)","norm":"kay et al 2008","kind":"name"}
+{"problem_id":"P3220","alias":"Tversky (1977)","norm":"tversky 1977","kind":"name"}
+{"problem_id":"P3224","alias":"10.1037/0096-1523.23.1.86","norm":"10 1037 0096 1523 23 1 86","kind":"external_id"}
+{"problem_id":"P3225","alias":"10.1037/0096-1523.3.4.544","norm":"10 1037 0096 1523 3 4 544","kind":"external_id"}
 {"problem_id":"P323","alias":"Erdos323.erdos_323.variants.k_eq_2","norm":"erdos323 erdos 323 variants k eq 2","kind":"lean_name"}
+{"problem_id":"P3230","alias":"Miozzo and Caramazza (2003)","norm":"miozzo and caramazza 2003","kind":"name"}
+{"problem_id":"P3232","alias":"10.1037/0096-3445.135.4.641","norm":"10 1037 0096 3445 135 4 641","kind":"external_id"}
+{"problem_id":"P3236","alias":"10.1037/0278-7393.21.4.1008","norm":"10 1037 0278 7393 21 4 1008","kind":"external_id"}
 {"problem_id":"P324","alias":"Erdos324.erdos_324.variants.quintic","norm":"erdos324 erdos 324 variants quintic","kind":"lean_name"}
 {"problem_id":"P326","alias":"Erdos326.erdos_326","norm":"erdos326 erdos 326","kind":"lean_name"}
+{"problem_id":"P3265","alias":"Schmidt and Besner (2008)","norm":"schmidt and besner 2008","kind":"name"}
+{"problem_id":"P3266","alias":"Couture et al. (2008)","norm":"couture et al 2008","kind":"name"}
+{"problem_id":"P3270","alias":"10.1037/1040-3590.14.4.485","norm":"10 1037 1040 3590 14 4 485","kind":"external_id"}
+{"problem_id":"P3274","alias":"Cohen and Jones (2008)","norm":"cohen and jones 2008","kind":"name"}
+{"problem_id":"P3296","alias":"10.1037/a0022406","norm":"10 1037 a0022406","kind":"external_id"}
 {"problem_id":"P33","alias":"Erdos33.erdos_33","norm":"erdos33 erdos 33","kind":"lean_name"}
+{"problem_id":"P3305","alias":"Shenhav et al. (2012)","norm":"shenhav et al 2012","kind":"name"}
+{"problem_id":"P3306","alias":"Gray et al. (2011)","norm":"gray et al 2011","kind":"name"}
+{"problem_id":"P3308","alias":"Slepian and Ambady (2012)","norm":"slepian and ambady 2012","kind":"name"}
+{"problem_id":"P3312","alias":"10.1037/a0027598","norm":"10 1037 a0027598","kind":"external_id"}
+{"problem_id":"P3323","alias":"Markant and Gureckis (2014)","norm":"markant and gureckis 2014","kind":"name"}
+{"problem_id":"P3324","alias":"10.1037/a0032282","norm":"10 1037 a0032282","kind":"external_id"}
+{"problem_id":"P3331","alias":"10.1037/a0034943","norm":"10 1037 a0034943","kind":"external_id"}
+{"problem_id":"P3331","alias":"Imel et al. (2014)","norm":"imel et al 2014","kind":"name"}
+{"problem_id":"P3336","alias":"Topolinski et al. (2014)","norm":"topolinski et al 2014","kind":"name"}
+{"problem_id":"P3352","alias":"Ramer et al. (2024)","norm":"ramer et al 2024","kind":"name"}
+{"problem_id":"P3384","alias":"Bhattacharjee et al. (2017)","norm":"bhattacharjee et al 2017","kind":"name"}
+{"problem_id":"P3388","alias":"10.1037/pspi0000081","norm":"10 1037 pspi0000081","kind":"external_id"}
 {"problem_id":"P342","alias":"Erdos342.erdos_342.parts.iii","norm":"erdos342 erdos 342 parts iii","kind":"lean_name"}
+{"problem_id":"P3420","alias":"10.1037/xhp0000084","norm":"10 1037 xhp0000084","kind":"external_id"}
 {"problem_id":"P344","alias":"Erdos344.erdos_344.variants.sqrt_two","norm":"erdos344 erdos 344 variants sqrt two","kind":"lean_name"}
+{"problem_id":"P3441","alias":"Derex et al. (2013)","norm":"derex et al 2013","kind":"name"}
+{"problem_id":"P3449","alias":"Gauthier et al. (2003)","norm":"gauthier et al 2003","kind":"name"}
+{"problem_id":"P3451","alias":"10.1038/nn1504","norm":"10 1038 nn1504","kind":"external_id"}
+{"problem_id":"P3470","alias":"10.1038/s41593-023-01259-x","norm":"10 1038 s41593 023 01259 x","kind":"external_id"}
+{"problem_id":"P3473","alias":"Li et al. (2020)","norm":"li et al 2020","kind":"name"}
+{"problem_id":"P3475","alias":"10.1038/s41598-022-24919-7","norm":"10 1038 s41598 022 24919 7","kind":"external_id"}
+{"problem_id":"P3476","alias":"Deckert et al. (1998)","norm":"deckert et al 1998","kind":"name"}
+{"problem_id":"P3478","alias":"Chen et al. (2005)","norm":"chen et al 2005","kind":"name"}
+{"problem_id":"P3483","alias":"Koenig et al. (2016)","norm":"koenig et al 2016","kind":"name"}
+{"problem_id":"P3496","alias":"Endress and Hauser (2009)","norm":"endress and hauser 2009","kind":"name"}
+{"problem_id":"P3502","alias":"10.1073/pnas.1118373109","norm":"10 1073 pnas 1118373109","kind":"external_id"}
+{"problem_id":"P3508","alias":"Louie et al. (2013)","norm":"louie et al 2013","kind":"name"}
+{"problem_id":"P3518","alias":"10.1073/pnas.1511536112","norm":"10 1073 pnas 1511536112","kind":"external_id"}
+{"problem_id":"P3523","alias":"Brady et al. (2016)","norm":"brady et al 2016","kind":"name"}
+{"problem_id":"P3525","alias":"Okonofua et al. (2016)","norm":"okonofua et al 2016","kind":"name"}
+{"problem_id":"P3528","alias":"Cheon and Hong (2016)","norm":"cheon and hong 2016","kind":"name"}
+{"problem_id":"P3548","alias":"10.1073/pnas.2009030117","norm":"10 1073 pnas 2009030117","kind":"external_id"}
+{"problem_id":"P3551","alias":"Oeberst et al. (2021)","norm":"oeberst et al 2021","kind":"name"}
+{"problem_id":"P3554","alias":"10.1073/pnas.2202700119","norm":"10 1073 pnas 2202700119","kind":"external_id"}
+{"problem_id":"P3554","alias":"Litovsky et al. (2022)","norm":"litovsky et al 2022","kind":"name"}
+{"problem_id":"P3559","alias":"10.1075/resla.17019.loz","norm":"10 1075 resla 17019 loz","kind":"external_id"}
+{"problem_id":"P3566","alias":"10.1080/00208825.1980.11656300","norm":"10 1080 00208825 1980 11656300","kind":"external_id"}
+{"problem_id":"P3566","alias":"Hofstede (1980)","norm":"hofstede 1980","kind":"name"}
+{"problem_id":"P3568","alias":"10.1080/00224545.2016.1270892","norm":"10 1080 00224545 2016 1270892","kind":"external_id"}
 {"problem_id":"P357","alias":"Erdos357.erdos_357.variants.infinite_set_lower_density","norm":"erdos357 erdos 357 variants infinite set lower density","kind":"lean_name"}
 {"problem_id":"P357","alias":"Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version","norm":"erdos357 erdos 357 variants monotone parts ii littleo version","kind":"lean_name"}
+{"problem_id":"P3571","alias":"10.1080/00913367.2004.10639175","norm":"10 1080 00913367 2004 10639175","kind":"external_id"}
+{"problem_id":"P3572","alias":"Ning and Downing (2012)","norm":"ning and downing 2012","kind":"name"}
+{"problem_id":"P3573","alias":"10.1080/0144341850050206","norm":"10 1080 0144341850050206","kind":"external_id"}
+{"problem_id":"P3581","alias":"10.1080/02699930802652388","norm":"10 1080 02699930802652388","kind":"external_id"}
+{"problem_id":"P3584","alias":"Chapman (2017)","norm":"chapman 2017","kind":"name"}
+{"problem_id":"P3592","alias":"10.1080/07350015.1995.10524601","norm":"10 1080 07350015 1995 10524601","kind":"external_id"}
+{"problem_id":"P3592","alias":"Cheung and Lai (1995)","norm":"cheung and lai 1995","kind":"name"}
+{"problem_id":"P3600","alias":"Knobe (2003)","norm":"knobe 2003","kind":"name"}
 {"problem_id":"P361","alias":"Erdős 361","norm":"erdos 361","kind":"external_id"}
 {"problem_id":"P361","alias":"Erdos361.erdos_361","norm":"erdos361 erdos 361","kind":"lean_name"}
+{"problem_id":"P3619","alias":"10.1080/1068316x.2010.515987","norm":"10 1080 1068316x 2010 515987","kind":"external_id"}
+{"problem_id":"P3625","alias":"Stanley et al. (2021)","norm":"stanley et al 2021","kind":"name"}
+{"problem_id":"P3640","alias":"10.1080/17470218.2013.777084","norm":"10 1080 17470218 2013 777084","kind":"external_id"}
+{"problem_id":"P3646","alias":"Grainger et al. (2020)","norm":"grainger et al 2020","kind":"name"}
+{"problem_id":"P3658","alias":"Bryk and Raudenbush (1988)","norm":"bryk and raudenbush 1988","kind":"name"}
+{"problem_id":"P3659","alias":"10.1086/511799","norm":"10 1086 511799","kind":"external_id"}
 {"problem_id":"P366","alias":"Erdos366.erdos_366","norm":"erdos366 erdos 366","kind":"lean_name"}
 {"problem_id":"P367","alias":"Erdos367.erdos_367.parts.ii","norm":"erdos367 erdos 367 parts ii","kind":"lean_name"}
+{"problem_id":"P3677","alias":"Irmak et al. (2013)","norm":"irmak et al 2013","kind":"name"}
+{"problem_id":"P3695","alias":"10.1086/691462","norm":"10 1086 691462","kind":"external_id"}
 {"problem_id":"P37","alias":"Erdos37.erdos_37.variants.ruzsa_sharp","norm":"erdos37 erdos 37 variants ruzsa sharp","kind":"lean_name"}
+{"problem_id":"P3718","alias":"Henry and Cliffordson (2015)","norm":"henry and cliffordson 2015","kind":"name"}
 {"problem_id":"P373","alias":"Erdos373.erdos_373.variants.of_limit","norm":"erdos373 erdos 373 variants of limit","kind":"lean_name"}
+{"problem_id":"P3739","alias":"Kristofferson et al. (2016)","norm":"kristofferson et al 2016","kind":"name"}
 {"problem_id":"P374","alias":"Erdos374.erdos_374.variants.prime_no_rep","norm":"erdos374 erdos 374 variants prime no rep","kind":"lean_name"}
+{"problem_id":"P3750","alias":"10.1093/jopart/muu053","norm":"10 1093 jopart muu053","kind":"external_id"}
+{"problem_id":"P3754","alias":"10.1093/milmed/usac028","norm":"10 1093 milmed usac028","kind":"external_id"}
+{"problem_id":"P3763","alias":"Grosjean et al. (2022)","norm":"grosjean et al 2022","kind":"name"}
 {"problem_id":"P377","alias":"Erdos377.erdos_377.variants.limit.ii","norm":"erdos377 erdos 377 variants limit ii","kind":"lean_name"}
+{"problem_id":"P3778","alias":"10.1093/scan/nsu108","norm":"10 1093 scan nsu108","kind":"external_id"}
+{"problem_id":"P3779","alias":"Vezich et al. (2016)","norm":"vezich et al 2016","kind":"name"}
+{"problem_id":"P3780","alias":"10.1093/scan/nsw175","norm":"10 1093 scan nsw175","kind":"external_id"}
+{"problem_id":"P3797","alias":"10.1098/rspb.2022.0128","norm":"10 1098 rspb 2022 0128","kind":"external_id"}
+{"problem_id":"P3800","alias":"Sevenster et al. (2014)","norm":"sevenster et al 2014","kind":"name"}
+{"problem_id":"P3819","alias":"10.1111/1467-9280.02431","norm":"10 1111 1467 9280 02431","kind":"external_id"}
+{"problem_id":"P3826","alias":"Pickett and Baker (2014)","norm":"pickett and baker 2014","kind":"name"}
+{"problem_id":"P3850","alias":"10.1111/cogs.13064","norm":"10 1111 cogs 13064","kind":"external_id"}
+{"problem_id":"P3856","alias":"Vrijsen et al. (2014)","norm":"vrijsen et al 2014","kind":"name"}
+{"problem_id":"P3861","alias":"10.1111/j.0956-7976.2005.00810.x","norm":"10 1111 j 0956 7976 2005 00810 x","kind":"external_id"}
+{"problem_id":"P3867","alias":"Lockett et al. (2011)","norm":"lockett et al 2011","kind":"name"}
 {"problem_id":"P387","alias":"Erdos387.erdos_387.variants.schinzel","norm":"erdos387 erdos 387 variants schinzel","kind":"lean_name"}
+{"problem_id":"P3871","alias":"10.1111/j.1467-7687.2005.00441.x","norm":"10 1111 j 1467 7687 2005 00441 x","kind":"external_id"}
+{"problem_id":"P3876","alias":"10.1111/j.1467-7687.2011.01127.x","norm":"10 1111 j 1467 7687 2011 01127 x","kind":"external_id"}
+{"problem_id":"P3877","alias":"Knobe (2004)","norm":"knobe 2004","kind":"name"}
+{"problem_id":"P3882","alias":"10.1111/j.1467-8624.2012.01748.x","norm":"10 1111 j 1467 8624 2012 01748 x","kind":"external_id"}
+{"problem_id":"P3888","alias":"Bartlett and DeSteno (2006)","norm":"bartlett and desteno 2006","kind":"name"}
+{"problem_id":"P3897","alias":"Dai et al. (2008)","norm":"dai et al 2008","kind":"name"}
+{"problem_id":"P3901","alias":"10.1111/j.1467-9280.2008.02043.x","norm":"10 1111 j 1467 9280 2008 02043 x","kind":"external_id"}
+{"problem_id":"P3909","alias":"10.1111/j.1467-9280.2008.02053.x","norm":"10 1111 j 1467 9280 2008 02053 x","kind":"external_id"}
 {"problem_id":"P391","alias":"Erdős 391","norm":"erdos 391","kind":"external_id"}
 {"problem_id":"P392","alias":"Erdos392.erdos_392.variants.lower","norm":"erdos392 erdos 392 variants lower","kind":"lean_name"}
+{"problem_id":"P3921","alias":"10.1111/j.1467-9280.2008.02076.x","norm":"10 1111 j 1467 9280 2008 02076 x","kind":"external_id"}
+{"problem_id":"P3930","alias":"Armor et al. (2008)","norm":"armor et al 2008","kind":"name"}
+{"problem_id":"P3931","alias":"10.1111/j.1467-9280.2008.02090.x","norm":"10 1111 j 1467 9280 2008 02090 x","kind":"external_id"}
+{"problem_id":"P3942","alias":"Caruso et al. (2008)","norm":"caruso et al 2008","kind":"name"}
+{"problem_id":"P3945","alias":"10.1111/j.1467-9280.2009.02306.x","norm":"10 1111 j 1467 9280 2009 02306 x","kind":"external_id"}
+{"problem_id":"P3946","alias":"10.1111/j.1467-9280.2009.02326.x","norm":"10 1111 j 1467 9280 2009 02326 x","kind":"external_id"}
+{"problem_id":"P3951","alias":"10.1111/j.1467-9280.2009.02457.x","norm":"10 1111 j 1467 9280 2009 02457 x","kind":"external_id"}
+{"problem_id":"P3954","alias":"Lee (2007)","norm":"lee 2007","kind":"name"}
+{"problem_id":"P3961","alias":"Nichols and Knobe (2007)","norm":"nichols and knobe 2007","kind":"name"}
+{"problem_id":"P3979","alias":"Pitts et al. (2011)","norm":"pitts et al 2011","kind":"name"}
+{"problem_id":"P3980","alias":"Hochberg et al. (2007)","norm":"hochberg et al 2007","kind":"name"}
+{"problem_id":"P3983","alias":"10.1111/j.1540-6520.2009.00314.x","norm":"10 1111 j 1540 6520 2009 00314 x","kind":"external_id"}
+{"problem_id":"P3990","alias":"10.1111/j.1741-3737.2012.00990.x","norm":"10 1111 j 1741 3737 2012 00990 x","kind":"external_id"}
+{"problem_id":"P4007","alias":"Miao et al. (2017)","norm":"miao et al 2017","kind":"name"}
+{"problem_id":"P4021","alias":"10.1111/puar.12406","norm":"10 1111 puar 12406","kind":"external_id"}
+{"problem_id":"P4033","alias":"Dunn et al. (2008)","norm":"dunn et al 2008","kind":"name"}
+{"problem_id":"P4065","alias":"Fishbane et al. (2020)","norm":"fishbane et al 2020","kind":"name"}
+{"problem_id":"P4076","alias":"10.1162/003355302320935025","norm":"10 1162 003355302320935025","kind":"external_id"}
+{"problem_id":"P4076","alias":"Acemoglu et al. (2002)","norm":"acemoglu et al 2002","kind":"name"}
+{"problem_id":"P4080","alias":"10.1162/jocn.2009.21191","norm":"10 1162 jocn 2009 21191","kind":"external_id"}
 {"problem_id":"P409","alias":"Erdos409.erdos_409.parts.i.isTheta","norm":"erdos409 erdos 409 parts i istheta","kind":"lean_name"}
+{"problem_id":"P4096","alias":"Downey et al. (2004)","norm":"downey et al 2004","kind":"name"}
 {"problem_id":"P410","alias":"Erdos410.erdos_410","norm":"erdos410 erdos 410","kind":"lean_name"}
+{"problem_id":"P4112","alias":"10.1177/001440291107700204","norm":"10 1177 001440291107700204","kind":"external_id"}
+{"problem_id":"P4121","alias":"Fuhrmann and Kreps (2010)","norm":"fuhrmann and kreps 2010","kind":"name"}
+{"problem_id":"P4122","alias":"Miller and Elgün (2010)","norm":"miller and elgun 2010","kind":"name"}
+{"problem_id":"P4123","alias":"Brancati and Snyder (2012)","norm":"brancati and snyder 2012","kind":"name"}
+{"problem_id":"P4124","alias":"10.1177/0022002714545222","norm":"10 1177 0022002714545222","kind":"external_id"}
+{"problem_id":"P4126","alias":"10.1177/0022002714553105","norm":"10 1177 0022002714553105","kind":"external_id"}
+{"problem_id":"P4127","alias":"Calderón et al. (2015)","norm":"calderon et al 2015","kind":"name"}
 {"problem_id":"P413","alias":"Erdos413.erdos_413.parts.ii","norm":"erdos413 erdos 413 parts ii","kind":"lean_name"}
+{"problem_id":"P4150","alias":"10.1177/0146167205284004","norm":"10 1177 0146167205284004","kind":"external_id"}
+{"problem_id":"P4161","alias":"Knowles et al. (2015)","norm":"knowles et al 2015","kind":"name"}
+{"problem_id":"P4172","alias":"10.1177/0265407596131004","norm":"10 1177 0265407596131004","kind":"external_id"}
+{"problem_id":"P4179","alias":"10.1177/0272431614523133","norm":"10 1177 0272431614523133","kind":"external_id"}
 {"problem_id":"P418","alias":"Erdos418.erdos_418.variants.density","norm":"erdos418 erdos 418 variants density","kind":"lean_name"}
 {"problem_id":"P419","alias":"Erdos419.erdos_419","norm":"erdos419 erdos 419","kind":"lean_name"}
+{"problem_id":"P4190","alias":"Abel and Kruger (2010)","norm":"abel and kruger 2010","kind":"name"}
+{"problem_id":"P4198","alias":"Hart and Albarracín (2010)","norm":"hart and albarracin 2010","kind":"name"}
 {"problem_id":"P42","alias":"Erdos42.erdos_42","norm":"erdos42 erdos 42","kind":"lean_name"}
+{"problem_id":"P4207","alias":"10.1177/0956797611427045","norm":"10 1177 0956797611427045","kind":"external_id"}
+{"problem_id":"P4219","alias":"Feinberg and Willer (2012)","norm":"feinberg and willer 2012","kind":"name"}
+{"problem_id":"P4228","alias":"White et al. (2013)","norm":"white et al 2013","kind":"name"}
+{"problem_id":"P4229","alias":"Toner et al. (2013)","norm":"toner et al 2013","kind":"name"}
 {"problem_id":"P423","alias":"Erdos423.erdos_423.variants.lower_bound","norm":"erdos423 erdos 423 variants lower bound","kind":"lean_name"}
 {"problem_id":"P423","alias":"Erdos423.erdos_423.variants.nondecreasing","norm":"erdos423 erdos 423 variants nondecreasing","kind":"lean_name"}
 {"problem_id":"P423","alias":"Erdos423.erdos_423.variants.unbounded","norm":"erdos423 erdos 423 variants unbounded","kind":"lean_name"}
+{"problem_id":"P4231","alias":"10.1177/0956797613497969","norm":"10 1177 0956797613497969","kind":"external_id"}
+{"problem_id":"P4233","alias":"Newman and Cain (2014)","norm":"newman and cain 2014","kind":"name"}
+{"problem_id":"P4235","alias":"Mueller and Oppenheimer (2014)","norm":"mueller and oppenheimer 2014","kind":"name"}
+{"problem_id":"P4246","alias":"Zaval et al. (2015)","norm":"zaval et al 2015","kind":"name"}
+{"problem_id":"P4258","alias":"10.1177/0956797615608267","norm":"10 1177 0956797615608267","kind":"external_id"}
 {"problem_id":"P427","alias":"Erdos427.erdos_427.variants.of_shiu","norm":"erdos427 erdos 427 variants of shiu","kind":"lean_name"}
+{"problem_id":"P4275","alias":"Guo et al. (2017)","norm":"guo et al 2017","kind":"name"}
+{"problem_id":"P4293","alias":"Luttrell et al. (2019)","norm":"luttrell et al 2019","kind":"name"}
+{"problem_id":"P4302","alias":"Romero Verdugo et al. (2022)","norm":"romero verdugo et al 2022","kind":"name"}
 {"problem_id":"P431","alias":"inverse Goldbach problem","norm":"inverse goldbach problem","kind":"name"}
+{"problem_id":"P4313","alias":"Spencer et al. (2012)","norm":"spencer et al 2012","kind":"name"}
 {"problem_id":"P432","alias":"Erdos432.erdos_432","norm":"erdos432 erdos 432","kind":"lean_name"}
+{"problem_id":"P4323","alias":"Gage et al. (2017)","norm":"gage et al 2017","kind":"name"}
 {"problem_id":"P433","alias":"Erdős 433","norm":"erdos 433","kind":"external_id"}
+{"problem_id":"P4330","alias":"10.1177/1747021817744546","norm":"10 1177 1747021817744546","kind":"external_id"}
+{"problem_id":"P4337","alias":"10.1177/1948550611432938","norm":"10 1177 1948550611432938","kind":"external_id"}
+{"problem_id":"P4341","alias":"10.1177/1948550612457688","norm":"10 1177 1948550612457688","kind":"external_id"}
+{"problem_id":"P4342","alias":"Kleiman and Rule (2012)","norm":"kleiman and rule 2012","kind":"name"}
+{"problem_id":"P4353","alias":"Fosse and Toyokawa (2016)","norm":"fosse and toyokawa 2016","kind":"name"}
 {"problem_id":"P439","alias":"Erdos439.erdos_439","norm":"erdos439 erdos 439","kind":"lean_name"}
+{"problem_id":"P4392","alias":"Fudenberg et al. (2012)","norm":"fudenberg et al 2012","kind":"name"}
+{"problem_id":"P4394","alias":"Kirchler et al. (2012)","norm":"kirchler et al 2012","kind":"name"}
+{"problem_id":"P4399","alias":"10.1257/aer.104.11.3434","norm":"10 1257 aer 104 11 3434","kind":"external_id"}
+{"problem_id":"P4409","alias":"Ngangoué and Schotter (2023)","norm":"ngangoue and schotter 2023","kind":"name"}
+{"problem_id":"P4412","alias":"Funke et al. (2023)","norm":"funke et al 2023","kind":"name"}
+{"problem_id":"P4418","alias":"Barsbai et al. (2017)","norm":"barsbai et al 2017","kind":"name"}
 {"problem_id":"P442","alias":"Erdős 442","norm":"erdos 442","kind":"external_id"}
+{"problem_id":"P4424","alias":"10.1257/app.6.3.133","norm":"10 1257 app 6 3 133","kind":"external_id"}
+{"problem_id":"P4424","alias":"Baccara et al. (2014)","norm":"baccara et al 2014","kind":"name"}
+{"problem_id":"P4427","alias":"10.1257/pol.20200881","norm":"10 1257 pol 20200881","kind":"external_id"}
 {"problem_id":"P443","alias":"Erdos443.erdos_443.parts.i","norm":"erdos443 erdos 443 parts i","kind":"lean_name"}
+{"problem_id":"P4430","alias":"Malhotra et al. (2004)","norm":"malhotra et al 2004","kind":"name"}
+{"problem_id":"P4433","alias":"Elfenbein et al. (2010)","norm":"elfenbein et al 2010","kind":"name"}
+{"problem_id":"P4451","alias":"10.1350/ijps.2013.15.2.306","norm":"10 1350 ijps 2013 15 2 306","kind":"external_id"}
+{"problem_id":"P4467","alias":"10.1371/journal.pone.0144228","norm":"10 1371 journal pone 0144228","kind":"external_id"}
+{"problem_id":"P4483","alias":"10.1509/jmkr.46.2.247","norm":"10 1509 jmkr 46 2 247","kind":"external_id"}
+{"problem_id":"P4495","alias":"10.15195/v11.a32","norm":"10 15195 v11 a32","kind":"external_id"}
+{"problem_id":"P4502","alias":"Shadmehr and Mussa-Ivaldi (1994)","norm":"shadmehr and mussa ivaldi 1994","kind":"name"}
+{"problem_id":"P4512","alias":"10.1556/jep.7.2009.1.3","norm":"10 1556 jep 7 2009 1 3","kind":"external_id"}
+{"problem_id":"P4514","alias":"10.1606/1044-3894.1817","norm":"10 1606 1044 3894 1817","kind":"external_id"}
+{"problem_id":"P4517","alias":"10.18148/srm/2013.v7i3.5458","norm":"10 18148 srm 2013 v7i3 5458","kind":"external_id"}
+{"problem_id":"P4527","alias":"Crowley-Koch et al. (2011)","norm":"crowley koch et al 2011","kind":"name"}
+{"problem_id":"P4531","alias":"Vaughan (1981)","norm":"vaughan 1981","kind":"name"}
+{"problem_id":"P4533","alias":"Maurer (2013)","norm":"maurer 2013","kind":"name"}
+{"problem_id":"P4538","alias":"Rutter et al. (2021)","norm":"rutter et al 2021","kind":"name"}
+{"problem_id":"P4539","alias":"Currey and Torous (2022)","norm":"currey and torous 2022","kind":"name"}
+{"problem_id":"P4550","alias":"Chapman et al. (2007)","norm":"chapman et al 2007","kind":"name"}
+{"problem_id":"P4556","alias":"10.2307/2392469","norm":"10 2307 2392469","kind":"external_id"}
+{"problem_id":"P4561","alias":"10.2307/256894","norm":"10 2307 256894","kind":"external_id"}
+{"problem_id":"P4563","alias":"10.2307/2585837","norm":"10 2307 2585837","kind":"external_id"}
+{"problem_id":"P4583","alias":"Lowry et al. (2013)","norm":"lowry et al 2013","kind":"name"}
+{"problem_id":"P4587","alias":"10.25656/01:31701","norm":"10 25656 01 31701","kind":"external_id"}
+{"problem_id":"P4599","alias":"Möller et al. (2011)","norm":"moller et al 2011","kind":"name"}
 {"problem_id":"P46","alias":"Erdos46.erdos_46","norm":"erdos46 erdos 46","kind":"lean_name"}
 {"problem_id":"P460","alias":"Erdos460.erdos_460.variants.erdos_graham","norm":"erdos460 erdos 460 variants erdos graham","kind":"lean_name"}
+{"problem_id":"P4612","alias":"10.3389/fnhum.2017.00468","norm":"10 3389 fnhum 2017 00468","kind":"external_id"}
+{"problem_id":"P4615","alias":"Huang (2014)","norm":"huang 2014","kind":"name"}
+{"problem_id":"P4623","alias":"Olma et al. (2024)","norm":"olma et al 2024","kind":"name"}
+{"problem_id":"P4629","alias":"10.37237/relay/010204","norm":"10 37237 relay 010204","kind":"external_id"}
+{"problem_id":"P4636","alias":"10.3758/bf03196610","norm":"10 3758 bf03196610","kind":"external_id"}
 {"problem_id":"P464","alias":"Erdos464.erdos_464","norm":"erdos464 erdos 464","kind":"lean_name"}
+{"problem_id":"P4643","alias":"10.3758/mc.37.1.65","norm":"10 3758 mc 37 1 65","kind":"external_id"}
+{"problem_id":"P4650","alias":"10.3758/s13414-018-1498-7","norm":"10 3758 s13414 018 1498 7","kind":"external_id"}
+{"problem_id":"P4651","alias":"10.3758/s13414-019-01723-6","norm":"10 3758 s13414 019 01723 6","kind":"external_id"}
+{"problem_id":"P4653","alias":"10.3758/s13414-020-02150-8","norm":"10 3758 s13414 020 02150 8","kind":"external_id"}
+{"problem_id":"P4653","alias":"Ulrich et al. (2020)","norm":"ulrich et al 2020","kind":"name"}
+{"problem_id":"P4662","alias":"10.3982/ecta10813","norm":"10 3982 ecta10813","kind":"external_id"}
+{"problem_id":"P4666","alias":"Baillon et al. (2018)","norm":"baillon et al 2018","kind":"name"}
+{"problem_id":"P4671","alias":"Piketty (2014)","norm":"piketty 2014","kind":"name"}
+{"problem_id":"P4673","alias":"10.4324/9780203865972-24","norm":"10 4324 9780203865972 24","kind":"external_id"}
 {"problem_id":"P468","alias":"Erdos468.erdos_468.parts.ii","norm":"erdos468 erdos 468 parts ii","kind":"lean_name"}
+{"problem_id":"P4681","alias":"Gilbert (2005)","norm":"gilbert 2005","kind":"name"}
+{"problem_id":"P4685","alias":"Dumas and Perry-Smith (2018)","norm":"dumas and perry smith 2018","kind":"name"}
+{"problem_id":"P4686","alias":"10.5465/amle.2010.0012","norm":"10 5465 amle 2010 0012","kind":"external_id"}
+{"problem_id":"P4691","alias":"Erten and Razı (2009)","norm":"erten and razı 2009","kind":"name"}
 {"problem_id":"P470","alias":"Erdős 470","norm":"erdos 470","kind":"external_id"}
 {"problem_id":"P471","alias":"Erdos471.erdos_471","norm":"erdos471 erdos 471","kind":"lean_name"}
 {"problem_id":"P471","alias":"Erdos471.erdos_471.variants.ulam_seed","norm":"erdos471 erdos 471 variants ulam seed","kind":"lean_name"}

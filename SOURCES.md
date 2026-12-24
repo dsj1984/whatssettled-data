@@ -18,6 +18,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://crescentmath.org/robots.txt>
 - **Kept here:** title, claimants, events, field, not_shown
 
+## Crossref with Retraction Watch
+
+- **Credit:** Crossref and Retraction Watch
+- **Home:** <https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/>
+- **License:** None stated. Crossref puts no restriction on the reuse of its metadata. Abstracts are not read. Checked 2026-12-24
+- **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/>
+- **Kept here:** title, notices, publisher
+
 ## What's Settled curation
 
 - **Credit:** What's Settled, from the pages each entry links to
@@ -33,6 +41,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/teorth/erdosproblems/blob/main/LICENSE>
 - **Kept here:** title, comments, formal_note, formal_state, formal_updated, formal_url, informal_note, informal_state, informal_updated, oeis, prize, status, table_row, tags
 
+## FORRT library of repeat studies
+
+- **Credit:** FORRT Library of Reproduction and Replication Attempts (FLoRA), doi.org/10.5281/zenodo.24461022
+- **Home:** <https://forrt.org/replication-hub/flora/>
+- **License:** CC-BY-4.0. Quotes from the papers belong to their authors and are not stored. Checked 2026-12-24
+- **Terms:** <https://zenodo.org/robots.txt>
+- **Kept here:** title, authors, doi, link, openalex, repeats, year
+
 ## Formal Conjectures
 
 - **Credit:** The Formal Conjectures Authors
@@ -40,6 +56,15 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Lean code is Apache-2.0. Docstrings are CC BY 4.0, some CC BY-SA 4.0, and are not stored. Checked 2026-12-23
 - **Terms:** <https://github.com/google-deepmind/formal-conjectures/blob/main/README.md#licensing>
 - **Kept here:** title, category, collection, file, independent, lean_name, negated, proofs, question, references, statement, subjects, variables
+
+## FORRT replication database
+
+- **Credit:** FORRT Replication Database (FReD), doi.org/10.5281/zenodo.24461606
+- **Home:** <https://forrt.org/replication-hub/>
+- **License:** CC-BY-4.0. Only the descriptions of findings are stored. Checked 2026-12-24
+- **Terms:** <https://zenodo.org/robots.txt>
+- **Copies from:** `flora`
+- **Kept here:** title, descriptions
 
 ## Left to Solve
 
@@ -57,6 +82,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Titles, scope notes and links are kept. The manuscripts are not copied. Checked 2026-12-24
 - **Terms:** <https://github.com/openai/math/blob/main/LICENSE>
 - **Kept here:** title, challenges, kind, limits, manuscripts, released, withdrawn_on
+
+## OpenAlex
+
+- **Credit:** OpenAlex, openalex.org
+- **Home:** <https://openalex.org/>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://api.openalex.org/robots.txt>
+- **Kept here:** subjects
 
 ## Palomar Registry
 
