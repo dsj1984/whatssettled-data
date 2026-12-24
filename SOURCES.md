@@ -2,6 +2,27 @@
 
 Written by the pipeline from the source manifests. Changes made here are overwritten.
 
+## A-Lab (Berkeley)
+
+- **Credit:** Szymanski et al., Nature 624, 86 (2023), doi.org/10.1038/s41586-023-06734-w
+- **Home:** <https://doi.org/10.1038/s41586-023-06734-w>
+- **License:** CC-BY-4.0. Supplementary Table 1 and Figure 2, as corrected on 2026-01-19. Checked 2026-12-24
+- **Kept here:** entry, formula, outcome
+
+## Review of the A-Lab results (Leeman et al.)
+
+- **Credit:** Leeman et al., PRX Energy 3, 011002 (2024), doi.org/10.1103/PRXEnergy.3.011002
+- **Home:** <https://doi.org/10.1103/PRXEnergy.3.011002>
+- **License:** CC-BY-4.0. Table I of the paper, which looks at the results as first published. Checked 2026-12-24
+- **Kept here:** entry, errors, formula
+
+## Arc-melting trials (Di Gianluca et al.)
+
+- **Credit:** Di Gianluca et al. (2026), arXiv:2611.09671
+- **Home:** <https://arxiv.org/abs/2611.09671>
+- **License:** CC-BY-4.0. Two tables of the paper, version 2. Checked 2026-12-24
+- **Kept here:** formula, group, outcome, symmetry
+
 ## Clay Mathematics Institute
 
 - **Credit:** Clay Mathematics Institute
@@ -9,6 +30,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license stated. Problem names, the heading each is listed under and links only. Checked 2026-12-24
 - **Terms:** <https://www.claymath.org/robots.txt>
 - **Kept here:** title, section
+
+## Crystallography Open Database
+
+- **Credit:** Crystallography Open Database, crystallography.net/cod
+- **Home:** <https://www.crystallography.net/cod/>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://www.crystallography.net/cod/robots.txt>
+- **Kept here:** title, authors, elements, entry, formula, journal, status, year
 
 ## Crescent Claim Index
 
@@ -131,6 +160,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://nca5.climate.us/robots.txt>
 - **Kept here:** title, chapter, message, text, ratings
 
+## Open Problems in Quantum Mechanics
+
+- **Credit:** Open Problems in Quantum Mechanics, by Jean-Philippe Bruneton, CC BY 4.0
+- **Home:** <https://openquantumproblems.com/>
+- **License:** CC-BY-4.0. Checked 2026-12-24
+- **Terms:** <https://openquantumproblems.com/about>
+- **Kept here:** title, status, scope, area, statement, why, lean, edited
+
 ## OpenAI mathematics manuscripts
 
 - **Credit:** OpenAI, openai/math
@@ -155,6 +192,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://palomar-registry.org/about.html>
 - **Kept here:** title, authors, commit, project_path, published_at, repository, status, theorem_names, trust, version
 
+## QIQCOP Zoo
+
+- **Credit:** Contributors to the QIQCOP Zoo, CC BY 4.0
+- **Home:** <https://qiqc-op.com/>
+- **License:** CC-BY-4.0. Contributions to the catalog. Cited papers keep their own terms, and none are stored. Checked 2026-12-24
+- **Terms:** <https://qiqc-op.com/about/>
+- **Kept here:** title, status, statement, fields, created, updated
+
 ## ReproDB
 
 - **Credit:** ReproDB, reprodb.github.io
@@ -170,6 +215,20 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license stated. Names, results, dates and links only. Checked 2026-12-24
 - **Terms:** <https://math.mit.edu/robots.txt>
 - **Kept here:** title, family, challenge, result, updated, finished, commit, same_text
+
+## Synthesis trials (Prein et al.)
+
+- **Credit:** Prein et al. (2025), arXiv:2511.01790
+- **Home:** <https://arxiv.org/abs/2511.01790>
+- **License:** CC-BY-4.0. The table in one figure of the paper, version 1. Checked 2026-12-24
+- **Kept here:** comment, database, formed, formula
+
+## The Open Problems Project
+
+- **Credit:** The Open Problems Project, by Demaine, Mitchell and O’Rourke
+- **Home:** <https://topp.openproblem.net/>
+- **License:** None stated. No license stated. Titles, the word for the status and links only. Checked 2026-12-24
+- **Kept here:** title, status
 
 ## arXiv
 

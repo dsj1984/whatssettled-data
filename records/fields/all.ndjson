@@ -17,6 +17,9 @@
 {"id":"business/organizational-behavior-and-human-resource-management","parent_id":"business","name":"Organizational Behavior and Human Resource Management","scheme_code":null,"openalex_id":"subfields/1407","tier":"empirical"}
 {"id":"business/strategy-and-management","parent_id":"business","name":"Strategy and Management","scheme_code":null,"openalex_id":"subfields/1408","tier":"empirical"}
 {"id":"business/tourism-leisure-and-hospitality-management","parent_id":"business","name":"Tourism, Leisure and Hospitality Management","scheme_code":null,"openalex_id":"subfields/1409","tier":"empirical"}
+{"id":"chemistry","parent_id":null,"name":"Chemistry","scheme_code":null,"openalex_id":"fields/16","tier":"empirical"}
+{"id":"chemistry/inorganic-chemistry","parent_id":"chemistry","name":"Inorganic Chemistry","scheme_code":null,"openalex_id":"subfields/1604","tier":"empirical"}
+{"id":"chemistry/organic-chemistry","parent_id":"chemistry","name":"Organic Chemistry","scheme_code":null,"openalex_id":"subfields/1605","tier":"empirical"}
 {"id":"computer-science","parent_id":null,"name":"Computer science","scheme_code":null,"openalex_id":"fields/17","tier":"computational"}
 {"id":"computer-science/artificial-intelligence","parent_id":"computer-science","name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
 {"id":"computer-science/security","parent_id":"computer-science","name":"Security and privacy","scheme_code":null,"openalex_id":null,"tier":"computational"}
@@ -39,6 +42,8 @@
 {"id":"environment/management-monitoring-policy-and-law","parent_id":"environment","name":"Management, Monitoring, Policy and Law","scheme_code":null,"openalex_id":"subfields/2308","tier":"empirical"}
 {"id":"environment/pollution","parent_id":"environment","name":"Pollution","scheme_code":null,"openalex_id":"subfields/2310","tier":"empirical"}
 {"id":"environment/water-science-and-technology","parent_id":"environment","name":"Water Science and Technology","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
+{"id":"materials","parent_id":null,"name":"Materials science","scheme_code":null,"openalex_id":"fields/25","tier":"empirical"}
+{"id":"materials/materials-chemistry","parent_id":"materials","name":"Materials Chemistry","scheme_code":null,"openalex_id":"subfields/2505","tier":"empirical"}
 {"id":"mathematics","parent_id":null,"name":"Mathematics","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"mathematics/abstract-harmonic-analysis","parent_id":"mathematics","name":"Abstract harmonic analysis","scheme_code":"43","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/algebraic-geometry","parent_id":"mathematics","name":"Algebraic geometry","scheme_code":"14","openalex_id":null,"tier":"formal"}
@@ -69,6 +74,7 @@
 {"id":"mathematics/linear-and-multilinear-algebra","parent_id":"mathematics","name":"Linear and multilinear algebra","scheme_code":"15","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/logic-and-foundations","parent_id":"mathematics","name":"Logic and foundations","scheme_code":"03","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/manifolds-and-cell-complexes","parent_id":"mathematics","name":"Manifolds and cell complexes","scheme_code":"57","openalex_id":null,"tier":"formal"}
+{"id":"mathematics/mathematical-physics","parent_id":"mathematics","name":"Mathematical Physics","scheme_code":null,"openalex_id":"subfields/2610","tier":"formal"}
 {"id":"mathematics/measure-and-integration","parent_id":"mathematics","name":"Measure and integration","scheme_code":"28","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/mechanics-of-particles-and-systems","parent_id":"mathematics","name":"Mechanics of particles and systems","scheme_code":"70","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/nonassociative-rings-and-algebras","parent_id":"mathematics","name":"Nonassociative rings and algebras","scheme_code":"17","openalex_id":null,"tier":"formal"}
@@ -82,8 +88,10 @@
 {"id":"mathematics/partial-differential-equations","parent_id":"mathematics","name":"Partial differential equations","scheme_code":"35","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/potential-theory","parent_id":"mathematics","name":"Potential theory","scheme_code":"31","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/probability","parent_id":"mathematics","name":"Probability","scheme_code":"60","openalex_id":null,"tier":"formal"}
+{"id":"mathematics/quantum-information","parent_id":"mathematics","name":"Quantum information","scheme_code":"81P","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/quantum-theory","parent_id":"mathematics","name":"Quantum theory","scheme_code":"81","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/real-functions","parent_id":"mathematics","name":"Real functions","scheme_code":"26","openalex_id":null,"tier":"formal"}
+{"id":"mathematics/relativity-and-gravitation","parent_id":"mathematics","name":"Relativity and gravitation","scheme_code":"83","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/sequences-and-series","parent_id":"mathematics","name":"Sequences and series","scheme_code":"40","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/several-complex-variables","parent_id":"mathematics","name":"Several complex variables","scheme_code":"32","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/special-functions","parent_id":"mathematics","name":"Special functions","scheme_code":"33","openalex_id":null,"tier":"formal"}
