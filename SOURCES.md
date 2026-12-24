@@ -33,6 +33,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Written for this site. Checked 2026-12-24
 - **Kept here:** title, about, by, claimed_on, evidence, findings, not_shown, read_on, recheck_after, role, same_as
 
+## Epoch AI benchmark runs
+
+- **Credit:** Epoch AI, “Capabilities & benchmarking”, epoch.ai/benchmarks
+- **Home:** <https://epoch.ai/benchmarks>
+- **License:** CC-BY-4.0. Stated in the README of the data download. Checked 2026-12-24
+- **Terms:** <https://epoch.ai/robots.txt>
+- **Kept here:** model_key, runs, test, title
+
 ## Erdős problems database
 
 - **Credit:** Erdős problems database contributors
@@ -66,6 +74,30 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Copies from:** `flora`
 - **Kept here:** title, descriptions
 
+## Hugging Face model cards
+
+- **Credit:** Hugging Face, huggingface.co
+- **Home:** <https://huggingface.co/datasets/Idavidrein/gpqa>
+- **License:** None stated. Only names, scores and links are stored, which are facts. Checked 2026-12-24
+- **Terms:** <https://huggingface.co/terms-of-service>
+- **Kept here:** link, model, model_key, organization, reported_at, score, test, title
+
+## IPCC risk diagrams ("burning embers")
+
+- **Credit:** Marbaix, P. and others: Climate change risks illustrated by the IPCC "burning embers", doi.org/10.5281/zenodo.12626977. Not an IPCC product
+- **Home:** <https://climrisk.org/cree/>
+- **License:** CC-BY-4.0. Its authors confirmed with the IPCC that the data may be shared. The IPCC's own text is not stored. Checked 2026-12-24
+- **Terms:** <https://zenodo.org/robots.txt>
+- **Kept here:** title, theme, assessments
+
+## Integrated Taxonomic Information System
+
+- **Credit:** Integrated Taxonomic Information System (ITIS), doi.org/10.5066/F7KH0KBK
+- **Home:** <https://www.itis.gov/>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://www.itis.gov/citation.html>
+- **Kept here:** title, part_of, status, updated
+
 ## Left to Solve
 
 - **Credit:** Left to Solve
@@ -74,6 +106,30 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://lefttosolve.com/robots.txt>
 - **Copies from:** `formal-conjectures`
 - **Kept here:** title, claimed, collection, kind, prize, solved, subjects
+
+## LLM Stats
+
+- **Credit:** LLM Stats, github.com/JonathanChavezTamales/llm-leaderboard
+- **Home:** <https://github.com/JonathanChavezTamales/llm-leaderboard>
+- **License:** CC-BY-4.0. Checked 2026-12-24
+- **Terms:** <https://github.com/JonathanChavezTamales/llm-leaderboard/blob/main/LICENSE.md>
+- **Kept here:** link, model, model_key, organization, reported_at, score, test, title
+
+## Mammal Diversity Database
+
+- **Credit:** Mammal Diversity Database, doi.org/10.5281/zenodo.4139722
+- **Home:** <https://www.mammaldiversity.org/>
+- **License:** CC-BY-4.0. Checked 2026-12-24
+- **Terms:** <https://zenodo.org/robots.txt>
+- **Kept here:** title, author, cites, countries, family, flagged, name, note, order, year
+
+## Fifth US National Climate Assessment
+
+- **Credit:** Fifth National Climate Assessment, US Global Change Research Program, 2023
+- **Home:** <https://nca5.climate.us/>
+- **License:** CC0-1.0. The report gives its content away in Appendix 1. Figures are not read. Checked 2026-12-24
+- **Terms:** <https://nca5.climate.us/robots.txt>
+- **Kept here:** title, chapter, message, text, ratings
 
 ## OpenAI mathematics manuscripts
 
@@ -98,6 +154,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Checked 2026-12-24
 - **Terms:** <https://palomar-registry.org/about.html>
 - **Kept here:** title, authors, commit, project_path, published_at, repository, status, theorem_names, trust, version
+
+## ReproDB
+
+- **Credit:** ReproDB, reprodb.github.io
+- **Home:** <https://reprodb.github.io/>
+- **License:** Apache-2.0. Names of authors come from DBLP, which is CC0. Checked 2026-12-24
+- **Terms:** <https://reprodb.github.io/robots.txt>
+- **Kept here:** authors, badges, category, conference, doi, link, title, year
 
 ## Lean re-checks by Andrew Sutherland
 

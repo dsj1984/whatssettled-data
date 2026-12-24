@@ -1,3 +1,12 @@
+{"id":"agriculture-and-biology","parent_id":null,"name":"Agriculture and organisms","scheme_code":null,"openalex_id":"fields/11","tier":"empirical"}
+{"id":"agriculture-and-biology/agronomy-and-crop-science","parent_id":"agriculture-and-biology","name":"Agronomy and Crop Science","scheme_code":null,"openalex_id":"subfields/1102","tier":"empirical"}
+{"id":"agriculture-and-biology/animal-science-and-zoology","parent_id":"agriculture-and-biology","name":"Animal Science and Zoology","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
+{"id":"agriculture-and-biology/aquatic-science","parent_id":"agriculture-and-biology","name":"Aquatic Science","scheme_code":null,"openalex_id":"subfields/1104","tier":"empirical"}
+{"id":"agriculture-and-biology/ecology-evolution-behavior-and-systematics","parent_id":"agriculture-and-biology","name":"Ecology, Evolution, Behavior and Systematics","scheme_code":null,"openalex_id":"subfields/1105","tier":"empirical"}
+{"id":"agriculture-and-biology/food-science","parent_id":"agriculture-and-biology","name":"Food Science","scheme_code":null,"openalex_id":"subfields/1106","tier":"empirical"}
+{"id":"agriculture-and-biology/forestry","parent_id":"agriculture-and-biology","name":"Forestry","scheme_code":null,"openalex_id":"subfields/1107","tier":"empirical"}
+{"id":"agriculture-and-biology/insect-science","parent_id":"agriculture-and-biology","name":"Insect Science","scheme_code":null,"openalex_id":"subfields/1109","tier":"empirical"}
+{"id":"agriculture-and-biology/plant-science","parent_id":"agriculture-and-biology","name":"Plant Science","scheme_code":null,"openalex_id":"subfields/1110","tier":"empirical"}
 {"id":"business","parent_id":null,"name":"Business and management","scheme_code":null,"openalex_id":"fields/14","tier":"empirical"}
 {"id":"business/accounting","parent_id":"business","name":"Accounting","scheme_code":null,"openalex_id":"subfields/1402","tier":"empirical"}
 {"id":"business/business-and-international-management","parent_id":"business","name":"Business and International Management","scheme_code":null,"openalex_id":"subfields/1403","tier":"empirical"}
@@ -8,15 +17,28 @@
 {"id":"business/organizational-behavior-and-human-resource-management","parent_id":"business","name":"Organizational Behavior and Human Resource Management","scheme_code":null,"openalex_id":"subfields/1407","tier":"empirical"}
 {"id":"business/strategy-and-management","parent_id":"business","name":"Strategy and Management","scheme_code":null,"openalex_id":"subfields/1408","tier":"empirical"}
 {"id":"business/tourism-leisure-and-hospitality-management","parent_id":"business","name":"Tourism, Leisure and Hospitality Management","scheme_code":null,"openalex_id":"subfields/1409","tier":"empirical"}
+{"id":"computer-science","parent_id":null,"name":"Computer science","scheme_code":null,"openalex_id":"fields/17","tier":"computational"}
+{"id":"computer-science/artificial-intelligence","parent_id":"computer-science","name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
+{"id":"computer-science/security","parent_id":"computer-science","name":"Security and privacy","scheme_code":null,"openalex_id":null,"tier":"computational"}
+{"id":"computer-science/systems","parent_id":"computer-science","name":"Computer systems","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"decision-sciences","parent_id":null,"name":"Decision sciences","scheme_code":null,"openalex_id":"fields/18","tier":"empirical"}
 {"id":"decision-sciences/general-decision-sciences","parent_id":"decision-sciences","name":"General Decision Sciences","scheme_code":null,"openalex_id":"subfields/1800","tier":"empirical"}
 {"id":"decision-sciences/information-systems-and-management","parent_id":"decision-sciences","name":"Information Systems and Management","scheme_code":null,"openalex_id":"subfields/1802","tier":"empirical"}
 {"id":"decision-sciences/management-science-and-operations-research","parent_id":"decision-sciences","name":"Management Science and Operations Research","scheme_code":null,"openalex_id":"subfields/1803","tier":"empirical"}
 {"id":"decision-sciences/statistics-probability-and-uncertainty","parent_id":"decision-sciences","name":"Statistics, Probability and Uncertainty","scheme_code":null,"openalex_id":"subfields/1804","tier":"empirical"}
+{"id":"earth-science","parent_id":null,"name":"Earth and planetary science","scheme_code":null,"openalex_id":"fields/19","tier":"empirical"}
+{"id":"earth-science/atmospheric-science","parent_id":"earth-science","name":"Atmospheric Science","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
+{"id":"earth-science/oceanography","parent_id":"earth-science","name":"Oceanography","scheme_code":null,"openalex_id":"subfields/1910","tier":"empirical"}
 {"id":"economics","parent_id":null,"name":"Economics and finance","scheme_code":null,"openalex_id":"fields/20","tier":"empirical"}
 {"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
 {"id":"economics/finance","parent_id":"economics","name":"Finance","scheme_code":null,"openalex_id":"subfields/2003","tier":"empirical"}
 {"id":"economics/general-economics-econometrics-and-finance","parent_id":"economics","name":"General Economics, Econometrics and Finance","scheme_code":null,"openalex_id":"subfields/2000","tier":"empirical"}
+{"id":"environment","parent_id":null,"name":"Environmental science","scheme_code":null,"openalex_id":"fields/23","tier":"empirical"}
+{"id":"environment/ecology","parent_id":"environment","name":"Ecology","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
+{"id":"environment/global-and-planetary-change","parent_id":"environment","name":"Global and Planetary Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
+{"id":"environment/management-monitoring-policy-and-law","parent_id":"environment","name":"Management, Monitoring, Policy and Law","scheme_code":null,"openalex_id":"subfields/2308","tier":"empirical"}
+{"id":"environment/pollution","parent_id":"environment","name":"Pollution","scheme_code":null,"openalex_id":"subfields/2310","tier":"empirical"}
+{"id":"environment/water-science-and-technology","parent_id":"environment","name":"Water Science and Technology","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
 {"id":"mathematics","parent_id":null,"name":"Mathematics","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"mathematics/abstract-harmonic-analysis","parent_id":"mathematics","name":"Abstract harmonic analysis","scheme_code":"43","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/algebraic-geometry","parent_id":"mathematics","name":"Algebraic geometry","scheme_code":"14","openalex_id":null,"tier":"formal"}
