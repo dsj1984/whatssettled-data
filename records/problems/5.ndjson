@@ -401,48 +401,538 @@
 {"id":"P15758","slug":"ryde-signature-scheme","title":"RYDE signature scheme","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T15:57:28.825Z"}
 {"id":"P15764","slug":"classic-mceliece-key-encapsulation-scheme","title":"Classic McEliece key encapsulation scheme","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T15:57:28.825Z"}
 {"id":"P15765","slug":"ecdh-key-encapsulation-scheme","title":"ECDH key encapsulation scheme","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T15:57:28.825Z"}
+{"id":"P15798","slug":"gj-367-c","title":"GJ 367 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15803","slug":"hat-p-43-b","title":"HAT-P-43 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15832","slug":"hd-37605-b","title":"HD 37605 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15847","slug":"hd-95089-b","title":"HD 95089 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15878","slug":"k2-391-b","title":"K2-391 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15901","slug":"kepler-1260-b","title":"Kepler-1260 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15916","slug":"kepler-1521-b","title":"Kepler-1521 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15926","slug":"kepler-1642-c","title":"Kepler-1642 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15964","slug":"kepler-346-b","title":"Kepler-346 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15984","slug":"kepler-562-b","title":"Kepler-562 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P15988","slug":"kepler-630-b","title":"Kepler-630 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16037","slug":"toi-1467-b","title":"TOI-1467 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16041","slug":"toi-1694-c","title":"TOI-1694 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16051","slug":"toi-2525-c","title":"TOI-2525 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16057","slug":"toi-4311-c","title":"TOI-4311 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16068","slug":"toi-6038-a-b","title":"TOI-6038 A b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16076","slug":"toi-7333-b","title":"TOI-7333 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16082","slug":"wasp-47-d","title":"WASP-47 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16088","slug":"ab-pic-b","title":"AB Pic b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16129","slug":"hd-206255-b","title":"HD 206255 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16132","slug":"hd-215497-c","title":"HD 215497 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16136","slug":"hd-221420-b","title":"HD 221420 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16145","slug":"hd-66141-b","title":"HD 66141 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16175","slug":"k2-270-b","title":"K2-270 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16198","slug":"kmt-2021-blg-1547l-b","title":"KMT-2021-BLG-1547L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16199","slug":"kmt-2022-blg-1818l-c","title":"KMT-2022-BLG-1818L c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16201","slug":"kointreau-3-b","title":"KOINTREAU-3 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16202","slug":"kepler-10-c","title":"Kepler-10 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16210","slug":"kepler-1081-b","title":"Kepler-1081 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16211","slug":"kepler-1097-b","title":"Kepler-1097 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16253","slug":"kepler-1646-b","title":"Kepler-1646 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16271","slug":"kepler-1968-b","title":"Kepler-1968 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16277","slug":"kepler-212-c","title":"Kepler-212 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16278","slug":"kepler-214-b","title":"Kepler-214 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P163","slug":"erdos-problem-163","title":"Erdős Problem 163","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P16304","slug":"kepler-314-c","title":"Kepler-314 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16313","slug":"kepler-37-d","title":"Kepler-37 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16316","slug":"kepler-428-b","title":"Kepler-428 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16340","slug":"kepler-8-b","title":"Kepler-8 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16362","slug":"ogle-2018-blg-1011l-c","title":"OGLE-2018-BLG-1011L c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16363","slug":"ogle-2019-blg-0468l-b","title":"OGLE-2019-BLG-0468L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16376","slug":"toi-163-b","title":"TOI-163 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16378","slug":"toi-1699-a-c","title":"TOI-1699 A c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16417","slug":"wasp-117-b","title":"WASP-117 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16423","slug":"wasp-61-b","title":"WASP-61 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16433","slug":"bd-42-2315-b","title":"BD+42 2315 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16448","slug":"hat-p-11-b","title":"HAT-P-11 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16459","slug":"hd-129445-b","title":"HD 129445 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16494","slug":"hd-94890-c","title":"HD 94890 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16501","slug":"k2-133-d","title":"K2-133 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1651","slug":"sum-of-squares-of-divisors-of-n","title":"Sum of squares of divisors of n","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
 {"id":"P1654","slug":"number-of-primes-in-n-th-row-of-triangle-k2-k-pn","title":"Number of primes in n-th row of triangle k² - k + pₙ","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P16594","slug":"kepler-1962-b","title":"Kepler-1962 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16600","slug":"kepler-232-c","title":"Kepler-232 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16609","slug":"kepler-304-c","title":"Kepler-304 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16642","slug":"kepler-659-b","title":"Kepler-659 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16644","slug":"kepler-720-b","title":"Kepler-720 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16694","slug":"toi-2322-c","title":"TOI-2322 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1674","slug":"number-of-ways-to-express-n-as-sum-of-square-pentagonal-and-hexagonal-numbers","title":"Number of ways to express n as sum of square, pentagonal, and hexagonal numbers","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P16777","slug":"hd-221585-b","title":"HD 221585 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16784","slug":"hd-48948-d","title":"HD 48948 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16803","slug":"k2-117-c","title":"K2-117 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16828","slug":"k2-358-b","title":"K2-358 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16834","slug":"k2-66-b","title":"K2-66 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16837","slug":"k2-84-b","title":"K2-84 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16841","slug":"kps-1-b","title":"KPS-1 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16853","slug":"kepler-1173-b","title":"Kepler-1173 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16858","slug":"kepler-1244-b","title":"Kepler-1244 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16869","slug":"kepler-138-e","title":"Kepler-138 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16871","slug":"kepler-1461-b","title":"Kepler-1461 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16886","slug":"kepler-1666-b","title":"Kepler-1666 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16906","slug":"kepler-1867-b","title":"Kepler-1867 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16915","slug":"kepler-1976-b","title":"Kepler-1976 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16921","slug":"kepler-218-b","title":"Kepler-218 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16948","slug":"kepler-373-b","title":"Kepler-373 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16952","slug":"kepler-441-b","title":"Kepler-441 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16954","slug":"kepler-509-b","title":"Kepler-509 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16983","slug":"kepler-937-c","title":"Kepler-937 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P16999","slug":"pds-70-c","title":"PDS 70 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17011","slug":"toi-1472-b","title":"TOI-1472 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17025","slug":"toi-2986-b","title":"TOI-2986 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17041","slug":"toi-786-b","title":"TOI-786 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17063","slug":"gj-180-b","title":"GJ 180 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17089","slug":"hd-110067-d","title":"HD 110067 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17095","slug":"hd-143811-ab-b","title":"HD 143811 AB b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17101","slug":"hd-191939-e","title":"HD 191939 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1712","slug":"lerch-quotients-of-odd-primes","title":"Lerch quotients of odd primes","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P17143","slug":"kelt-8-b","title":"KELT-8 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17149","slug":"kepler-1024-b","title":"Kepler-1024 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17167","slug":"kepler-129-d","title":"Kepler-129 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17181","slug":"kepler-1485-b","title":"Kepler-1485 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17213","slug":"kepler-207-c","title":"Kepler-207 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17222","slug":"kepler-291-b","title":"Kepler-291 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17231","slug":"kepler-399-c","title":"Kepler-399 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17242","slug":"kepler-489-b","title":"Kepler-489 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17252","slug":"kepler-671-b","title":"Kepler-671 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17256","slug":"kepler-758-b","title":"Kepler-758 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17271","slug":"kepler-9-c","title":"Kepler-9 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17312","slug":"toi-5232-b","title":"TOI-5232 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17314","slug":"toi-5515-b","title":"TOI-5515 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17323","slug":"wasp-132-c","title":"WASP-132 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17354","slug":"hd-101581-b","title":"HD 101581 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17372","slug":"hd-206610-b","title":"HD 206610 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17391","slug":"hd-73534-b","title":"HD 73534 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17414","slug":"k2-233-c","title":"K2-233 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17421","slug":"k2-326-b","title":"K2-326 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17429","slug":"k2-375-b","title":"K2-375 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17437","slug":"kmt-2016-blg-1836l-b","title":"KMT-2016-BLG-1836L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17467","slug":"kepler-1323-b","title":"Kepler-1323 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17473","slug":"kepler-1402-b","title":"Kepler-1402 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17481","slug":"kepler-1473-b","title":"Kepler-1473 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17484","slug":"kepler-1484-b","title":"Kepler-1484 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17502","slug":"kepler-1858-b","title":"Kepler-1858 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17507","slug":"kepler-2000-c","title":"Kepler-2000 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17519","slug":"kepler-24-e","title":"Kepler-24 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17524","slug":"kepler-265-b","title":"Kepler-265 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17571","slug":"kepler-63-b","title":"Kepler-63 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17576","slug":"kepler-653-b","title":"Kepler-653 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17603","slug":"ogle-2012-blg-0563l-b","title":"OGLE-2012-BLG-0563L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17622","slug":"toi-2295-c","title":"TOI-2295 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17639","slug":"toi-5126-b","title":"TOI-5126 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17651","slug":"vb-10-b","title":"VB 10 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17659","slug":"wasp-94-b-b","title":"WASP-94 B b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17669","slug":"ci-tau-c","title":"CI Tau c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17704","slug":"hd-175607-b","title":"HD 175607 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17718","slug":"hd-24040-c","title":"HD 24040 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1774","slug":"smallest-x-such-that-x-mod-x-n-or-0-if-no-such-x-exists","title":"Smallest x such that x mod φ(x) = n, or 0 if no such x exists","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P17745","slug":"k2-190-b","title":"K2-190 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17757","slug":"k2-63-c","title":"K2-63 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17766","slug":"kepler-103-c","title":"Kepler-103 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17772","slug":"kepler-1080-b","title":"Kepler-1080 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17789","slug":"kepler-1295-b","title":"Kepler-1295 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1780","slug":"number-of-0-k-n-2-such-that-k-n-k-is-a-square","title":"Number of 0 < k < n/2 such that φ(k)φ(n-k) is a square","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P17806","slug":"kepler-1556-b","title":"Kepler-1556 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17810","slug":"kepler-158-d","title":"Kepler-158 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17828","slug":"kepler-1813-b","title":"Kepler-1813 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17849","slug":"kepler-259-c","title":"Kepler-259 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17854","slug":"kepler-284-c","title":"Kepler-284 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17877","slug":"kepler-422-b","title":"Kepler-422 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17883","slug":"kepler-524-b","title":"Kepler-524 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17888","slug":"kepler-593-b","title":"Kepler-593 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17920","slug":"kepler-906-b","title":"Kepler-906 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17983","slug":"toi-663-b","title":"TOI-663 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P17991","slug":"wasp-190-b","title":"WASP-190 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18004","slug":"bebop-4-ab-b","title":"BEBOP-4 AB b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18011","slug":"gj-3323-b","title":"GJ 3323 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1805","slug":"difference-between-n-n-and-d-n-d-n-d-d","title":"Difference between n τ(n) and ∑_(d ∣ n, d < n) d τ(d)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18060","slug":"hd-47186-b","title":"HD 47186 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18067","slug":"hd-98219-b","title":"HD 98219 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18068","slug":"hip-54597-b","title":"HIP 54597 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18073","slug":"k2-187-e","title":"K2-187 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18089","slug":"k2-55-b","title":"K2-55 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18098","slug":"kepler-1050-b","title":"Kepler-1050 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18113","slug":"kepler-1222-b","title":"Kepler-1222 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18183","slug":"kepler-299-e","title":"Kepler-299 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18208","slug":"kepler-569-b","title":"Kepler-569 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18228","slug":"kepler-80-c","title":"Kepler-80 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1823","slug":"refining-lagranges-four-square-theorem-with-5x2-7y2-9z2-yz-a-square","title":"Refining Lagrange's four-square theorem with (5x² + 7y² + 9z²)yz a square","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18245","slug":"kepler-990-c","title":"Kepler-990 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18254","slug":"ogle-2018-blg-1269l-b","title":"OGLE-2018-BLG-1269L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18270","slug":"toi-1743-b","title":"TOI-1743 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18299","slug":"toi-6109-b","title":"TOI-6109 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1830","slug":"sums-of-a-triangular-number-and-three-weighted-cubes","title":"Sums of a triangular number and three weighted cubes","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18306","slug":"toi-873-b","title":"TOI-873 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18316","slug":"wasp-52-b","title":"WASP-52 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18317","slug":"wasp-53-c","title":"WASP-53 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18336","slug":"gj-676-a-b","title":"GJ 676 A b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18347","slug":"hats-56-b","title":"HATS-56 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18348","slug":"hats-61-b","title":"HATS-61 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18350","slug":"hd-102843-b","title":"HD 102843 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1837","slug":"the-1680-conjecture","title":"The 1680-Conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18380","slug":"hd-60779-c","title":"HD 60779 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18387","slug":"hd-99109-b","title":"HD 99109 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18390","slug":"hip-74890-b","title":"HIP 74890 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18422","slug":"kepler-1068-b","title":"Kepler-1068 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1843","slug":"sum-of-a-triangular-number-a-generalized-pentagonal-number-and-a-generalized-hep","title":"Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18438","slug":"kepler-1301-b","title":"Kepler-1301 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18446","slug":"kepler-1379-b","title":"Kepler-1379 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18455","slug":"kepler-1471-b","title":"Kepler-1471 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18458","slug":"kepler-1523-b","title":"Kepler-1523 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18494","slug":"kepler-227-c","title":"Kepler-227 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18505","slug":"kepler-292-c","title":"Kepler-292 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1851","slug":"maximality-of-k-43-with-restricted-digit-counts-in-bases-3-b-k","title":"Maximality of k = 43 with restricted digit counts in bases 3 ≤ b < k","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18531","slug":"kepler-460-c","title":"Kepler-460 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1855","slug":"characterization-of-carmichael-numbers-via-squarefree-denominators-a-n","title":"Characterization of Carmichael numbers via squarefree denominators a(n)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18557","slug":"kepler-750-b","title":"Kepler-750 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18559","slug":"kepler-797-b","title":"Kepler-797 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18560","slug":"kepler-815-b","title":"Kepler-815 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18591","slug":"ross-176-b","title":"Ross 176 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18598","slug":"tic-86380416-b","title":"TIC 86380416 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18609","slug":"toi-2236-b","title":"TOI-2236 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18622","slug":"toi-431-c","title":"TOI-431 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18662","slug":"g-264-012-c","title":"G 264-012 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1868","slug":"smallest-prime-1-mod-n","title":"Smallest prime ≡ 1 (mod n)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
 {"id":"P1869","slug":"the-sisyphus-sequence","title":"The Sisyphus sequence","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18694","slug":"hd-219134-h","title":"HD 219134 h","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18700","slug":"hd-32963-b","title":"HD 32963 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18702","slug":"hd-34445-e","title":"HD 34445 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18703","slug":"hd-37124-c","title":"HD 37124 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18743","slug":"kepler-102-b","title":"Kepler-102 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18764","slug":"kepler-1327-b","title":"Kepler-1327 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18793","slug":"kepler-1675-b","title":"Kepler-1675 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P188","slug":"erdos-problem-188","title":"Erdős Problem 188","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P18815","slug":"kepler-1982-b","title":"Kepler-1982 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18825","slug":"kepler-271-b","title":"Kepler-271 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18848","slug":"kepler-395-c","title":"Kepler-395 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18857","slug":"kepler-49-d","title":"Kepler-49 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18858","slug":"kepler-52-d","title":"Kepler-52 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18868","slug":"kepler-694-b","title":"Kepler-694 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18898","slug":"ogle-tr-211-b","title":"OGLE-TR-211 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18912","slug":"toi-1669-b","title":"TOI-1669 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18917","slug":"toi-2046-b","title":"TOI-2046 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18925","slug":"toi-2518-b","title":"TOI-2518 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18930","slug":"toi-4010-c","title":"TOI-4010 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18957","slug":"xo-2-s-c","title":"XO-2 S c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18964","slug":"gj-1061-c","title":"GJ 1061 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P18982","slug":"hd-158259-b","title":"HD 158259 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19026","slug":"k2-256-b","title":"K2-256 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19048","slug":"kepler-1052-b","title":"Kepler-1052 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19057","slug":"kepler-1120-b","title":"Kepler-1120 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19060","slug":"kepler-1141-b","title":"Kepler-1141 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19064","slug":"kepler-1163-b","title":"Kepler-1163 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19076","slug":"kepler-1395-b","title":"Kepler-1395 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19090","slug":"kepler-1624-b","title":"Kepler-1624 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19096","slug":"kepler-1682-b","title":"Kepler-1682 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19102","slug":"kepler-1732-b","title":"Kepler-1732 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19151","slug":"kepler-461-b","title":"Kepler-461 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19206","slug":"toi-1262-b","title":"TOI-1262 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19221","slug":"toi-2535-b","title":"TOI-2535 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19231","slug":"toi-4156-c","title":"TOI-4156 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19244","slug":"toi-5599-b","title":"TOI-5599 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1926","slug":"practical-numbers","title":"Practical numbers","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P19277","slug":"61-vir-d","title":"61 Vir d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19282","slug":"corot-10-b","title":"CoRoT-10 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19285","slug":"corot-29-b","title":"CoRoT-29 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19286","slug":"g-9-40-b","title":"G 9-40 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19295","slug":"hats-36-b","title":"HATS-36 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1932","slug":"concatenation-of-the-next-n-numbers","title":"Concatenation of the next n numbers","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P19378","slug":"kepler-1261-b","title":"Kepler-1261 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19386","slug":"kepler-1374-b","title":"Kepler-1374 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19390","slug":"kepler-1446-b","title":"Kepler-1446 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1940","slug":"number-of-different-products-of-subsets-of-1-2-n","title":"Number of different products of subsets of {1, 2, …, n}","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P19410","slug":"kepler-1716-b","title":"Kepler-1716 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19424","slug":"kepler-19-d","title":"Kepler-19 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19429","slug":"kepler-1983-b","title":"Kepler-1983 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19434","slug":"kepler-239-b","title":"Kepler-239 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19441","slug":"kepler-263-b","title":"Kepler-263 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19443","slug":"kepler-278-b","title":"Kepler-278 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19457","slug":"kepler-334-b","title":"Kepler-334 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19493","slug":"kepler-955-b","title":"Kepler-955 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19547","slug":"toi-5734-b","title":"TOI-5734 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19650","slug":"k2-138-g","title":"K2-138 g","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19653","slug":"k2-16-c","title":"K2-16 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19668","slug":"k2-58-d","title":"K2-58 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19691","slug":"kepler-1179-b","title":"Kepler-1179 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19727","slug":"kepler-1548-b","title":"Kepler-1548 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19730","slug":"kepler-1564-b","title":"Kepler-1564 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19740","slug":"kepler-162-b","title":"Kepler-162 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19741","slug":"kepler-164-d","title":"Kepler-164 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19757","slug":"kepler-1849-b","title":"Kepler-1849 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19763","slug":"kepler-1903-b","title":"Kepler-1903 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19782","slug":"kepler-286-d","title":"Kepler-286 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19794","slug":"kepler-374-c","title":"Kepler-374 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19809","slug":"kepler-578-b","title":"Kepler-578 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19811","slug":"kepler-587-b","title":"Kepler-587 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P1982","slug":"prime-numbers-at-the-beginning-of-the-20th-century","title":"Prime numbers at the beginning of the 20th century","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P19827","slug":"kepler-763-c","title":"Kepler-763 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19839","slug":"kepler-887-c","title":"Kepler-887 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19844","slug":"kepler-941-b","title":"Kepler-941 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19898","slug":"toi-500-e","title":"TOI-500 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19904","slug":"toi-5788-c","title":"TOI-5788 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19909","slug":"toi-6677-b","title":"TOI-6677 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19935","slug":"gj-180-d","title":"GJ 180 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19969","slug":"hd-219134-f","title":"HD 219134 f","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P19976","slug":"hd-29985-b","title":"HD 29985 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20000","slug":"k2-210-b","title":"K2-210 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20008","slug":"k2-35-b","title":"K2-35 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20014","slug":"k2-75-c","title":"K2-75 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20020","slug":"koi-134-c","title":"KOI-134 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20029","slug":"kepler-112-c","title":"Kepler-112 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2005","slug":"open-quantum-problem-35-existence-of-absolutely-maximally-entangled-pure-states","title":"Open Quantum Problem 35: existence of absolutely maximally entangled pure states","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P20051","slug":"kepler-1437-b","title":"Kepler-1437 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20066","slug":"kepler-1614-b","title":"Kepler-1614 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20112","slug":"kepler-344-b","title":"Kepler-344 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20193","slug":"toi-3457-b","title":"TOI-3457 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20215","slug":"toi-6457-b","title":"TOI-6457 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20222","slug":"ucac3-113-933-b","title":"UCAC3 113-933 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20228","slug":"wasp-88-b","title":"WASP-88 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20233","slug":"kap-and-b","title":"kap And b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20235","slug":"24-sex-b","title":"24 Sex b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20247","slug":"gj-3378-b","title":"GJ 3378 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20255","slug":"hat-p-52-b","title":"HAT-P-52 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20258","slug":"hats-27-b","title":"HATS-27 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20259","slug":"hats-3-b","title":"HATS-3 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20262","slug":"hd-10180-g","title":"HD 10180 g","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20315","slug":"k2-190-c","title":"K2-190 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20323","slug":"k2-268-c","title":"K2-268 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2033","slug":"schurs-theorem-on-galois-groups-of-truncated-exponential-polynomials","title":"Schur's theorem on Galois groups of truncated exponential polynomials","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P20356","slug":"kepler-1326-b","title":"Kepler-1326 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20361","slug":"kepler-1385-b","title":"Kepler-1385 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20363","slug":"kepler-1399-b","title":"Kepler-1399 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20380","slug":"kepler-1599-b","title":"Kepler-1599 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2039","slug":"negative-association-in-uniform-forests","title":"Negative association in uniform forests","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P20402","slug":"kepler-1887-b","title":"Kepler-1887 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20434","slug":"kepler-344-c","title":"Kepler-344 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20436","slug":"kepler-359-b","title":"Kepler-359 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20452","slug":"kepler-57-b","title":"Kepler-57 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2050","slug":"decidability-of-reachability-for-branching-vector-addition-systems","title":"Decidability of reachability for branching vector addition systems","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P20527","slug":"toi-5938-b","title":"TOI-5938 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20555","slug":"gj-163-d","title":"GJ 163 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2058","slug":"the-s3-conjecture-conjugacy-classes-of-distinct-sizes","title":"The S₃-conjecture (conjugacy classes of distinct sizes)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P20585","slug":"hd-2952-b","title":"HD 2952 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20632","slug":"k2-5-b","title":"K2-5 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20639","slug":"kepler-1028-b","title":"Kepler-1028 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20662","slug":"kepler-1369-b","title":"Kepler-1369 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20682","slug":"kepler-179-c","title":"Kepler-179 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20698","slug":"kepler-251-e","title":"Kepler-251 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20739","slug":"kepler-742-b","title":"Kepler-742 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20743","slug":"kepler-80-b","title":"Kepler-80 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20748","slug":"kepler-87-c","title":"Kepler-87 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20771","slug":"ross-508-b","title":"Ross 508 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20778","slug":"toi-1347-c","title":"TOI-1347 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20801","slug":"toi-3912-b","title":"TOI-3912 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20819","slug":"toi-5916-b","title":"TOI-5916 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20823","slug":"toi-6842-a-b","title":"TOI-6842 A b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20826","slug":"toi-7182-b","title":"TOI-7182 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20914","slug":"gravitational-wave-gw240824-205609","title":"Gravitational wave GW240824_205609","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20930","slug":"gravitational-wave-200219-201407","title":"Gravitational wave 200219_201407","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20972","slug":"gravitational-wave-gw230615-160825","title":"Gravitational wave GW230615_160825","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P20986","slug":"gravitational-wave-gw240908-125134","title":"Gravitational wave GW240908_125134","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P210","slug":"erdos-problem-210","title":"Erdős Problem 210","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21018","slug":"gravitational-wave-gw240630-212937","title":"Gravitational wave GW240630_212937","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21023","slug":"gravitational-wave-gw241201-142737","title":"Gravitational wave GW241201_142737","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2103","slug":"pfisters-problem-on-the-pythagoras-number-of-r-x1-xn","title":"Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21033","slug":"gravitational-wave-gw250816-090243","title":"Gravitational wave GW250816_090243","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21047","slug":"gravitational-wave-gw230814-061920","title":"Gravitational wave GW230814_061920","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21056","slug":"gravitational-wave-gw241230-084504","title":"Gravitational wave GW241230_084504","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21060","slug":"gravitational-wave-gw250805-134908","title":"Gravitational wave GW250805_134908","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21081","slug":"gravitational-wave-gw231014-040532","title":"Gravitational wave GW231014_040532","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2109","slug":"reeds-omega-delta-and-chi-conjecture","title":"Reed's omega, delta, and chi conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21094","slug":"gravitational-wave-gw250315-015805","title":"Gravitational wave GW250315_015805","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21105","slug":"gravitational-wave-gw230831-134621","title":"Gravitational wave GW230831_134621","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21107","slug":"gravitational-wave-gw231024-023603","title":"Gravitational wave GW231024_023603","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21113","slug":"gravitational-wave-gw240925-000956","title":"Gravitational wave GW240925_000956","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21117","slug":"gravitational-wave-gw250104-015122","title":"Gravitational wave GW250104_015122","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21138","slug":"gravitational-wave-gw230624-113103","title":"Gravitational wave GW230624_113103","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21154","slug":"gravitational-wave-gw241229-155844","title":"Gravitational wave GW241229_155844","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21162","slug":"gravitational-wave-gw250830-102418","title":"Gravitational wave GW250830_102418","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21166","slug":"gravitational-wave-170720","title":"Gravitational wave 170720","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21170","slug":"gravitational-wave-gw230528-145129","title":"Gravitational wave GW230528_145129","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21175","slug":"gravitational-wave-gw231127-165300","title":"Gravitational wave GW231127_165300","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21201","slug":"gravitational-wave-gw231002-143916","title":"Gravitational wave GW231002_143916","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21205","slug":"gravitational-wave-gw240910-103535","title":"Gravitational wave GW240910_103535","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21209","slug":"gravitational-wave-gw241006-015333","title":"Gravitational wave GW241006_015333","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21210","slug":"gravitational-wave-gw241011-233834","title":"Gravitational wave GW241011_233834","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21219","slug":"gravitational-wave-gw190521-074359","title":"Gravitational wave GW190521_074359","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2123","slug":"tu-deng-conjecture","title":"Tu-Deng Conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21231","slug":"gravitational-wave-gw231223-032836","title":"Gravitational wave GW231223_032836","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21236","slug":"gravitational-wave-gw240601-231004","title":"Gravitational wave GW240601_231004","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21238","slug":"gravitational-wave-gw240621-214041","title":"Gravitational wave GW240621_214041","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21262","slug":"gravitational-wave-gw240516-041939","title":"Gravitational wave GW240516_041939","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21278","slug":"gravitational-wave-gw250813-021200","title":"Gravitational wave GW250813_021200","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21297","slug":"gravitational-wave-gw231028-153006","title":"Gravitational wave GW231028_153006","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2130","slug":"abc-conjecture","title":"abc conjecture","lifecycle":"active","successor_id":null,"featured_rank":5,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21309","slug":"gravitational-wave-gw240630-115348","title":"Gravitational wave GW240630_115348","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21349","slug":"gravitational-wave-gw241201-055758","title":"Gravitational wave GW241201_055758","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2136","slug":"the-alon-saks-seymour-conjecture","title":"The Alon–Saks–Seymour conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21364","slug":"gravitational-wave-gw190814-192009","title":"Gravitational wave GW190814_192009","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21378","slug":"hd-102365-b","title":"HD 102365 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21389","slug":"hd-65216-c","title":"HD 65216 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21392","slug":"k2-173-b","title":"K2-173 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21396","slug":"k2-31-b","title":"K2-31 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21408","slug":"kmt-2021-blg-0909l-b","title":"KMT-2021-BLG-0909L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21426","slug":"kepler-1579-b","title":"Kepler-1579 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21436","slug":"kepler-1929-b","title":"Kepler-1929 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21450","slug":"qatar-3-b","title":"Qatar-3 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21471","slug":"uz-for-b","title":"UZ For b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21474","slug":"wasp-87-b","title":"WASP-87 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21482","slug":"epic-201595106-b","title":"EPIC 201595106 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21488","slug":"hd-107148-b","title":"HD 107148 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2150","slug":"the-bing-borsuk-conjecture","title":"The Bing-Borsuk Conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21502","slug":"k2-67-b","title":"K2-67 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21514","slug":"koi-94-e","title":"KOI-94 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21516","slug":"kepler-1149-b","title":"Kepler-1149 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2153","slug":"the-boone-higman-conjecture","title":"The Boone–Higman Conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21531","slug":"kepler-1937-b","title":"Kepler-1937 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21532","slug":"kepler-197-b","title":"Kepler-197 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21541","slug":"kepler-534-b","title":"Kepler-534 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21548","slug":"mxb-1658-298-b","title":"MXB 1658-298 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21559","slug":"toi-3353-01","title":"TOI-3353.01","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2156","slug":"brauers-k-b-conjecture","title":"Brauer's k(B) Conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
 {"id":"P2157","slug":"brennans-conjecture","title":"Brennan's Conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21572","slug":"2mass-j11011926-7732383-b","title":"2MASS J11011926-7732383 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21592","slug":"hd-134606-c","title":"HD 134606 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21596","slug":"hd-23472-d","title":"HD 23472 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21609","slug":"kmt-2019-blg-1216l-b","title":"KMT-2019-BLG-1216L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2163","slug":"carmichaels-totient-function-conjecture","title":"Carmichael's totient function conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21672","slug":"epic-201841433-b","title":"EPIC 201841433 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21678","slug":"hat-p-22-b","title":"HAT-P-22 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21680","slug":"hd-128717-b","title":"HD 128717 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21683","slug":"hd-16141-b","title":"HD 16141 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21695","slug":"hd-62509-b","title":"HD 62509 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21708","slug":"kmt-2021-blg-1554l-b","title":"KMT-2021-BLG-1554L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21716","slug":"kepler-1143-b","title":"Kepler-1143 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21719","slug":"kepler-1540-b","title":"Kepler-1540 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21722","slug":"kepler-1661-b","title":"Kepler-1661 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21730","slug":"kepler-1989-b","title":"Kepler-1989 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21748","slug":"ogle-2017-blg-0482l-b","title":"OGLE-2017-BLG-0482L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21775","slug":"hd-142245-b","title":"HD 142245 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21783","slug":"hd-75302-b","title":"HD 75302 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21794","slug":"kmt-2018-blg-0885l-b","title":"KMT-2018-BLG-0885L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21817","slug":"kepler-407-c","title":"Kepler-407 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21819","slug":"kepler-504-b","title":"Kepler-504 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21822","slug":"kepler-547-b","title":"Kepler-547 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21825","slug":"kepler-603-c","title":"Kepler-603 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2184","slug":"dicksons-conjecture","title":"Dickson's conjecture","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P21870","slug":"hat-p-57-b","title":"HAT-P-57 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21890","slug":"hr-5183-b","title":"HR 5183 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21906","slug":"koi-351-d","title":"KOI-351 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21907","slug":"koi-351-h","title":"KOI-351 h","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21910","slug":"kepler-1199-b","title":"Kepler-1199 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21934","slug":"kepler-867-b","title":"Kepler-867 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21947","slug":"toi-1860-b","title":"TOI-1860 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P21985","slug":"hd-28192-b","title":"HD 28192 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22011","slug":"kepler-1493-b","title":"Kepler-1493 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22014","slug":"kepler-1854-b","title":"Kepler-1854 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22017","slug":"kepler-1965-b","title":"Kepler-1965 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22033","slug":"ogle-2006-blg-109l-b","title":"OGLE-2006-BLG-109L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22061","slug":"hats-6-b","title":"HATS-6 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22066","slug":"hd-136352-c","title":"HD 136352 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22071","slug":"hd-213885-b","title":"HD 213885 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22088","slug":"kmt-2017-blg-2331l-b","title":"KMT-2017-BLG-2331L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22101","slug":"kepler-1086-b","title":"Kepler-1086 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2212","slug":"the-froberg-conjecture-on-hilbert-series-of-generic-ideals","title":"The Fröberg conjecture on Hilbert series of generic ideals","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P22142","slug":"2mass-j02192210-3925225-b","title":"2MASS J02192210-3925225 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22172","slug":"kic-10525077-b","title":"KIC 10525077 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22181","slug":"koi-13-b","title":"KOI-13 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22217","slug":"toi-1227-b","title":"TOI-1227 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22248","slug":"hat-p-45-b","title":"HAT-P-45 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22253","slug":"hd-126614-b","title":"HD 126614 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22268","slug":"kelt-14-b","title":"KELT-14 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22269","slug":"kmt-2017-blg-1146l-b","title":"KMT-2017-BLG-1146L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22274","slug":"kmt-2024-blg-0349l-b","title":"KMT-2024-BLG-0349L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22277","slug":"koi-142-b","title":"KOI-142 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22282","slug":"kepler-130-d","title":"Kepler-130 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22283","slug":"kepler-1427-b","title":"Kepler-1427 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22301","slug":"kepler-61-b","title":"Kepler-61 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22308","slug":"ogle-2016-blg-0007l-b","title":"OGLE-2016-BLG-0007L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22310","slug":"ogle-2018-blg-1126l-b","title":"OGLE-2018-BLG-1126L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22316","slug":"toi-1410-01","title":"TOI-1410.01","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22342","slug":"hd-189733-b","title":"HD 189733 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22356","slug":"k2-319-b","title":"K2-319 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22358","slug":"kic-5437945-b","title":"KIC 5437945 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22360","slug":"kmt-2019-blg-0298l-b","title":"KMT-2019-BLG-0298L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22369","slug":"kmt-2025-blg-0481l-b","title":"KMT-2025-BLG-0481L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22370","slug":"koi-1843-03","title":"KOI-1843.03","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22404","slug":"toi-907-01","title":"TOI-907.01","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22406","slug":"wasp-104-b","title":"WASP-104 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22422","slug":"epic-212297394-b","title":"EPIC 212297394 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22423","slug":"gj-273-c","title":"GJ 273 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22425","slug":"gj-9714-b","title":"GJ 9714 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22426","slug":"hat-p-8-b","title":"HAT-P-8 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2244","slug":"kakeya-problem","title":"Kakeya problem","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P22448","slug":"kmt-2019-blg-1042l-b","title":"KMT-2019-BLG-1042L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22450","slug":"kmt-2021-blg-1898l-b","title":"KMT-2021-BLG-1898L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22452","slug":"kmt-2023-blg-1896l-b","title":"KMT-2023-BLG-1896L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22461","slug":"kepler-1224-b","title":"Kepler-1224 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22494","slug":"toi-1338-c","title":"TOI-1338 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22495","slug":"toi-1452-b","title":"TOI-1452 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22510","slug":"dmpp-2-d","title":"DMPP-2 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22539","slug":"kmt-2025-blg-0030l-b","title":"KMT-2025-BLG-0030L b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22540","slug":"koi-219-b","title":"KOI-219 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22541","slug":"koi-2513-01","title":"KOI-2513.01","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22552","slug":"kepler-149-d","title":"Kepler-149 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22563","slug":"kepler-47-b","title":"Kepler-47 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22588","slug":"toi-1516-b","title":"TOI-1516 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P226","slug":"erdos-problem-226","title":"Erdős Problem 226","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P22617","slug":"hd-11964-b","title":"HD 11964 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22619","slug":"hd-134606-b","title":"HD 134606 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22626","slug":"hd-190360-d","title":"HD 190360 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22627","slug":"hd-202696-b","title":"HD 202696 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22660","slug":"kepler-197-d","title":"Kepler-197 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22662","slug":"kepler-27-c","title":"Kepler-27 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22680","slug":"toi-1246-e","title":"TOI-1246 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22698","slug":"omi-uma-b","title":"omi UMa b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22699","slug":"corot-7-c","title":"CoRoT-7 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22708","slug":"hd-153557-c","title":"HD 153557 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22720","slug":"hd-95544-b","title":"HD 95544 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22747","slug":"kepler-1542-e","title":"Kepler-1542 e","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22750","slug":"kepler-192-d","title":"Kepler-192 d","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22781","slug":"toi-1333-b","title":"TOI-1333 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22806","slug":"hd-199509-b","title":"HD 199509 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22841","slug":"kepler-47-c","title":"Kepler-47 c","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22843","slug":"kepler-632-b","title":"Kepler-632 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22848","slug":"ngts-10-b","title":"NGTS-10 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22849","slug":"ngts-38-b","title":"NGTS-38 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22882","slug":"particle-c-2595","title":"Particle Λc(2595)⁺","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2289","slug":"ohbas-conjecture-2002","title":"Ohba's conjecture (2002)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
+{"id":"P22894","slug":"particle-f0-1500","title":"Particle f₀(1500)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22912","slug":"particle-c-3185-0","title":"Particle Ωc(3185)⁰","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22926","slug":"particle-n-1520","title":"Particle N(1520)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22948","slug":"particle-d1-2600-0","title":"Particle D₁*(2600)⁰","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22967","slug":"particle-2-2005","title":"Particle π₂(2005)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P22978","slug":"particle-b","title":"Particle B*","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23015","slug":"particle-c2-3930","title":"Particle χc₂(3930)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23025","slug":"particle-tcc-4100","title":"Particle Tcc̅(4100)⁺","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23029","slug":"particle-tcc-3875","title":"Particle Tcc(3875)⁺","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23030","slug":"particle-k0","title":"Particle K⁰","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23032","slug":"particle-2100","title":"Particle Λ(2100)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23036","slug":"particle-1950","title":"Particle Δ(1950)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23046","slug":"particle-a4-1970","title":"Particle a₄(1970)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23050","slug":"particle-h1-1415","title":"Particle h₁(1415)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23105","slug":"particle-1700","title":"Particle Δ(1700)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23110","slug":"particle-c-2880","title":"Particle Λc(2880)⁺","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23120","slug":"particle-2225","title":"Particle η(2225)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23127","slug":"particle-k","title":"Particle K±","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23136","slug":"particle-n-2570","title":"Particle N(2570)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23152","slug":"proton","title":"Proton","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23168","slug":"particle-k-1460","title":"Particle K(1460)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23201","slug":"particle-c-2930","title":"Particle Ξc(2930)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23223","slug":"particle-n-2000","title":"Particle N(2000)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23237","slug":"particle-bs1-5830-0","title":"Particle Bs₁(5830)⁰","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23242","slug":"particle-c1-4685","title":"Particle χc₁(4685)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23268","slug":"particle-2000","title":"Particle Λ(2000)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23280","slug":"particle-k-1830","title":"Particle K(1830)","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23292","slug":"particle-bc","title":"Particle Bc⁺","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23299","slug":"bd-24-4697-b","title":"BD+24 4697 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23303","slug":"koi-2433-05","title":"KOI-2433.05","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23356","slug":"koi-120-01","title":"KOI-120.01","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23366","slug":"1swaspj182438-34-302546-0","title":"1SWASPJ182438.34 + 302546.0","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23381","slug":"koi-3740-b","title":"KOI-3740 b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
+{"id":"P23385","slug":"sig-per-b","title":"sig Per b","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T16:07:37.991Z"}
 {"id":"P2345","slug":"solitary-numbers","title":"Solitary Numbers","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
 {"id":"P2348","slug":"packing","title":"Packing","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}
 {"id":"P238","slug":"erdos-problem-238","title":"Erdős Problem 238","lifecycle":"active","successor_id":null,"featured_rank":null,"created_at":"2026-12-24T01:06:19.405Z"}

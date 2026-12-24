@@ -93,6 +93,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/teorth/erdosproblems/blob/main/LICENSE>
 - **Kept here:** title, comments, formal_note, formal_state, formal_updated, formal_url, informal_note, informal_state, informal_updated, oeis, prize, status, table_row, tags
 
+## Extrasolar Planets Encyclopaedia
+
+- **Credit:** The Extrasolar Planets Encyclopaedia, exoplanet.eu
+- **Home:** <https://exoplanet.eu/home/>
+- **License:** CC-BY-4.0. Only names, statuses and a few values are stored. Checked 2026-12-24
+- **Terms:** <https://exoplanet.eu/readme/>
+- **Kept here:** title, status, names, keys, star, period_days, method, year, published
+
 ## FDA
 
 - **Credit:** U.S. Food and Drug Administration, lists of accelerated approvals
@@ -134,6 +142,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://thegencc.org/robots.txt>
 - **Kept here:** title, date, disease, disease_id, gene, gene_id, group, inheritance, inheritance_id, opens, verdict
 
+## LIGO, Virgo and KAGRA
+
+- **Credit:** Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration and KAGRA
+- **Home:** <https://gwosc.org>
+- **License:** CC-BY-4.0. Names of events, the lists they are on and the odds that they are real. Checked 2026-12-24
+- **Terms:** <https://gwosc.org/acknowledgement/>
+- **Kept here:** title, list, lists, probability
+
 ## Hugging Face model cards
 
 - **Credit:** Hugging Face, huggingface.co
@@ -141,6 +157,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Only names, scores and links are stored, which are facts. Checked 2026-12-24
 - **Terms:** <https://huggingface.co/terms-of-service>
 - **Kept here:** link, model, model_key, organization, reported_at, score, test, title
+
+## Institute for Advanced Study search
+
+- **Credit:** IAS-O3a catalog, doi.org/10.5281/zenodo.15061562, through gwosc.org
+- **Home:** <https://gwosc.org/IAS-O3a/>
+- **License:** CC-BY-4.0. Names of events, the lists they are on and the odds that they are real. Checked 2026-12-24
+- **Terms:** <https://gwosc.org/acknowledgement/>
+- **Kept here:** title, list, lists, probability
 
 ## IPCC risk diagrams ("burning embers")
 
@@ -182,6 +206,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-24
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, author, cites, countries, family, flagged, name, note, order, year
+
+## NASA Exoplanet Archive
+
+- **Credit:** NASA Exoplanet Archive, operated by the California Institute of Technology under contract with NASA under the Exoplanet Exploration Program
+- **Home:** <https://exoplanetarchive.ipac.caltech.edu>
+- **License:** None stated. Free to use with an acknowledgement. Only names, statuses, a few measured values and references are stored. Checked 2026-12-24
+- **Terms:** <https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html>
+- **Kept here:** title, status, names, star, period_days, method, facility, year, papers, discovery, refutations
 
 ## Fifth US National Climate Assessment
 
@@ -229,6 +261,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Checked 2026-12-24
 - **Terms:** <https://palomar-registry.org/about.html>
 - **Kept here:** title, authors, commit, project_path, published_at, repository, status, theorem_names, trust, version
+
+## Particle Data Group
+
+- **Credit:** F. Takahashi et al. (Particle Data Group), Int. J. Mod. Phys. A 41, 2630011 (2026)
+- **Home:** <https://pdg.lbl.gov>
+- **License:** CC-BY-4.0. The 2026 Review of Particle Physics. Names, groups and ratings are stored. Checked 2026-12-24
+- **Terms:** <https://pdgapi.lbl.gov/doc/about.html>
+- **Kept here:** title, status, ascii, group, other_names
 
 ## PeriodO
 

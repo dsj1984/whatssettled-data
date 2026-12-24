@@ -825,81 +825,785 @@
 {"problem_id":"P15771","alias":"FuLeeca","norm":"fuleeca","kind":"name"}
 {"problem_id":"P15779","alias":"eMLE-Sig 2.0","norm":"emle sig 2 0","kind":"name"}
 {"problem_id":"P15782","alias":"Xifrat1-Sign.I","norm":"xifrat1 sign i","kind":"name"}
+{"problem_id":"P15790","alias":"TIC 441420236 d","norm":"tic 441420236 d","kind":"name"}
+{"problem_id":"P15797","alias":"GJ 3470 b","norm":"gj 3470 b","kind":"name"}
+{"problem_id":"P15797","alias":"TIC 19028197 b","norm":"tic 19028197 b","kind":"name"}
+{"problem_id":"P15799","alias":"GJ 436 b","norm":"gj 436 b","kind":"name"}
 {"problem_id":"P1580","alias":"WeierstrassCurve.Affine.Rat.strongBSD","norm":"weierstrasscurve affine rat strongbsd","kind":"lean_name"}
+{"problem_id":"P15808","alias":"TIC 467971286 b","norm":"tic 467971286 b","kind":"name"}
 {"problem_id":"P1581","alias":"NavierStokes.navier_stokes_breakdown_R3","norm":"navierstokes navier stokes breakdown r3","kind":"lean_name"}
+{"problem_id":"P15812","alias":"HD 13189 b","norm":"hd 13189 b","kind":"name"}
+{"problem_id":"P15813","alias":"HD 137496 c","norm":"hd 137496 c","kind":"name"}
+{"problem_id":"P15819","alias":"HIP 84171 c","norm":"hip 84171 c","kind":"name"}
+{"problem_id":"P15823","alias":"HIP 92895 b","norm":"hip 92895 b","kind":"name"}
+{"problem_id":"P15824","alias":"TIC 320004517 b","norm":"tic 320004517 b","kind":"name"}
+{"problem_id":"P15825","alias":"HD 184010 b","norm":"hd 184010 b","kind":"name"}
+{"problem_id":"P15827","alias":"HD 206893 c","norm":"hd 206893 c","kind":"name"}
+{"problem_id":"P15828","alias":"HD 212771 b","norm":"hd 212771 b","kind":"name"}
+{"problem_id":"P15835","alias":"HD 52265 b","norm":"hd 52265 b","kind":"name"}
 {"problem_id":"P1585","alias":"OeisA100434.conjecture1","norm":"oeisa100434 conjecture1","kind":"lean_name"}
+{"problem_id":"P15853","alias":"IC 4651 9122 b","norm":"ic 4651 9122 b","kind":"name"}
+{"problem_id":"P15873","alias":"K2-3 d","norm":"k2 3 d","kind":"name"}
+{"problem_id":"P15874","alias":"TIC 178246831 b","norm":"tic 178246831 b","kind":"name"}
+{"problem_id":"P15878","alias":"K2-391 b","norm":"k2 391 b","kind":"name"}
+{"problem_id":"P15884","alias":"K2-99 b","norm":"k2 99 b","kind":"name"}
+{"problem_id":"P15887","alias":"TIC 405719252 b","norm":"tic 405719252 b","kind":"name"}
+{"problem_id":"P15898","alias":"TIC 122714267 d","norm":"tic 122714267 d","kind":"name"}
+{"problem_id":"P15902","alias":"Kepler-1273 b","norm":"kepler 1273 b","kind":"name"}
+{"problem_id":"P15903","alias":"TIC 123490545 c","norm":"tic 123490545 c","kind":"name"}
+{"problem_id":"P15905","alias":"TIC 63288941 b","norm":"tic 63288941 b","kind":"name"}
+{"problem_id":"P15913","alias":"TIC 271427581 b","norm":"tic 271427581 b","kind":"name"}
+{"problem_id":"P15920","alias":"Kepler-1563 b","norm":"kepler 1563 b","kind":"name"}
+{"problem_id":"P15925","alias":"TIC 273036122 b","norm":"tic 273036122 b","kind":"name"}
+{"problem_id":"P15949","alias":"Kepler-217 d","norm":"kepler 217 d","kind":"name"}
+{"problem_id":"P15956","alias":"Kepler-282 b","norm":"kepler 282 b","kind":"name"}
+{"problem_id":"P15961","alias":"TIC 267671250 b","norm":"tic 267671250 b","kind":"name"}
+{"problem_id":"P15969","alias":"Kepler-372 c","norm":"kepler 372 c","kind":"name"}
+{"problem_id":"P15972","alias":"TIC 27777414 c","norm":"tic 27777414 c","kind":"name"}
+{"problem_id":"P15981","alias":"TIC 27846348 e","norm":"tic 27846348 e","kind":"name"}
+{"problem_id":"P15986","alias":"Kepler-616 d","norm":"kepler 616 d","kind":"name"}
+{"problem_id":"P15994","alias":"Kepler-68 d","norm":"kepler 68 d","kind":"name"}
+{"problem_id":"P16002","alias":"TIC 63372898 c","norm":"tic 63372898 c","kind":"name"}
+{"problem_id":"P16012","alias":"Kepler-993 b","norm":"kepler 993 b","kind":"name"}
+{"problem_id":"P16012","alias":"TIC 63365721 b","norm":"tic 63365721 b","kind":"name"}
+{"problem_id":"P16015","alias":"TIC 147277741 b","norm":"tic 147277741 b","kind":"name"}
+{"problem_id":"P16023","alias":"PSR B1257+12 b","norm":"psr b1257 12 b","kind":"name"}
+{"problem_id":"P16031","alias":"TOI-1130 c","norm":"toi 1130 c","kind":"name"}
+{"problem_id":"P16039","alias":"TOI-1518 b","norm":"toi 1518 b","kind":"name"}
+{"problem_id":"P16045","alias":"TOI-2049 b","norm":"toi 2049 b","kind":"name"}
+{"problem_id":"P16047","alias":"TIC 287256467 d","norm":"tic 287256467 d","kind":"name"}
+{"problem_id":"P16072","alias":"TOI-6707 b","norm":"toi 6707 b","kind":"name"}
+{"problem_id":"P16086","alias":"TIC 236312126 b","norm":"tic 236312126 b","kind":"name"}
+{"problem_id":"P16088","alias":"AB Pic b","norm":"ab pic b","kind":"name"}
+{"problem_id":"P16091","alias":"Barnard d","norm":"barnard d","kind":"name"}
+{"problem_id":"P16095","alias":"HIP 33226 c","norm":"hip 33226 c","kind":"name"}
+{"problem_id":"P16096","alias":"TIC 262530407 b","norm":"tic 262530407 b","kind":"name"}
+{"problem_id":"P16097","alias":"TIC 178872239 d","norm":"tic 178872239 d","kind":"name"}
 {"problem_id":"P161","alias":"Erdos161.erdos_161.parts.i","norm":"erdos161 erdos 161 parts i","kind":"lean_name"}
 {"problem_id":"P161","alias":"Erdos161.erdos_161.variants.erdos_1964_diagonal","norm":"erdos161 erdos 161 variants erdos 1964 diagonal","kind":"lean_name"}
 {"problem_id":"P161","alias":"Erdos161.erdos_161.variants.three","norm":"erdos161 erdos 161 variants three","kind":"lean_name"}
 {"problem_id":"P161","alias":"Erdos161.erdos_161.variants.upper_bound","norm":"erdos161 erdos 161 variants upper bound","kind":"lean_name"}
+{"problem_id":"P16102","alias":"HIP 74995 e","norm":"hip 74995 e","kind":"name"}
+{"problem_id":"P16104","alias":"Gaia-5 b","norm":"gaia 5 b","kind":"name"}
+{"problem_id":"P16112","alias":"TIC 267519701 b","norm":"tic 267519701 b","kind":"name"}
+{"problem_id":"P16113","alias":"HD 110537 b","norm":"hd 110537 b","kind":"name"}
+{"problem_id":"P16115","alias":"TIC 127725774 b","norm":"tic 127725774 b","kind":"name"}
+{"problem_id":"P16116","alias":"HD 128311 c","norm":"hd 128311 c","kind":"name"}
+{"problem_id":"P16126","alias":"HIP 95124 b","norm":"hip 95124 b","kind":"name"}
+{"problem_id":"P16127","alias":"HD 187123 b","norm":"hd 187123 b","kind":"name"}
+{"problem_id":"P16128","alias":"HIP 99175 d","norm":"hip 99175 d","kind":"name"}
+{"problem_id":"P16140","alias":"HD 33844 b","norm":"hd 33844 b","kind":"name"}
+{"problem_id":"P16143","alias":"HD 45652 b","norm":"hd 45652 b","kind":"name"}
+{"problem_id":"P16147","alias":"HIP 42202 c","norm":"hip 42202 c","kind":"name"}
+{"problem_id":"P16147","alias":"TIC 11749208 c","norm":"tic 11749208 c","kind":"name"}
+{"problem_id":"P16153","alias":"HD 99492 c","norm":"hd 99492 c","kind":"name"}
+{"problem_id":"P16158","alias":"HIP 97233 b","norm":"hip 97233 b","kind":"name"}
+{"problem_id":"P16167","alias":"TIC 60256211 b","norm":"tic 60256211 b","kind":"name"}
+{"problem_id":"P16172","alias":"TIC 428820090 b","norm":"tic 428820090 b","kind":"name"}
+{"problem_id":"P16179","alias":"K2-316 c","norm":"k2 316 c","kind":"name"}
+{"problem_id":"P16181","alias":"K2-322 b","norm":"k2 322 b","kind":"name"}
+{"problem_id":"P16182","alias":"TIC 366484980 b","norm":"tic 366484980 b","kind":"name"}
+{"problem_id":"P16188","alias":"K2-409 b","norm":"k2 409 b","kind":"name"}
+{"problem_id":"P16193","alias":"TIC 38354061 b","norm":"tic 38354061 b","kind":"name"}
+{"problem_id":"P16194","alias":"TIC 82050863 b","norm":"tic 82050863 b","kind":"name"}
+{"problem_id":"P16209","alias":"TIC 138568416 b","norm":"tic 138568416 b","kind":"name"}
+{"problem_id":"P16215","alias":"Kepler-1124 b","norm":"kepler 1124 b","kind":"name"}
+{"problem_id":"P16217","alias":"Kepler-1136 b","norm":"kepler 1136 b","kind":"name"}
+{"problem_id":"P16222","alias":"TIC 405717754 b","norm":"tic 405717754 b","kind":"name"}
+{"problem_id":"P16234","alias":"Kepler-1324 b","norm":"kepler 1324 b","kind":"name"}
+{"problem_id":"P16238","alias":"TIC 164527695 b","norm":"tic 164527695 b","kind":"name"}
+{"problem_id":"P16260","alias":"TIC 164527535 b","norm":"tic 164527535 b","kind":"name"}
+{"problem_id":"P16266","alias":"TIC 268159861 d","norm":"tic 268159861 d","kind":"name"}
+{"problem_id":"P16272","alias":"TIC 122519154 c","norm":"tic 122519154 c","kind":"name"}
+{"problem_id":"P16274","alias":"TIC 137342279 b","norm":"tic 137342279 b","kind":"name"}
+{"problem_id":"P16283","alias":"Kepler-23 b","norm":"kepler 23 b","kind":"name"}
+{"problem_id":"P16310","alias":"TIC 269271535 d","norm":"tic 269271535 d","kind":"name"}
+{"problem_id":"P16315","alias":"Kepler-419 b","norm":"kepler 419 b","kind":"name"}
+{"problem_id":"P16318","alias":"Kepler-49 b","norm":"kepler 49 b","kind":"name"}
+{"problem_id":"P16324","alias":"TIC 275491028 b","norm":"tic 275491028 b","kind":"name"}
+{"problem_id":"P16327","alias":"TIC 158415898 b","norm":"tic 158415898 b","kind":"name"}
+{"problem_id":"P16328","alias":"TIC 164456041 b","norm":"tic 164456041 b","kind":"name"}
 {"problem_id":"P1633","alias":"OeisA113019.conjecture","norm":"oeisa113019 conjecture","kind":"lean_name"}
+{"problem_id":"P16330","alias":"TIC 275573429 b","norm":"tic 275573429 b","kind":"name"}
+{"problem_id":"P16336","alias":"Kepler-765 b","norm":"kepler 765 b","kind":"name"}
+{"problem_id":"P16345","alias":"Kepler-901 b","norm":"kepler 901 b","kind":"name"}
 {"problem_id":"P1637","alias":"OeisA113254.a_odd_is_square","norm":"oeisa113254 a odd is square","kind":"lean_name"}
+{"problem_id":"P16380","alias":"HIP 27515 d","norm":"hip 27515 d","kind":"name"}
+{"problem_id":"P16390","alias":"TOI-4214 b","norm":"toi 4214 b","kind":"name"}
+{"problem_id":"P16400","alias":"TIC 252469648 b","norm":"tic 252469648 b","kind":"name"}
+{"problem_id":"P16423","alias":"TIC 13021029 b","norm":"tic 13021029 b","kind":"name"}
+{"problem_id":"P16424","alias":"HD 358155 b","norm":"hd 358155 b","kind":"name"}
+{"problem_id":"P16430","alias":"HD 12929 b","norm":"hd 12929 b","kind":"name"}
+{"problem_id":"P16431","alias":"TIC 441712711 b","norm":"tic 441712711 b","kind":"name"}
+{"problem_id":"P16437","alias":"CoRoT-24 b","norm":"corot 24 b","kind":"name"}
+{"problem_id":"P16443","alias":"GJ 317 b","norm":"gj 317 b","kind":"name"}
+{"problem_id":"P16446","alias":"HIP 85647 e","norm":"hip 85647 e","kind":"name"}
+{"problem_id":"P16448","alias":"TIC 28230919 b","norm":"tic 28230919 b","kind":"name"}
+{"problem_id":"P16457","alias":"TIC 115319029 b","norm":"tic 115319029 b","kind":"name"}
+{"problem_id":"P16458","alias":"HD 115404 A c","norm":"hd 115404 a c","kind":"name"}
+{"problem_id":"P16458","alias":"TIC 373765355 c","norm":"tic 373765355 c","kind":"name"}
+{"problem_id":"P16474","alias":"TIC 316830331 b","norm":"tic 316830331 b","kind":"name"}
+{"problem_id":"P16478","alias":"HD 28185 c","norm":"hd 28185 c","kind":"name"}
+{"problem_id":"P16479","alias":"HIP 19176 b","norm":"hip 19176 b","kind":"name"}
+{"problem_id":"P16487","alias":"HIP 38228 c","norm":"hip 38228 c","kind":"name"}
+{"problem_id":"P16490","alias":"TIC 302372658 b","norm":"tic 302372658 b","kind":"name"}
+{"problem_id":"P16502","alias":"K2-146 b","norm":"k2 146 b","kind":"name"}
+{"problem_id":"P16513","alias":"TIC 293375721 c","norm":"tic 293375721 c","kind":"name"}
+{"problem_id":"P16514","alias":"K2-28 b","norm":"k2 28 b","kind":"name"}
+{"problem_id":"P16527","alias":"K2-72 c","norm":"k2 72 c","kind":"name"}
 {"problem_id":"P1653","alias":"OeisA117027.conjecture","norm":"oeisa117027 conjecture","kind":"lean_name"}
+{"problem_id":"P16531","alias":"KMT-2025-BLG-0975L b","norm":"kmt 2025 blg 0975l b","kind":"name"}
+{"problem_id":"P16534","alias":"TIC 164727439 b","norm":"tic 164727439 b","kind":"name"}
+{"problem_id":"P16542","alias":"Kepler-116 c","norm":"kepler 116 c","kind":"name"}
+{"problem_id":"P16542","alias":"TIC 271260980 c","norm":"tic 271260980 c","kind":"name"}
+{"problem_id":"P16564","alias":"Kepler-1544 b","norm":"kepler 1544 b","kind":"name"}
+{"problem_id":"P16571","alias":"Kepler-1643 b","norm":"kepler 1643 b","kind":"name"}
+{"problem_id":"P16588","alias":"Kepler-1860 b","norm":"kepler 1860 b","kind":"name"}
+{"problem_id":"P16599","alias":"TIC 399912169 b","norm":"tic 399912169 b","kind":"name"}
+{"problem_id":"P16602","alias":"TIC 272942100 c","norm":"tic 272942100 c","kind":"name"}
+{"problem_id":"P16609","alias":"Kepler-304 c","norm":"kepler 304 c","kind":"name"}
 {"problem_id":"P1661","alias":"OeisA130911.conjecture","norm":"oeisa130911 conjecture","kind":"lean_name"}
+{"problem_id":"P16614","alias":"Kepler-342 c","norm":"kepler 342 c","kind":"name"}
+{"problem_id":"P16620","alias":"Kepler-376 c","norm":"kepler 376 c","kind":"name"}
+{"problem_id":"P16631","alias":"TIC 139104940 b","norm":"tic 139104940 b","kind":"name"}
+{"problem_id":"P16648","alias":"Kepler-763 b","norm":"kepler 763 b","kind":"name"}
+{"problem_id":"P16666","alias":"TIC 120571842 d","norm":"tic 120571842 d","kind":"name"}
+{"problem_id":"P16669","alias":"TIC 267748934 b","norm":"tic 267748934 b","kind":"name"}
 {"problem_id":"P1667","alias":"OeisA145355.conjecture","norm":"oeisa145355 conjecture","kind":"lean_name"}
+{"problem_id":"P16670","alias":"TIC 158416263 b","norm":"tic 158416263 b","kind":"name"}
+{"problem_id":"P16688","alias":"TIC 159418353 b","norm":"tic 159418353 b","kind":"name"}
+{"problem_id":"P16690","alias":"TOI-2104 b","norm":"toi 2104 b","kind":"name"}
+{"problem_id":"P16705","alias":"TOI-559 b","norm":"toi 559 b","kind":"name"}
+{"problem_id":"P16711","alias":"TIC 118339710 b","norm":"tic 118339710 b","kind":"name"}
+{"problem_id":"P16718","alias":"TIC 429302040 b","norm":"tic 429302040 b","kind":"name"}
+{"problem_id":"P16721","alias":"WASP-161 b","norm":"wasp 161 b","kind":"name"}
+{"problem_id":"P16722","alias":"WASP-164 b","norm":"wasp 164 b","kind":"name"}
+{"problem_id":"P16725","alias":"WASP-80 b","norm":"wasp 80 b","kind":"name"}
+{"problem_id":"P16732","alias":"HD 95128 b","norm":"hd 95128 b","kind":"name"}
+{"problem_id":"P16734","alias":"HIP 31039 b","norm":"hip 31039 b","kind":"name"}
+{"problem_id":"P16735","alias":"HIP 90979 b","norm":"hip 90979 b","kind":"name"}
+{"problem_id":"P16749","alias":"HATS-18 b","norm":"hats 18 b","kind":"name"}
+{"problem_id":"P16754","alias":"TIC 231836962 d","norm":"tic 231836962 d","kind":"name"}
+{"problem_id":"P16760","alias":"HD 125595 b","norm":"hd 125595 b","kind":"name"}
+{"problem_id":"P16768","alias":"TIC 288268410 b","norm":"tic 288268410 b","kind":"name"}
+{"problem_id":"P16781","alias":"HD 36384 b","norm":"hd 36384 b","kind":"name"}
+{"problem_id":"P16782","alias":"HIP 3206 b","norm":"hip 3206 b","kind":"name"}
+{"problem_id":"P16799","alias":"HIP 67522 c","norm":"hip 67522 c","kind":"name"}
+{"problem_id":"P16807","alias":"K2-165 b","norm":"k2 165 b","kind":"name"}
+{"problem_id":"P16815","alias":"K2-219 b","norm":"k2 219 b","kind":"name"}
+{"problem_id":"P16819","alias":"TIC 184914317 b","norm":"tic 184914317 b","kind":"name"}
+{"problem_id":"P16825","alias":"TIC 411697517 b","norm":"tic 411697517 b","kind":"name"}
+{"problem_id":"P16858","alias":"TIC 123447592 b","norm":"tic 123447592 b","kind":"name"}
+{"problem_id":"P16871","alias":"TIC 279915288 b","norm":"tic 279915288 b","kind":"name"}
+{"problem_id":"P16874","alias":"Kepler-150 b","norm":"kepler 150 b","kind":"name"}
+{"problem_id":"P16881","alias":"Kepler-1610 c","norm":"kepler 1610 c","kind":"name"}
+{"problem_id":"P16883","alias":"Kepler-1622 b","norm":"kepler 1622 b","kind":"name"}
+{"problem_id":"P16886","alias":"TIC 273685548 b","norm":"tic 273685548 b","kind":"name"}
+{"problem_id":"P16893","alias":"TIC 378160351 c","norm":"tic 378160351 c","kind":"name"}
 {"problem_id":"P169","alias":"Erdos169.erdos_169.lower_bound","norm":"erdos169 erdos 169 lower bound","kind":"lean_name"}
+{"problem_id":"P16919","alias":"TIC 271352188 b","norm":"tic 271352188 b","kind":"name"}
 {"problem_id":"P1692","alias":"OeisA1818.conjecture1","norm":"oeisa1818 conjecture1","kind":"lean_name"}
+{"problem_id":"P16920","alias":"TIC 270698499 c","norm":"tic 270698499 c","kind":"name"}
+{"problem_id":"P16922","alias":"TIC 159642189 d","norm":"tic 159642189 d","kind":"name"}
+{"problem_id":"P16937","alias":"Kepler-305 c","norm":"kepler 305 c","kind":"name"}
+{"problem_id":"P16942","alias":"Kepler-343 c","norm":"kepler 343 c","kind":"name"}
+{"problem_id":"P16951","alias":"TIC 27454084 c","norm":"tic 27454084 c","kind":"name"}
+{"problem_id":"P16952","alias":"TIC 267667567 b","norm":"tic 267667567 b","kind":"name"}
+{"problem_id":"P16955","alias":"TIC 27846348 c","norm":"tic 27846348 c","kind":"name"}
+{"problem_id":"P16964","alias":"TIC 158923465 c","norm":"tic 158923465 c","kind":"name"}
+{"problem_id":"P16976","alias":"Kepler-857 b","norm":"kepler 857 b","kind":"name"}
+{"problem_id":"P16979","alias":"Kepler-883 b","norm":"kepler 883 b","kind":"name"}
+{"problem_id":"P16988","alias":"TIC 410153553 b","norm":"tic 410153553 b","kind":"name"}
+{"problem_id":"P16994","alias":"OGLE-2015-BLG-1609L b","norm":"ogle 2015 blg 1609l b","kind":"name"}
 {"problem_id":"P17","alias":"Erdos17.erdos_17","norm":"erdos17 erdos 17","kind":"lean_name"}
 {"problem_id":"P17","alias":"Erdos17.erdos_17.variants.upper_Elsholtz","norm":"erdos17 erdos 17 variants upper elsholtz","kind":"lean_name"}
+{"problem_id":"P17008","alias":"TIC 229747848 b","norm":"tic 229747848 b","kind":"name"}
+{"problem_id":"P17018","alias":"TIC 142748283 c","norm":"tic 142748283 c","kind":"name"}
+{"problem_id":"P17019","alias":"TOI-2285 b","norm":"toi 2285 b","kind":"name"}
+{"problem_id":"P17024","alias":"TOI-283 b","norm":"toi 283 b","kind":"name"}
+{"problem_id":"P17058","alias":"AU Mic e","norm":"au mic e","kind":"name"}
+{"problem_id":"P17063","alias":"GJ 180 b","norm":"gj 180 b","kind":"name"}
+{"problem_id":"P17080","alias":"HAT-P-60 b","norm":"hat p 60 b","kind":"name"}
+{"problem_id":"P17093","alias":"HD 135344 A b","norm":"hd 135344 a b","kind":"name"}
+{"problem_id":"P17095","alias":"HD 143811 AB b","norm":"hd 143811 ab b","kind":"name"}
+{"problem_id":"P17096","alias":"HD 1502 b","norm":"hd 1502 b","kind":"name"}
+{"problem_id":"P17103","alias":"HIP 109876 b","norm":"hip 109876 b","kind":"name"}
+{"problem_id":"P17103","alias":"TIC 330485001 b","norm":"tic 330485001 b","kind":"name"}
+{"problem_id":"P17120","alias":"TIC 398275886 b","norm":"tic 398275886 b","kind":"name"}
+{"problem_id":"P17140","alias":"K2-8 c","norm":"k2 8 c","kind":"name"}
+{"problem_id":"P17163","alias":"TIC 272719153 b","norm":"tic 272719153 b","kind":"name"}
+{"problem_id":"P17165","alias":"Kepler-1255 b","norm":"kepler 1255 b","kind":"name"}
+{"problem_id":"P17166","alias":"TIC 270616541 b","norm":"tic 270616541 b","kind":"name"}
+{"problem_id":"P17169","alias":"TIC 267667467 b","norm":"tic 267667467 b","kind":"name"}
+{"problem_id":"P17178","alias":"TIC 273378908 b","norm":"tic 273378908 b","kind":"name"}
+{"problem_id":"P17196","alias":"TIC 122447896 b","norm":"tic 122447896 b","kind":"name"}
 {"problem_id":"P172","alias":"Erdős 172","norm":"erdos 172","kind":"external_id"}
+{"problem_id":"P17222","alias":"TIC 158631683 b","norm":"tic 158631683 b","kind":"name"}
+{"problem_id":"P17229","alias":"Kepler-396 c","norm":"kepler 396 c","kind":"name"}
 {"problem_id":"P1723","alias":"OeisA214560.conjecture","norm":"oeisa214560 conjecture","kind":"lean_name"}
+{"problem_id":"P17232","alias":"Kepler-4 b","norm":"kepler 4 b","kind":"name"}
+{"problem_id":"P17234","alias":"TIC 270705374 c","norm":"tic 270705374 c","kind":"name"}
+{"problem_id":"P17244","alias":"TIC 158657354 b","norm":"tic 158657354 b","kind":"name"}
+{"problem_id":"P17253","alias":"TIC 271767300 b","norm":"tic 271767300 b","kind":"name"}
+{"problem_id":"P17258","alias":"Kepler-762 b","norm":"kepler 762 b","kind":"name"}
+{"problem_id":"P17270","alias":"Kepler-893 b","norm":"kepler 893 b","kind":"name"}
+{"problem_id":"P17277","alias":"L 98-59 b","norm":"l 98 59 b","kind":"name"}
+{"problem_id":"P17280","alias":"OGLE-2013-BLG-1721L b","norm":"ogle 2013 blg 1721l b","kind":"name"}
+{"problem_id":"P17292","alias":"TOI-1288 b","norm":"toi 1288 b","kind":"name"}
+{"problem_id":"P17294","alias":"TOI-1442 b","norm":"toi 1442 b","kind":"name"}
+{"problem_id":"P17295","alias":"TOI-1470 b","norm":"toi 1470 b","kind":"name"}
+{"problem_id":"P17299","alias":"TOI-1789 b","norm":"toi 1789 b","kind":"name"}
+{"problem_id":"P17300","alias":"TIC 286916251 b","norm":"tic 286916251 b","kind":"name"}
+{"problem_id":"P17300","alias":"TOI-1794 b","norm":"toi 1794 b","kind":"name"}
+{"problem_id":"P17306","alias":"TOI-333 b","norm":"toi 333 b","kind":"name"}
+{"problem_id":"P17315","alias":"TIC 53498154 e","norm":"tic 53498154 e","kind":"name"}
+{"problem_id":"P17318","alias":"TOI-6884 b","norm":"toi 6884 b","kind":"name"}
+{"problem_id":"P17322","alias":"TIC 278892590 h","norm":"tic 278892590 h","kind":"name"}
+{"problem_id":"P17323","alias":"WASP-132 c","norm":"wasp 132 c","kind":"name"}
+{"problem_id":"P17328","alias":"WASP-84 b","norm":"wasp 84 b","kind":"name"}
+{"problem_id":"P17331","alias":"HIP 76333 b","norm":"hip 76333 b","kind":"name"}
+{"problem_id":"P17337","alias":"TIC 217831699 c","norm":"tic 217831699 c","kind":"name"}
+{"problem_id":"P17362","alias":"HIP 10743 b","norm":"hip 10743 b","kind":"name"}
+{"problem_id":"P17362","alias":"TIC 12906712 b","norm":"tic 12906712 b","kind":"name"}
+{"problem_id":"P17366","alias":"TIC 321030607 b","norm":"tic 321030607 b","kind":"name"}
+{"problem_id":"P17374","alias":"TIC 269237357 b","norm":"tic 269237357 b","kind":"name"}
+{"problem_id":"P17378","alias":"HD 35843 b","norm":"hd 35843 b","kind":"name"}
+{"problem_id":"P17378","alias":"TIC 7422496 b","norm":"tic 7422496 b","kind":"name"}
 {"problem_id":"P1738","alias":"OeisA220272.conjecture.variants.exists","norm":"oeisa220272 conjecture variants exists","kind":"lean_name"}
+{"problem_id":"P17397","alias":"HIP 55409 b","norm":"hip 55409 b","kind":"name"}
+{"problem_id":"P17398","alias":"TIC 91842379 b","norm":"tic 91842379 b","kind":"name"}
 {"problem_id":"P174","alias":"Erdos174.erdos_174.variants.spherical","norm":"erdos174 erdos 174 variants spherical","kind":"lean_name"}
+{"problem_id":"P17402","alias":"HIP 57274 d","norm":"hip 57274 d","kind":"name"}
+{"problem_id":"P17403","alias":"TIC 201248411 b","norm":"tic 201248411 b","kind":"name"}
+{"problem_id":"P17408","alias":"TIC 294401924 b","norm":"tic 294401924 b","kind":"name"}
+{"problem_id":"P17410","alias":"K2-19 b","norm":"k2 19 b","kind":"name"}
+{"problem_id":"P17423","alias":"TIC 21247758 b","norm":"tic 21247758 b","kind":"name"}
+{"problem_id":"P17447","alias":"TIC 137549134 b","norm":"tic 137549134 b","kind":"name"}
+{"problem_id":"P17451","alias":"Kepler-1133 b","norm":"kepler 1133 b","kind":"name"}
+{"problem_id":"P17458","alias":"Kepler-1177 b","norm":"kepler 1177 b","kind":"name"}
+{"problem_id":"P17458","alias":"TIC 399826020 b","norm":"tic 399826020 b","kind":"name"}
+{"problem_id":"P17483","alias":"TIC 159171904 b","norm":"tic 159171904 b","kind":"name"}
+{"problem_id":"P17485","alias":"TIC 123312978 c","norm":"tic 123312978 c","kind":"name"}
+{"problem_id":"P17494","alias":"TIC 271159950 e","norm":"tic 271159950 e","kind":"name"}
+{"problem_id":"P17495","alias":"TIC 158172348 c","norm":"tic 158172348 c","kind":"name"}
+{"problem_id":"P17501","alias":"TIC 399821831 b","norm":"tic 399821831 b","kind":"name"}
+{"problem_id":"P17507","alias":"Kepler-2000 c","norm":"kepler 2000 c","kind":"name"}
 {"problem_id":"P1751","alias":"OeisA228591.conjecture","norm":"oeisa228591 conjecture","kind":"lean_name"}
+{"problem_id":"P17510","alias":"Kepler-214 c","norm":"kepler 214 c","kind":"name"}
+{"problem_id":"P17529","alias":"TIC 270858032 b","norm":"tic 270858032 b","kind":"name"}
+{"problem_id":"P17541","alias":"Kepler-355 c","norm":"kepler 355 c","kind":"name"}
+{"problem_id":"P17545","alias":"TIC 268612521 b","norm":"tic 268612521 b","kind":"name"}
+{"problem_id":"P17560","alias":"TIC 27914389 c","norm":"tic 27914389 c","kind":"name"}
+{"problem_id":"P17565","alias":"TIC 184471242 e","norm":"tic 184471242 e","kind":"name"}
+{"problem_id":"P17569","alias":"TIC 417659212 c","norm":"tic 417659212 c","kind":"name"}
+{"problem_id":"P17583","alias":"Kepler-824 b","norm":"kepler 824 b","kind":"name"}
+{"problem_id":"P17588","alias":"Kepler-874 b","norm":"kepler 874 b","kind":"name"}
+{"problem_id":"P17588","alias":"TIC 271347296 b","norm":"tic 271347296 b","kind":"name"}
+{"problem_id":"P17595","alias":"L 168-9 b","norm":"l 168 9 b","kind":"name"}
+{"problem_id":"P17597","alias":"HIP 117883 b","norm":"hip 117883 b","kind":"name"}
+{"problem_id":"P17598","alias":"HIP 104513 b","norm":"hip 104513 b","kind":"name"}
+{"problem_id":"P17607","alias":"TIC 139270665 c","norm":"tic 139270665 c","kind":"name"}
+{"problem_id":"P17622","alias":"TOI-2295 c","norm":"toi 2295 c","kind":"name"}
 {"problem_id":"P1765","alias":"OeisA232194.conjecture_5","norm":"oeisa232194 conjecture 5","kind":"lean_name"}
+{"problem_id":"P17655","alias":"WASP-22 b","norm":"wasp 22 b","kind":"name"}
+{"problem_id":"P17661","alias":"HIP 5643 c","norm":"hip 5643 c","kind":"name"}
+{"problem_id":"P17675","alias":"TIC 101955023 b","norm":"tic 101955023 b","kind":"name"}
+{"problem_id":"P17679","alias":"HIP 56528 d","norm":"hip 56528 d","kind":"name"}
+{"problem_id":"P17685","alias":"TIC 53750200 b","norm":"tic 53750200 b","kind":"name"}
+{"problem_id":"P17692","alias":"TIC 347332255 g","norm":"tic 347332255 g","kind":"name"}
 {"problem_id":"P1770","alias":"OeisA233566.conjecture_1","norm":"oeisa233566 conjecture 1","kind":"lean_name"}
+{"problem_id":"P17709","alias":"HD 184010 d","norm":"hd 184010 d","kind":"name"}
+{"problem_id":"P17714","alias":"HIP 114622 g","norm":"hip 114622 g","kind":"name"}
+{"problem_id":"P17715","alias":"TIC 200851704 b","norm":"tic 200851704 b","kind":"name"}
+{"problem_id":"P17725","alias":"TIC 389506883 b","norm":"tic 389506883 b","kind":"name"}
+{"problem_id":"P17726","alias":"HIP 4311 b","norm":"hip 4311 b","kind":"name"}
+{"problem_id":"P17732","alias":"HIP 53666 c","norm":"hip 53666 c","kind":"name"}
+{"problem_id":"P17734","alias":"HD 99492 b","norm":"hd 99492 b","kind":"name"}
+{"problem_id":"P17737","alias":"TIC 287165117 b","norm":"tic 287165117 b","kind":"name"}
+{"problem_id":"P17746","alias":"TIC 125060509 b","norm":"tic 125060509 b","kind":"name"}
+{"problem_id":"P17748","alias":"TIC 14570090 b","norm":"tic 14570090 b","kind":"name"}
+{"problem_id":"P17759","alias":"K2-83 c","norm":"k2 83 c","kind":"name"}
+{"problem_id":"P17759","alias":"TIC 242988068 c","norm":"tic 242988068 c","kind":"name"}
+{"problem_id":"P17768","alias":"Kepler-1043 b","norm":"kepler 1043 b","kind":"name"}
+{"problem_id":"P17772","alias":"TIC 27847814 b","norm":"tic 27847814 b","kind":"name"}
+{"problem_id":"P17782","alias":"TIC 273046164 b","norm":"tic 273046164 b","kind":"name"}
+{"problem_id":"P17784","alias":"TIC 48506710 b","norm":"tic 48506710 b","kind":"name"}
 {"problem_id":"P1779","alias":"OeisA236566.conjecture_2","norm":"oeisa236566 conjecture 2","kind":"lean_name"}
+{"problem_id":"P17814","alias":"TIC 123417316 b","norm":"tic 123417316 b","kind":"name"}
+{"problem_id":"P17837","alias":"Kepler-2000 b","norm":"kepler 2000 b","kind":"name"}
+{"problem_id":"P17837","alias":"TIC 350814495 b","norm":"tic 350814495 b","kind":"name"}
+{"problem_id":"P17846","alias":"TIC 158426969 b","norm":"tic 158426969 b","kind":"name"}
 {"problem_id":"P1785","alias":"OeisA237578.conjecture_2","norm":"oeisa237578 conjecture 2","kind":"lean_name"}
+{"problem_id":"P17858","alias":"Kepler-295 c","norm":"kepler 295 c","kind":"name"}
+{"problem_id":"P17867","alias":"Kepler-363 b","norm":"kepler 363 b","kind":"name"}
 {"problem_id":"P1787","alias":"OeisA237720.conjecture_1","norm":"oeisa237720 conjecture 1","kind":"lean_name"}
 {"problem_id":"P1787","alias":"OeisA237720.conjecture_2","norm":"oeisa237720 conjecture 2","kind":"lean_name"}
+{"problem_id":"P17873","alias":"Kepler-40 b","norm":"kepler 40 b","kind":"name"}
+{"problem_id":"P17884","alias":"Kepler-529 d","norm":"kepler 529 d","kind":"name"}
 {"problem_id":"P179","alias":"Erdős 179","norm":"erdos 179","kind":"external_id"}
+{"problem_id":"P17901","alias":"TIC 121729607 b","norm":"tic 121729607 b","kind":"name"}
+{"problem_id":"P17906","alias":"TIC 272845785 b","norm":"tic 272845785 b","kind":"name"}
+{"problem_id":"P17912","alias":"TIC 158275161 b","norm":"tic 158275161 b","kind":"name"}
+{"problem_id":"P17913","alias":"TIC 275573748 b","norm":"tic 275573748 b","kind":"name"}
+{"problem_id":"P17914","alias":"TIC 184417625 b","norm":"tic 184417625 b","kind":"name"}
+{"problem_id":"P17945","alias":"TOI-1691 b","norm":"toi 1691 b","kind":"name"}
+{"problem_id":"P17946","alias":"TIC 85242435 b","norm":"tic 85242435 b","kind":"name"}
+{"problem_id":"P17946","alias":"TOI-1722 b","norm":"toi 1722 b","kind":"name"}
+{"problem_id":"P17947","alias":"TOI-1752 b","norm":"toi 1752 b","kind":"name"}
+{"problem_id":"P17951","alias":"TOI-2015 b","norm":"toi 2015 b","kind":"name"}
+{"problem_id":"P17970","alias":"TIC 462553953 b","norm":"tic 462553953 b","kind":"name"}
+{"problem_id":"P17972","alias":"TIC 157236902 b","norm":"tic 157236902 b","kind":"name"}
+{"problem_id":"P17979","alias":"TIC 193634953 b","norm":"tic 193634953 b","kind":"name"}
+{"problem_id":"P17994","alias":"TIC 181949561 b","norm":"tic 181949561 b","kind":"name"}
+{"problem_id":"P17995","alias":"WASP-46 b","norm":"wasp 46 b","kind":"name"}
+{"problem_id":"P18009","alias":"HIP 33226 b","norm":"hip 33226 b","kind":"name"}
+{"problem_id":"P18010","alias":"TIC 265373654 b","norm":"tic 265373654 b","kind":"name"}
+{"problem_id":"P18027","alias":"HATS-44 b","norm":"hats 44 b","kind":"name"}
+{"problem_id":"P18027","alias":"TIC 32499655 b","norm":"tic 32499655 b","kind":"name"}
+{"problem_id":"P18039","alias":"HD 118203 c","norm":"hd 118203 c","kind":"name"}
+{"problem_id":"P18041","alias":"HIP 69888 b","norm":"hip 69888 b","kind":"name"}
+{"problem_id":"P18045","alias":"TIC 198562505 b","norm":"tic 198562505 b","kind":"name"}
+{"problem_id":"P18048","alias":"HIP 88348 d","norm":"hip 88348 d","kind":"name"}
 {"problem_id":"P1805","alias":"OeisA245212.conjecture","norm":"oeisa245212 conjecture","kind":"lean_name"}
+{"problem_id":"P18050","alias":"HIP 94645 b","norm":"hip 94645 b","kind":"name"}
+{"problem_id":"P18051","alias":"HIP 106824 b","norm":"hip 106824 b","kind":"name"}
+{"problem_id":"P18053","alias":"HD 219415 b","norm":"hd 219415 b","kind":"name"}
+{"problem_id":"P18056","alias":"TIC 146322354 d","norm":"tic 146322354 d","kind":"name"}
+{"problem_id":"P18060","alias":"HIP 31540 b","norm":"hip 31540 b","kind":"name"}
+{"problem_id":"P18064","alias":"HIP 44291 b","norm":"hip 44291 b","kind":"name"}
+{"problem_id":"P18074","alias":"K2-188 c","norm":"k2 188 c","kind":"name"}
+{"problem_id":"P18091","alias":"TIC 165297570 b","norm":"tic 165297570 b","kind":"name"}
+{"problem_id":"P18093","alias":"KMT-2024-BLG-1209L b","norm":"kmt 2024 blg 1209l b","kind":"name"}
+{"problem_id":"P18116","alias":"Kepler-1250 b","norm":"kepler 1250 b","kind":"name"}
+{"problem_id":"P18127","alias":"TIC 416279965 b","norm":"tic 416279965 b","kind":"name"}
+{"problem_id":"P18136","alias":"TIC 416282268 f","norm":"tic 416282268 f","kind":"name"}
+{"problem_id":"P18155","alias":"TIC 268712158 b","norm":"tic 268712158 b","kind":"name"}
+{"problem_id":"P18156","alias":"TIC 123416041 b","norm":"tic 123416041 b","kind":"name"}
+{"problem_id":"P18157","alias":"TIC 275571117 b","norm":"tic 275571117 b","kind":"name"}
+{"problem_id":"P18173","alias":"TIC 258348597 c","norm":"tic 258348597 c","kind":"name"}
+{"problem_id":"P18176","alias":"Kepler-257 c","norm":"kepler 257 c","kind":"name"}
+{"problem_id":"P18181","alias":"Kepler-29 b","norm":"kepler 29 b","kind":"name"}
+{"problem_id":"P18191","alias":"TIC 120498491 d","norm":"tic 120498491 d","kind":"name"}
+{"problem_id":"P18194","alias":"Kepler-402 d","norm":"kepler 402 d","kind":"name"}
+{"problem_id":"P18203","alias":"TIC 159578156 b","norm":"tic 159578156 b","kind":"name"}
+{"problem_id":"P18220","alias":"Kepler-666 b","norm":"kepler 666 b","kind":"name"}
+{"problem_id":"P18243","alias":"TIC 268060310 b","norm":"tic 268060310 b","kind":"name"}
+{"problem_id":"P18290","alias":"TIC 424196109 b","norm":"tic 424196109 b","kind":"name"}
+{"problem_id":"P18298","alias":"TIC 259233660 b","norm":"tic 259233660 b","kind":"name"}
 {"problem_id":"P1830","alias":"OeisA262880.conjecture_2","norm":"oeisa262880 conjecture 2","kind":"lean_name"}
+{"problem_id":"P18300","alias":"TOI-628 b","norm":"toi 628 b","kind":"name"}
+{"problem_id":"P18301","alias":"TOI-6420 b","norm":"toi 6420 b","kind":"name"}
+{"problem_id":"P18313","alias":"WASP-171 b","norm":"wasp 171 b","kind":"name"}
+{"problem_id":"P18314","alias":"TIC 46020827 b","norm":"tic 46020827 b","kind":"name"}
+{"problem_id":"P18324","alias":"pi Men c","norm":"pi men c","kind":"name"}
+{"problem_id":"P18331","alias":"TIC 352593978 b","norm":"tic 352593978 b","kind":"name"}
+{"problem_id":"P18333","alias":"TIC 188589164 b","norm":"tic 188589164 b","kind":"name"}
+{"problem_id":"P18341","alias":"TIC 325670253 b","norm":"tic 325670253 b","kind":"name"}
+{"problem_id":"P18342","alias":"TIC 63189173 b","norm":"tic 63189173 b","kind":"name"}
+{"problem_id":"P18352","alias":"TIC 94924490 b","norm":"tic 94924490 b","kind":"name"}
+{"problem_id":"P18360","alias":"HD 15906 c","norm":"hd 15906 c","kind":"name"}
+{"problem_id":"P18364","alias":"HIP 99894 b","norm":"hip 99894 b","kind":"name"}
+{"problem_id":"P18370","alias":"HD 2685 b","norm":"hd 2685 b","kind":"name"}
+{"problem_id":"P18379","alias":"TIC 247119634 b","norm":"tic 247119634 b","kind":"name"}
+{"problem_id":"P18383","alias":"HIP 50473 b","norm":"hip 50473 b","kind":"name"}
+{"problem_id":"P18385","alias":"TIC 53178442 b","norm":"tic 53178442 b","kind":"name"}
+{"problem_id":"P18390","alias":"HIP 74890 b","norm":"hip 74890 b","kind":"name"}
+{"problem_id":"P18391","alias":"K2-107 b","norm":"k2 107 b","kind":"name"}
+{"problem_id":"P18393","alias":"K2-115 b","norm":"k2 115 b","kind":"name"}
+{"problem_id":"P18398","alias":"TIC 130538732 b","norm":"tic 130538732 b","kind":"name"}
 {"problem_id":"P184","alias":"Erdos184.erdos_184","norm":"erdos184 erdos 184","kind":"lean_name"}
+{"problem_id":"P18417","alias":"KMT-2022-BLG-1818L b","norm":"kmt 2022 blg 1818l b","kind":"name"}
+{"problem_id":"P18426","alias":"TIC 268390796 b","norm":"tic 268390796 b","kind":"name"}
+{"problem_id":"P18436","alias":"Kepler-127 c","norm":"kepler 127 c","kind":"name"}
+{"problem_id":"P18449","alias":"TIC 158837572 b","norm":"tic 158837572 b","kind":"name"}
+{"problem_id":"P18450","alias":"Kepler-1412 b","norm":"kepler 1412 b","kind":"name"}
+{"problem_id":"P18462","alias":"Kepler-1629 b","norm":"kepler 1629 b","kind":"name"}
+{"problem_id":"P18463","alias":"Kepler-1634 b","norm":"kepler 1634 b","kind":"name"}
+{"problem_id":"P18469","alias":"TIC 120314731 b","norm":"tic 120314731 b","kind":"name"}
+{"problem_id":"P18475","alias":"Kepler-1792 b","norm":"kepler 1792 b","kind":"name"}
+{"problem_id":"P18485","alias":"TIC 123235018 c","norm":"tic 123235018 c","kind":"name"}
+{"problem_id":"P18488","alias":"Kepler-196 d","norm":"kepler 196 d","kind":"name"}
+{"problem_id":"P18499","alias":"TIC 63065911 c","norm":"tic 63065911 c","kind":"name"}
+{"problem_id":"P18500","alias":"TIC 137347078 c","norm":"tic 137347078 c","kind":"name"}
+{"problem_id":"P18521","alias":"Kepler-36 c","norm":"kepler 36 c","kind":"name"}
+{"problem_id":"P18533","alias":"TIC 27644083 c","norm":"tic 27644083 c","kind":"name"}
+{"problem_id":"P18534","alias":"Kepler-467 b","norm":"kepler 467 b","kind":"name"}
+{"problem_id":"P18550","alias":"Kepler-62 b","norm":"kepler 62 b","kind":"name"}
+{"problem_id":"P18560","alias":"Kepler-815 b","norm":"kepler 815 b","kind":"name"}
+{"problem_id":"P18579","alias":"MOA-2009-BLG-319L b","norm":"moa 2009 blg 319l b","kind":"name"}
+{"problem_id":"P18580","alias":"MOA-2011-BLG-293L b","norm":"moa 2011 blg 293l b","kind":"name"}
+{"problem_id":"P18584","alias":"TIC 453147896 b","norm":"tic 453147896 b","kind":"name"}
+{"problem_id":"P18589","alias":"OGLE-TR-56 b","norm":"ogle tr 56 b","kind":"name"}
+{"problem_id":"P18590","alias":"Qatar-2 b","norm":"qatar 2 b","kind":"name"}
+{"problem_id":"P18600","alias":"TIC 295541511 c","norm":"tic 295541511 c","kind":"name"}
+{"problem_id":"P18604","alias":"TIC 166648874 c","norm":"tic 166648874 c","kind":"name"}
+{"problem_id":"P18605","alias":"TOI-1873 b","norm":"toi 1873 b","kind":"name"}
+{"problem_id":"P18606","alias":"TIC 348755728 b","norm":"tic 348755728 b","kind":"name"}
+{"problem_id":"P18610","alias":"TOI-2274 b","norm":"toi 2274 b","kind":"name"}
+{"problem_id":"P18621","alias":"TOI-4308 b","norm":"toi 4308 b","kind":"name"}
+{"problem_id":"P18627","alias":"TIC 377064495 e","norm":"tic 377064495 e","kind":"name"}
+{"problem_id":"P18631","alias":"TOI-6695 c","norm":"toi 6695 c","kind":"name"}
+{"problem_id":"P18653","alias":"AU Mic b","norm":"au mic b","kind":"name"}
+{"problem_id":"P18656","alias":"TIC 42821097 b","norm":"tic 42821097 b","kind":"name"}
+{"problem_id":"P18664","alias":"HIP 54646 b","norm":"hip 54646 b","kind":"name"}
+{"problem_id":"P18672","alias":"HD 173739 b","norm":"hd 173739 b","kind":"name"}
+{"problem_id":"P18676","alias":"HATS-29 b","norm":"hats 29 b","kind":"name"}
 {"problem_id":"P1868","alias":"OeisA34694.conjecture","norm":"oeisa34694 conjecture","kind":"lean_name"}
+{"problem_id":"P18690","alias":"HD 209458 b","norm":"hd 209458 b","kind":"name"}
+{"problem_id":"P18695","alias":"HD 219139 b","norm":"hd 219139 b","kind":"name"}
+{"problem_id":"P18695","alias":"TIC 423269863 b","norm":"tic 423269863 b","kind":"name"}
+{"problem_id":"P18696","alias":"TIC 100990000 d","norm":"tic 100990000 d","kind":"name"}
 {"problem_id":"P187","alias":"Erdős 187","norm":"erdos 187","kind":"external_id"}
+{"problem_id":"P18700","alias":"TIC 69528586 b","norm":"tic 69528586 b","kind":"name"}
+{"problem_id":"P18701","alias":"HD 330075 b","norm":"hd 330075 b","kind":"name"}
+{"problem_id":"P18706","alias":"HD 40956 b","norm":"hd 40956 b","kind":"name"}
+{"problem_id":"P18709","alias":"HD 66428 b","norm":"hd 66428 b","kind":"name"}
+{"problem_id":"P18711","alias":"HD 87816 b","norm":"hd 87816 b","kind":"name"}
+{"problem_id":"P18714","alias":"HIP 41378 g","norm":"hip 41378 g","kind":"name"}
+{"problem_id":"P18715","alias":"HIP 63242 b","norm":"hip 63242 b","kind":"name"}
+{"problem_id":"P18733","alias":"K2-53 b","norm":"k2 53 b","kind":"name"}
+{"problem_id":"P18739","alias":"KELT-6 b","norm":"kelt 6 b","kind":"name"}
+{"problem_id":"P18760","alias":"Kepler-1288 b","norm":"kepler 1288 b","kind":"name"}
+{"problem_id":"P18761","alias":"Kepler-1307 b","norm":"kepler 1307 b","kind":"name"}
+{"problem_id":"P18765","alias":"TIC 164778883 b","norm":"tic 164778883 b","kind":"name"}
+{"problem_id":"P18780","alias":"Kepler-1460 b","norm":"kepler 1460 b","kind":"name"}
+{"problem_id":"P18782","alias":"Kepler-1492 b","norm":"kepler 1492 b","kind":"name"}
+{"problem_id":"P18792","alias":"TIC 377915723 b","norm":"tic 377915723 b","kind":"name"}
+{"problem_id":"P18797","alias":"TIC 239229224 c","norm":"tic 239229224 c","kind":"name"}
+{"problem_id":"P18811","alias":"Kepler-1898 b","norm":"kepler 1898 b","kind":"name"}
+{"problem_id":"P18817","alias":"TIC 159652365 c","norm":"tic 159652365 c","kind":"name"}
+{"problem_id":"P18830","alias":"Kepler-288 d","norm":"kepler 288 d","kind":"name"}
+{"problem_id":"P18835","alias":"TIC 377909730 d","norm":"tic 377909730 d","kind":"name"}
+{"problem_id":"P18836","alias":"Kepler-306 c","norm":"kepler 306 c","kind":"name"}
 {"problem_id":"P1884","alias":"OeisA368630.conjecture_odd","norm":"oeisa368630 conjecture odd","kind":"lean_name"}
+{"problem_id":"P18858","alias":"TIC 399825554 d","norm":"tic 399825554 d","kind":"name"}
+{"problem_id":"P18865","alias":"TIC 26541079 b","norm":"tic 26541079 b","kind":"name"}
+{"problem_id":"P18870","alias":"Kepler-716 c","norm":"kepler 716 c","kind":"name"}
+{"problem_id":"P18874","alias":"Kepler-786 b","norm":"kepler 786 b","kind":"name"}
+{"problem_id":"P18885","alias":"Kepler-945 b","norm":"kepler 945 b","kind":"name"}
+{"problem_id":"P18889","alias":"TIC 158983792 b","norm":"tic 158983792 b","kind":"name"}
 {"problem_id":"P1889","alias":"OeisA371823.T_sub_two","norm":"oeisa371823 t sub two","kind":"lean_name"}
+{"problem_id":"P18908","alias":"TOI-1439 b","norm":"toi 1439 b","kind":"name"}
 {"problem_id":"P1891","alias":"OeisA372761.exists_unique_a_eq_prime","norm":"oeisa372761 exists unique a eq prime","kind":"lean_name"}
+{"problem_id":"P18911","alias":"TOI-1466 b","norm":"toi 1466 b","kind":"name"}
+{"problem_id":"P18917","alias":"TIC 468574941 b","norm":"tic 468574941 b","kind":"name"}
+{"problem_id":"P18924","alias":"HIP 11707 b","norm":"hip 11707 b","kind":"name"}
+{"problem_id":"P18926","alias":"TOI-2545 b","norm":"toi 2545 b","kind":"name"}
+{"problem_id":"P18930","alias":"TIC 352682207 c","norm":"tic 352682207 c","kind":"name"}
+{"problem_id":"P18942","alias":"TOI-6383 A b","norm":"toi 6383 a b","kind":"name"}
+{"problem_id":"P18948","alias":"TYC 2187-512-1 b","norm":"tyc 2187 512 1 b","kind":"name"}
+{"problem_id":"P18962","alias":"HIP 27803 b","norm":"hip 27803 b","kind":"name"}
+{"problem_id":"P18965","alias":"GJ 179 b","norm":"gj 179 b","kind":"name"}
+{"problem_id":"P18972","alias":"HAT-P-28 b","norm":"hat p 28 b","kind":"name"}
+{"problem_id":"P18974","alias":"TIC 98545929 b","norm":"tic 98545929 b","kind":"name"}
 {"problem_id":"P1899","alias":"OeisA38552.starkHeegner_classNumberOne","norm":"oeisa38552 starkheegner classnumberone","kind":"lean_name"}
+{"problem_id":"P18990","alias":"HIP 113421 b","norm":"hip 113421 b","kind":"name"}
+{"problem_id":"P19001","alias":"HD 86728 b","norm":"hd 86728 b","kind":"name"}
+{"problem_id":"P19004","alias":"TIC 454291762 b","norm":"tic 454291762 b","kind":"name"}
+{"problem_id":"P19015","alias":"TIC 12770870 b","norm":"tic 12770870 b","kind":"name"}
+{"problem_id":"P19017","alias":"K2-18 c","norm":"k2 18 c","kind":"name"}
 {"problem_id":"P1902","alias":"OeisA394752.largest_losing_pile","norm":"oeisa394752 largest losing pile","kind":"lean_name"}
+{"problem_id":"P19023","alias":"K2-208 b","norm":"k2 208 b","kind":"name"}
+{"problem_id":"P19035","alias":"TIC 206284139 b","norm":"tic 206284139 b","kind":"name"}
+{"problem_id":"P19037","alias":"K2-64 b","norm":"k2 64 b","kind":"name"}
+{"problem_id":"P19044","alias":"TIC 377780790 d","norm":"tic 377780790 d","kind":"name"}
+{"problem_id":"P19050","alias":"Kepler-106 b","norm":"kepler 106 b","kind":"name"}
+{"problem_id":"P19052","alias":"Kepler-1067 b","norm":"kepler 1067 b","kind":"name"}
+{"problem_id":"P19055","alias":"TIC 273378026 b","norm":"tic 273378026 b","kind":"name"}
+{"problem_id":"P19056","alias":"TIC 169175503 f","norm":"tic 169175503 f","kind":"name"}
+{"problem_id":"P19064","alias":"TIC 406950324 b","norm":"tic 406950324 b","kind":"name"}
+{"problem_id":"P19067","alias":"TIC 122443195 b","norm":"tic 122443195 b","kind":"name"}
+{"problem_id":"P19071","alias":"Kepler-1314 b","norm":"kepler 1314 b","kind":"name"}
+{"problem_id":"P19088","alias":"Kepler-1587 b","norm":"kepler 1587 b","kind":"name"}
+{"problem_id":"P19088","alias":"TIC 26656768 b","norm":"tic 26656768 b","kind":"name"}
+{"problem_id":"P19091","alias":"Kepler-1645 b","norm":"kepler 1645 b","kind":"name"}
+{"problem_id":"P19096","alias":"TIC 138477499 b","norm":"tic 138477499 b","kind":"name"}
+{"problem_id":"P19109","alias":"Kepler-1864 b","norm":"kepler 1864 b","kind":"name"}
+{"problem_id":"P19119","alias":"Kepler-227 b","norm":"kepler 227 b","kind":"name"}
+{"problem_id":"P19121","alias":"Kepler-245 e","norm":"kepler 245 e","kind":"name"}
+{"problem_id":"P19125","alias":"Kepler-256 b","norm":"kepler 256 b","kind":"name"}
+{"problem_id":"P19128","alias":"TIC 137348987 b","norm":"tic 137348987 b","kind":"name"}
+{"problem_id":"P19134","alias":"Kepler-306 b","norm":"kepler 306 b","kind":"name"}
+{"problem_id":"P19139","alias":"Kepler-361 b","norm":"kepler 361 b","kind":"name"}
+{"problem_id":"P19144","alias":"Kepler-374 d","norm":"kepler 374 d","kind":"name"}
+{"problem_id":"P19147","alias":"Kepler-410 A b","norm":"kepler 410 a b","kind":"name"}
+{"problem_id":"P19151","alias":"Kepler-461 b","norm":"kepler 461 b","kind":"name"}
+{"problem_id":"P19159","alias":"TIC 270615136 c","norm":"tic 270615136 c","kind":"name"}
+{"problem_id":"P19163","alias":"Kepler-623 b","norm":"kepler 623 b","kind":"name"}
+{"problem_id":"P19164","alias":"Kepler-647 b","norm":"kepler 647 b","kind":"name"}
+{"problem_id":"P19169","alias":"TIC 137149476 b","norm":"tic 137149476 b","kind":"name"}
+{"problem_id":"P19186","alias":"Kepler-952 b","norm":"kepler 952 b","kind":"name"}
+{"problem_id":"P19196","alias":"MOA-bin-1L b","norm":"moa bin 1l b","kind":"name"}
 {"problem_id":"P192","alias":"Erdos192.erdos_192","norm":"erdos192 erdos 192","kind":"lean_name"}
+{"problem_id":"P19211","alias":"TIC 251848941 f","norm":"tic 251848941 f","kind":"name"}
+{"problem_id":"P19211","alias":"TOI-178 f","norm":"toi 178 f","kind":"name"}
+{"problem_id":"P19214","alias":"TOI-2040 b","norm":"toi 2040 b","kind":"name"}
+{"problem_id":"P19215","alias":"TIC 402898317 b","norm":"tic 402898317 b","kind":"name"}
+{"problem_id":"P19230","alias":"TIC 467331291 b","norm":"tic 467331291 b","kind":"name"}
+{"problem_id":"P19236","alias":"TOI-4724 b","norm":"toi 4724 b","kind":"name"}
+{"problem_id":"P19247","alias":"TOI-5646 b","norm":"toi 5646 b","kind":"name"}
+{"problem_id":"P19259","alias":"TOI-813 b","norm":"toi 813 b","kind":"name"}
+{"problem_id":"P19262","alias":"TYC 1422-614-1 c","norm":"tyc 1422 614 1 c","kind":"name"}
 {"problem_id":"P1927","alias":"OeisA51903.conjecture2","norm":"oeisa51903 conjecture2","kind":"lean_name"}
+{"problem_id":"P19274","alias":"TIC 306826966 b","norm":"tic 306826966 b","kind":"name"}
+{"problem_id":"P19276","alias":"HD 162004 b","norm":"hd 162004 b","kind":"name"}
+{"problem_id":"P19282","alias":"TIC 405010127 b","norm":"tic 405010127 b","kind":"name"}
+{"problem_id":"P19285","alias":"TIC 370736259 b","norm":"tic 370736259 b","kind":"name"}
+{"problem_id":"P19298","alias":"HD 101581 c","norm":"hd 101581 c","kind":"name"}
+{"problem_id":"P19302","alias":"HD 110113 c","norm":"hd 110113 c","kind":"name"}
+{"problem_id":"P19303","alias":"TIC 292113181 b","norm":"tic 292113181 b","kind":"name"}
+{"problem_id":"P19305","alias":"HIP 70175 b","norm":"hip 70175 b","kind":"name"}
+{"problem_id":"P19312","alias":"TIC 87989721 b","norm":"tic 87989721 b","kind":"name"}
 {"problem_id":"P1932","alias":"OeisA53067.conjecture","norm":"oeisa53067 conjecture","kind":"lean_name"}
+{"problem_id":"P19323","alias":"HIP 116630 b","norm":"hip 116630 b","kind":"name"}
+{"problem_id":"P19329","alias":"HIP 36941 b","norm":"hip 36941 b","kind":"name"}
+{"problem_id":"P19331","alias":"HD 86950 b","norm":"hd 86950 b","kind":"name"}
+{"problem_id":"P19332","alias":"HIP 56640 b","norm":"hip 56640 b","kind":"name"}
+{"problem_id":"P19339","alias":"K2-181 b","norm":"k2 181 b","kind":"name"}
+{"problem_id":"P19356","alias":"K2-42 b","norm":"k2 42 b","kind":"name"}
+{"problem_id":"P19364","alias":"TIC 299154193 b","norm":"tic 299154193 b","kind":"name"}
+{"problem_id":"P19384","alias":"TIC 48354835 b","norm":"tic 48354835 b","kind":"name"}
+{"problem_id":"P19388","alias":"Kepler-1428 b","norm":"kepler 1428 b","kind":"name"}
+{"problem_id":"P19414","alias":"Kepler-1765 b","norm":"kepler 1765 b","kind":"name"}
+{"problem_id":"P19431","alias":"TIC 159642189 b","norm":"tic 159642189 b","kind":"name"}
+{"problem_id":"P19444","alias":"Kepler-280 c","norm":"kepler 280 c","kind":"name"}
+{"problem_id":"P19446","alias":"Kepler-299 d","norm":"kepler 299 d","kind":"name"}
+{"problem_id":"P19457","alias":"Kepler-334 b","norm":"kepler 334 b","kind":"name"}
+{"problem_id":"P19463","alias":"TIC 267746315 d","norm":"tic 267746315 d","kind":"name"}
+{"problem_id":"P19469","alias":"TIC 272174474 b","norm":"tic 272174474 b","kind":"name"}
+{"problem_id":"P19473","alias":"Kepler-510 b","norm":"kepler 510 b","kind":"name"}
+{"problem_id":"P19475","alias":"TIC 271355361 b","norm":"tic 271355361 b","kind":"name"}
+{"problem_id":"P19476","alias":"TIC 164458488 c","norm":"tic 164458488 c","kind":"name"}
+{"problem_id":"P19484","alias":"TIC 352013543 c","norm":"tic 352013543 c","kind":"name"}
+{"problem_id":"P19495","alias":"TIC 307210830 c","norm":"tic 307210830 c","kind":"name"}
+{"problem_id":"P19496","alias":"TIC 67646988 b","norm":"tic 67646988 b","kind":"name"}
+{"problem_id":"P19498","alias":"MOA-2011-BLG-262L b","norm":"moa 2011 blg 262l b","kind":"name"}
 {"problem_id":"P195","alias":"Erdos195.erdos_195.variants.leq_4_bound","norm":"erdos195 erdos 195 variants leq 4 bound","kind":"lean_name"}
 {"problem_id":"P1950","alias":"OeisA67720.prime_add_one_of_a","norm":"oeisa67720 prime add one of a","kind":"lean_name"}
+{"problem_id":"P19500","alias":"TIC 1309019 b","norm":"tic 1309019 b","kind":"name"}
+{"problem_id":"P19518","alias":"TIC 9348006 b","norm":"tic 9348006 b","kind":"name"}
+{"problem_id":"P19523","alias":"TOI-2200 b","norm":"toi 2200 b","kind":"name"}
+{"problem_id":"P19536","alias":"TOI-4930 b","norm":"toi 4930 b","kind":"name"}
+{"problem_id":"P19537","alias":"TOI-500 b","norm":"toi 500 b","kind":"name"}
+{"problem_id":"P19544","alias":"TOI-5624 d","norm":"toi 5624 d","kind":"name"}
+{"problem_id":"P19554","alias":"TIC 406941612 b","norm":"tic 406941612 b","kind":"name"}
+{"problem_id":"P19569","alias":"WASP-99 b","norm":"wasp 99 b","kind":"name"}
+{"problem_id":"P19572","alias":"rho CrB b","norm":"rho crb b","kind":"name"}
+{"problem_id":"P19579","alias":"TIC 26884478 b","norm":"tic 26884478 b","kind":"name"}
+{"problem_id":"P19588","alias":"GJ 687 b","norm":"gj 687 b","kind":"name"}
+{"problem_id":"P19601","alias":"TIC 183648073 b","norm":"tic 183648073 b","kind":"name"}
+{"problem_id":"P19609","alias":"HIP 80687 b","norm":"hip 80687 b","kind":"name"}
+{"problem_id":"P19613","alias":"HD 168009 b","norm":"hd 168009 b","kind":"name"}
+{"problem_id":"P19616","alias":"HIP 99175 g","norm":"hip 99175 g","kind":"name"}
+{"problem_id":"P19618","alias":"HD 204313 c","norm":"hd 204313 c","kind":"name"}
+{"problem_id":"P19619","alias":"HD 204313 e","norm":"hd 204313 e","kind":"name"}
+{"problem_id":"P19632","alias":"HD 45184 b","norm":"hd 45184 b","kind":"name"}
+{"problem_id":"P19642","alias":"HD 95338 b","norm":"hd 95338 b","kind":"name"}
+{"problem_id":"P19643","alias":"HD 97037 b","norm":"hd 97037 b","kind":"name"}
+{"problem_id":"P19660","alias":"K2-255 b","norm":"k2 255 b","kind":"name"}
+{"problem_id":"P19694","alias":"Kepler-1208 b","norm":"kepler 1208 b","kind":"name"}
+{"problem_id":"P19696","alias":"Kepler-1213 b","norm":"kepler 1213 b","kind":"name"}
 {"problem_id":"P197","alias":"Erdős 197","norm":"erdos 197","kind":"external_id"}
+{"problem_id":"P19715","alias":"TIC 279913347 b","norm":"tic 279913347 b","kind":"name"}
+{"problem_id":"P19717","alias":"Kepler-1398 c","norm":"kepler 1398 c","kind":"name"}
+{"problem_id":"P19739","alias":"Kepler-1607 b","norm":"kepler 1607 b","kind":"name"}
+{"problem_id":"P19739","alias":"TIC 272179260 b","norm":"tic 272179260 b","kind":"name"}
+{"problem_id":"P19759","alias":"Kepler-186 c","norm":"kepler 186 c","kind":"name"}
+{"problem_id":"P19760","alias":"TIC 269264648 b","norm":"tic 269264648 b","kind":"name"}
+{"problem_id":"P19762","alias":"TIC 63010445 b","norm":"tic 63010445 b","kind":"name"}
+{"problem_id":"P19770","alias":"TIC 270698499 b","norm":"tic 270698499 b","kind":"name"}
+{"problem_id":"P19772","alias":"TIC 27843776 c","norm":"tic 27843776 c","kind":"name"}
+{"problem_id":"P19774","alias":"TIC 122376177 b","norm":"tic 122376177 b","kind":"name"}
+{"problem_id":"P19785","alias":"TIC 169930145 b","norm":"tic 169930145 b","kind":"name"}
+{"problem_id":"P19787","alias":"TIC 274030824 b","norm":"tic 274030824 b","kind":"name"}
+{"problem_id":"P19793","alias":"Kepler-363 c","norm":"kepler 363 c","kind":"name"}
+{"problem_id":"P19797","alias":"Kepler-445 d","norm":"kepler 445 d","kind":"name"}
+{"problem_id":"P19798","alias":"Kepler-474 b","norm":"kepler 474 b","kind":"name"}
+{"problem_id":"P19800","alias":"Kepler-48 d","norm":"kepler 48 d","kind":"name"}
+{"problem_id":"P19808","alias":"Kepler-573 b","norm":"kepler 573 b","kind":"name"}
+{"problem_id":"P19811","alias":"TIC 158838923 b","norm":"tic 158838923 b","kind":"name"}
+{"problem_id":"P19816","alias":"Kepler-672 b","norm":"kepler 672 b","kind":"name"}
+{"problem_id":"P19828","alias":"TIC 137815803 c","norm":"tic 137815803 c","kind":"name"}
+{"problem_id":"P19834","alias":"TIC 424815179 b","norm":"tic 424815179 b","kind":"name"}
+{"problem_id":"P19846","alias":"Kepler-967 c","norm":"kepler 967 c","kind":"name"}
+{"problem_id":"P19879","alias":"TIC 251848941 e","norm":"tic 251848941 e","kind":"name"}
 {"problem_id":"P1988","alias":"OeisA91182.product_between_twin_primes","norm":"oeisa91182 product between twin primes","kind":"lean_name"}
+{"problem_id":"P19886","alias":"TOI-2345 c","norm":"toi 2345 c","kind":"name"}
+{"problem_id":"P19891","alias":"TIC 125552076 b","norm":"tic 125552076 b","kind":"name"}
+{"problem_id":"P19893","alias":"TOI-4492 b","norm":"toi 4492 b","kind":"name"}
+{"problem_id":"P19908","alias":"TOI-6651 b","norm":"toi 6651 b","kind":"name"}
 {"problem_id":"P1991","alias":"OeisA92243.conjecture3","norm":"oeisa92243 conjecture3","kind":"lean_name"}
+{"problem_id":"P19920","alias":"TIC 857186 b","norm":"tic 857186 b","kind":"name"}
+{"problem_id":"P19920","alias":"WASP-154 b","norm":"wasp 154 b","kind":"name"}
+{"problem_id":"P19929","alias":"HD 39091 d","norm":"hd 39091 d","kind":"name"}
+{"problem_id":"P19929","alias":"pi Men d","norm":"pi men d","kind":"name"}
+{"problem_id":"P19936","alias":"TIC 80417903 b","norm":"tic 80417903 b","kind":"name"}
 {"problem_id":"P1995","alias":"OeisA95017.lesser_twin_in_each_interval","norm":"oeisa95017 lesser twin in each interval","kind":"lean_name"}
+{"problem_id":"P19959","alias":"TIC 292851928 b","norm":"tic 292851928 b","kind":"name"}
+{"problem_id":"P19961","alias":"HD 158259 e","norm":"hd 158259 e","kind":"name"}
+{"problem_id":"P19965","alias":"TIC 352402781 c","norm":"tic 352402781 c","kind":"name"}
 {"problem_id":"P1997","alias":"OeisA98275.conjecture_1","norm":"oeisa98275 conjecture 1","kind":"lean_name"}
+{"problem_id":"P19974","alias":"TIC 237356930 c","norm":"tic 237356930 c","kind":"name"}
+{"problem_id":"P19976","alias":"HD 29985 b","norm":"hd 29985 b","kind":"name"}
+{"problem_id":"P19979","alias":"HD 60779 b","norm":"hd 60779 b","kind":"name"}
+{"problem_id":"P19982","alias":"TIC 302580456 c","norm":"tic 302580456 c","kind":"name"}
+{"problem_id":"P19984","alias":"HIP 49699 b","norm":"hip 49699 b","kind":"name"}
 {"problem_id":"P1999","alias":"OpenQuantumProblem13.mutuallyUnbiasedBases_dim2","norm":"openquantumproblem13 mutuallyunbiasedbases dim2","kind":"lean_name"}
 {"problem_id":"P1999","alias":"OpenQuantumProblem13.mutuallyUnbiasedBases_dim6","norm":"openquantumproblem13 mutuallyunbiasedbases dim6","kind":"lean_name"}
+{"problem_id":"P20003","alias":"TIC 147683165 b","norm":"tic 147683165 b","kind":"name"}
+{"problem_id":"P20017","alias":"K2-86 b","norm":"k2 86 b","kind":"name"}
+{"problem_id":"P20018","alias":"KIC 10001893 b","norm":"kic 10001893 b","kind":"name"}
+{"problem_id":"P20022","alias":"TIC 63373862 b","norm":"tic 63373862 b","kind":"name"}
+{"problem_id":"P20027","alias":"TIC 169175503 c","norm":"tic 169175503 c","kind":"name"}
+{"problem_id":"P20039","alias":"TIC 158559018 b","norm":"tic 158559018 b","kind":"name"}
+{"problem_id":"P20046","alias":"TIC 184418214 b","norm":"tic 184418214 b","kind":"name"}
 {"problem_id":"P2005","alias":"OpenQuantumProblem35.ame_12_6_open","norm":"openquantumproblem35 ame 12 6 open","kind":"lean_name"}
 {"problem_id":"P2005","alias":"OpenQuantumProblem35.ame_5_2_exists","norm":"openquantumproblem35 ame 5 2 exists","kind":"lean_name"}
+{"problem_id":"P20050","alias":"Kepler-1414 b","norm":"kepler 1414 b","kind":"name"}
 {"problem_id":"P2007","alias":"OpenQuantumProblem38.ppt_squared_conjecture.variants.maps","norm":"openquantumproblem38 ppt squared conjecture variants maps","kind":"lean_name"}
+{"problem_id":"P20077","alias":"TIC 271159950 d","norm":"tic 271159950 d","kind":"name"}
 {"problem_id":"P2008","alias":"OpenQuantumProblem4.catalytic_majorization.variants.approximate","norm":"openquantumproblem4 catalytic majorization variants approximate","kind":"lean_name"}
+{"problem_id":"P20081","alias":"Kepler-1866 b","norm":"kepler 1866 b","kind":"name"}
+{"problem_id":"P20083","alias":"TIC 271164726 b","norm":"tic 271164726 b","kind":"name"}
 {"problem_id":"P2009","alias":"OpenQuantumProblem40.refined_bmv.variants.golden_thompson","norm":"openquantumproblem40 refined bmv variants golden thompson","kind":"lean_name"}
+{"problem_id":"P20090","alias":"TIC 258348597 b","norm":"tic 258348597 b","kind":"name"}
 {"problem_id":"P201","alias":"Erdos201.erdos_201.parts.ii","norm":"erdos201 erdos 201 parts ii","kind":"lean_name"}
+{"problem_id":"P20102","alias":"Kepler-290 b","norm":"kepler 290 b","kind":"name"}
+{"problem_id":"P20107","alias":"TIC 137150039 b","norm":"tic 137150039 b","kind":"name"}
+{"problem_id":"P20108","alias":"Kepler-324 e","norm":"kepler 324 e","kind":"name"}
 {"problem_id":"P2011","alias":"Constant14.c14_le_748","norm":"constant14 c14 le 748","kind":"lean_name"}
+{"problem_id":"P20116","alias":"Kepler-375 b","norm":"kepler 375 b","kind":"name"}
+{"problem_id":"P20120","alias":"Kepler-423 b","norm":"kepler 423 b","kind":"name"}
+{"problem_id":"P20133","alias":"TIC 164458488 f","norm":"tic 164458488 f","kind":"name"}
 {"problem_id":"P2014","alias":"Constant7a.c7a_le_42","norm":"constant7a c7a le 42","kind":"lean_name"}
+{"problem_id":"P20149","alias":"TIC 120418600 b","norm":"tic 120418600 b","kind":"name"}
+{"problem_id":"P20150","alias":"Kepler-987 b","norm":"kepler 987 b","kind":"name"}
+{"problem_id":"P20151","alias":"TIC 307210830 f","norm":"tic 307210830 f","kind":"name"}
+{"problem_id":"P20159","alias":"OGLE-2011-BLG-0173L b","norm":"ogle 2011 blg 0173l b","kind":"name"}
 {"problem_id":"P2017","alias":"BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set","norm":"beavermatholympiad beaver math olympiad problem 2 antihydra variants set","kind":"lean_name"}
+{"problem_id":"P20173","alias":"TOI-1438 b","norm":"toi 1438 b","kind":"name"}
+{"problem_id":"P20177","alias":"TOI-1756 b","norm":"toi 1756 b","kind":"name"}
 {"problem_id":"P2018","alias":"BorodinKostochkaConjecture.borodin_kostochka_conjecture","norm":"borodinkostochkaconjecture borodin kostochka conjecture","kind":"lean_name"}
+{"problem_id":"P20186","alias":"TIC 59128183 b","norm":"tic 59128183 b","kind":"name"}
+{"problem_id":"P20199","alias":"TOI-4010 e","norm":"toi 4010 e","kind":"name"}
+{"problem_id":"P20206","alias":"TIC 349986198 b","norm":"tic 349986198 b","kind":"name"}
+{"problem_id":"P20207","alias":"TOI-519 b","norm":"toi 519 b","kind":"name"}
+{"problem_id":"P20211","alias":"TOI-5542 b","norm":"toi 5542 b","kind":"name"}
+{"problem_id":"P20213","alias":"TOI-5777 b","norm":"toi 5777 b","kind":"name"}
+{"problem_id":"P20232","alias":"HD 137759 b","norm":"hd 137759 b","kind":"name"}
+{"problem_id":"P20236","alias":"TIC 21535479 c","norm":"tic 21535479 c","kind":"name"}
+{"problem_id":"P20238","alias":"HD 35850 b","norm":"hd 35850 b","kind":"name"}
+{"problem_id":"P20238","alias":"TIC 94945758 b","norm":"tic 94945758 b","kind":"name"}
+{"problem_id":"P20249","alias":"HIP 84460 c","norm":"hip 84460 c","kind":"name"}
+{"problem_id":"P20255","alias":"HAT-P-52 b","norm":"hat p 52 b","kind":"name"}
+{"problem_id":"P20256","alias":"HAT-P-64 b","norm":"hat p 64 b","kind":"name"}
+{"problem_id":"P20265","alias":"TIC 422214062 c","norm":"tic 422214062 c","kind":"name"}
+{"problem_id":"P20273","alias":"HD 163607 b","norm":"hd 163607 b","kind":"name"}
+{"problem_id":"P20275","alias":"HIP 88595 b","norm":"hip 88595 b","kind":"name"}
+{"problem_id":"P20277","alias":"HD 187123 c","norm":"hd 187123 c","kind":"name"}
+{"problem_id":"P20278","alias":"TIC 243962745 b","norm":"tic 243962745 b","kind":"name"}
+{"problem_id":"P20285","alias":"TIC 441462736 b","norm":"tic 441462736 b","kind":"name"}
+{"problem_id":"P20297","alias":"HIP 42030 c","norm":"hip 42030 c","kind":"name"}
+{"problem_id":"P20300","alias":"TIC 169248301 c","norm":"tic 169248301 c","kind":"name"}
+{"problem_id":"P20301","alias":"HIP 109384 b","norm":"hip 109384 b","kind":"name"}
+{"problem_id":"P20308","alias":"TIC 197221381 b","norm":"tic 197221381 b","kind":"name"}
 {"problem_id":"P2032","alias":"SandsSauerWoodrow.sands_sauer_woodrow.variants.rainbow_cycle","norm":"sandssauerwoodrow sands sauer woodrow variants rainbow cycle","kind":"lean_name"}
+{"problem_id":"P20321","alias":"TIC 156599123 b","norm":"tic 156599123 b","kind":"name"}
+{"problem_id":"P20323","alias":"TIC 444037742 c","norm":"tic 444037742 c","kind":"name"}
+{"problem_id":"P20338","alias":"K2-46 b","norm":"k2 46 b","kind":"name"}
+{"problem_id":"P20348","alias":"Kepler-1182 b","norm":"kepler 1182 b","kind":"name"}
 {"problem_id":"P2035","alias":"SuffixPrefixAvoidance.suffix_prefix_avoidance_weaker_bound","norm":"suffixprefixavoidance suffix prefix avoidance weaker bound","kind":"lean_name"}
+{"problem_id":"P20354","alias":"TIC 164674711 b","norm":"tic 164674711 b","kind":"name"}
 {"problem_id":"P2036","alias":"SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast","norm":"symbollengthmilnorktheory symbol length problem variants degree two isleast","kind":"lean_name"}
 {"problem_id":"P2036","alias":"SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt","norm":"symbollengthmilnorktheory symbol length problem variants zero mem of lt","kind":"lean_name"}
+{"problem_id":"P20368","alias":"Kepler-1478 b","norm":"kepler 1478 b","kind":"name"}
+{"problem_id":"P20375","alias":"Kepler-1530 d","norm":"kepler 1530 d","kind":"name"}
+{"problem_id":"P20377","alias":"Kepler-1578 b","norm":"kepler 1578 b","kind":"name"}
+{"problem_id":"P20377","alias":"TIC 158662813 b","norm":"tic 158662813 b","kind":"name"}
+{"problem_id":"P20387","alias":"TIC 274126997 b","norm":"tic 274126997 b","kind":"name"}
+{"problem_id":"P20388","alias":"TIC 120689253 e","norm":"tic 120689253 e","kind":"name"}
+{"problem_id":"P20391","alias":"TIC 120253745 c","norm":"tic 120253745 c","kind":"name"}
+{"problem_id":"P20401","alias":"Kepler-1880 b","norm":"kepler 1880 b","kind":"name"}
+{"problem_id":"P20403","alias":"Kepler-1904 b","norm":"kepler 1904 b","kind":"name"}
+{"problem_id":"P20415","alias":"Kepler-234 c","norm":"kepler 234 c","kind":"name"}
+{"problem_id":"P20416","alias":"Kepler-238 b","norm":"kepler 238 b","kind":"name"}
+{"problem_id":"P20427","alias":"Kepler-309 c","norm":"kepler 309 c","kind":"name"}
 {"problem_id":"P2044","alias":"FanelliMoscardelli.stability_threshold_exact_le_ten","norm":"fanellimoscardelli stability threshold exact le ten","kind":"lean_name"}
+{"problem_id":"P20447","alias":"TIC 137555411 c","norm":"tic 137555411 c","kind":"name"}
+{"problem_id":"P20450","alias":"Kepler-556 b","norm":"kepler 556 b","kind":"name"}
+{"problem_id":"P20462","alias":"Kepler-760 c","norm":"kepler 760 c","kind":"name"}
+{"problem_id":"P20464","alias":"TIC 121214909 b","norm":"tic 121214909 b","kind":"name"}
+{"problem_id":"P20465","alias":"TIC 184296619 e","norm":"tic 184296619 e","kind":"name"}
+{"problem_id":"P20474","alias":"Kepler-920 b","norm":"kepler 920 b","kind":"name"}
 {"problem_id":"P2049","alias":"BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n","norm":"bollobaseldridgecatlinconjecture bollobas eldridge catlin conjecture variants maxdegree three large n","kind":"lean_name"}
+{"problem_id":"P20498","alias":"TIC 345143460 b","norm":"tic 345143460 b","kind":"name"}
 {"problem_id":"P205","alias":"Erdős 205","norm":"erdos 205","kind":"external_id"}
+{"problem_id":"P20505","alias":"TOI-214 c","norm":"toi 214 c","kind":"name"}
+{"problem_id":"P20510","alias":"TIC 104986789 b","norm":"tic 104986789 b","kind":"name"}
+{"problem_id":"P20522","alias":"TOI-5205 b","norm":"toi 5205 b","kind":"name"}
+{"problem_id":"P20523","alias":"TOI-530 b","norm":"toi 530 b","kind":"name"}
+{"problem_id":"P20532","alias":"TOI-7510 c","norm":"toi 7510 c","kind":"name"}
+{"problem_id":"P20533","alias":"TIC 350153977 b","norm":"tic 350153977 b","kind":"name"}
+{"problem_id":"P20534","alias":"TIC 278892590 e","norm":"tic 278892590 e","kind":"name"}
+{"problem_id":"P20535","alias":"TRAPPIST-1 f","norm":"trappist 1 f","kind":"name"}
+{"problem_id":"P20539","alias":"TIC 53189332 b","norm":"tic 53189332 b","kind":"name"}
+{"problem_id":"P20545","alias":"TIC 53735810 b","norm":"tic 53735810 b","kind":"name"}
+{"problem_id":"P20557","alias":"HIP 47780 b","norm":"hip 47780 b","kind":"name"}
+{"problem_id":"P20559","alias":"HIP 49189 b","norm":"hip 49189 b","kind":"name"}
+{"problem_id":"P20562","alias":"HAT-P-61 b","norm":"hat p 61 b","kind":"name"}
+{"problem_id":"P20577","alias":"TIC 197792776 c","norm":"tic 197792776 c","kind":"name"}
+{"problem_id":"P20583","alias":"TIC 150184553 b","norm":"tic 150184553 b","kind":"name"}
+{"problem_id":"P20587","alias":"HIP 27080 d","norm":"hip 27080 d","kind":"name"}
+{"problem_id":"P20591","alias":"TIC 307624961 b","norm":"tic 307624961 b","kind":"name"}
+{"problem_id":"P20594","alias":"HIP 42403 b","norm":"hip 42403 b","kind":"name"}
+{"problem_id":"P20602","alias":"TIC 4897275 c","norm":"tic 4897275 c","kind":"name"}
+{"problem_id":"P20602","alias":"TOI-1774 c","norm":"toi 1774 c","kind":"name"}
+{"problem_id":"P20606","alias":"HIP 18606 b","norm":"hip 18606 b","kind":"name"}
+{"problem_id":"P20611","alias":"HD 144844 b","norm":"hd 144844 b","kind":"name"}
+{"problem_id":"P20613","alias":"TIC 150096001 c","norm":"tic 150096001 c","kind":"name"}
 {"problem_id":"P2062","alias":"SimpleGraph.F_four_le_fifteen","norm":"simplegraph f four le fifteen","kind":"lean_name"}
+{"problem_id":"P20624","alias":"K2-30 b","norm":"k2 30 b","kind":"name"}
+{"problem_id":"P20628","alias":"K2-351 b","norm":"k2 351 b","kind":"name"}
+{"problem_id":"P20638","alias":"TIC 158986490 b","norm":"tic 158986490 b","kind":"name"}
+{"problem_id":"P20642","alias":"Kepler-1099 b","norm":"kepler 1099 b","kind":"name"}
+{"problem_id":"P20646","alias":"Kepler-1168 b","norm":"kepler 1168 b","kind":"name"}
+{"problem_id":"P20650","alias":"TIC 122714267 f","norm":"tic 122714267 f","kind":"name"}
+{"problem_id":"P20658","alias":"Kepler-1325 b","norm":"kepler 1325 b","kind":"name"}
 {"problem_id":"P2066","alias":"Gebendorfer.EnergyIndependence.uniform_gap","norm":"gebendorfer energyindependence uniform gap","kind":"lean_name"}
+{"problem_id":"P20664","alias":"TIC 123496782 b","norm":"tic 123496782 b","kind":"name"}
 {"problem_id":"P2068","alias":"FiniteLocallyFreeGroupSchemeExponent.optimal_exponent.variants.exists_power","norm":"finitelocallyfreegroupschemeexponent optimal exponent variants exists power","kind":"lean_name"}
+{"problem_id":"P20689","alias":"TIC 159647213 d","norm":"tic 159647213 d","kind":"name"}
+{"problem_id":"P20692","alias":"TIC 63070427 c","norm":"tic 63070427 c","kind":"name"}
+{"problem_id":"P20698","alias":"TIC 272489533 e","norm":"tic 272489533 e","kind":"name"}
 {"problem_id":"P2071","alias":"FusibleNumber.conj_7_1","norm":"fusiblenumber conj 7 1","kind":"lean_name"}
+{"problem_id":"P20718","alias":"TIC 272836943 b","norm":"tic 272836943 b","kind":"name"}
+{"problem_id":"P20728","alias":"Kepler-523 b","norm":"kepler 523 b","kind":"name"}
 {"problem_id":"P2073","alias":"GiugaSequences.problem9","norm":"giugasequences problem9","kind":"lean_name"}
+{"problem_id":"P20752","alias":"TIC 48448415 b","norm":"tic 48448415 b","kind":"name"}
+{"problem_id":"P20764","alias":"TIC 176685457 b","norm":"tic 176685457 b","kind":"name"}
+{"problem_id":"P20790","alias":"TOI-2379 b","norm":"toi 2379 b","kind":"name"}
+{"problem_id":"P20798","alias":"TIC 151483286 b","norm":"tic 151483286 b","kind":"name"}
+{"problem_id":"P20799","alias":"TOI-332 b","norm":"toi 332 b","kind":"name"}
 {"problem_id":"P2080","alias":"HotSpots.hot_spots_conjecture.variants.strong","norm":"hotspots hot spots conjecture variants strong","kind":"lean_name"}
+{"problem_id":"P20810","alias":"TOI-4898 b","norm":"toi 4898 b","kind":"name"}
+{"problem_id":"P20814","alias":"TIC 126322519 b","norm":"tic 126322519 b","kind":"name"}
+{"problem_id":"P20819","alias":"TIC 305506996 b","norm":"tic 305506996 b","kind":"name"}
 {"problem_id":"P2083","alias":"KleitmanWestProblem.kleitman_west_problem","norm":"kleitmanwestproblem kleitman west problem","kind":"lean_name"}
+{"problem_id":"P20832","alias":"TIC 160708862 b","norm":"tic 160708862 b","kind":"name"}
+{"problem_id":"P20833","alias":"WASP-183 b","norm":"wasp 183 b","kind":"name"}
+{"problem_id":"P20843","alias":"GW190421_213856","norm":"gw190421 213856","kind":"name"}
+{"problem_id":"P20844","alias":"GW190503_185404","norm":"gw190503 185404","kind":"name"}
+{"problem_id":"P20845","alias":"GW190620_030421","norm":"gw190620 030421","kind":"name"}
 {"problem_id":"P2089","alias":"LatinSquare.oddOrderLeq9LatinSquareTransversal","norm":"latinsquare oddorderleq9latinsquaretransversal","kind":"lean_name"}
+{"problem_id":"P20904","alias":"GW230606_004305","norm":"gw230606 004305","kind":"name"}
+{"problem_id":"P20912","alias":"GW231206_233901","norm":"gw231206 233901","kind":"name"}
+{"problem_id":"P20916","alias":"GW240915_045510","norm":"gw240915 045510","kind":"name"}
+{"problem_id":"P20919","alias":"GW240923_000715","norm":"gw240923 000715","kind":"name"}
+{"problem_id":"P20928","alias":"GW250818_020858","norm":"gw250818 020858","kind":"name"}
+{"problem_id":"P20937","alias":"GW230723_101834","norm":"gw230723 101834","kind":"name"}
+{"problem_id":"P20938","alias":"GW231005_091549","norm":"gw231005 091549","kind":"name"}
+{"problem_id":"P20943","alias":"GW231126_010928","norm":"gw231126 010928","kind":"name"}
+{"problem_id":"P20956","alias":"GW240925_005809","norm":"gw240925 005809","kind":"name"}
 {"problem_id":"P2097","alias":"MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_int","norm":"monochromaticquantumgraph eqsystem no solution ge6 ge3 int","kind":"lean_name"}
 {"problem_id":"P2097","alias":"MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3","norm":"monochromaticquantumgraph eqsystem no solution nnreal even ge6 ge3","kind":"lean_name"}
 {"problem_id":"P2097","alias":"MonochromaticQuantumGraph.eqSystem14_no_solution_d3","norm":"monochromaticquantumgraph eqsystem14 no solution d3","kind":"lean_name"}
@@ -908,55 +1612,343 @@
 {"problem_id":"P21","alias":"Erdos21.erdos_21","norm":"erdos21 erdos 21","kind":"lean_name"}
 {"problem_id":"P21","alias":"Erdos21.erdos_21.variants.lower","norm":"erdos21 erdos 21 variants lower","kind":"lean_name"}
 {"problem_id":"P2101","alias":"OneTwoThreeConjecture.one_two_three_conjecture.variants.one_to_five","norm":"onetwothreeconjecture one two three conjecture variants one to five","kind":"lean_name"}
+{"problem_id":"P21010","alias":"GW231102_232433","norm":"gw231102 232433","kind":"name"}
 {"problem_id":"P2103","alias":"PfisterPythagorasNumber.pfister_problem.variants.add_one_le","norm":"pfisterpythagorasnumber pfister problem variants add one le","kind":"lean_name"}
+{"problem_id":"P21068","alias":"GW190701_203306","norm":"gw190701 203306","kind":"name"}
+{"problem_id":"P21084","alias":"GW231226_101520","norm":"gw231226 101520","kind":"name"}
+{"problem_id":"P21092","alias":"GW250131_031041","norm":"gw250131 031041","kind":"name"}
+{"problem_id":"P21126","alias":"GW190424_180648","norm":"gw190424 180648","kind":"name"}
+{"problem_id":"P21137","alias":"GW230517_044807","norm":"gw230517 044807","kind":"name"}
 {"problem_id":"P2115","alias":"SampleCompression.sample_compression_conjecture","norm":"samplecompression sample compression conjecture","kind":"lean_name"}
+{"problem_id":"P21163","alias":"GW250908_143428","norm":"gw250908 143428","kind":"name"}
+{"problem_id":"P21195","alias":"GW230706_104333","norm":"gw230706 104333","kind":"name"}
+{"problem_id":"P21196","alias":"GW230806_204041","norm":"gw230806 204041","kind":"name"}
+{"problem_id":"P21207","alias":"GW240922_142106","norm":"gw240922 142106","kind":"name"}
+{"problem_id":"P21263","alias":"GW240519_012815","norm":"gw240519 012815","kind":"name"}
+{"problem_id":"P21275","alias":"GW250119_190238","norm":"gw250119 190238","kind":"name"}
 {"problem_id":"P2130","alias":"Oesterlé–Masser conjecture","norm":"oesterle masser conjecture","kind":"name"}
+{"problem_id":"P21303","alias":"GW240419_041206","norm":"gw240419 041206","kind":"name"}
 {"problem_id":"P2131","alias":"AgohGiuga.agoh_giuga.variants._1700_le_digits_length_of_isStrongGiuga","norm":"agohgiuga agoh giuga variants 1700 le digits length of isstronggiuga","kind":"lean_name"}
 {"problem_id":"P2131","alias":"AgohGiuga.agoh_giuga.variants.isStrongGiuga_implies_isCarmichael","norm":"agohgiuga agoh giuga variants isstronggiuga implies iscarmichael","kind":"lean_name"}
+{"problem_id":"P21313","alias":"GW241009_084816","norm":"gw241009 084816","kind":"name"}
+{"problem_id":"P21330","alias":"GW230624_214944","norm":"gw230624 214944","kind":"name"}
+{"problem_id":"P21335","alias":"GW231110_040320","norm":"gw231110 040320","kind":"name"}
+{"problem_id":"P21379","alias":"TIC 411188061 b","norm":"tic 411188061 b","kind":"name"}
+{"problem_id":"P21383","alias":"HIP 13467 b","norm":"hip 13467 b","kind":"name"}
+{"problem_id":"P21385","alias":"HD 204941 b","norm":"hd 204941 b","kind":"name"}
+{"problem_id":"P21388","alias":"TIC 219256496 b","norm":"tic 219256496 b","kind":"name"}
+{"problem_id":"P21392","alias":"TIC 242993844 b","norm":"tic 242993844 b","kind":"name"}
+{"problem_id":"P21393","alias":"TIC 68577662 c","norm":"tic 68577662 c","kind":"name"}
+{"problem_id":"P21396","alias":"K2-31 b","norm":"k2 31 b","kind":"name"}
 {"problem_id":"P2140","alias":"Andrica.andrica_conjecture","norm":"andrica andrica conjecture","kind":"lean_name"}
+{"problem_id":"P21400","alias":"TIC 117414377 b","norm":"tic 117414377 b","kind":"name"}
+{"problem_id":"P21401","alias":"TIC 90605642 b","norm":"tic 90605642 b","kind":"name"}
 {"problem_id":"P2141","alias":"ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one","norm":"artinprimitiverootsconjecture artin primitive roots variants part ii power squarefreepart modeq one","kind":"lean_name"}
 {"problem_id":"P2141","alias":"ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one","norm":"artinprimitiverootsconjecture artin primitive roots variants part ii power squarefreepart not modeq one","kind":"lean_name"}
 {"problem_id":"P2141","alias":"ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one","norm":"artinprimitiverootsconjecture conditional artin primitive roots variants part ii power squarefreepart modeq one","kind":"lean_name"}
+{"problem_id":"P21411","alias":"KMT-2023-BLG-0949L b","norm":"kmt 2023 blg 0949l b","kind":"name"}
+{"problem_id":"P21456","alias":"HIP 54779 c","norm":"hip 54779 c","kind":"name"}
+{"problem_id":"P21456","alias":"TIC 23434737 c","norm":"tic 23434737 c","kind":"name"}
+{"problem_id":"P21466","alias":"TOI-2267 c","norm":"toi 2267 c","kind":"name"}
+{"problem_id":"P21474","alias":"WASP-87 b","norm":"wasp 87 b","kind":"name"}
+{"problem_id":"P21479","alias":"HD 219449 b","norm":"hd 219449 b","kind":"name"}
 {"problem_id":"P2148","alias":"BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge","norm":"bergefulkersonconjecture berge fulkerson conjecture variants berge","kind":"lean_name"}
+{"problem_id":"P21495","alias":"TIC 134245358 c","norm":"tic 134245358 c","kind":"name"}
+{"problem_id":"P21507","alias":"KMT-2023-BLG-0119L b","norm":"kmt 2023 blg 0119l b","kind":"name"}
+{"problem_id":"P21528","alias":"TIC 159573063 b","norm":"tic 159573063 b","kind":"name"}
+{"problem_id":"P21536","alias":"TIC 243271945 c","norm":"tic 243271945 c","kind":"name"}
+{"problem_id":"P21538","alias":"Kepler-362 c","norm":"kepler 362 c","kind":"name"}
 {"problem_id":"P2154","alias":"Borsuk.borsuk_conjecture.four.eight_parts","norm":"borsuk borsuk conjecture four eight parts","kind":"lean_name"}
 {"problem_id":"P2154","alias":"Borsuk.borsuk_conjecture.four.nine_parts","norm":"borsuk borsuk conjecture four nine parts","kind":"lean_name"}
+{"problem_id":"P21542","alias":"TIC 123129910 b","norm":"tic 123129910 b","kind":"name"}
+{"problem_id":"P21557","alias":"HD 148193 b","norm":"hd 148193 b","kind":"name"}
 {"problem_id":"P2156","alias":"BrauerKBConjecture.brauer_feit_quadratic_bound","norm":"brauerkbconjecture brauer feit quadratic bound","kind":"lean_name"}
+{"problem_id":"P21567","alias":"ome Ser b","norm":"ome ser b","kind":"name"}
+{"problem_id":"P21572","alias":"TIC 454227159 b","norm":"tic 454227159 b","kind":"name"}
+{"problem_id":"P21573","alias":"HD 75732 b","norm":"hd 75732 b","kind":"name"}
 {"problem_id":"P2158","alias":"Brocard.brocard_conjecture.large_n","norm":"brocard brocard conjecture large n","kind":"lean_name"}
+{"problem_id":"P21589","alias":"HATS-62 b","norm":"hats 62 b","kind":"name"}
+{"problem_id":"P21593","alias":"TIC 326096771 c","norm":"tic 326096771 c","kind":"name"}
+{"problem_id":"P21596","alias":"HIP 17264 d","norm":"hip 17264 d","kind":"name"}
+{"problem_id":"P21598","alias":"HD 8673 b","norm":"hd 8673 b","kind":"name"}
 {"problem_id":"P216","alias":"Erdos216.erdos_216.variants.g5","norm":"erdos216 erdos 216 variants g5","kind":"lean_name"}
+{"problem_id":"P21604","alias":"TIC 16288184 b","norm":"tic 16288184 b","kind":"name"}
+{"problem_id":"P21608","alias":"KMT-2017-BLG-2197L b","norm":"kmt 2017 blg 2197l b","kind":"name"}
+{"problem_id":"P21609","alias":"KMT-2019-BLG-1216L b","norm":"kmt 2019 blg 1216l b","kind":"name"}
+{"problem_id":"P21645","alias":"MOA-2020-BLG-135L b","norm":"moa 2020 blg 135l b","kind":"name"}
+{"problem_id":"P21656","alias":"TOI-2084 b","norm":"toi 2084 b","kind":"name"}
+{"problem_id":"P21662","alias":"TIC 15756231 e","norm":"tic 15756231 e","kind":"name"}
+{"problem_id":"P21666","alias":"HIP 7513 c","norm":"hip 7513 c","kind":"name"}
 {"problem_id":"P2167","alias":"ChowlaLiouvilleConjecture.chowla_liouville_conjecture","norm":"chowlaliouvilleconjecture chowla liouville conjecture","kind":"lean_name"}
+{"problem_id":"P21671","alias":"TIC 301610040 b","norm":"tic 301610040 b","kind":"name"}
+{"problem_id":"P21687","alias":"HD 20794 e","norm":"hd 20794 e","kind":"name"}
+{"problem_id":"P21688","alias":"TIC 32001057 b","norm":"tic 32001057 b","kind":"name"}
+{"problem_id":"P21692","alias":"HIP 27253 b","norm":"hip 27253 b","kind":"name"}
+{"problem_id":"P21696","alias":"HD 75289 b","norm":"hd 75289 b","kind":"name"}
+{"problem_id":"P21698","alias":"HD 17926 b","norm":"hd 17926 b","kind":"name"}
+{"problem_id":"P21698","alias":"TIC 178155732 b","norm":"tic 178155732 b","kind":"name"}
 {"problem_id":"P2170","alias":"CollatzConjecture.not_isMCycle_of_le_91_of_barina","norm":"collatzconjecture not ismcycle of le 91 of barina","kind":"lean_name"}
+{"problem_id":"P21713","alias":"KMT-2024-BLG-2087L b","norm":"kmt 2024 blg 2087l b","kind":"name"}
+{"problem_id":"P21739","alias":"Kepler-626 b","norm":"kepler 626 b","kind":"name"}
+{"problem_id":"P21752","alias":"TIC 219244444 b","norm":"tic 219244444 b","kind":"name"}
+{"problem_id":"P21753","alias":"TIC 408618999 b","norm":"tic 408618999 b","kind":"name"}
+{"problem_id":"P21755","alias":"HIP 57099 b","norm":"hip 57099 b","kind":"name"}
 {"problem_id":"P2176","alias":"CramerConjecture.cramer_conjecture.variants.granville","norm":"cramerconjecture cramer conjecture variants granville","kind":"lean_name"}
+{"problem_id":"P21763","alias":"V1298 Tau b","norm":"v1298 tau b","kind":"name"}
+{"problem_id":"P21767","alias":"TIC 91051152 b","norm":"tic 91051152 b","kind":"name"}
+{"problem_id":"P21771","alias":"TIC 66560666 e","norm":"tic 66560666 e","kind":"name"}
+{"problem_id":"P21775","alias":"TIC 172607132 b","norm":"tic 172607132 b","kind":"name"}
+{"problem_id":"P21778","alias":"HD 196050 b","norm":"hd 196050 b","kind":"name"}
+{"problem_id":"P21787","alias":"HR 858 d","norm":"hr 858 d","kind":"name"}
+{"problem_id":"P21788","alias":"TIC 257392778 b","norm":"tic 257392778 b","kind":"name"}
 {"problem_id":"P2179","alias":"DedekindNumber.M_eq","norm":"dedekindnumber m eq","kind":"lean_name"}
+{"problem_id":"P21791","alias":"KIC 9663113 b","norm":"kic 9663113 b","kind":"name"}
 {"problem_id":"P2180","alias":"DensityHypothesis.density_hypothesis_zeta_zeros","norm":"densityhypothesis density hypothesis zeta zeros","kind":"lean_name"}
+{"problem_id":"P21814","alias":"Kepler-241 c","norm":"kepler 241 c","kind":"name"}
+{"problem_id":"P21817","alias":"Kepler-407 c","norm":"kepler 407 c","kind":"name"}
+{"problem_id":"P21833","alias":"OGLE-2006-BLG-284L A b","norm":"ogle 2006 blg 284l a b","kind":"name"}
 {"problem_id":"P2184","alias":"Dickson.dickson_conjecture","norm":"dickson dickson conjecture","kind":"lean_name"}
 {"problem_id":"P2185","alias":"DiophantineTuple.hasUniqueExtension_of_forall","norm":"diophantinetuple hasuniqueextension of forall","kind":"lean_name"}
+{"problem_id":"P21854","alias":"TIC 183537452 b","norm":"tic 183537452 b","kind":"name"}
+{"problem_id":"P21856","alias":"TIC 95431294 b","norm":"tic 95431294 b","kind":"name"}
+{"problem_id":"P21857","alias":"HIP 7513 d","norm":"hip 7513 d","kind":"name"}
+{"problem_id":"P21862","alias":"EPIC 206215704 b","norm":"epic 206215704 b","kind":"name"}
+{"problem_id":"P21865","alias":"EPIC 212624936 c","norm":"epic 212624936 c","kind":"name"}
+{"problem_id":"P21871","alias":"TIC 53304943 b","norm":"tic 53304943 b","kind":"name"}
+{"problem_id":"P21882","alias":"HIP 17264 f","norm":"hip 17264 f","kind":"name"}
 {"problem_id":"P2189","alias":"EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one","norm":"ellipticcurverank ratellipticcurve 08375 le density rank zero one","kind":"lean_name"}
 {"problem_id":"P2189","alias":"EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree","norm":"ellipticcurverank ratellipticcurve goldfeld conjecture variants squarefree","kind":"lean_name"}
 {"problem_id":"P2189","alias":"EllipticCurveRank.WeierstrassCurve.rank_elkiesKlagsbrun29","norm":"ellipticcurverank weierstrasscurve rank elkiesklagsbrun29","kind":"lean_name"}
+{"problem_id":"P21893","alias":"K2-245 b","norm":"k2 245 b","kind":"name"}
+{"problem_id":"P21912","alias":"Kepler-132 c","norm":"kepler 132 c","kind":"name"}
+{"problem_id":"P21915","alias":"Kepler-1410 b","norm":"kepler 1410 b","kind":"name"}
 {"problem_id":"P2193","alias":"ErdosMoser.erdos_moser_conjecture","norm":"erdosmoser erdos moser conjecture","kind":"lean_name"}
+{"problem_id":"P21930","alias":"Kepler-536 b","norm":"kepler 536 b","kind":"name"}
+{"problem_id":"P21947","alias":"TIC 202426247 b","norm":"tic 202426247 b","kind":"name"}
+{"problem_id":"P21958","alias":"WASP-130 b","norm":"wasp 130 b","kind":"name"}
+{"problem_id":"P21960","alias":"TIC 77031414 b","norm":"tic 77031414 b","kind":"name"}
+{"problem_id":"P21969","alias":"TIC 318042295 b","norm":"tic 318042295 b","kind":"name"}
+{"problem_id":"P21970","alias":"TIC 437695245 c","norm":"tic 437695245 c","kind":"name"}
+{"problem_id":"P21974","alias":"HIP 61300 b","norm":"hip 61300 b","kind":"name"}
+{"problem_id":"P21980","alias":"HD 164595 b","norm":"hd 164595 b","kind":"name"}
+{"problem_id":"P21986","alias":"TIC 261136679 b","norm":"tic 261136679 b","kind":"name"}
+{"problem_id":"P21987","alias":"TIC 174500619 b","norm":"tic 174500619 b","kind":"name"}
+{"problem_id":"P21989","alias":"HD 86264 b","norm":"hd 86264 b","kind":"name"}
+{"problem_id":"P21995","alias":"K2-36 c","norm":"k2 36 c","kind":"name"}
 {"problem_id":"P220","alias":"Erdos220.erdos_220","norm":"erdos220 erdos 220","kind":"lean_name"}
+{"problem_id":"P22004","alias":"Kepler-1027 b","norm":"kepler 1027 b","kind":"name"}
+{"problem_id":"P22012","alias":"TIC 279915941 c","norm":"tic 279915941 c","kind":"name"}
+{"problem_id":"P22019","alias":"TIC 120960812 b","norm":"tic 120960812 b","kind":"name"}
+{"problem_id":"P22031","alias":"Kepler-84 b","norm":"kepler 84 b","kind":"name"}
+{"problem_id":"P22032","alias":"TIC 1528696 b","norm":"tic 1528696 b","kind":"name"}
+{"problem_id":"P22040","alias":"TOI-244 b","norm":"toi 244 b","kind":"name"}
+{"problem_id":"P22044","alias":"TOI-640 b","norm":"toi 640 b","kind":"name"}
+{"problem_id":"P22056","alias":"TIC 432254760 d","norm":"tic 432254760 d","kind":"name"}
+{"problem_id":"P22069","alias":"TIC 176188045 b","norm":"tic 176188045 b","kind":"name"}
 {"problem_id":"P2207","alias":"FibonacciPrimes.fib_primes_infinite","norm":"fibonacciprimes fib primes infinite","kind":"lean_name"}
+{"problem_id":"P22097","alias":"KOI-984 b","norm":"koi 984 b","kind":"name"}
+{"problem_id":"P22099","alias":"Kepler-1062 b","norm":"kepler 1062 b","kind":"name"}
+{"problem_id":"P22113","alias":"TIC 26751240 b","norm":"tic 26751240 b","kind":"name"}
+{"problem_id":"P22115","alias":"Kepler-1939 b","norm":"kepler 1939 b","kind":"name"}
+{"problem_id":"P22116","alias":"TIC 184554636 b","norm":"tic 184554636 b","kind":"name"}
+{"problem_id":"P22124","alias":"Kepler-755 c","norm":"kepler 755 c","kind":"name"}
+{"problem_id":"P22140","alias":"HD 222404 b","norm":"hd 222404 b","kind":"name"}
+{"problem_id":"P22143","alias":"HIP 43587 d","norm":"hip 43587 d","kind":"name"}
+{"problem_id":"P22143","alias":"TIC 332064670 d","norm":"tic 332064670 d","kind":"name"}
+{"problem_id":"P22148","alias":"HD 102956 b","norm":"hd 102956 b","kind":"name"}
+{"problem_id":"P22153","alias":"HIP 74326 b","norm":"hip 74326 b","kind":"name"}
+{"problem_id":"P22157","alias":"HD 196067 c","norm":"hd 196067 c","kind":"name"}
 {"problem_id":"P2216","alias":"GeodeticGraph.strongly_regular_geodetic_infinite","norm":"geodeticgraph strongly regular geodetic infinite","kind":"lean_name"}
+{"problem_id":"P22161","alias":"HD 38529 c","norm":"hd 38529 c","kind":"name"}
+{"problem_id":"P22165","alias":"TIC 229846907 b","norm":"tic 229846907 b","kind":"name"}
+{"problem_id":"P22177","alias":"KMT-2022-BLG-2076L b","norm":"kmt 2022 blg 2076l b","kind":"name"}
+{"problem_id":"P22198","alias":"TIC 137558813 c","norm":"tic 137558813 c","kind":"name"}
+{"problem_id":"P22199","alias":"TIC 399860388 b","norm":"tic 399860388 b","kind":"name"}
+{"problem_id":"P22206","alias":"Kepler-388 b","norm":"kepler 388 b","kind":"name"}
+{"problem_id":"P22206","alias":"TIC 164786156 b","norm":"tic 164786156 b","kind":"name"}
+{"problem_id":"P22209","alias":"Kepler-55 c","norm":"kepler 55 c","kind":"name"}
+{"problem_id":"P22209","alias":"TIC 164884002 c","norm":"tic 164884002 c","kind":"name"}
 {"problem_id":"P2221","alias":"GracefulLabeling.graceful_tree_conjecture","norm":"gracefullabeling graceful tree conjecture","kind":"lean_name"}
+{"problem_id":"P22210","alias":"TIC 274017990 b","norm":"tic 274017990 b","kind":"name"}
+{"problem_id":"P22228","alias":"WISPIT 2 c","norm":"wispit 2 c","kind":"name"}
 {"problem_id":"P2223","alias":"Grimm.grimm_conjecture_weak","norm":"grimm grimm conjecture weak","kind":"lean_name"}
+{"problem_id":"P22241","alias":"GJ 86 b","norm":"gj 86 b","kind":"name"}
+{"problem_id":"P22258","alias":"HIP 111553 c","norm":"hip 111553 c","kind":"name"}
+{"problem_id":"P22264","alias":"TIC 441907126 b","norm":"tic 441907126 b","kind":"name"}
+{"problem_id":"P22265","alias":"TIC 374180079 c","norm":"tic 374180079 c","kind":"name"}
+{"problem_id":"P22268","alias":"TIC 134537478 b","norm":"tic 134537478 b","kind":"name"}
 {"problem_id":"P2227","alias":"Hadamard.HadamardConjecture.variants.167","norm":"hadamard hadamardconjecture variants 167","kind":"lean_name"}
+{"problem_id":"P22274","alias":"KMT-2024-BLG-0349L b","norm":"kmt 2024 blg 0349l b","kind":"name"}
+{"problem_id":"P22278","alias":"KOI-217 b","norm":"koi 217 b","kind":"name"}
+{"problem_id":"P22281","alias":"TIC 121603794 c","norm":"tic 121603794 c","kind":"name"}
+{"problem_id":"P22283","alias":"Kepler-1427 b","norm":"kepler 1427 b","kind":"name"}
+{"problem_id":"P22285","alias":"TIC 279915941 d","norm":"tic 279915941 d","kind":"name"}
+{"problem_id":"P22288","alias":"TIC 273045068 b","norm":"tic 273045068 b","kind":"name"}
+{"problem_id":"P22289","alias":"Kepler-1833 b","norm":"kepler 1833 b","kind":"name"}
 {"problem_id":"P223","alias":"Erdos223.erdos_223","norm":"erdos223 erdos 223","kind":"lean_name"}
+{"problem_id":"P22308","alias":"OGLE-2016-BLG-0007L b","norm":"ogle 2016 blg 0007l b","kind":"name"}
 {"problem_id":"P2231","alias":"HardyLittlewood.not_first_and_secondHardyLittlewoodConjecture","norm":"hardylittlewood not first and secondhardylittlewoodconjecture","kind":"lean_name"}
+{"problem_id":"P22329","alias":"TIC 293607057 b","norm":"tic 293607057 b","kind":"name"}
+{"problem_id":"P22336","alias":"TIC 422679659 c","norm":"tic 422679659 c","kind":"name"}
+{"problem_id":"P22337","alias":"TIC 61397572 c","norm":"tic 61397572 c","kind":"name"}
+{"problem_id":"P22348","alias":"HIP 48711 b","norm":"hip 48711 b","kind":"name"}
+{"problem_id":"P22349","alias":"HIP 50786 b","norm":"hip 50786 b","kind":"name"}
+{"problem_id":"P22349","alias":"TIC 8154501 b","norm":"tic 8154501 b","kind":"name"}
+{"problem_id":"P22353","alias":"TIC 311407476 b","norm":"tic 311407476 b","kind":"name"}
+{"problem_id":"P22371","alias":"KOI-3503 b","norm":"koi 3503 b","kind":"name"}
+{"problem_id":"P22373","alias":"TIC 120962288 b","norm":"tic 120962288 b","kind":"name"}
+{"problem_id":"P22377","alias":"TIC 271881331 b","norm":"tic 271881331 b","kind":"name"}
+{"problem_id":"P22381","alias":"TIC 27687265 b","norm":"tic 27687265 b","kind":"name"}
+{"problem_id":"P22386","alias":"Kepler-520 c","norm":"kepler 520 c","kind":"name"}
+{"problem_id":"P22387","alias":"TIC 123129910 c","norm":"tic 123129910 c","kind":"name"}
+{"problem_id":"P22388","alias":"TIC 122515955 b","norm":"tic 122515955 b","kind":"name"}
 {"problem_id":"P2239","alias":"InverseGalois.inverse_galois_problem.variants.complex_function_field","norm":"inversegalois inverse galois problem variants complex function field","kind":"lean_name"}
+{"problem_id":"P22394","alias":"OGLE-2019-BLG-0304L b","norm":"ogle 2019 blg 0304l b","kind":"name"}
 {"problem_id":"P2240","alias":"Irrational.algebraicIndependent_e_pi","norm":"irrational algebraicindependent e pi","kind":"lean_name"}
+{"problem_id":"P22405","alias":"TIC 257870150 d","norm":"tic 257870150 d","kind":"name"}
+{"problem_id":"P22410","alias":"WASP-36 b","norm":"wasp 36 b","kind":"name"}
+{"problem_id":"P22416","alias":"7 CMa c","norm":"7 cma c","kind":"name"}
+{"problem_id":"P22433","alias":"HD 235088 b","norm":"hd 235088 b","kind":"name"}
+{"problem_id":"P22434","alias":"HIP 2350 b","norm":"hip 2350 b","kind":"name"}
+{"problem_id":"P22435","alias":"HIP 3911 b","norm":"hip 3911 b","kind":"name"}
+{"problem_id":"P22448","alias":"KMT-2019-BLG-1042L b","norm":"kmt 2019 blg 1042l b","kind":"name"}
+{"problem_id":"P22456","alias":"Kepler-1007 b","norm":"kepler 1007 b","kind":"name"}
+{"problem_id":"P22468","alias":"TIC 270611599 b","norm":"tic 270611599 b","kind":"name"}
+{"problem_id":"P22475","alias":"Kepler-605 c","norm":"kepler 605 c","kind":"name"}
+{"problem_id":"P22481","alias":"Kepler-907 b","norm":"kepler 907 b","kind":"name"}
+{"problem_id":"P22482","alias":"Kepler-930 b","norm":"kepler 930 b","kind":"name"}
+{"problem_id":"P22483","alias":"TIC 121395761 b","norm":"tic 121395761 b","kind":"name"}
+{"problem_id":"P22487","alias":"TIC 437039505 b","norm":"tic 437039505 b","kind":"name"}
+{"problem_id":"P22496","alias":"TIC 37770169 b","norm":"tic 37770169 b","kind":"name"}
+{"problem_id":"P22503","alias":"WASP-33 b","norm":"wasp 33 b","kind":"name"}
+{"problem_id":"P22510","alias":"HD 11231 d","norm":"hd 11231 d","kind":"name"}
+{"problem_id":"P22514","alias":"HD 93083 c","norm":"hd 93083 c","kind":"name"}
+{"problem_id":"P22532","alias":"K2-92 b","norm":"k2 92 b","kind":"name"}
+{"problem_id":"P22536","alias":"KMT-2021-BLG-0320L b","norm":"kmt 2021 blg 0320l b","kind":"name"}
+{"problem_id":"P22547","alias":"Kepler-132 d","norm":"kepler 132 d","kind":"name"}
+{"problem_id":"P22547","alias":"TIC 237158274 d","norm":"tic 237158274 d","kind":"name"}
+{"problem_id":"P22555","alias":"Kepler-1948 b","norm":"kepler 1948 b","kind":"name"}
+{"problem_id":"P22564","alias":"Kepler-482 b","norm":"kepler 482 b","kind":"name"}
+{"problem_id":"P22564","alias":"TIC 27987264 b","norm":"tic 27987264 b","kind":"name"}
+{"problem_id":"P22578","alias":"Kepler-953 b","norm":"kepler 953 b","kind":"name"}
+{"problem_id":"P22586","alias":"OGLE-2018-BLG-1185L b","norm":"ogle 2018 blg 1185l b","kind":"name"}
+{"problem_id":"P22613","alias":"TIC 848465592 b","norm":"tic 848465592 b","kind":"name"}
+{"problem_id":"P22619","alias":"HD 134606 b","norm":"hd 134606 b","kind":"name"}
 {"problem_id":"P2262","alias":"LocalUniformization.local_uniformization_of_trdeg_le_three","norm":"localuniformization local uniformization of trdeg le three","kind":"lean_name"}
+{"problem_id":"P22622","alias":"TIC 389757979 c","norm":"tic 389757979 c","kind":"name"}
+{"problem_id":"P22624","alias":"HD 160691 b","norm":"hd 160691 b","kind":"name"}
 {"problem_id":"P2263","alias":"LogRankConjecture.sudakov_tomon_root_rank_bound","norm":"logrankconjecture sudakov tomon root rank bound","kind":"lean_name"}
+{"problem_id":"P22630","alias":"HIP 22826 b","norm":"hip 22826 b","kind":"name"}
+{"problem_id":"P22634","alias":"HD 17926 c","norm":"hd 17926 c","kind":"name"}
+{"problem_id":"P22634","alias":"TIC 178155732 c","norm":"tic 178155732 c","kind":"name"}
+{"problem_id":"P22635","alias":"K2-136 d","norm":"k2 136 d","kind":"name"}
+{"problem_id":"P22658","alias":"TIC 158626833 c","norm":"tic 158626833 c","kind":"name"}
+{"problem_id":"P22661","alias":"Kepler-1986 b","norm":"kepler 1986 b","kind":"name"}
+{"problem_id":"P22662","alias":"TIC 137556626 c","norm":"tic 137556626 c","kind":"name"}
+{"problem_id":"P22670","alias":"2MASS J19383260+4603591 d","norm":"2mass j19383260 4603591 d","kind":"name"}
+{"problem_id":"P22670","alias":"Kepler-451 d","norm":"kepler 451 d","kind":"name"}
+{"problem_id":"P22690","alias":"TOI-5789 d","norm":"toi 5789 d","kind":"name"}
+{"problem_id":"P22723","alias":"TIC 166853853 b","norm":"tic 166853853 b","kind":"name"}
+{"problem_id":"P22728","alias":"HD 93148 b","norm":"hd 93148 b","kind":"name"}
+{"problem_id":"P22747","alias":"Kepler-1542 e","norm":"kepler 1542 e","kind":"name"}
+{"problem_id":"P22759","alias":"TIC 120960812 c","norm":"tic 120960812 c","kind":"name"}
 {"problem_id":"P2277","alias":"Mills.exists'","norm":"mills exists","kind":"lean_name"}
+{"problem_id":"P22770","alias":"TIC 123362050 b","norm":"tic 123362050 b","kind":"name"}
+{"problem_id":"P22782","alias":"TIC 394657039 b","norm":"tic 394657039 b","kind":"name"}
+{"problem_id":"P22785","alias":"TOI-421 c","norm":"toi 421 c","kind":"name"}
+{"problem_id":"P22788","alias":"TIC 87216634 e","norm":"tic 87216634 e","kind":"name"}
+{"problem_id":"P22804","alias":"HIP 13642 A b","norm":"hip 13642 a b","kind":"name"}
+{"problem_id":"P22805","alias":"TIC 210171104 b","norm":"tic 210171104 b","kind":"name"}
+{"problem_id":"P22811","alias":"HIP 38558 b","norm":"hip 38558 b","kind":"name"}
+{"problem_id":"P22813","alias":"TIC 406320735 b","norm":"tic 406320735 b","kind":"name"}
 {"problem_id":"P2282","alias":"MovingSofa.volume_eq_sofaConstant_iff_congruent_gerversSofa","norm":"movingsofa volume eq sofaconstant iff congruent gerverssofa","kind":"lean_name"}
+{"problem_id":"P22820","alias":"K2-249 b","norm":"k2 249 b","kind":"name"}
+{"problem_id":"P22832","alias":"Kepler-136 c","norm":"kepler 136 c","kind":"name"}
+{"problem_id":"P22835","alias":"Kepler-1697 b","norm":"kepler 1697 b","kind":"name"}
+{"problem_id":"P22836","alias":"Kepler-1874 b","norm":"kepler 1874 b","kind":"name"}
+{"problem_id":"P22837","alias":"TIC 270695184 b","norm":"tic 270695184 b","kind":"name"}
+{"problem_id":"P22838","alias":"TIC 270695184 c","norm":"tic 270695184 c","kind":"name"}
+{"problem_id":"P22839","alias":"Kepler-345 c","norm":"kepler 345 c","kind":"name"}
+{"problem_id":"P22841","alias":"Kepler-47 c","norm":"kepler 47 c","kind":"name"}
+{"problem_id":"P22842","alias":"TIC 273377282 b","norm":"tic 273377282 b","kind":"name"}
 {"problem_id":"P2285","alias":"NiemenmaaConjecture.csorgo_abelian_inner_mapping_class_three","norm":"niemenmaaconjecture csorgo abelian inner mapping class three","kind":"lean_name"}
+{"problem_id":"P22859","alias":"TOI-2267 A b","norm":"toi 2267 a b","kind":"name"}
 {"problem_id":"P2287","alias":"NonInnerAutomorphism.gaschutz_hasNonInnerAut_of_card_gt_prime","norm":"noninnerautomorphism gaschutz hasnoninneraut of card gt prime","kind":"lean_name"}
+{"problem_id":"P22875","alias":"TIC 120610833 b","norm":"tic 120610833 b","kind":"name"}
+{"problem_id":"P22889","alias":"pi(1800)","norm":"pi 1800","kind":"name"}
+{"problem_id":"P22897","alias":"ψ(3823)","norm":"ψ 3823","kind":"name"}
+{"problem_id":"P22915","alias":"χc₀(1P)","norm":"χc0 1p","kind":"name"}
+{"problem_id":"P22920","alias":"Tc̅s̅₀*(2870)⁰","norm":"tcs0 2870 0","kind":"name"}
+{"problem_id":"P22928","alias":"Λ(2325)","norm":"λ 2325","kind":"name"}
+{"problem_id":"P22931","alias":"Delta(2950)","norm":"delta 2950","kind":"name"}
+{"problem_id":"P22937","alias":"Xi_b(6333)0","norm":"xi b 6333 0","kind":"name"}
+{"problem_id":"P22959","alias":"P_ccbar(4312)+","norm":"p ccbar 4312","kind":"name"}
+{"problem_id":"P22968","alias":"X(2370)","norm":"x 2370","kind":"name"}
+{"problem_id":"P22972","alias":"Tccc̅c̅(7100)","norm":"tcccc 7100","kind":"name"}
+{"problem_id":"P22975","alias":"Omega_c0","norm":"omega c0","kind":"name"}
+{"problem_id":"P22995","alias":"f_2(1910)","norm":"f 2 1910","kind":"name"}
+{"problem_id":"P23011","alias":"K_2*(1430)","norm":"k 2 1430","kind":"name"}
+{"problem_id":"P23019","alias":"a₁(1640)","norm":"a1 1640","kind":"name"}
+{"problem_id":"P23033","alias":"Σ(3000)","norm":"σ 3000","kind":"name"}
+{"problem_id":"P23035","alias":"Λ(1810)","norm":"λ 1810","kind":"name"}
+{"problem_id":"P23046","alias":"a₄(1970)","norm":"a4 1970","kind":"name"}
+{"problem_id":"P23055","alias":"T_ccbar(4250)+","norm":"t ccbar 4250","kind":"name"}
+{"problem_id":"P23060","alias":"χc₀(3860)","norm":"χc0 3860","kind":"name"}
 {"problem_id":"P2307","alias":"PropertyBNumber.propertyBNumber_one","norm":"propertybnumber propertybnumber one","kind":"lean_name"}
+{"problem_id":"P23075","alias":"K₀*(1430)","norm":"k0 1430","kind":"name"}
+{"problem_id":"P23077","alias":"ω(1650)","norm":"ω 1650","kind":"name"}
+{"problem_id":"P23087","alias":"Omega(2250)-","norm":"omega 2250","kind":"name"}
+{"problem_id":"P23089","alias":"Ξc(2882)","norm":"ξc 2882","kind":"name"}
+{"problem_id":"P23091","alias":"f₂(1810)","norm":"f2 1810","kind":"name"}
+{"problem_id":"P23097","alias":"f_0(2330)","norm":"f 0 2330","kind":"name"}
+{"problem_id":"P23110","alias":"Lambda_c(2880)+","norm":"lambda c 2880","kind":"name"}
+{"problem_id":"P23118","alias":"Upsilon(11020)","norm":"upsilon 11020","kind":"name"}
+{"problem_id":"P23118","alias":"Υ(11020)","norm":"υ 11020","kind":"name"}
+{"problem_id":"P23120","alias":"eta(2225)","norm":"eta 2225","kind":"name"}
+{"problem_id":"P23124","alias":"BJ(5970)","norm":"bj 5970","kind":"name"}
+{"problem_id":"P23138","alias":"Σ(2110)","norm":"σ 2110","kind":"name"}
+{"problem_id":"P23138","alias":"Σ(2160)","norm":"σ 2160","kind":"name"}
+{"problem_id":"P23140","alias":"Lambda_b(6070)0","norm":"lambda b 6070 0","kind":"name"}
+{"problem_id":"P23140","alias":"Λb(6070)⁰","norm":"λb 6070 0","kind":"name"}
 {"problem_id":"P2316","alias":"RefactorableNumber.refactorable_hasDensity_zero","norm":"refactorablenumber refactorable hasdensity zero","kind":"lean_name"}
+{"problem_id":"P23160","alias":"Xi_c(2970)","norm":"xi c 2970","kind":"name"}
+{"problem_id":"P23166","alias":"Pcc̅s(4459)⁰","norm":"pccs 4459 0","kind":"name"}
+{"problem_id":"P23167","alias":"Omega(2109)-","norm":"omega 2109","kind":"name"}
+{"problem_id":"P23168","alias":"K(1460)","norm":"k 1460","kind":"name"}
+{"problem_id":"P23174","alias":"K_4(2500)","norm":"k 4 2500","kind":"name"}
+{"problem_id":"P23183","alias":"f₀(2470)","norm":"f0 2470","kind":"name"}
 {"problem_id":"P232","alias":"Erdos232.erdos_232.variants.acmvz_set","norm":"erdos232 erdos 232 variants acmvz set","kind":"lean_name"}
+{"problem_id":"P23207","alias":"K₂(1770)","norm":"k2 1770","kind":"name"}
+{"problem_id":"P23215","alias":"f₀(2100)","norm":"f0 2100","kind":"name"}
+{"problem_id":"P23229","alias":"rho_3(1690)","norm":"rho 3 1690","kind":"name"}
+{"problem_id":"P23235","alias":"BsJ*(5850)","norm":"bsj 5850","kind":"name"}
+{"problem_id":"P23247","alias":"Delta(2400)","norm":"delta 2400","kind":"name"}
+{"problem_id":"P23262","alias":"Δ(1930)","norm":"δ 1930","kind":"name"}
+{"problem_id":"P23267","alias":"Sigma(2080)","norm":"sigma 2080","kind":"name"}
+{"problem_id":"P23277","alias":"f_2(1430)","norm":"f 2 1430","kind":"name"}
+{"problem_id":"P23290","alias":"Xi_c'+","norm":"xi c","kind":"name"}
+{"problem_id":"P23290","alias":"Ξc′⁺","norm":"ξc","kind":"name"}
 {"problem_id":"P2331","alias":"Selfridge.selfridge_conjecture","norm":"selfridge selfridge conjecture","kind":"lean_name"}
+{"problem_id":"P23311","alias":"HD 47536 c","norm":"hd 47536 c","kind":"name"}
+{"problem_id":"P23318","alias":"HD 63752 b","norm":"hd 63752 b","kind":"name"}
+{"problem_id":"P23328","alias":"HD 68017 A b","norm":"hd 68017 a b","kind":"name"}
 {"problem_id":"P2333","alias":"SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified","norm":"serremultiplicityconjectures intersectionmultiplicity pos of unramified","kind":"lean_name"}
+{"problem_id":"P23331","alias":"KIC 6436029 c","norm":"kic 6436029 c","kind":"name"}
+{"problem_id":"P23333","alias":"OGLE-TR-123 b","norm":"ogle tr 123 b","kind":"name"}
 {"problem_id":"P2334","alias":"SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.chen_shen_yuster","norm":"seymoursecondneighborhoodconjecture seymour second neighborhood conjecture variants chen shen yuster","kind":"lean_name"}
+{"problem_id":"P23341","alias":"ES Cet b","norm":"es cet b","kind":"name"}
+{"problem_id":"P23343","alias":"GAIA DR3 1878822452815621120 b","norm":"gaia dr3 1878822452815621120 b","kind":"name"}
+{"problem_id":"P23348","alias":"OGLE-2013-BLG-0723L B b","norm":"ogle 2013 blg 0723l b b","kind":"name"}
+{"problem_id":"P23358","alias":"V1828 Aql b","norm":"v1828 aql b","kind":"name"}
+{"problem_id":"P23361","alias":"Gl 388 b","norm":"gl 388 b","kind":"name"}
+{"problem_id":"P23364","alias":"83 Leo B d","norm":"83 leo b d","kind":"name"}
+{"problem_id":"P23368","alias":"GJ 581 f","norm":"gj 581 f","kind":"name"}
+{"problem_id":"P23377","alias":"HD 184601 A b","norm":"hd 184601 a b","kind":"name"}
+{"problem_id":"P23379","alias":"HD 45021 b","norm":"hd 45021 b","kind":"name"}
+{"problem_id":"P23379","alias":"HIP 30037 b","norm":"hip 30037 b","kind":"name"}
 {"problem_id":"P2338","alias":"SierpinskiNumber.extended_sierpinski_problem","norm":"sierpinskinumber extended sierpinski problem","kind":"lean_name"}
+{"problem_id":"P23384","alias":"TOI-1861.01","norm":"toi 1861 01","kind":"name"}
+{"problem_id":"P23392","alias":"CPD-64 481 b","norm":"cpd 64 481 b","kind":"name"}
 {"problem_id":"P2340","alias":"SixStandardDeviations.six_standard_deviations.variants.universal_bound","norm":"sixstandarddeviations six standard deviations variants universal bound","kind":"lean_name"}
 {"problem_id":"P2341","alias":"SkewesNumber.skewes_crossover_known_bounds","norm":"skewesnumber skewes crossover known bounds","kind":"lean_name"}
 {"problem_id":"P2345","alias":"SolitaryNumber.is_ten_solitary","norm":"solitarynumber is ten solitary","kind":"lean_name"}
