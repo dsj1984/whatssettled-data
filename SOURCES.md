@@ -2,6 +2,29 @@
 
 Written by the pipeline from the source manifests. Changes made here are overwritten.
 
+## Clay Mathematics Institute
+
+- **Credit:** Clay Mathematics Institute
+- **Home:** <https://www.claymath.org/millennium-problems/>
+- **License:** None stated. No license stated. Problem names, the heading each is listed under and links only. Checked 2026-12-24
+- **Terms:** <https://www.claymath.org/robots.txt>
+- **Kept here:** title, section
+
+## Crescent Claim Index
+
+- **Credit:** Crescent Claim Index, crescentmath.org
+- **Home:** <https://crescentmath.org/claim-index/>
+- **License:** CC-BY-4.0. Checked 2026-12-24
+- **Terms:** <https://crescentmath.org/robots.txt>
+- **Kept here:** title, claimants, events, field, not_shown
+
+## What's Settled curation
+
+- **Credit:** What's Settled, from the pages each entry links to
+- **Home:** <https://github.com/dsj1984/whatssettled/tree/main/curation/evidence>
+- **License:** CC-BY-4.0. Written for this site. Checked 2026-12-24
+- **Kept here:** title, about, by, claimed_on, evidence, findings, not_shown, read_on, recheck_after, role, same_as
+
 ## Erdős problems database
 
 - **Credit:** Erdős problems database contributors
@@ -26,3 +49,19 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://lefttosolve.com/robots.txt>
 - **Copies from:** `formal-conjectures`
 - **Kept here:** title, claimed, collection, kind, prize, solved, subjects
+
+## OpenAI mathematics manuscripts
+
+- **Credit:** OpenAI, openai/math
+- **Home:** <https://github.com/openai/math>
+- **License:** Apache-2.0. Titles, scope notes and links are kept. The manuscripts are not copied. Checked 2026-12-24
+- **Terms:** <https://github.com/openai/math/blob/main/LICENSE>
+- **Kept here:** title, challenges, kind, limits, manuscripts, released, withdrawn_on
+
+## Palomar Registry
+
+- **Credit:** Palomar Registry
+- **Home:** <https://palomar-registry.org>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://palomar-registry.org/about.html>
+- **Kept here:** title, authors, commit, project_path, published_at, repository, status, theorem_names, trust, version
