@@ -201,8 +201,19 @@
   {
    "id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
    "reserved_usd": 0.27887420000000007,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-24T23:22:10.522Z",
+    "input_tokens": 20710,
+    "output_tokens": 683,
+    "usd": 0.04825000000000001
+   },
    "submitted_at": "2026-12-24T22:21:45.167Z"
+  },
+  {
+   "id": "msgbatch_01H2mu8NPTgnqiuSj6u7TzsN",
+   "reserved_usd": 0.27242600000000006,
+   "settled": null,
+   "submitted_at": "2026-12-24T23:22:20.775Z"
   }
  ],
  "cursors": {
@@ -571,7 +582,7 @@
   },
   {
    "abstract": "Bugeaud, Haynes and Velani (2011) resolved a metric version of the $p$-adic Littlewood conjecture. We establish a fully inhomogeneous generalisation of their result, as well as a partially inhomogeneous generalisation of a result of Harrap and Haynes (2013) in the more general mixed setting.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01H2mu8NPTgnqiuSj6u7TzsN",
    "comments": "",
    "paper_id": "arxiv:2610.15809",
    "problem_id": "P512",
@@ -580,42 +591,6 @@
    "rule": "name",
    "stage": "read",
    "title": "A note on the $p$-adic inhomogeneous Littlewood conjecture"
-  },
-  {
-   "abstract": "We examine various applications of logic to $\\mathrm{AW}^*$-algebras, particularly the monotone completeness conjecture. We develop a model theory for $\\mathrm{AW}^*$-algebras equipped with a faithful normalized quasitrace. Using this language, we provide a separable coding which allows us to reduce the finite case of the monotone completeness conjecture to monotone sequential completeness of $\\mathrm{II}_1$ $\\mathrm{AW}^*$-factors. Combining an explicit recursive axiomatization with the completeness theorem for continuous logic, we show that this case of the conjecture, and Kaplansky's problem whether every $\\mathrm{AW}^*$-factor of type $\\mathrm{II}_1$ is a von Neumann algebra, are each equivalent in ZFC to a $Π^0_2$ sentence of arithmetic, so that their answers are the same in every $ω$-model of ZFC. We also consider real $\\mathrm{AW}^*$-algebras. Here the Baer-$*$-ring notion of an abelian projection must be distinguished from commutativity; following the real-operator-algebra terminology we call the former semi-abelian. Handelman's matrix theorem implies that a real $\\mathrm{AW}^*$-algebra with no nonzero central semi-abelian projection has $\\mathrm{AW}^*$ complexification. We answer a number of other open problems in real $\\mathrm{AW}^*$-algebras.",
-   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
-   "comments": "55 pages, comments welcome",
-   "paper_id": "arxiv:2610.17435",
-   "problem_id": "P2082",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Model theory of quasitracial $\\mathrm{AW}^*$-algebras and the absoluteness of monotone completeness"
-  },
-  {
-   "abstract": "Let ${\\mathbb P}^1_{\\mathfrak q}$ be the weighted projective line with coprime weights ${\\mathfrak q}=(q_0,q_1)$ and $L=q_0q_1$. The weighted Veronese map $Φ\\colon {\\mathbb P}^1_{\\mathfrak q}\\to {\\mathbb P}^1$ satisfies $h\\circΦ=L\\,{\\mathfrak s}$. Pulling back Roth's theorem gives the optimal exponent $2L$ for the full rational orbit set. For points represented by coprime integral coordinates, counting suggests the smaller exponent $q_0+q_1$. We formulate this as a conjecture and prove an $S$-adic radical form under the $abc$ conjecture. For ${\\mathfrak q}=(2,3)$ the resulting inequality at the target $[1:1]$ is the coprime Hall-type inequality, and Danilov--Elkies examples show that the exponent $5$ is sharp. We also prove the expected exponent unconditionally over characteristic-zero function fields for constant targets and polynomial approximants, and for almost every real target. A weighted $abc$ formulation is introduced; in signature $(3,2)$ finitely many coefficient pairs are equivalent to $abc$, and weighted Belyi maps transfer this input to arbitrary algebraic targets. Applications include a pullback form of Schmidt's subspace theorem, weighted Thue inequalities, and a counterexample to a naive weighted rescaling of Roth's index construction.",
-   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
-   "comments": "",
-   "paper_id": "arxiv:2610.17589",
-   "problem_id": "P2130",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Roth's theorem on weighted projective lines"
-  },
-  {
-   "abstract": "We settle two conjectures of Berndt and Straub asserting that all nonzero zeros of the generalized Ramanujan polynomials $R_k(x;χ,ψ)$ and $S_{2n}(x;χ,χ)$ lie on the unit circle for real nonprincipal Dirichlet characters. We prove their conjecture for $R_k$. For $S_{2n}$, we prove that at most four nonzero zeros lie off the unit circle, all purely imaginary. If $χ_{163}=\\left(\\frac{\\cdot}{163}\\right)$ is the primitive quadratic character modulo $163$, then $S_6(x;χ_{163},χ_{163})$ has four exceptional zeros, showing that this bound is sharp. This disproves the second conjecture and establishes that the `Riemann hypothesis for period polynomials' can fail for Eisenstein newforms. Further, we introduce a transcendental invariant whose sign determines whether exceptional zeros of $S_{2n}(x;χ,χ)$ occur in all sufficiently large degrees, and show that these zeros converge to transcendental limits off the unit circle. For primitive odd characters, we relate this invariant and these limits to Fekete polynomials.",
-   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
-   "comments": "28 pages",
-   "paper_id": "arxiv:2610.18065",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "On Berndt-Straub conjectures about zeros of generalized Ramanujan polynomials"
   },
   {
    "abstract": "Jin, Milojević, Tomon and Zhang established a powerful recursive estimate relating the positive eigenvalues of a graph whose least eigenvalue is small in absolute value. We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem. Recent results of Janzer, Tomon and Yip allow us to directly transfer least eigenvalue estimates to the corresponding surplus estimates. Using these tools, we fully resolve a conjecture of Räty, Sudakov and Tomon. We show that, for an $n$-vertex graph $G$ with least eigenvalue $λ_n$ and surplus $\\operatorname{sp}(G)$, if $G$ is $ε$-far from all disjoint unions of cliques, then $|λ_n|\\geq Ω_ε(n^{1/4})$ and $\\operatorname{sp}(G)\\geq Ω_ε(n^{5/4})$. Furthermore, we show that when $G$ is $n^{-o(1)}$-far from all disjoint unions of cliques, we have $|λ_n|\\geq n^{1/4 - o(1)}$ and $\\operatorname{sp}(G)\\geq n^{5/4 - o(1)}$. Finally, we show that the surplus of a $K_t$-free graph with $m$ edges is at least $m^{0.614 - o(1)}$ as $m$ tends to infinity.",
@@ -631,7 +606,7 @@
   },
   {
    "abstract": "In 1965, Chowla conjectured that the values of the Liouville function become asymptotically uncorrelated at consecutive natural numbers. Recently, the two-point case is resolved by OpenAI. In 2026, Charamaras and Richter conjectured a generalization of the Chowla conjecture to the asymptotic independence of the consecutive prime Omega functions. In this article, we prove the two-point case of their conjecture. As a consequence, we obtain a dynamical generalization of the two-point Chowla conjecture.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01H2mu8NPTgnqiuSj6u7TzsN",
    "comments": "19 pages",
    "paper_id": "arxiv:2610.16394",
    "problem_id": "P2167",
@@ -640,23 +615,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Dynamical generalizations of the two-point Chowla conjecture"
-  },
-  {
-   "abstract": "Erdős, Odlyzko and Sárközy conjectured that every reduced residue class modulo $q$ contains a product of two primes not exceeding $q$. O. Klurman, A. P. Mangerel and J. Teräväinen (2023) have shown that three primes suffice when $q$ is sufficiently smooth. We study the moduli $q=p^γ$ that are powers of a fixed prime $p$ and we show that the third prime can be taken subpolynomially small. For any $q_\\bullet\\le q$ for which $q_\\bullet\\ge\\exp\\bigl(C(\\log q)^{2/3}(\\log\\log q)^{4/3}\\bigr)$, we give an asymptotic formula for the weighted number of representations of each reduced class as a product of two primes not exceeding $q$ and a third not exceeding~$q_\\bullet$. We also show that the conjecture holds for all but a proportion $\\exp\\bigl(-c(\\log q)^{1/3}(\\log\\log q)^{-1/3}\\bigr)$ of the reduced classes. Here $C$ and $c$ are positive constants that depend only on $p$. Both results are unconditional and they rely on a wide zero-free region with no exceptional zeros for the Dirichlet $L$-functions attached to characters modulo $p^γ$.We also present conditional versions of these results for arbitrary $q$ under a quasi-Riemann hypothesis.",
-   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
-   "comments": "",
-   "paper_id": "arxiv:2610.19597",
-   "problem_id": "P1334",
-   "reading": {
-    "conditional": false,
-    "quote": "We also show that the conjecture holds for all but a proportion $\\exp\\bigl(-c(\\log q)^{1/3}(\\log\\log q)^{-1/3}\\bigr)$ of the reduced classes.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "On the Erdős--Odlyzko--Sárközy conjecture for prime-power moduli"
   },
   {
    "abstract": "We prove that for every choice of five positive masses the planar five-body problem has finitely many central configurations up to similarity. This settles Smale's sixth problem for five bodies in the plane. Albouy and Kaloshin proved it for masses outside a closed algebraic subset of codimension two. We follow their method. Infinitely many central configurations would give an algebraic curve of complex solutions. At the places at infinity of the curve the valuations of the mutual distances must balance. We determine the possible valuation vectors at all positive masses, together with the mass conditions under which each can occur. We treat limits in which four bodies form a cluster of zero potential energy by expanding the potential, which is constant along the curve, at a place. This excludes, at every positive mass, one of the two diagrams in which such clusters occur, and part of the other. The same expansion excludes one further diagram at every positive mass. What remains is an exact analysis, by computer algebra, of the sets of mass conditions that can hold together at positive masses. Exact rational certificates show that the balance fails under each of them, except on a few one-parameter families of masses, which we treat separately. On the rays through $(1,4,4,4,4)$ and $(1,1,4,4,4)$ the certificates do not apply. On the first ray they cannot apply: there the complex equations have a continuum of solutions, as Albouy and Kaloshin observed. On these rays we count the real central configurations: there are 306 and 294 up to orientation-preserving similarity. The certificates, the programs that check them and a proof of the theorem in the Lean proof assistant are available.",
@@ -708,7 +666,7 @@
   },
   {
    "abstract": "Combining local boundary analysis, algebraic curves and the computational statements specified in the appendix, we prove that the planar Newtonian five-body problem has finitely many central configurations up to rotation, translation and scaling for every choice of positive masses. This gives the five-body statement of Smale's sixth problem. We use the singular-sequence classification of Albouy and Kaloshin and resolve the corresponding boundary equations through weighted blow-up charts, rank calculations and local compatibility conditions. For the two remaining diagrams, we prove that the product $Δ$ of all squared mutual distances vanishes. On a hypothetical solution curve containing a positive arc, a pole of a four-product therefore gives a zero of $Δ$. A pole of $Δ$ elsewhere on the completed curve, together with $Δ^4=\\prod_{i<j}p_{ij}$, then contradicts the same local vanishing result. The computational statements for Diagrams~2, 3 and~6 involve exact algebra, interval arithmetic and ball arithmetic.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01H2mu8NPTgnqiuSj6u7TzsN",
    "comments": "89 pages. The initial version of this paper was submitted to arXiv on October 5, 2026 (submission ID: 8179056). Shortly thereafter, arXiv:2610.13100 and arXiv.2610.28168 appeared reporting identical results",
    "paper_id": "arxiv:2610.16107",
    "problem_id": "P2121",
@@ -756,19 +714,24 @@
   },
   {
    "abstract": "Let lambda(n) denote the infimum of -min_x sum_{a in A} cos(ax) over all sets A of n positive integers. While the classical Sidon-difference construction yields lambda(n) <= (1 + o(1))sqrt(n/2), we construct sets achieving a leading constant of 1/2: lambda(n) <= (1/2)sqrt(n) + O(n^(1/4)sqrt(log n)), establishing limsup_{n->infinity} lambda(n)/sqrt(n) <= 1/2. This construction combines a two-sided Sidon square identity, a Singer difference set, a Fejer-kernel majorant, a parity-biased deletion, and an exact-cardinality probabilistic selection. We also provide an L^4 criterion and a multiplicity bound constraining any construction with a smaller leading constant. In the opposite direction, we incorporate the L^1 norm into Bedert's boundary estimate with an explicit constant, yielding two lower bounds for f_A(x) = sum_{a in A} cos(ax): (1) -min f_A >= cn^(1/4) for every n-element set A subset of [1, Cn]; and (2) (-min f_A)^3 ||f_A||_1^2 >= cn for every n-element set A subset of N. The second bound recovers the 1/5 exponent of Bedert and Shankar and improves it whenever ||f_A||_1 is small relative to -min f_A. Numerical values of the construction are reported up to |A| = 25,440.",
-   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
+   "batch_id": "msgbatch_01H2mu8NPTgnqiuSj6u7TzsN",
    "comments": "",
    "paper_id": "arxiv:2610.17160",
    "problem_id": "P510",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "we construct sets achieving a leading constant of 1/2: lambda(n) <= (1/2)sqrt(n) + O(n^(1/4)sqrt(log n)), establishing limsup_{n->infinity} lambda(n)/sqrt(n) <= 1/2",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A Half-Constant Upper Bound for Chowla's Cosine Problem"
   },
   {
    "abstract": "We prove the Erdős matching conjecture for every fixed $k\\ge3$, all sufficiently large $s$, and every $n\\ge k(s+1)$. In this range, the maximum number of edges in an $n$-vertex $k$-uniform hypergraph containing no $s+1$ pairwise disjoint edges is \\[ \\max\\left\\{ \\binom{k(s+1)-1}{k}, \\binom nk-\\binom{n-s}{k} \\right\\}, \\] and every extremal family consists either of all $k$-sets meeting a fixed $s$-set or of all $k$-sets contained in a fixed $(k(s+1)-1)$-set. We also establish uniform cover--clique stability across the transition between these two constructions. The proof is driven by the resolution of a conjecture of Łuczak, Mieczkowska and Šileikis on the maximum tail probability of sums of nonnegative independent and identically distributed random variables. Specifically, for every integer $k\\ge1$ and every real $0\\le x\\le1/k$, we prove \\[ \\sup_{\\mathbb{E} X_1\\le x}\\Pr(X_1+\\cdots+X_k\\ge1) =\\max\\{1-(1-x)^k,(kx)^k\\}, \\] where the supremum is taken over all nonnegative i.i.d. random variables $X_1,\\ldots,X_k$. We also determine the supremum and characterize all maximizing Borel distributions for every $k\\ge1$ and $x\\ge0$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01H2mu8NPTgnqiuSj6u7TzsN",
    "comments": "",
    "paper_id": "arxiv:2610.16203",
    "problem_id": "P1020",
