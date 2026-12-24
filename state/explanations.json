@@ -109,6 +109,61 @@
     "usd": 0.084098
    },
    "submitted_at": "2026-12-24T01:42:21.461Z"
+  },
+  {
+   "id": "msgbatch_012CJUuqRi1QzaLyt8tQ7gQU",
+   "reserved_usd": 3.764608,
+   "settled": {
+    "at": "2026-12-24T01:59:06.099Z",
+    "input_tokens": 173318,
+    "output_tokens": 44745,
+    "usd": 0.794086
+   },
+   "submitted_at": "2026-12-24T01:57:04.514Z"
+  },
+  {
+   "id": "msgbatch_014QG5kTsBwcrp6jAPgfjUY6",
+   "reserved_usd": 3.8109040000000003,
+   "settled": {
+    "at": "2026-12-24T02:01:07.858Z",
+    "input_tokens": 177343,
+    "output_tokens": 27249,
+    "usd": 0.627176
+   },
+   "submitted_at": "2026-12-24T01:59:06.402Z"
+  },
+  {
+   "id": "msgbatch_01NVRyQjAXXkjoSszXuUa4vc",
+   "reserved_usd": 2.7878899999999995,
+   "settled": {
+    "at": "2026-12-24T02:04:09.887Z",
+    "input_tokens": 156829,
+    "output_tokens": 33049,
+    "usd": 0.644148
+   },
+   "submitted_at": "2026-12-24T02:01:08.102Z"
+  },
+  {
+   "id": "msgbatch_01GDYgJnM4NJMx3NPNegKfy7",
+   "reserved_usd": 2.383226,
+   "settled": {
+    "at": "2026-12-24T02:07:12.115Z",
+    "input_tokens": 118072,
+    "output_tokens": 14329,
+    "usd": 0.379434
+   },
+   "submitted_at": "2026-12-24T02:04:10.156Z"
+  },
+  {
+   "id": "msgbatch_014seFkM3mDV4crtUUrnKgKE",
+   "reserved_usd": 0.389494,
+   "settled": {
+    "at": "2026-12-24T02:09:13.767Z",
+    "input_tokens": 26662,
+    "output_tokens": 2325,
+    "usd": 0.076574
+   },
+   "submitted_at": "2026-12-24T02:07:12.375Z"
   }
  ],
  "dropped": [
@@ -329,6 +384,507 @@
    "notes": [],
    "pack_sha256": "18883c671800053d02f4d1a79835d932d38649cdaa12e57e916a900f7622c935",
    "usd": 0.172558
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "2c09afafae2cc113ed4f5e286d764b51e8bb1d886b574092b786fa051717a0d5",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/3.lean"
+    }
+   ],
+   "explanation_id": "P3.en.v1",
+   "notes": [],
+   "pack_sha256": "0a9b2c5d5d663e2a38fb53a6acc85a750fbae1ed7e3b647686fbb3439eb50daa",
+   "usd": 0.047598
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "977734225f48f5b98a4b7b3c28d702865e5018066eb212f8b12fc822bf7c3e17",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/18.lean"
+    }
+   ],
+   "explanation_id": "P18.en.v1",
+   "notes": [],
+   "pack_sha256": "6e5103c34675394a312c95e29d9409d24b3e1c02f91061367fdc3e4c6402366d",
+   "usd": 0.08041999999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8ade36a90106e67dec8cc20b17be7683c13f57d6bc2113c5ba9f180a3395c8b7",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/21.lean"
+    }
+   ],
+   "explanation_id": "P21.en.v1",
+   "notes": [],
+   "pack_sha256": "ca7009f510ba0c885429c7dc2f195b256aec7f3a2823934fff3d51016cb178aa",
+   "usd": 0.053419999999999995
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "5fdca19d5c029fccf050dd6e9d519b223043edf535bbb4c4619db779b2515a83",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/74.lean"
+    }
+   ],
+   "explanation_id": "P74.en.v1",
+   "notes": [],
+   "pack_sha256": "eadca8c81e58bfeded7c2af9cb875b29960d7673d4d73cbe4a50b764e25b9ff7",
+   "usd": 0.03907
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8dfeed158e01ff078f76d934d91bed3a05b295949fe3b91bf425d24633ae23b5",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/94.lean"
+    }
+   ],
+   "explanation_id": "P94.en.v1",
+   "notes": [],
+   "pack_sha256": "49bd3e0f6c57a5bf7670f0d37f145c3dfea87f80bb33484e9f814fbbe37b5ff5",
+   "usd": 0.050976
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "f6c1cab90d0c23f079d4eb3d70619f84a3dff8700351d7a9999f2455d0d06d37",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/123.lean"
+    }
+   ],
+   "explanation_id": "P123.en.v1",
+   "notes": [],
+   "pack_sha256": "13e7b9c3def4e11e9a8c7433fa8f97ebe1f55f2dab9a62a15f3f1fe30a7fee9f",
+   "usd": 0.047304
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1f8dfc8e36f01409ed4bfa7fcde70f5bcef9e1dcf3b2d8d564b6e21bf02748f7",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/JacobianConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392859999",
+     "sha256": "713a7642834cb07bed1a9ee2adf4adb5a08c86729b81cccd55312bbe85105bd8",
+     "title": "Wikipedia: Jacobian conjecture",
+     "url": "https://en.wikipedia.org/wiki/Jacobian_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1385655685",
+     "sha256": "8986a9098f1e0d6e31d954a6990d8bc58898c187f943912c28e0ca3918647309",
+     "title": "Wikipedia: Jacobian matrix and determinant",
+     "url": "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant"
+    }
+   ],
+   "explanation_id": "P2241.en.v1",
+   "notes": [],
+   "pack_sha256": "3cce044420400a3f3de82c3a2edbe40cc949c9b57e394c9894919a27626ee9c5",
+   "usd": 0.165938
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "7c9094d6659110ab8ad1a633ad2466d790fd5e3ed5c8a5c90b8a2210455a9dfe",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/70.lean"
+    }
+   ],
+   "explanation_id": "P70.en.v1",
+   "notes": [],
+   "pack_sha256": "fdc2041dbb2c93a7e70fa4e2bb9e528a2771f0525241f052914e27ec50ce6e8c",
+   "usd": 0.111976
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "468b1ef671e530204020d48ffadb86dd3f60b7152aae3724e6a07ce3b5f6841f",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BealConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392913241",
+     "sha256": "c63176a1c6b0a3a0e4a9e601abef035d475e7f8c6887f65543cc651109a04c52",
+     "title": "Wikipedia: Beal conjecture",
+     "url": "https://en.wikipedia.org/wiki/Beal_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392990270",
+     "sha256": "bb6cc7aba3d6f0b12a76de655b24cedd01512167bbb986b72d8e814cf3ff46d6",
+     "title": "Wikipedia: Fermat's Last Theorem",
+     "url": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+    }
+   ],
+   "explanation_id": "P2145.en.v1",
+   "notes": [],
+   "pack_sha256": "b3dca2eb65207f863540f4f74a96b85c2a527bfb603049aca4cfe8d3b3c11217",
+   "usd": 0.15423
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "080825cd518673440d846a456a9bddb41a4521caf32e50959309f06a4e2497f2",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/Poincare.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391848875",
+     "sha256": "72db23918fa0541c4e709102db8f20735896b6352b6a4426316fc31898a2cae2",
+     "title": "Wikipedia: Generalized Poincaré conjecture",
+     "url": "https://en.wikipedia.org/wiki/Generalized_Poincar%C3%A9_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1391231224",
+     "sha256": "5a2d11091737322b1963770d147dfd8d80236e2579ebf189a5d3c2e5cab8a863",
+     "title": "Wikipedia: Exotic sphere",
+     "url": "https://en.wikipedia.org/wiki/Exotic_sphere"
+    }
+   ],
+   "explanation_id": "P1582.en.v1",
+   "notes": [],
+   "pack_sha256": "869af3123ffc43cddfb1cc2708756039148b03b0880cfa7d8391a377e4a2d372",
+   "usd": 0.164346
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "ab195b74e3b56195cfb986719062fb579b2db75980a33ea804cb553ae9546661",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TwinPrimes.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391529724",
+     "sha256": "35877c13a806627f7685bd2bd1fad9c300a2e3b2e35381399a6da6e530eada37",
+     "title": "Wikipedia: Twin prime",
+     "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1357581813",
+     "sha256": "73facf0abd62d2593953a188c004e0ac9672d148653f9855da8121677e70033b",
+     "title": "Wikipedia: Landau's problems",
+     "url": "https://en.wikipedia.org/wiki/Landau's_problems"
+    }
+   ],
+   "explanation_id": "P2368.en.v1",
+   "notes": [],
+   "pack_sha256": "66b6753fd20af8bff0adefd0949dec07a713e487632732fcf9c9f1dfd39ab330",
+   "usd": 0.129352
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "46dd6bb1e50245923949ebdd013108d85b562ed80da304cf36236351ea73c5d5",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GoldbachConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391972455",
+     "sha256": "342763c3283d22ce70a9ed7c7c19fe015ffa573e40848bda5ca8016ece8f7b07",
+     "title": "Wikipedia: Goldbach's conjecture",
+     "url": "https://en.wikipedia.org/wiki/Goldbach's_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1357581813",
+     "sha256": "73facf0abd62d2593953a188c004e0ac9672d148653f9855da8121677e70033b",
+     "title": "Wikipedia: Landau's problems",
+     "url": "https://en.wikipedia.org/wiki/Landau's_problems"
+    }
+   ],
+   "explanation_id": "P2218.en.v1",
+   "notes": [],
+   "pack_sha256": "fe3d50fe4610cb7b0835308b038585442327af03aff4666fca2610296c360dcc",
+   "usd": 0.168522
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1cc345f5c2b9516ddb2c038fe0b94eb70f61307c2c2ea5975c58c6be720f42ab",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/36.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1373751234",
+     "sha256": "d28b8d970c57be6b74fe25b8aceff05b3ccab6e7416a92b4a3c0e04364970a17",
+     "title": "Wikipedia: Minimum overlap problem",
+     "url": "https://en.wikipedia.org/wiki/Minimum_overlap_problem"
+    }
+   ],
+   "explanation_id": "P36.en.v1",
+   "notes": [],
+   "pack_sha256": "c0f81c36ae2610897cd66e89df6189ed1e069a7f2da6bc443612a735905a7352",
+   "usd": 0.148504
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3892edfe7620d037539bf11ecd493d45fdbbe65dd15448893574b22dd81f4961",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/60.lean"
+    }
+   ],
+   "explanation_id": "P60.en.v1",
+   "notes": [],
+   "pack_sha256": "64c63137654d800d2be5ff13f01211ad2d1ea617aa3c130564743888a63f4d9a",
+   "usd": 0.10652800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "35449c1f254d580c6647398df7628fdb500ee9b83687174595ad0c1d1b5044c2",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/81.lean"
+    }
+   ],
+   "explanation_id": "P81.en.v1",
+   "notes": [],
+   "pack_sha256": "dce21a13f5f57369b44b1870f4b18551cf52cdc779ec73bcb9dc005e91b859c8",
+   "usd": 0.088838
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "4e098d6273f2164e02c19decbb757bd8d09a2912d1327e28fb5dfd059a896822",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/96.lean"
+    }
+   ],
+   "explanation_id": "P96.en.v1",
+   "notes": [],
+   "pack_sha256": "c9e2b3cb370ec6fa3f5882364c2cc6182caf5bf044b4aa2e72bd44d715befa11",
+   "usd": 0.074404
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "9132a9c2239bcfeae20e565714b8b4958cec33dcd28179b389c0a50f6de0bb66",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/111.lean"
+    }
+   ],
+   "explanation_id": "P111.en.v1",
+   "notes": [],
+   "pack_sha256": "d9947bc8d2a3e87f57a575557d430676911b8da0a20a1bdc503aa649b0177b12",
+   "usd": 0.14965799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e214235bf0f735a3c8cbec784c31a682940f3cd7501d6a57cb5c7b892e2bd9f4",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/117.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2611.15068v1",
+     "sha256": "7a6875aa819921cb137fc6c13c6dc0d0ba5c19b6d3e7e1f54b6eb96d60cbfa47",
+     "title": "arXiv: Abelian covers and the index of the centre in a group",
+     "url": "https://arxiv.org/abs/2611.15068v1"
+    }
+   ],
+   "explanation_id": "P117.en.v1",
+   "notes": [],
+   "pack_sha256": "55c8210d85b7b5b8a3a938df3c31a66c2d178153881eda0cc48397a9987657c5",
+   "usd": 0.173384
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "75a25dddc70fd1477c6fc6c018116a41c20ae3116ed0d85af959712a8669e655",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/130.lean"
+    }
+   ],
+   "explanation_id": "P130.en.v1",
+   "notes": [],
+   "pack_sha256": "2d6bb2a0162288e82d399a8d144e815cec06a45b32cfc99613f4697ad6aca52d",
+   "usd": 0.072314
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8262c0e89286793c0dbfa8e7ab402c2f09da34d7dad93677d828bd605d9186de",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/BSD.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392957658",
+     "sha256": "82913570349a8097d93da93bf95eb3a9370cbb55313be38fc1e44b1ad4c2b460",
+     "title": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+     "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392024919",
+     "sha256": "508835e0a4f5a01f8aaa1b24a486ed4e5a2a5203e3b105af74631f2f23710f12",
+     "title": "Wikipedia: Elliptic curve",
+     "url": "https://en.wikipedia.org/wiki/Elliptic_curve"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392648559",
+     "sha256": "1bb8e48cc78e5b99ed5af19c28f845b639a3f6bbb861101846c83a0551bec8ec",
+     "title": "Wikipedia: Congruent number",
+     "url": "https://en.wikipedia.org/wiki/Congruent_number"
+    },
+    {
+     "id": "wikipedia-4",
+     "kind": "reference",
+     "revision": "1391194293",
+     "sha256": "6ce66b478a38ff3732cb27018760824c45900d729ded2f63aaba0a8ccd2f39fa",
+     "title": "Wikipedia: Elliptic-curve cryptography",
+     "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+    }
+   ],
+   "explanation_id": "P1580.en.v2",
+   "notes": [],
+   "pack_sha256": "45f90cbf96b582c706897f66968cc8dd2b6d716f59e9f1aecd2deb5e411d8dfe",
+   "usd": 0.32841600000000004
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "ae263d158ddd47c97122f206aa2f6b96fca7aba509e54c0737c05160058eadd3",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/59.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1309.2927v3",
+     "sha256": "f5ee1bbdaa23719e6094a9f9fb5cdff1e286f9e5977ef56b4f4349cfe73c1deb",
+     "title": "arXiv: The number of $C_{2l}$-free graphs",
+     "url": "https://arxiv.org/abs/1309.2927v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2610.39595v1",
+     "sha256": "50f09801534822c278b7575e773d46d716c4c40f7a5c5f6c99c0493788370b13",
+     "title": "arXiv: The number of $C_4$-free graphs",
+     "url": "https://arxiv.org/abs/2610.39595v1"
+    }
+   ],
+   "explanation_id": "P59.en.v1",
+   "notes": [],
+   "pack_sha256": "7ef4944a81fcaa413a1495aa08d6e995a9805aaf37c47861f25f091ee1a11afe",
+   "usd": 0.16621999999999998
   }
  ]
 }
