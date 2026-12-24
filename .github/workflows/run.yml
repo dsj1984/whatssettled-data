@@ -53,6 +53,14 @@ jobs:
           ACCEPT: ${{ inputs.accept }}
           ALERTS_TOKEN: ${{ github.token }}
         run: pnpm ingest --data ../data --accept "$ACCEPT"
+      # Both work from the saved records. If one fails, nothing of this run is
+      # committed, and the next run reads the sources again.
+      - name: Match entries across sources
+        working-directory: code
+        run: pnpm resolve --data ../data
+      - name: Compute disagreements and headlines
+        working-directory: code
+        run: pnpm derive --data ../data
       - name: Commit
         working-directory: data
         env:
