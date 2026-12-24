@@ -65,6 +65,50 @@
     "usd": 0.027576
    },
    "submitted_at": "2026-12-24T01:25:24.249Z"
+  },
+  {
+   "id": "msgbatch_01BtaiGACX5rHqQWcdYofGDG",
+   "reserved_usd": 0.6185700000000001,
+   "settled": {
+    "at": "2026-12-24T01:38:17.561Z",
+    "input_tokens": 55075,
+    "output_tokens": 7378,
+    "usd": 0.18393
+   },
+   "submitted_at": "2026-12-24T01:36:15.786Z"
+  },
+  {
+   "id": "msgbatch_01CbEMcR5buRzTxbRorQfdd3",
+   "reserved_usd": 0.6287,
+   "settled": {
+    "at": "2026-12-24T01:40:19.540Z",
+    "input_tokens": 57349,
+    "output_tokens": 5783,
+    "usd": 0.172528
+   },
+   "submitted_at": "2026-12-24T01:38:17.725Z"
+  },
+  {
+   "id": "msgbatch_01BTSt5TM5ALmrkFD2EUiim4",
+   "reserved_usd": 0.632908,
+   "settled": {
+    "at": "2026-12-24T01:42:21.315Z",
+    "input_tokens": 59441,
+    "output_tokens": 6813,
+    "usd": 0.187012
+   },
+   "submitted_at": "2026-12-24T01:40:19.690Z"
+  },
+  {
+   "id": "msgbatch_014Ymf8956wi5gDPTqDKQTQ6",
+   "reserved_usd": 0.405306,
+   "settled": {
+    "at": "2026-12-24T01:44:23.051Z",
+    "input_tokens": 33199,
+    "output_tokens": 1770,
+    "usd": 0.084098
+   },
+   "submitted_at": "2026-12-24T01:42:21.461Z"
   }
  ],
  "dropped": [
@@ -162,6 +206,129 @@
    ],
    "pack_sha256": "0147383c0caf05813faa58dbbef272ec2eb0376effd9ee7ad500877c8a82f225",
    "usd": 0.105244
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "600baa7462f3841b9d0965925a377c1c44fc0fa8a3b55f48d0d0385ec74d328c",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/RiemannHypothesis.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393058792",
+     "sha256": "5ab35414d5093c94d7e068e48d1541f8b56ed491f295bf2dd7780f39b2f9502e",
+     "title": "Wikipedia: Riemann hypothesis",
+     "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392386362",
+     "sha256": "c9665154cf4be4dca25ef42103b814ffd06cb470a34312838615a46591ec7a21",
+     "title": "Wikipedia: Prime number theorem",
+     "url": "https://en.wikipedia.org/wiki/Prime_number_theorem"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1389647489",
+     "sha256": "68d51815c0450569d27cd1c3d3589ca113ebfc751a91be7e11cb30fa4a43dac0",
+     "title": "Wikipedia: Prime number",
+     "url": "https://en.wikipedia.org/wiki/Prime_number"
+    },
+    {
+     "id": "wikipedia-4",
+     "kind": "reference",
+     "revision": "1392959076",
+     "sha256": "4f41238164502fcea3cf36d203b704a1391c6fff2f3ff9b3385cfafa47678b19",
+     "title": "Wikipedia: Generalized Riemann hypothesis",
+     "url": "https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis"
+    },
+    {
+     "id": "wikipedia-5",
+     "kind": "reference",
+     "revision": "1392282825",
+     "sha256": "7506be57528cdbec9fe99e7afc18d530efeb407766562c90aea978f22120c8e9",
+     "title": "Wikipedia: Dedekind zeta function",
+     "url": "https://en.wikipedia.org/wiki/Dedekind_zeta_function"
+    }
+   ],
+   "explanation_id": "P1584.en.v1",
+   "notes": [],
+   "pack_sha256": "864e88357864ce4bf4c8e5ca4edbec05f10aa0a869bc218de13a6ad7df7d545d",
+   "usd": 0.19455
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "14c4d479c3d05b82a1f1bb1bdf8361a9a0115d44c3b6836c0228a9a4e6708759",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/NavierStokes.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392796373",
+     "sha256": "41db73e74576d0b1d35fdf3e0b2f8f4c3b7365eb16660bfd04b89bb52a2435d4",
+     "title": "Wikipedia: Navier–Stokes existence and smoothness",
+     "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392796627",
+     "sha256": "a5a52e6b761d9076bd386f95b92c47050133cd3635bc33ce0479ab1e7083da67",
+     "title": "Wikipedia: Navier–Stokes equations",
+     "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations"
+    }
+   ],
+   "explanation_id": "P1581.en.v1",
+   "notes": [],
+   "pack_sha256": "bf6b383cecbfee13c029c4d69d37c685668ac984f163739bcc0fc1c1d60a448c",
+   "usd": 0.26045999999999997
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "d8636a9e686f0eb9eb76e9f94e572489296728fb8ef8079eb89270ce35ae7a53",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ABC.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392685694",
+     "sha256": "13d15dbcb54fe38076b40a1033eb8998ab179257705eccd7ffe67afb6a51f30a",
+     "title": "Wikipedia: Abc conjecture",
+     "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1382507155",
+     "sha256": "8f76002e449a5b73ef48d843a87789a11461bd24410329b1dfad13545ccc9605",
+     "title": "Wikipedia: Radical of an integer",
+     "url": "https://en.wikipedia.org/wiki/Radical_of_an_integer"
+    }
+   ],
+   "explanation_id": "P2130.en.v1",
+   "notes": [],
+   "pack_sha256": "18883c671800053d02f4d1a79835d932d38649cdaa12e57e916a900f7622c935",
+   "usd": 0.172558
   }
  ]
 }
