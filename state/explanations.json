@@ -230,6 +230,54 @@
     "usd": 0.04853
    },
    "submitted_at": "2026-12-24T02:45:34.242Z"
+  },
+  {
+   "id": "msgbatch_012Mn9xnS64RG5fZZRpqH6Kb",
+   "reserved_usd": 2.0581704000000003,
+   "round": "texts",
+   "settled": {
+    "at": "2026-12-24T17:19:52.739Z",
+    "input_tokens": 113040,
+    "output_tokens": 21361,
+    "usd": 0.43968999999999997
+   },
+   "submitted_at": "2026-12-24T17:17:48.024Z"
+  },
+  {
+   "id": "msgbatch_01B1N5XndfDz5Fsi8vxp93AM",
+   "reserved_usd": 2.0861632,
+   "round": "texts",
+   "settled": {
+    "at": "2026-12-24T17:22:02.315Z",
+    "input_tokens": 115309,
+    "output_tokens": 10890,
+    "usd": 0.339518
+   },
+   "submitted_at": "2026-12-24T17:19:55.710Z"
+  },
+  {
+   "id": "msgbatch_013dqLuXnYmYaJ21QdKUhH9Z",
+   "reserved_usd": 1.477663,
+   "round": "texts",
+   "settled": {
+    "at": "2026-12-24T17:24:10.142Z",
+    "input_tokens": 89091,
+    "output_tokens": 14927,
+    "usd": 0.327452
+   },
+   "submitted_at": "2026-12-24T17:22:05.387Z"
+  },
+  {
+   "id": "msgbatch_01Ty3U76tPRbfnaepKZ8YFrR",
+   "reserved_usd": 1.4560392,
+   "round": "texts",
+   "settled": {
+    "at": "2026-12-24T17:25:16.353Z",
+    "input_tokens": 77215,
+    "output_tokens": 6618,
+    "usd": 0.22061000000000003
+   },
+   "submitted_at": "2026-12-24T17:24:15.057Z"
   }
  ],
  "dropped": [
@@ -1192,6 +1240,314 @@
    "notes": [],
    "pack_sha256": "55c8210d85b7b5b8a3a938df3c31a66c2d178153881eda0cc48397a9987657c5",
    "usd": 0.21769000000000002
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "74a0643587b35ecf761d7a7eabd2ffbcb18203d51af24f23df4d45ab73a0be86",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MovingSofa.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392990810",
+     "sha256": "d033ddd5de6569a9089517390e07aa1aa9fde27ef3b91dccf27d21013e392e93",
+     "title": "Wikipedia: Moving sofa problem",
+     "url": "https://en.wikipedia.org/wiki/Moving_sofa_problem"
+    }
+   ],
+   "explanation_id": "P2282.en.v1",
+   "notes": [],
+   "pack_sha256": "fd73406cd035fc7d64d4912df7b516dfbf03a00e036d642b1da913b15cdd3523",
+   "usd": 0.091286
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "867dd803d7f85f550902123ffb886d1d3b67b309655b6c1555576291d860a23a",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/RamseyNumbers.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1373140603",
+     "sha256": "ec53c17d4c4fa357dfa448d213774d0c2fb9543de84c9e497e1f10f1ab3d863a",
+     "title": "Wikipedia: Ramsey's theorem",
+     "url": "https://en.wikipedia.org/wiki/Ramsey's_theorem"
+    }
+   ],
+   "explanation_id": "P2313.en.v1",
+   "notes": [],
+   "pack_sha256": "792df5258b1c3bca7f53fe59cf944e6e8f3ce13fbbf7c60d41f5bafe5344d5a3",
+   "usd": 0.08579200000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8cb79391489c0a614b2663ea5597db0032d9e79b1437074e8d0696080b1c7183",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LegendreConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391374953",
+     "sha256": "75a4f6652fadf653ddfdfdc2ceff5f0da66e207b10400cb036dee4b20fb35530",
+     "title": "Wikipedia: Legendre's conjecture",
+     "url": "https://en.wikipedia.org/wiki/Legendre's_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1357581813",
+     "sha256": "73facf0abd62d2593953a188c004e0ac9672d148653f9855da8121677e70033b",
+     "title": "Wikipedia: Landau's problems",
+     "url": "https://en.wikipedia.org/wiki/Landau's_problems"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2307.08725v4",
+     "sha256": "a07b9a4b077ecc1e93960a20ffe06dc5313e23de54214d9aecaa2e9fcff7b582",
+     "title": "arXiv: Real exponential sums over primes and prime gaps",
+     "url": "https://arxiv.org/abs/2307.08725v4"
+    }
+   ],
+   "explanation_id": "P2253.en.v1",
+   "notes": [],
+   "pack_sha256": "b938191cc592488aa3cab33abbab4000a1abd53ea7b56ad2e07d6fa7a956b9dc",
+   "usd": 0.061032
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e5d5663d6753a3ef5bfd802ada7ff260a271072ade07c0cb18d91eea40fe6683",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CollatzConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391265181",
+     "sha256": "7f8a4b77e8d8e268a183ee6e5351992c0d22d29ff7c36df4c431c76cfc2e63f5",
+     "title": "Wikipedia: Collatz conjecture",
+     "url": "https://en.wikipedia.org/wiki/Collatz_conjecture"
+    }
+   ],
+   "explanation_id": "P2170.en.v1",
+   "notes": [],
+   "pack_sha256": "04952e7031afc4c1a7785a519a4fa8c7fb23640cab8e68e68bd2234c2da07daf",
+   "usd": 0.23193
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "a32c99a93703802d5668743506b4aac4346f9e01ffb002ce759541092786a0b4",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/508.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392233387",
+     "sha256": "48fcce3e3c214c00d014a3cd64faf00739403ea2a8ab80f9f04eadf8ba0e87b7",
+     "title": "Wikipedia: Hadwiger–Nelson problem",
+     "url": "https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1368658456",
+     "sha256": "ea483c27d0f83454fcc5bac598102c5c72253713139eaca048618191c2dc870d",
+     "title": "Wikipedia: Moser spindle",
+     "url": "https://en.wikipedia.org/wiki/Moser_spindle"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1329559392",
+     "sha256": "cab7f48d5c03ba86bf05b27e31dd5cf8cebbc95bb46cd4eb35389703f1611f1c",
+     "title": "Wikipedia: Golomb graph",
+     "url": "https://en.wikipedia.org/wiki/Golomb_graph"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1804.02385v3",
+     "sha256": "aa11d088741a96af32ca085167286908dbf5130eb67af54d4baa5556a81d37bb",
+     "title": "arXiv: The chromatic number of the plane is at least 5",
+     "url": "https://arxiv.org/abs/1804.02385v3"
+    }
+   ],
+   "explanation_id": "P508.en.v1",
+   "notes": [],
+   "pack_sha256": "68cd3af1d396a5e5c826cb2f0f4e7742405a0a36654a819d63a11a60dd6e877c",
+   "usd": 0.133134
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3788759d778148729fad9963a860047ea74141349237e674ba90c1b79c916a53",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/PerfectNumbers.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392048980",
+     "sha256": "49572ea36185c45c5cc421843a5c958403f035965e347a87087dfa60ec861dea",
+     "title": "Wikipedia: Perfect number",
+     "url": "https://en.wikipedia.org/wiki/Perfect_number"
+    }
+   ],
+   "explanation_id": "P2295.en.v1",
+   "notes": [],
+   "pack_sha256": "894f1bd065bde637ebbcea5bcb16957669d3be14ad6d350c19d64142356a9ff9",
+   "usd": 0.15450799999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e900186a640033bce6b3340516cb127249a4449228cb17f78ffc41cd0ea47230",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InscribedSquare.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1387265449",
+     "sha256": "7d30133054b4066ca75e0ae17858ff987f06e4824081a229b39ca63d097b859a",
+     "title": "Wikipedia: Inscribed square problem",
+     "url": "https://en.wikipedia.org/wiki/Inscribed_square_problem"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2005.09193v1",
+     "sha256": "d4e693e69f990477462ad343f3e1ab5796ee692fe9cc0be65e1c5fecc1bbffd1",
+     "title": "arXiv: The Rectangular Peg Problem",
+     "url": "https://arxiv.org/abs/2005.09193v1"
+    }
+   ],
+   "explanation_id": "P2236.en.v1",
+   "notes": [
+    "reading_level: \"These range from circles and polygons to fractals such as the Koch snowflake.\" \"Fractals\" and \"Koch snowflake\" are technical terms that are explained neither here nor in `terms`. A reader without mathematics after school may not know either one. Add a short gloss, for example \"endlessly jagged curves, called fractals, such as the Koch snowflake\", or add an entry to `terms`."
+   ],
+   "pack_sha256": "9b101456ac31959219a2f3c1e3a38f92b1eb256afe277387d010acd4ea39bb43",
+   "usd": 0.146384
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "13a903b227f152d3cf60d1e0213746e2ebef9debb28c093ae6ea4a7864d6b37c",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InverseGalois.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1372008347",
+     "sha256": "afedc6d8e099b08c353a59393a32dc68b6da343a55ee2b0cc0589066e9cad5d1",
+     "title": "Wikipedia: Inverse Galois problem",
+     "url": "https://en.wikipedia.org/wiki/Inverse_Galois_problem"
+    }
+   ],
+   "explanation_id": "P2239.en.v1",
+   "notes": [],
+   "pack_sha256": "7fa1904a241d4560d2e23eb8f40d1e9d41b162bf27dbce7bb73c8072fbd49f8d",
+   "usd": 0.134094
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "18d159c0e9242a5d955fca00624834082b5d9c5ea912cc4f07ec1c769ccc67a0",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SumOfThreeCubes.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1386184396",
+     "sha256": "6cc0955e733e2d60952a2132b31174e57fe751c627b92a6bbd3e28e871e4cba8",
+     "title": "Wikipedia: Sums of three cubes",
+     "url": "https://en.wikipedia.org/wiki/Sums_of_three_cubes"
+    }
+   ],
+   "explanation_id": "P2353.en.v1",
+   "notes": [],
+   "pack_sha256": "5f3797775c77692cf12e44435154216bdd3c48331eac2bceaa3317b9e9b476bd",
+   "usd": 0.141802
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "45afd1091a9696e80c221e574c89d6f76102327b1367b7b4f32ab338524a2135",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/242.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1383447838",
+     "sha256": "b7c583818f4823e9bfe56223e79dc5bc0accc324f5cb2b81079b68b8bb6c62f9",
+     "title": "Wikipedia: Erdős–Straus conjecture",
+     "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Straus_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386698787",
+     "sha256": "1625b35b2edb2f838f831977ed3200d83d3ae8838999060ec402399ec38f77d2",
+     "title": "Wikipedia: Egyptian fraction",
+     "url": "https://en.wikipedia.org/wiki/Egyptian_fraction"
+    }
+   ],
+   "explanation_id": "P242.en.v1",
+   "notes": [],
+   "pack_sha256": "f3874ea84f2e7d1a2b032983507840511cafd2b8e3a3372ce43fc76224b88e66",
+   "usd": 0.147308
   }
  ]
 }
