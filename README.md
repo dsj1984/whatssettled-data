@@ -1,8 +1,8 @@
 # What's Settled: data
 
 The public record behind [What's Settled](https://github.com/dsj1984/whatssettled),
-a registry of problems, claims and their verification status. The first data
-arrives when the ingestion pipeline starts.
+a registry of problems, claims and their verification status.
+It is updated twice a day.
 
 ## Layout
 
@@ -11,6 +11,7 @@ arrives when the ingestion pipeline starts.
 | `records/<table>/*.ndjson` | The history. Facts are added and never rewritten |
 | `ids/*.ndjson` | Every ID issued, in order. IDs are never reused |
 | `derived/<table>/*.ndjson` | Statuses, disagreements and changes, rebuilt on every run |
+| `state/*.json` | What the pipeline remembers between runs. Not data |
 
 Each line is one JSON record, and files are sorted, so the history of this
 repository shows what changed and when. The

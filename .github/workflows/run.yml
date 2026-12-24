@@ -1,0 +1,83 @@
+# The scheduled pipeline. It reads every source that is due and commits what
+# changed. The code lives in dsj1984/whatssettled.
+name: Run
+
+on:
+  schedule:
+    - cron: '17 5,17 * * *'
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: Source whose held run should be published. Read its alert first
+        required: false
+        type: string
+
+# One writer at a time. A run that is under way is never cut off.
+concurrency:
+  group: run
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  ingest:
+    name: Ingest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write # commits the records
+      issues: write # opens and closes alerts
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: data
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dsj1984/whatssettled
+          path: code
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: code/package.json
+      # No cache: this job can write to the repository, and a cache can be poisoned.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: code/.nvmrc
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+        working-directory: code
+      - name: Ingest
+        working-directory: code
+        env:
+          ACCEPT: ${{ inputs.accept }}
+          ALERTS_TOKEN: ${{ github.token }}
+        run: pnpm ingest --data ../data --accept "$ACCEPT"
+      - name: Commit
+        working-directory: data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet --message "data: run of $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git show --stat --format=%s | tail -n 40
+          gh auth setup-git
+          git push origin HEAD:main
+
+  # After every run, because the site also shows when each source was last checked.
+  deploy:
+    name: Deploy
+    needs: ingest
+    permissions:
+      contents: read
+    # The workflow belongs to the same owner, and must match the code just used.
+    uses: dsj1984/whatssettled/.github/workflows/deploy.yml@main # zizmor: ignore[unpinned-uses]
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
