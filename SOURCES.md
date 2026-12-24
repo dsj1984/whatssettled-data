@@ -73,3 +73,11 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license stated. Names, results, dates and links only. Checked 2026-12-24
 - **Terms:** <https://math.mit.edu/robots.txt>
 - **Kept here:** title, family, challenge, result, updated, finished, commit, same_text
+
+## arXiv
+
+- **Credit:** arXiv
+- **Home:** <https://arxiv.org>
+- **License:** CC0-1.0. Covers the descriptions. Each paper has a license of its own, and we link to it. Checked 2026-12-24
+- **Terms:** <https://info.arxiv.org/help/oa/index.html>
+- **Kept here:** title, authors, version_date, withdrawn, quote
