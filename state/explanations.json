@@ -1,6 +1,167 @@
 {
- "batches": [],
- "dropped": [],
+ "batches": [
+  {
+   "id": "msgbatch_01U2QhJxRNroFwKHKfRqfi4V",
+   "reserved_usd": 0.42641,
+   "settled": {
+    "at": "2026-12-24T01:17:12.901Z",
+    "input_tokens": 41164,
+    "output_tokens": 5490,
+    "usd": 0.137228
+   },
+   "submitted_at": "2026-12-24T01:15:11.014Z"
+  },
+  {
+   "id": "msgbatch_01WjJTjMup1pQa8MvUq9Nmv8",
+   "reserved_usd": 0.435234,
+   "settled": {
+    "at": "2026-12-24T01:19:15.048Z",
+    "input_tokens": 43659,
+    "output_tokens": 5232,
+    "usd": 0.139638
+   },
+   "submitted_at": "2026-12-24T01:17:13.105Z"
+  },
+  {
+   "id": "msgbatch_01CDWqUZ6cZZHJjmmPxtCcXc",
+   "reserved_usd": 0.437214,
+   "settled": {
+    "at": "2026-12-24T01:21:17.124Z",
+    "input_tokens": 44292,
+    "output_tokens": 5911,
+    "usd": 0.147694
+   },
+   "submitted_at": "2026-12-24T01:19:15.237Z"
+  },
+  {
+   "id": "msgbatch_01CbB7E2cweDUrCau2Ws7bf9",
+   "reserved_usd": 0.398748,
+   "settled": {
+    "at": "2026-12-24T01:23:21.343Z",
+    "input_tokens": 29087,
+    "output_tokens": 3240,
+    "usd": 0.090574
+   },
+   "submitted_at": "2026-12-24T01:21:19.707Z"
+  },
+  {
+   "id": "msgbatch_01PQSLhFBpQ1ZN5ZGyvw3M2f",
+   "reserved_usd": 0.19075,
+   "settled": {
+    "at": "2026-12-24T01:25:24.061Z",
+    "input_tokens": 10935,
+    "output_tokens": 1874,
+    "usd": 0.04061
+   },
+   "submitted_at": "2026-12-24T01:23:21.536Z"
+  },
+  {
+   "id": "msgbatch_01KQmd9QtdYVjf3VspJV9q6W",
+   "reserved_usd": 0.188992,
+   "settled": {
+    "at": "2026-12-24T01:27:25.890Z",
+    "input_tokens": 9573,
+    "output_tokens": 843,
+    "usd": 0.027576
+   },
+   "submitted_at": "2026-12-24T01:25:24.249Z"
+  }
+ ],
+ "dropped": [
+  {
+   "at": "2026-12-24T01:21:17.127Z",
+   "based_on": [
+    "S4504.v1",
+    "S4505.v1",
+    "S4506.v1"
+   ],
+   "problem_id": "P1584",
+   "prompt_version": "mathematics-e41ba1d2",
+   "reasons": [
+    "wrong_statement: \"In those number systems, ideals split into prime ideals in one way only, much as whole numbers split into primes.\" \"Those number systems\" refers to number fields, but the ideals in question are not ideals of the field. A field's only ideals are zero and the whole field, so with the draft's own definitions of \"Number field\" and \"Ideal\" the sentence has no content. The wikipedia-5 entry says the non-zero ideals of the ring of integers of K factor uniquely into prime ideals. Say that the ideals live in the number field's own version of the whole numbers (its ring of integers), restrict the claim to non-zero ideals, and adjust the \"Ideal\" term to match.",
+    "status_leak: \"so an answer by itself would not change how this cryptography works\" The conditional \"an answer ... would not change\" presents the answer as something still to come, which implies that the problem is unsettled. The text must stay correct whether or not a proof is accepted. Use a status-neutral wording about the statement itself, for example that the hypothesis is a statement about zeros and primes and is not a method for factoring numbers.",
+    "reading_level: \"A special collection of elements in a number system, closed under addition and under multiplication by any element of the system.\" \"Closed under\" is technical language that a reader without mathematics after school is unlikely to know, and it is not explained. Say it in plain words with an example: adding two members, or multiplying a member by any number in the system, always gives another member, as with the even numbers among the whole numbers."
+   ],
+   "usd": 0.21037
+  }
+ ],
  "items": [],
- "published": []
+ "published": [
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8262c0e89286793c0dbfa8e7ab402c2f09da34d7dad93677d828bd605d9186de",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/BSD.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392957658",
+     "sha256": "82913570349a8097d93da93bf95eb3a9370cbb55313be38fc1e44b1ad4c2b460",
+     "title": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+     "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392024919",
+     "sha256": "508835e0a4f5a01f8aaa1b24a486ed4e5a2a5203e3b105af74631f2f23710f12",
+     "title": "Wikipedia: Elliptic curve",
+     "url": "https://en.wikipedia.org/wiki/Elliptic_curve"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392648559",
+     "sha256": "1bb8e48cc78e5b99ed5af19c28f845b639a3f6bbb861101846c83a0551bec8ec",
+     "title": "Wikipedia: Congruent number",
+     "url": "https://en.wikipedia.org/wiki/Congruent_number"
+    },
+    {
+     "id": "wikipedia-4",
+     "kind": "reference",
+     "revision": "1391194293",
+     "sha256": "6ce66b478a38ff3732cb27018760824c45900d729ded2f63aaba0a8ccd2f39fa",
+     "title": "Wikipedia: Elliptic-curve cryptography",
+     "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+    }
+   ],
+   "explanation_id": "P1580.en.v1",
+   "notes": [],
+   "pack_sha256": "45f90cbf96b582c706897f66968cc8dd2b6d716f59e9f1aecd2deb5e411d8dfe",
+   "usd": 0.267706
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "f02c1948296a8be644f0631779eecdb945c4b60c14467037bb8533c8cfb782ef",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/PvsNP.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393004927",
+     "sha256": "0b4ca45133de3083307d9cc8dde453d45b5d2ba3d3926d7b4e9285762bb4254e",
+     "title": "Wikipedia: P versus NP problem",
+     "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+   ],
+   "explanation_id": "P1583.en.v1",
+   "notes": [
+    "reading_level: \"One is the traveling salesman problem.\" The problem is named but never explained, in the text or in `terms`. A reader without mathematics after school cannot tell what is being asked, so the next sentence about finding \"the best answer for many real cases\" has no clear meaning. Add a short description, for example: finding the shortest round trip that visits every place on a list (as a yes-or-no problem: is there a round trip no longer than a given length?)."
+   ],
+   "pack_sha256": "0147383c0caf05813faa58dbbef272ec2eb0376effd9ee7ad500877c8a82f225",
+   "usd": 0.105244
+  }
+ ]
 }
