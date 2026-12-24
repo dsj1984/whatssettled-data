@@ -900,6 +900,94 @@
     "usd": 0.6982439999999998
    },
    "submitted_at": "2026-12-24T16:26:53.536Z"
+  },
+  {
+   "id": "msgbatch_01PPnziWjFLXRay76N4NqU2B",
+   "reserved_usd": 4.016802,
+   "settled": {
+    "at": "2026-12-24T16:54:13.282Z",
+    "input_tokens": 158066,
+    "output_tokens": 36985,
+    "usd": 0.6859820000000001
+   },
+   "submitted_at": "2026-12-24T16:52:11.027Z"
+  },
+  {
+   "id": "msgbatch_01PmTKbjHqsERqvsMGVWQajB",
+   "reserved_usd": 3.3008379999999997,
+   "settled": {
+    "at": "2026-12-24T16:56:15.126Z",
+    "input_tokens": 124490,
+    "output_tokens": 30728,
+    "usd": 0.5562600000000001
+   },
+   "submitted_at": "2026-12-24T16:54:13.379Z"
+  },
+  {
+   "id": "msgbatch_01DfSwRZpWrWY9Hvmi32EaVC",
+   "reserved_usd": 2.112372,
+   "settled": {
+    "at": "2026-12-24T16:57:16.880Z",
+    "input_tokens": 83761,
+    "output_tokens": 27876,
+    "usd": 0.44628199999999996
+   },
+   "submitted_at": "2026-12-24T16:56:15.211Z"
+  },
+  {
+   "id": "msgbatch_01CLjFQMzv4hwrj5GmmquFfx",
+   "reserved_usd": 1.6803599999999999,
+   "settled": {
+    "at": "2026-12-24T16:59:18.540Z",
+    "input_tokens": 61977,
+    "output_tokens": 16141,
+    "usd": 0.285364
+   },
+   "submitted_at": "2026-12-24T16:57:16.956Z"
+  },
+  {
+   "id": "msgbatch_01VXNRzuKFEALTA27JxMEcHo",
+   "reserved_usd": 1.086212,
+   "settled": {
+    "at": "2026-12-24T17:01:20.326Z",
+    "input_tokens": 40985,
+    "output_tokens": 13018,
+    "usd": 0.21214999999999995
+   },
+   "submitted_at": "2026-12-24T16:59:18.613Z"
+  },
+  {
+   "id": "msgbatch_0153bqGByEwjbwr23XWypEBw",
+   "reserved_usd": 0.665956,
+   "settled": {
+    "at": "2026-12-24T17:03:22.013Z",
+    "input_tokens": 22786,
+    "output_tokens": 4940,
+    "usd": 0.094972
+   },
+   "submitted_at": "2026-12-24T17:01:20.400Z"
+  },
+  {
+   "id": "msgbatch_01DKqmHxvj8a4eGv3Ej5FxKm",
+   "reserved_usd": 0.068534,
+   "settled": {
+    "at": "2026-12-24T17:04:23.259Z",
+    "input_tokens": 2722,
+    "output_tokens": 55,
+    "usd": 0.005994
+   },
+   "submitted_at": "2026-12-24T17:03:22.086Z"
+  },
+  {
+   "id": "msgbatch_01WZfg4Lo4BkZHuVqKjxQHDk",
+   "reserved_usd": 0.0665,
+   "settled": {
+    "at": "2026-12-24T17:06:24.941Z",
+    "input_tokens": 2185,
+    "output_tokens": 592,
+    "usd": 0.01029
+   },
+   "submitted_at": "2026-12-24T17:04:23.328Z"
   }
  ],
  "dropped": [
@@ -5745,848 +5833,490 @@
     "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
     "question has a sentence that is too long: \"If every dot in a connected network links to a chosen dot, must the chosen dots number at least the rounded-down sum of average distances to the network's center and rim?\""
    ]
-  }
- ],
- "items": [
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6611.v1"
-   ],
-   "batch_id": null,
-   "draft": "In networks without four-dot loops, must giving every dot a chosen neighbor take at least one more dot than the average distance between central dots?",
-   "issues": [
-    "unclear_question: \"Must giving every dot a chosen neighbor take at least one more dot than...\" never says that we are choosing a set of dots so that every dot is linked to a chosen one; a lay reader may think each dot is assigned a neighbor and cannot tell what is being counted. Say it directly, e.g. \"If you pick dots so that every dot is linked to a picked one, must the number picked be at least one more than the average distance between the network's most central dots?\", keeping the condition of no four-dot loops."
-   ],
-   "problem_id": "P2460",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
   },
   {
-   "attempt": 3,
-   "based_on": [
-    "S6612.v1"
-   ],
-   "batch_id": null,
-   "draft": "Score network dots by counting dots an even distance away: is any group linking to every dot at least half as numerous as the top-scorers?",
-   "issues": [
-    "wrong_statement: The question drops the condition that some dot has at most three links, so the claim becomes clearly stronger and plainly false: in a network of six dots all linked to each other, every dot ties for top score, yet two dots link to everything. Adding something like \"in a connected network where some dot has at most three links\" would fix it.",
-    "wrong_statement: \"Is any group ... at least half as numerous\" can be read as asking whether some such group exists, which is trivially yes by taking all the dots. The claim is about every such group, including the smallest, so say \"must every group ... be at least half as numerous\"."
-   ],
-   "problem_id": "P2461",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
+   "at": "2026-12-24T16:54:13.286Z",
    "based_on": [
     "S6613.v1"
    ],
-   "batch_id": null,
-   "draft": "In friendship networks without short loops, if everyone has $k$ people within two links, must a group containing a friend for each have $k-1$ members?",
-   "issues": [],
    "problem_id": "P2462",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "unclear_question: \"A group containing a friend for each have $k-1$ members\" is hard to parse in one reading: it does not say for whom the friend is, and without \"at least\" it can be read as asking for exactly $k-1$ members, which is plainly false since larger groups also qualify. Say \"if everyone has at least $k$ others within two links, must any group that includes a friend of every person have at least $k-1$ members?\""
+   ]
   },
   {
-   "attempt": 3,
-   "based_on": [
-    "S6614.v1"
-   ],
-   "batch_id": null,
-   "draft": "If a network's closest least-linked dots are $a$ steps apart, and closest most-linked dots $b$, can at least $a+\\sqrt[4]{b}$ dots be two-colored, linked ones differing?",
-   "issues": [
-    "unclear_question: The wording is so compressed that a lay reader would struggle to parse it in one reading: \"closest least-linked dots\", the elided \"closest most-linked dots $b$\", and \"be two-colored, linked ones differing\" do not clearly say that two nearest dots with the fewest (or most) links are meant, or that one picks some dots and colors each red or blue. Spell this out, e.g. \"In a connected network, the two nearest dots with the fewest links are $a$ steps apart, and the two nearest with the most links are $b$ steps apart. Can one always pick at least $a+\\sqrt[4]{b}$ dots and color each red or blue so that linked dots differ?\""
-   ],
-   "problem_id": "P2463",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6615.v1"
-   ],
-   "batch_id": null,
-   "draft": "In any connected network of dots and lines, can a set touching every dot be as small as a line-count score plus the number of dots in fewest triangles?",
-   "issues": [
-    "unclear_question: \"A line-count score\" is an unexplained label: the reader cannot tell that it is the number of steps until a zero appears when the list of dots' line counts is repeatedly reduced, and may take it for the total number of lines. Describe it briefly, e.g. \"the number of steps until a zero appears when you repeatedly remove the largest line count and subtract 1 from that many of the next largest\".",
-    "unclear_question: \"A set touching every dot\" does not say what the set consists of or what touching means; it could be a set of lines, or dots that count as touching themselves. Say that it is a group of dots chosen so that every dot is joined by a line to a chosen one."
-   ],
-   "problem_id": "P2464",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6616.v1"
-   ],
-   "batch_id": null,
-   "draft": "In any connected social network, can a group containing a friend of everyone stay within a limit computed from friend counts, plus one without four-person loops?",
-   "issues": [
-    "unclear_question: The closing phrase \"plus one without four-person loops\" is hard to parse: it can be read as one extra person or group without loops, rather than the limit being raised by one when the network has no four-person loop. Say it outright, e.g. \"allowing one extra member if no four people form a loop of friendships\".",
-    "unclear_question: \"A limit computed from friend counts\" does not say what the limit is, so the reader cannot tell what is being compared, and some such limit trivially exists. Indicate the actual bound, e.g. the most people, taken from those with the fewest friends, whose friend counts add up to at most the total number of friendships."
-   ],
-   "problem_id": "P2465",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6617.v1"
-   ],
-   "batch_id": null,
-   "draft": "Does every connected network contain a branching tree reaching all dots, with at least as many tips as its smallest spread-out hub set times a crowding score?",
-   "issues": [
-    "unclear_question: The phrases \"smallest spread-out hub set\" and \"a crowding score\" are invented labels with no explanation, so a reader cannot tell what two quantities are multiplied or what the number of tips is compared with. Say it in plain words, e.g. that the first is the fewest dots, no two linked, such that every other dot is linked to one of them, and that the second is the largest value over all dots of its links divided by the number of dots not linked to it (counting itself)."
-   ],
-   "problem_id": "P2466",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6618.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, can you always pick dots so every dot links to a picked one, within a limit computed from distances and missing links?",
-   "issues": [
-    "unclear_question: The question never says that the limit is on how many dots are picked, so \"within a limit computed from distances\" could be read as a limit on how far apart the dots are. Say it directly, e.g. \"can you always pick a small enough set of dots, with their number at most a certain bound computed from distances and missing links, so that every dot links to a picked one?\""
-   ],
-   "problem_id": "P2467",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6621.v1"
-   ],
-   "batch_id": null,
-   "draft": "If a connected network has no triangles and no long shortcut-free paths, are all dot groups that neighbor every dot, with none to spare, equally large?",
-   "issues": [
-    "unclear_question: The phrase \"dot groups that neighbor every dot, with none to spare\" is too compressed: \"dots\" are never introduced as the network's points, and a lay reader cannot tell that every dot must be linked to at least one group member, or that \"none to spare\" means no member can be removed. Say it plainly, e.g. ask whether all groups of points that give every point a neighbor in the group, and from which no member can be dropped, have the same size."
-   ],
-   "problem_id": "P2470",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
+   "at": "2026-12-24T16:54:13.287Z",
    "based_on": [
     "S6622.v1"
    ],
-   "batch_id": null,
-   "draft": "If no group of mutual strangers outnumbers people with one friend, are all committees with a friend of everyone, and no spare member, equally large?",
-   "issues": [
-    "unclear_question: \"Committees with a friend of everyone, and no spare member\" reads most naturally as a committee containing one person who is friends with everybody, whereas the problem means that each person, members included, has at least one friend on the committee. Say so directly, e.g. \"committees in which every person has at least one friend, and from which nobody can be dropped\", and mention that this is a group of people linked by friendships."
-   ],
    "problem_id": "P2471",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "question says something about status: \"nobody can\"."
+   ]
   },
   {
-   "attempt": 3,
-   "based_on": [
-    "S6624.v1"
-   ],
-   "batch_id": null,
-   "draft": "Is a network's longest shortcut-free path, counted in dots, always at least the least-linked dots' average separation plus half the most-linked dots' average farthest reach?",
-   "issues": [
-    "unclear_question: The question never sets up a network as dots joined by links, and it packs undefined phrases ('shortcut-free path', 'least-linked dots' average separation', 'most-linked dots' average farthest reach') into one stacked comparison that a lay reader could not follow in one reading. Introduce dots and links first, then give the gist more simply, e.g. ask whether the longest path with no extra links between its dots is always at least a certain combination of average distances involving the least- and most-connected dots."
-   ],
-   "problem_id": "P2473",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6626.v1"
-   ],
-   "batch_id": null,
-   "draft": "If friendships between two-friend people reach triple the most separate friend pairs possible, must all minimal groups giving everyone a friend inside be equally large?",
-   "issues": [
-    "unclear_question: The phrases \"two-friend people\", \"triple the most separate friend pairs possible\" and \"minimal groups giving everyone a friend inside\" are so compressed that a lay reader could not tell on one reading what is counted or compared. Set the scene first (a connected group of people, some of them friends), then say plainly that friendships among people with exactly two friends number at least three times the most non-overlapping friend pairs, and ask whether all groups that contain a friend of every person, and from which nobody can be dropped, have the same size."
-   ],
-   "problem_id": "P2475",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
+   "at": "2026-12-24T16:54:13.287Z",
    "based_on": [
     "S6627.v1"
    ],
-   "batch_id": null,
-   "draft": "If banning adjacent guards triples the fewest needed to watch a network, must all setups with every guard also watched and none spare be equal-sized?",
-   "issues": [],
    "problem_id": "P2476",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "unclear_question: The question never says that guards stand at points of a network and watch the neighbouring points, and the phrase \"setups with every guard also watched and none spare be equal-sized\" is too compressed to follow in one reading. Say that guards at points watch adjacent points, and spell out the conclusion: if each guard must also be watched by another guard, do all arrangements from which no guard can be removed use the same number of guards?"
+   ]
   },
   {
-   "attempt": 3,
-   "based_on": [
-    "S6630.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a loop-free network, is the number of central dots times other dots' average distance to a dead end at most the fewest dots neighboring all?",
-   "issues": [
-    "wrong_statement: \"Other dots\" follows \"central dots\", so it reads as an average over the non-central dots, but the statement averages over all dots that are not dead ends, central ones included. Say \"the average distance from non-dead-end dots to the nearest dead end\".",
-    "unclear_question: \"The fewest dots neighboring all\" is too compressed: a reader cannot tell that it means the smallest set of dots such that every dot in the network is joined to at least one in the set, and may think each chosen dot must neighbor all others. Spell it out, e.g. \"the fewest dots you can pick so that every dot has a picked neighbor\"."
-   ],
-   "problem_id": "P2479",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6632.v1"
-   ],
-   "batch_id": null,
-   "draft": "If $k+1$ paths cover a loop-free network, and every dot is joined to one of $n$ chosen dots, can $kn$ dots touch every line?",
-   "issues": [],
-   "problem_id": "P2481",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6635.v1"
-   ],
-   "batch_id": null,
-   "draft": "If a loop-free network's dots all have chosen neighbors, must chosen dots outnumber most-linked dots without most-linked neighbors by at least the median link count?",
-   "issues": [
-    "unclear_question: The question never says that some dots are picked so that every dot is linked to a picked one; \"dots all have chosen neighbors\" can be read as each dot choosing its own neighbors. With the dense phrase \"outnumber most-linked dots without most-linked neighbors by at least the median link count\" on top, a lay reader could not follow it in one reading. Fix it by first setting up the choice (e.g. \"Choose dots in a branching network without loops so that every dot is linked to a chosen one\") and then asking whether the number chosen is always at least the median link count plus the number of most-linked dots not linked to each other."
-   ],
-   "problem_id": "P2482",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6636.v1"
-   ],
-   "batch_id": null,
-   "draft": "If every dot in a loop-free network neighbors a chosen dot, are at least $E/(d-1)$ chosen, given $E$ even-lined dots and depth $d$ from center?",
-   "issues": [
-    "unclear_question: \"Even-lined dots\" is a coined phrase and \"depth d from center\" is not explained, and both are packed into a trailing \"given\" clause after the formula, so a lay reader could not tell on one reading what E and d count. Say first that E dots have an even number of lines and that the farthest dot is d steps from the network's middle, then ask whether any choice of dots that gives every dot a chosen neighbor needs at least E/(d-1) dots."
-   ],
-   "problem_id": "P2483",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
+   "at": "2026-12-24T16:54:13.291Z",
    "based_on": [
     "S6637.v1"
    ],
-   "batch_id": null,
-   "draft": "In a connected network whose dots lie in $k$ different numbers of triangles, can $k/2$ dots always be removed, each linked to two kept dots?",
-   "issues": [],
    "problem_id": "P2484",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "wrong_statement: The question drops the condition of more than two dots. With two linked dots, k = 1 and no dot can be removed with two kept neighbours, so the answer is plainly no for a trivial reason; say \"a connected network of at least three dots\".",
+    "unclear_question: \"Dots lie in k different numbers of triangles\" is hard to parse on one reading and is easily taken to mean that the dots lie in k triangles. Say instead that counting the triangles at each dot gives k different values, and ask whether at least k/2 dots can be removed."
+   ]
   },
   {
-   "attempt": 3,
-   "based_on": [
-    "S6638.v1"
-   ],
-   "batch_id": null,
-   "draft": "Does one specific formula based on dots' link counts always allow enough picks that every unpicked dot in a connected network has two picked neighbors?",
-   "issues": [
-    "unclear_question: \"Dots' link counts\" and \"picks\" appear before the reader is told there is a network of dots to choose from, and a formula that \"allows enough picks\" does not clearly say that the formula gives a number of dots to choose. Introduce the connected network first, then ask whether the number computed from how many links each dot has is always enough dots to pick so that every unpicked dot is linked to at least two picked ones."
-   ],
-   "problem_id": "P2485",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6641.v1"
-   ],
-   "batch_id": null,
-   "draft": "To link every unchosen dot in a connected network to two chosen ones, are the fewest-link dots, plus certain pair and neighbor counts, always enough in number?",
-   "issues": [
-    "unclear_question: The sentence is hard to parse in one reading: \"are the fewest-link dots, plus certain pair and neighbor counts, always enough in number\" mixes dots with unexplained counts, and \"to link every unchosen dot\" sounds like adding links rather than choosing dots so that each unchosen one already has two chosen neighbors. Ask plainly whether one can always choose a limited number of dots so that every other dot is joined to at least two of them, and say that the limit is the number of dots with the fewest links, plus the most non-overlapping linked pairs among the rest, plus the number of dots with exactly one two-link neighbor."
-   ],
-   "problem_id": "P2486",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6642.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, can a few dots, limited by counts of separate linked pairs and least-linked dots, always give every other dot two links?",
-   "issues": [
-    "unclear_question: The phrase \"limited by counts of separate linked pairs and least-linked dots\" does not tell the reader that the size of the chosen set is at most a sum of such counts, and \"give every other dot two links\" sounds like adding new links. Say plainly that we choose a set of dots so that every other dot is linked to at least two chosen ones, and ask whether the number needed is always at most the most non-overlapping linked pairs, plus a similar count near the dots with two links, plus the number of least-linked dots."
-   ],
-   "problem_id": "P2487",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6643.v1"
-   ],
-   "batch_id": null,
-   "draft": "Can you pick dots in any network so each unpicked dot links to two picked ones, without exceeding a specific total based on counting linked pairs?",
-   "issues": [
-    "wrong_statement: \"Counting linked pairs\" reads as counting all the links, but the bound uses matching numbers: the most linked pairs that share no dot, plus a count of certain special dots. With all links counted, a connected network would satisfy the limit almost trivially, so the question should say the pairs share no dots and that a further count is added.",
-    "unclear_question: \"A specific total based on counting linked pairs\" does not tell the reader what the limit is, so they cannot say what is being claimed. Describe the limit in plain words, for example the largest number of separate linked pairs plus extra terms from the dots with few links."
-   ],
-   "problem_id": "P2488",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6645.v1"
-   ],
-   "batch_id": null,
-   "draft": "In any network, can every unchosen dot have two chosen neighbors, choosing at most the maximum number of separate linked pairs plus two specific counts?",
-   "issues": [
-    "unclear_question: The phrase \"plus two specific counts\" is an empty placeholder: the reader cannot tell what is being counted, so the claimed bound has no graspable content, and the packed wording about \"separate linked pairs\" makes it harder still. Say in plain words what is added (links between dots that have exactly two neighbors, and the number of dots whose neighborhoods contain the fewest mutually unlinked dots), and split the sentence so the choosing rule comes first and the limit second."
-   ],
-   "problem_id": "P2489",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6646.v1"
-   ],
-   "batch_id": null,
-   "draft": "In any connected network, can you always pick dots, no more than a specific sum based on link counts, so every other dot links to two picked?",
-   "issues": [
-    "unclear_question: The limit is only called \"a specific sum based on link counts\", so a reader cannot tell what the picked dots are compared with, and the matching numbers that make up two of its three terms are not hinted at. Say roughly what is added: the number of dots with the most common link count, plus the most non-touching links that can be chosen within two particular parts of the network."
-   ],
-   "problem_id": "P2490",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S6647.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, can enough dots to give every other dot two chosen neighbors always number within one specific limit, based on link counts and unlinked well-connected dots?",
-   "issues": [
-    "unclear_question: The sentence is very hard to parse on one reading: \"can enough dots to give every other dot two chosen neighbors always number within one specific limit\" never says that dots are being chosen, and \"unlinked well-connected dots\" sounds self-contradictory. Say it directly, e.g. \"In any connected network, can you always choose a set of dots, no larger than a certain formula based on link counts, so that every unchosen dot is linked to at least two chosen ones?\""
-   ],
-   "problem_id": "P2491",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6648.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, can a formula using dots' link counts and how interlinked their neighbors are cap the fewest dots touching every other dot twice?",
-   "issues": [],
-   "problem_id": "P2492",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6649.v1"
-   ],
-   "batch_id": null,
-   "draft": "Can erasing links make a connected network a tree with at least $n-1$ tips if every two unlinked dots together have at least $n$ neighbors?",
-   "issues": [],
-   "problem_id": "P2493",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6650.v1"
-   ],
-   "batch_id": null,
-   "draft": "Can deleting dots from any connected network of dots and lines remove all loops, yet leave at least the number a path-and-coloring formula promises?",
-   "issues": [],
-   "problem_id": "P2494",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6657.v1"
-   ],
-   "batch_id": null,
-   "draft": "In any connected network, can some dots, no more than a specific formula from distances and link counts allows, give every other dot two chosen neighbors?",
-   "issues": [],
-   "problem_id": "P2495",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6658.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, is the smallest set of dots linking twice to every other dot limited by linking once to all, plus degree-based counts?",
-   "issues": [],
-   "problem_id": "P2496",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6659.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, is the smallest unlinked set of dots neighboring all others always within a limit set using the least-connected dots' surroundings?",
-   "issues": [],
-   "problem_id": "P2497",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S6660.v1"
-   ],
-   "batch_id": null,
-   "draft": "In a connected network, can a few mutually unlinked dots always link to all other dots, their number capped using links among the busiest dots?",
-   "issues": [],
-   "problem_id": "P2498",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 3,
+   "at": "2026-12-24T16:54:13.292Z",
    "based_on": [
     "S6661.v1"
    ],
-   "batch_id": null,
-   "draft": "In a connected network, can a few unlinked dots always neighbor all the others, their number capped by a formula based on how many links dots have?",
-   "issues": [],
    "problem_id": "P2499",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "unclear_question: \"Unlinked dots\" that \"neighbor all the others\" reads as a contradiction in a connected network, because it does not say that the chosen dots are only unlinked to each other and that every other dot needs a link to at least one of them. Say something like \"choose dots, no two linked to each other, so that every other dot is linked to a chosen one\".",
+    "unclear_question: \"Capped by a formula based on how many links dots have\" does not tell the reader what is being compared, and it hides that the main term is the largest set of mutually unlinked dots among those with few links. Name the bound roughly, e.g. the size of the largest such set among dots linked to at most half the network, plus about two thirds of the most links any remaining dot has to other remaining dots."
+   ]
   },
   {
-   "attempt": 2,
+   "at": "2026-12-24T16:56:15.127Z",
+   "based_on": [
+    "S6612.v1"
+   ],
+   "problem_id": "P2461",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The sentence is too compressed to follow in one reading: \"number\" is used as a verb after \"linking to all\", \"half those with most dots even distances away\" does not say what is being counted, and \"linking to all\" does not make clear that each dot needs only one neighbour in the group. Split it up, e.g. say that every dot in a connected network has a neighbour in a chosen group, then ask whether the group must be at least half as large as the set of dots that have the most dots an even number of steps away."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.127Z",
+   "based_on": [
+    "S6615.v1"
+   ],
+   "problem_id": "P2464",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"does one formula using link and triangle counts always allow enough chosen dots\" is hard to parse: a formula does not \"allow\" dots, and \"one formula\" can be read as asking whether any such formula exists, rather than whether a specific proposed bound holds. Say plainly that dots are chosen so that every dot is linked to a chosen one, and ask whether the smallest number needed is always at most a particular number computed from the link and triangle counts."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.127Z",
+   "based_on": [
+    "S6616.v1"
+   ],
+   "problem_id": "P2465",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The sentence packs two group definitions into one nested comparison (\"no larger than the largest whose friend counts total at most the network's friendships\"), and \"sometimes plus one\" could attach to the group size or to the number of friendships, with no hint of when it applies. A reader could not say what is asked after one reading; introduce a connected friendship network first, describe the two groups separately, and say that one extra member is allowed when no four people form a ring of friends."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.128Z",
+   "based_on": [
+    "S6617.v1"
+   ],
+   "problem_id": "P2466",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"a formula based on its links\" hides the whole content of the bound, so a reader cannot tell what the number of dead ends is compared with. Say in plain words what the bound is: the smallest size of a group of mutually unlinked points that together neighbour all the others, multiplied by the largest value over all points of (number of links) / (total points minus that number)."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.128Z",
+   "based_on": [
+    "S6618.v1"
+   ],
+   "problem_id": "P2467",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"a limit computed from distances and missing links\" never says what the limit is, or even that one particular formula is meant, so a reader cannot tell what is being tested and could answer that some such limit trivially exists. Say that it is a specific proposed bound and sketch it, e.g. half the sum of two counts, one based on dots at even distances from a chosen dot and one on dots not linked to an unlinked pair."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.128Z",
+   "based_on": [
+    "S6621.v1"
+   ],
+   "problem_id": "P2470",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question moves from an abstract \"network\" to \"friend groups that give everyone a friend, with no member removable\" without saying that the network consists of people linked by friendship. \"Friend groups\" also suggests groups of mutual friends, so a reader cannot tell on one reading what is being compared. Fix it by setting up the friendship network first, then asking whether all selections of people such that everyone has a friend among those selected, and from which nobody can be dropped, must have the same size."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.128Z",
+   "based_on": [
+    "S6624.v1"
+   ],
+   "problem_id": "P2473",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says what the bound is, only that distances \"set a certain minimum\". Read that way the answer is plainly yes, since a shortest route between any two dots is itself shortcut-free, while the problem asks about one specific inequality that could fail. Fix it by naming the bound: is the number of dots on the longest shortcut-free path always at least the average distance between least-linked dots plus half the average distance from a most-linked dot to the dot farthest from it?"
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.129Z",
+   "based_on": [
+    "S6626.v1"
+   ],
+   "problem_id": "P2475",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Groups containing a friend of everyone\" reads most naturally as a group that includes one person who is friends with everybody, whereas the problem means that each person has at least one friend in the group. Together with the terse \"with nobody to spare\", a reader cannot tell which groups are compared; say instead \"groups in which every person has at least one friend, and from which nobody can be dropped\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.129Z",
+   "based_on": [
+    "S6630.v1"
+   ],
+   "problem_id": "P2479",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what is being counted: \"giving every dot a chosen neighbor take at least...\" reads like assigning a neighbor to each dot, not choosing a smallest set of dots so that every dot is linked to a chosen one. \"Central-dot count\" and \"endpoint\" are also unexplained and packed into one dense phrase, so a lay reader could not say what is compared. Say outright that we pick as few dots as possible so every dot has a picked neighbor, and gloss central dots (smallest farthest distance to any other dot) and endpoints (dots with only one link)."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.129Z",
+   "based_on": [
+    "S6635.v1"
+   ],
+   "problem_id": "P2482",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The ending \"at least the median link count plus separated most-linked dots\" is too compressed: it never says that the second term is a number of dots, so it can read as if those dots themselves must be chosen, and \"separated\" is not explained. Say that the number of chosen dots must be at least the median number of links per dot plus the number of most-linked dots not linked to another most-linked dot, and make clear that every dot must link to a chosen dot."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.129Z",
+   "based_on": [
+    "S6636.v1"
+   ],
+   "problem_id": "P2483",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"does neighboring every dot take at least E/(d-1) dots\" and \"even line counts\" are too compressed for a lay reader to see that one chooses a set of dots so that every dot is joined to a chosen one, and that E counts dots with an even number of lines. Say it plainly, e.g. \"In a connected loop-free network reaching d steps from its center, with E dots having an even number of lines, must any set of dots that gives every dot a neighbor in it have at least E/(d-1) dots?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.129Z",
+   "based_on": [
+    "S6638.v1"
+   ],
+   "problem_id": "P2485",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A first-time reader cannot tell what \"a certain formula ... give enough dots to link twice to every other dot\" means: it never says that a set of dots is being chosen, that the formula gives only a number, or that each unchosen dot needs lines to two different chosen dots. Say this directly and hint at the formula, e.g. ask whether one can always choose at most that many dots, a number computed from the most common line count, the lower-quartile line count and the number of dots with at most two lines, so that every unchosen dot is joined to at least two chosen ones."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.129Z",
+   "based_on": [
+    "S6641.v1"
+   ],
+   "problem_id": "P2486",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Limited by a count based on links per dot\" does not tell the reader what the limit is, and \"touch every other dot at least twice\" does not clearly say that each unchosen dot must be linked to two different chosen dots, so a reader could not say what is being asked. Say that each remaining dot is linked to at least two chosen dots, and describe the limit concretely: the number of dots with the fewest links, plus the most non-overlapping linked pairs among the rest, plus the number of dots with exactly one two-link neighbour."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.130Z",
+   "based_on": [
+    "S6642.v1"
+   ],
+   "problem_id": "P2487",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"within a certain count of separate links and least-connected dots\" does not tell the reader what the limit is: \"a certain count\" is unspecified, \"separate links\" does not convey links that share no dots, and it is unclear that the counts are added together. Say plainly that the fewest chosen dots is compared with a sum, e.g. the most links with no shared dots, plus a similar count near dots with two links, plus the number of least-connected dots."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.130Z",
+   "based_on": [
+    "S6643.v1"
+   ],
+   "problem_id": "P2488",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The sentence is hard to parse on one reading: \"can few dots give every other dot two chosen neighbors, at most the largest number of...\" leaves it unclear what is being bounded, and \"two local counts\" tells the reader nothing about what is counted. Fix it by saying plainly that we choose a set of dots so that every unchosen dot is linked to at least two chosen ones, then asking whether the smallest such set never exceeds the maximum number of disjoint linked pairs plus two correction terms, with a brief hint that these depend on the dots with few links and their neighbors."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.130Z",
+   "based_on": [
+    "S6645.v1"
+   ],
+   "problem_id": "P2489",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A certain formula based on linked pairs and neighbor counts\" and \"always allow enough choices\" do not tell the reader what is being compared, so they cannot say what is claimed. Say plainly that the question is whether the smallest set of chosen dots, with every unchosen dot having two chosen neighbors, is never larger than a bound, and name its main part, such as the most links that can be picked with no shared dots, plus counts of certain special links and dots."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:56:15.130Z",
+   "based_on": [
+    "S6646.v1"
+   ],
+   "problem_id": "P2490",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"can picked dots give every other two links\" is garbled: \"every other two links\" can be read as alternate links, and it never says plainly that each unpicked dot must be linked to at least two picked dots. Together with the compressed \"without outnumbering ... plus certain non-touching links\", a reader could not say after one reading what is being compared; fix it by first stating that dots are chosen so that every unchosen dot is joined to at least two chosen ones, then asking whether the number needed is always at most the number of dots with the commonest link count plus the sizes of two sets of links that share no dots."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:57:16.881Z",
+   "based_on": [
+    "S6650.v1"
+   ],
+   "problem_id": "P2494",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that a part must keep all the lines between its chosen dots (an induced subgraph). Without that, one can delete lines to get a spanning tree, a loop-free part with every dot, so the answer is trivially yes. Fix it by asking about choosing dots, or deleting dots only, so that the dots left with all their lines contain no loop.",
+    "unclear_question: \"The average of its largest two-colorable part and fewest covering paths\" averages a part with paths without saying that these are a number of dots and a number of paths. \"Two-colorable\" and \"covering paths\" are also unexplained, so a lay reader could not tell what is being compared. Fix it by naming the two counts in plain words, such as the most dots that can be kept with no odd loop and the fewest separate paths that together visit every dot."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:57:16.881Z",
+   "based_on": [
+    "S6658.v1"
+   ],
+   "problem_id": "P2496",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: On one reading, \"$k$ dots link to every dot\" and \"link twice to the rest\" do not show that every dot needs a neighbour among the $k$ chosen dots, and that every unchosen dot needs two different chosen neighbours. \"Extras based on most- and least-linked dots\" also does not say that this is an added number of allowed dots. Say it directly, e.g. \"If every dot has a neighbour among some $k$ chosen dots, can we choose at most $2k$ dots, plus an allowance counted from the most- and least-linked dots, so that every unchosen dot has two chosen neighbours?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T16:57:16.881Z",
+   "based_on": [
+    "S6659.v1"
+   ],
+   "problem_id": "P2497",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question only says \"a formula based on the least-linked dots\" and never says what the formula contains, so the answer looks trivially yes, since some cap (such as the total number of dots) always exists. Say roughly what the cap is: the largest set of mutually unlinked dots outside the least-linked ones, plus the number of links among those dots' neighbors times the fewest paths covering the network.",
+    "unclear_question: \"Unlinked dots\" that \"neighbor all others\" in a connected network reads as a contradiction, because unlinked suggests dots with no links at all. Say instead that no two chosen dots are linked to each other and every other dot is linked to a chosen one, and that the smallest such set is meant."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:57:16.881Z",
+   "based_on": [
+    "S6660.v1"
+   ],
+   "problem_id": "P2498",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: Phrases like \"smallest unlinked set neighboring all other dots\" and \"largest unlinked less-busy set\" are too compressed: the reader is never told that dots are the network's points, that \"unlinked\" means no two chosen dots are joined, or that \"busiest\" means having the most links. Say it in plain steps, e.g. choose dots with no two linked so that every other dot is linked to a chosen one, and ask whether the fewest needed is bounded by the largest such unlinked group avoiding the most-linked dots plus about two-thirds of the links among those most-linked dots.",
+    "wrong_statement: The question says \"a network\" without saying it is connected, and then the answer is plainly no: in a network of many separate linked pairs, one dot per pair is needed, all dots are equally busy, and two-thirds of the number of links is too small. Adding \"connected\" would fix this."
+   ]
+  },
+  {
+   "at": "2026-12-24T16:57:16.881Z",
    "based_on": [
     "S6662.v1"
    ],
-   "batch_id": null,
-   "draft": "In a connected network, can unlinked dots neighboring all others always number at most a limit set by dots whose links cover another dot's?",
-   "issues": [],
    "problem_id": "P2500",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "unclear_question: A lay reader would stumble on one reading: \"unlinked dots\" that \"reach all others directly\" sounds contradictory, since it never says the chosen dots are only unlinked to each other, and \"dots whose links include a neighbor's\" is a cryptic fragment tied to an unnamed \"formula\". Say plainly that we pick dots with no two linked to each other so that every other dot is linked to a picked one, and ask whether the number needed never exceeds a bound computed from the dots that are linked to everything some neighbor is linked to."
+   ]
   },
   {
-   "attempt": 2,
+   "at": "2026-12-24T16:59:18.541Z",
    "based_on": [
     "S6663.v1"
    ],
-   "batch_id": null,
-   "draft": "Do the neighbors of a network's most-connected dots set a limit on how many dots, no two linked, are needed to touch all others?",
-   "issues": [
-    "wrong_statement: The question only asks whether the neighbors \"set a limit\", which is much weaker than the specific inequality claimed and is trivially yes, since the total number of dots is always a limit. It should state the bound: the smallest such unlinked set has at most the total number of dots minus the fewest dots needed to touch or include all the neighbors of the most-connected dots, working only among those neighbors."
-   ],
    "problem_id": "P2501",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The second quantity is the domination number of the subgraph induced on the busiest dots' neighbors, so the chosen dots must themselves be among those neighbors. The question lets any dots do the touching, which is a clearly weaker claim: in a star the center alone touches all the leaves (1), while the real number is n-1. Say that the second group is chosen from among the busiest dots' neighbors and must touch all the rest of them."
+   ]
   },
   {
-   "attempt": 2,
+   "at": "2026-12-24T16:59:18.541Z",
    "based_on": [
     "S6664.v1"
    ],
-   "batch_id": null,
-   "draft": "In any connected network, does counting certain links always limit how few dots, no two linked, can be chosen so every other dot neighbors one?",
-   "issues": [
-    "wrong_statement: \"Limit how few dots can be chosen\" reads as a lower bound, meaning you cannot manage with fewer than some number, but the conjecture gives an upper bound: a suitable set always exists with at most as many dots as a specific count of links. Ask instead whether one can always choose unlinked dots, with every other dot next to a chosen one, using no more dots than a particular formula based on counting links allows."
-   ],
    "problem_id": "P2502",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The question says \"every connected network\" and drops the condition of more than 3 vertices, so the answer is plainly no for a trivial reason: a single dot, or two dots joined by one line, makes the bound 0, yet at least one dot is needed. Adding \"with at least four dots\" would fix it.",
+    "unclear_question: \"Unlinked dots neighboring all others\" reads as isolated dots or as dots each joined to every other dot, and \"bottlenecks\" and \"those away from dead ends\" are left vague, so a lay reader cannot tell what is chosen or counted. Say that one picks dots, no two linked, so that every other dot is linked to at least one of them, and describe bottlenecks as dots whose removal disconnects the network."
+   ]
   },
   {
-   "attempt": 2,
+   "at": "2026-12-24T16:59:18.541Z",
    "based_on": [
     "S6666.v1"
    ],
-   "batch_id": null,
-   "draft": "In any connected network, does a formula based on its missing links and most remote dots limit the smallest unlinked group neighboring all other dots?",
-   "issues": [
-    "wrong_statement: The question only asks whether \"a formula\" based on missing links and remote dots limits the group, and some such formula trivially exists, so the answer looks like plainly yes. It should name the specific bound: the group's size is at most the largest minimum degree found within the missing-link network, minus the number of separate pieces formed by the most remote dots and their neighbors, plus 2.",
-    "unclear_question: A lay reader cannot tell what is being compared: \"a formula based on its missing links and most remote dots\" has no graspable content, and \"limit the smallest unlinked group neighboring all other dots\" is too compressed and never says that size is meant. Say plainly that we pick as few dots as possible, no two linked, so that every other dot is linked to a picked one, and ask whether that number never exceeds a quantity described in simple words."
-   ],
    "problem_id": "P2504",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The question only asks whether the pattern of missing links \"limits\" the smallest independent dominating set. That is trivially yes, because the missing links determine the whole network, whereas the problem asks whether one specific upper bound always holds. Fix it by asking whether the number of dots needed is always at most a particular quantity: a density measure of the missing-link network (the largest minimum degree in any part of it), minus the number of separate pieces formed by the most remote dots and their neighbors, plus 2."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S6667.v1"
-   ],
-   "batch_id": null,
-   "draft": "Does a certain formula using a network's missing links and distances from its center cap how many unlinked dots are needed to neighbor all others?",
-   "issues": [],
-   "problem_id": "P2505",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6668.v1"
-   ],
-   "batch_id": null,
-   "draft": "In any connected network of dots and lines, does a formula based on sets of unjoined dots limit how large a more loosely defined set can be?",
-   "issues": [],
-   "problem_id": "P2506",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
-  },
-  {
-   "attempt": 2,
+   "at": "2026-12-24T16:59:18.541Z",
    "based_on": [
     "S6669.v1"
    ],
-   "batch_id": null,
-   "draft": "In any connected network of dots and lines, do two numbers computed from line counts at each dot limit how many dots can be chosen with each touching at most one other?",
-   "issues": [
-    "question has 32 words. Cut it to 25 or fewer by leaving out a condition.",
-    "question has a sentence that is too long: \"In any connected network of dots and lines, do two numbers computed from line counts at each dot limit how many dots can be chosen with each touching at most one other?\""
-   ],
    "problem_id": "P2507",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: \"One number computed from the dots' line counts, plus half another\" does not say what either number is, so a reader cannot tell what bound is being claimed; read literally, some such number (e.g. the total number of dots) trivially works. Fix it by describing the two quantities in plain words, e.g. the most dots whose line counts add up to at most the number of lines, and the number of zeros left after repeatedly removing the largest line count and lowering that many of the next largest by one."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-24T17:01:20.327Z",
    "based_on": [
-    "S6670.v1"
+    "S6667.v1"
    ],
-   "batch_id": null,
-   "draft": "Does every connected network have a loop-free skeleton linking all its points, with at least as many dead ends as points farthest from a center?",
-   "issues": [],
-   "problem_id": "P2508",
+   "problem_id": "P2505",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "wrong_statement: The bound in the statement is the Szekeres–Wilf number of the complement minus the eccentricity of the center, plus 2, but the question drops the \"plus 2\" and so asks a strictly stronger claim. That version is plainly false: in a complete network the smallest set has 1 dot, while the bound without the 2 is 0. Restore \"plus two\".",
+    "unclear_question: \"How densely missing links cluster\" does not tell the reader that a specific number is meant, so they cannot tell what is being compared or how a distance is subtracted from it. Say it plainly, e.g. the largest number k such that some group of dots each has at least k missing links within the group, and say that the size of the smallest set is what is bounded."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-24T17:01:20.327Z",
+   "based_on": [
+    "S6668.v1"
+   ],
+   "problem_id": "P2506",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The bounded quantity alpha₂ is, by the usual definition, the size of the largest group in which every dot has at most one link inside the group, not a group that averages one link or less. An average allows some dots to have many links, so the question makes a different, stronger claim; say \"each dot linked to at most one other in the group\".",
+    "unclear_question: The sentence packs three added quantities into one clause and ends with \"cap groups averaging one link or less\", without saying that group sizes are being compared. \"Well-linked\" and \"the rest\" are also never explained as dots with three or more links versus at most two, so a reader could not say what is asked after one reading. State plainly that the size of one kind of group is at most the sum, and give the link threshold."
+   ]
+  },
+  {
+   "at": "2026-12-24T17:01:20.327Z",
    "based_on": [
     "S6671.v1"
    ],
-   "batch_id": null,
-   "draft": "In any connected network, is the largest loop-free part at least the largest two-colorable part divided by a certain average measure of neighborhoods?",
-   "issues": [],
    "problem_id": "P2509",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "unclear_question: \"A neighbor-based average\" does not say what is averaged, so a reader cannot tell what the size is divided by and may guess the average number of neighbors, which would be a different, weaker claim. Say it plainly, e.g. \"divided by the average, over all dots, of the most neighbors of a dot with no two linked to each other\", and mention that the dots are joined by lines."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-24T17:01:20.327Z",
    "based_on": [
     "S6672.v1"
    ],
-   "batch_id": null,
-   "draft": "In any connected network of dots and lines, do connection counts and the largest two-colorable part guarantee a loop-free part of a certain size?",
-   "issues": [],
    "problem_id": "P2510",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question-check"
+   "reasons": [
+    "unclear_question: The phrase \"as many as a formula using line counts and odd-length loops predicts\" is hard to parse in one reading, and it suggests the formula uses the total number of lines and the odd loops themselves. The bound actually combines a number computed from how many lines meet at each dot with the most dots that can be kept while avoiding odd-length loops; say this plainly, e.g. that the number of dots kept without any loops is at least a bound built from those two quantities."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S6673.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2511",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6674.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2512",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6675.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2513",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6676.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2514",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6677.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2515",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6678.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2516",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6679.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2517",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6680.v1",
-    "S6681.v1",
-    "S6682.v1",
-    "S6683.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2518",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6684.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2519",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6685.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2520",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S6687.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2522",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-24T17:01:20.328Z",
    "based_on": [
     "S6688.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P2523",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "question says something about status: \"nobody has\"."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-24T17:03:22.014Z",
    "based_on": [
-    "S6689.v1"
+    "S6673.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2524",
+   "problem_id": "P2511",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: Three different maxima are packed into one list of compressed phrases (\"maximum separate linked pairs, mutually unlinked dots, and dead ends after cutting loops\"), so a lay reader cannot tell on one reading that three separately maximised counts are being added, or that \"cutting loops\" means removing links until a connected, loop-free network remains. Say first that dots are joined by links, then name each count plainly, e.g. the most links with no shared dots, the most dots with no two linked, and the most dead ends left when links are removed until no loops remain but everything stays connected, and ask whether the three numbers add up to more than the number of dots."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-24T17:03:22.014Z",
+   "based_on": [
+    "S6676.v1"
+   ],
+   "problem_id": "P2514",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Two simple counts about which dots are neighbors\" and \"a certain size\" never say what is counted or how large the loop-free part must be, so a reader cannot tell what is being claimed, and some guarantee of this kind would be trivially true. Name the quantities in plain words: the fewest dots that together touch all the others, plus the most mutually unlinked neighbors of any one dot, minus one, and ask whether some loop-free part always has at least that many dots."
+   ]
+  },
+  {
+   "at": "2026-12-24T17:03:22.014Z",
+   "based_on": [
+    "S6677.v1"
+   ],
+   "problem_id": "P2515",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"fewest dots evenly distant from one\" cannot be understood in one reading: \"dots\" is never introduced, \"one\" has no clear referent, and it is not said that the parts are measured by their number of dots. Introduce a network of dots and lines, and say that for each dot we count the dots an even number of steps away, then take the smallest such count.",
+    "wrong_statement: \"Evenly distant\" normally means equally far away, but the statement counts vertices whose distance from a given vertex is an even number. Say \"an even number of steps away\" instead."
+   ]
+  },
+  {
+   "at": "2026-12-24T17:03:22.015Z",
+   "based_on": [
+    "S6684.v1"
+   ],
+   "problem_id": "P2519",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Meets a minimum set by its largest groups of mutually unlinked dots\" is hard to parse (\"minimum set\" reads as a noun) and never says what the minimum is, so a reader cannot tell what is claimed about the number of tips. Say that the tree must keep all the dots, and that its number of endpoints is at least a specific bound computed from the number of dots and the sizes of the largest unlinked groups, overall and among one dot's neighbours."
+   ]
+  },
+  {
+   "at": "2026-12-24T17:03:22.015Z",
    "based_on": [
     "S6690.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P2525",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The phrase \"a particular formula based on the largest loop-free part\" hides the actual claim, so a reader cannot tell what bound is being asked about, or that it also depends on how many mutually unlinked neighbours dots have on average. Name both ingredients, e.g. ask whether the size of the largest part without odd loops is always limited by half the size of the largest loop-free part times a factor that grows with the average number of mutually unlinked neighbours of a dot."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-24T17:03:22.015Z",
    "based_on": [
     "S6691.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P2526",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The question asks whether \"a specific formula\" caps something but never says what the formula is, and \"links among neighbors\" does not tell the reader what is measured (the average size of the largest set of mutually unlinked neighbors), so after one reading they could not say what is being claimed. State the bound in plain words, e.g. ask whether the size of the largest part without odd loops is always at most one plus half the size of the largest loop-free part times the rounded-up average number of mutually unlinked neighbors."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S6692.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P2527",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-24T17:06:24.942Z",
    "based_on": [
     "S6693.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P2528",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The problem asks whether one specific bound always holds: the largest mutually unlinked set is at most 1 plus the smallest even-distance count times (the largest number of mutually unlinked neighbors of a dot, minus 1). Asking only whether these things \"together limit\" the size is a much weaker claim with no definite content; say that a particular formula or product built from the two counts is always an upper bound.",
+    "unclear_question: \"Even-step distances from a dot\" does not say that the dots at even distance are being counted, and \"unlinked neighbors around single dots\" does not say that the neighbors are unlinked to each other. A lay reader cannot tell which quantities are compared; name them plainly, e.g. \"the number of dots an even number of steps away\" and \"the most neighbors of one dot with no links among them\"."
+   ]
   }
- ]
+ ],
+ "items": []
 }
