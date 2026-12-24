@@ -190,8 +190,19 @@
   {
    "id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
    "reserved_usd": 0.33079420000000004,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-24T22:21:35.828Z",
+    "input_tokens": 23711,
+    "output_tokens": 1031,
+    "usd": 0.05773199999999999
+   },
    "submitted_at": "2026-12-24T22:14:27.737Z"
+  },
+  {
+   "id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
+   "reserved_usd": 0.27887420000000007,
+   "settled": null,
+   "submitted_at": "2026-12-24T22:21:45.167Z"
   }
  ],
  "cursors": {
@@ -572,7 +583,7 @@
   },
   {
    "abstract": "We examine various applications of logic to $\\mathrm{AW}^*$-algebras, particularly the monotone completeness conjecture. We develop a model theory for $\\mathrm{AW}^*$-algebras equipped with a faithful normalized quasitrace. Using this language, we provide a separable coding which allows us to reduce the finite case of the monotone completeness conjecture to monotone sequential completeness of $\\mathrm{II}_1$ $\\mathrm{AW}^*$-factors. Combining an explicit recursive axiomatization with the completeness theorem for continuous logic, we show that this case of the conjecture, and Kaplansky's problem whether every $\\mathrm{AW}^*$-factor of type $\\mathrm{II}_1$ is a von Neumann algebra, are each equivalent in ZFC to a $Π^0_2$ sentence of arithmetic, so that their answers are the same in every $ω$-model of ZFC. We also consider real $\\mathrm{AW}^*$-algebras. Here the Baer-$*$-ring notion of an abelian projection must be distinguished from commutativity; following the real-operator-algebra terminology we call the former semi-abelian. Handelman's matrix theorem implies that a real $\\mathrm{AW}^*$-algebra with no nonzero central semi-abelian projection has $\\mathrm{AW}^*$ complexification. We answer a number of other open problems in real $\\mathrm{AW}^*$-algebras.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
    "comments": "55 pages, comments welcome",
    "paper_id": "arxiv:2610.17435",
    "problem_id": "P2082",
@@ -584,7 +595,7 @@
   },
   {
    "abstract": "Let ${\\mathbb P}^1_{\\mathfrak q}$ be the weighted projective line with coprime weights ${\\mathfrak q}=(q_0,q_1)$ and $L=q_0q_1$. The weighted Veronese map $Φ\\colon {\\mathbb P}^1_{\\mathfrak q}\\to {\\mathbb P}^1$ satisfies $h\\circΦ=L\\,{\\mathfrak s}$. Pulling back Roth's theorem gives the optimal exponent $2L$ for the full rational orbit set. For points represented by coprime integral coordinates, counting suggests the smaller exponent $q_0+q_1$. We formulate this as a conjecture and prove an $S$-adic radical form under the $abc$ conjecture. For ${\\mathfrak q}=(2,3)$ the resulting inequality at the target $[1:1]$ is the coprime Hall-type inequality, and Danilov--Elkies examples show that the exponent $5$ is sharp. We also prove the expected exponent unconditionally over characteristic-zero function fields for constant targets and polynomial approximants, and for almost every real target. A weighted $abc$ formulation is introduced; in signature $(3,2)$ finitely many coefficient pairs are equivalent to $abc$, and weighted Belyi maps transfer this input to arbitrary algebraic targets. Applications include a pullback form of Schmidt's subspace theorem, weighted Thue inequalities, and a counterexample to a naive weighted rescaling of Roth's index construction.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
    "comments": "",
    "paper_id": "arxiv:2610.17589",
    "problem_id": "P2130",
@@ -596,7 +607,7 @@
   },
   {
    "abstract": "We settle two conjectures of Berndt and Straub asserting that all nonzero zeros of the generalized Ramanujan polynomials $R_k(x;χ,ψ)$ and $S_{2n}(x;χ,χ)$ lie on the unit circle for real nonprincipal Dirichlet characters. We prove their conjecture for $R_k$. For $S_{2n}$, we prove that at most four nonzero zeros lie off the unit circle, all purely imaginary. If $χ_{163}=\\left(\\frac{\\cdot}{163}\\right)$ is the primitive quadratic character modulo $163$, then $S_6(x;χ_{163},χ_{163})$ has four exceptional zeros, showing that this bound is sharp. This disproves the second conjecture and establishes that the `Riemann hypothesis for period polynomials' can fail for Eisenstein newforms. Further, we introduce a transcendental invariant whose sign determines whether exceptional zeros of $S_{2n}(x;χ,χ)$ occur in all sufficiently large degrees, and show that these zeros converge to transcendental limits off the unit circle. For primitive odd characters, we relate this invariant and these limits to Fekete polynomials.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
    "comments": "28 pages",
    "paper_id": "arxiv:2610.18065",
    "problem_id": "P1584",
@@ -631,57 +642,21 @@
    "title": "Dynamical generalizations of the two-point Chowla conjecture"
   },
   {
-   "abstract": "Let $F: \\mathbb{R}^2 \\to \\mathbb{R}^2$ be a polynomial map with nowhere zero Jacobian determinant. It is known that the global invertibility of $F$ is equivalent to the pullback of a parallel vector field being parallel. In this paper, we construct the phase portraits on the Poincaré disc of the pullbacks of the canonical annular, radial, and strip vector fields under non-injective maps $F$ that have recently appeared in the literature. Our arguments use local and global properties of vector fields as well as local and global properties of functions, thereby connecting techniques from dynamical systems and singularity theory.",
-   "batch_id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
-   "comments": "",
-   "paper_id": "arxiv:2610.19360",
-   "problem_id": "P2241",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Poincaré compactifications of pullbacks of parallel vector fields under counterexamples to the real Jacobian conjecture"
-  },
-  {
    "abstract": "Erdős, Odlyzko and Sárközy conjectured that every reduced residue class modulo $q$ contains a product of two primes not exceeding $q$. O. Klurman, A. P. Mangerel and J. Teräväinen (2023) have shown that three primes suffice when $q$ is sufficiently smooth. We study the moduli $q=p^γ$ that are powers of a fixed prime $p$ and we show that the third prime can be taken subpolynomially small. For any $q_\\bullet\\le q$ for which $q_\\bullet\\ge\\exp\\bigl(C(\\log q)^{2/3}(\\log\\log q)^{4/3}\\bigr)$, we give an asymptotic formula for the weighted number of representations of each reduced class as a product of two primes not exceeding $q$ and a third not exceeding~$q_\\bullet$. We also show that the conjecture holds for all but a proportion $\\exp\\bigl(-c(\\log q)^{1/3}(\\log\\log q)^{-1/3}\\bigr)$ of the reduced classes. Here $C$ and $c$ are positive constants that depend only on $p$. Both results are unconditional and they rely on a wide zero-free region with no exceptional zeros for the Dirichlet $L$-functions attached to characters modulo $p^γ$.We also present conditional versions of these results for arbitrary $q$ under a quasi-Riemann hypothesis.",
-   "batch_id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
+   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
    "comments": "",
    "paper_id": "arxiv:2610.19597",
    "problem_id": "P1334",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "On the Erdős--Odlyzko--Sárközy conjecture for prime-power moduli"
-  },
-  {
-   "abstract": "Let $k_0$ be a field of characteristic $0$, and let $C/k_0$ be a smooth geometrically integral curve of positive genus with $C(k_0)=\\varnothing$. We prove that the regular inverse Galois problem is solvable over every field existentially closed in the class of $k_0$-fields avoiding $C$, including the curve-excluding fields of Johnson and the author. To this end, we show that for every finite group $G$, there is a parameter variety over $\\mathbb Q$ whose function field admits a regular realization of $G$ without adding points to $C$. Finally, we establish $\\mathrm{RIGP}$ over the variety-excluding fields of Szachniewicz and the author, when the excluded variety is a locally closed subvariety of an abelian variety.",
-   "batch_id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
-   "comments": "",
-   "paper_id": "arxiv:2610.19689",
-   "problem_id": "P2239",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The regular inverse Galois problem over fields avoiding a curve"
-  },
-  {
-   "abstract": "Let $E(X)=\\#\\{(a,b)\\in\\Z^2:a^2+b^2\\le X\\}-πX$. We prove that $E(X)=O_\\varepsilon(X^{209/670+\\varepsilon})$ for every $\\varepsilon>0$, uniformly for real $X\\ge4$. This breaks the $5/16$ threshold suggested by Huxley as a possible limit of the Bombieri--Iwaniec method at the time. The proof introduces two refinements: a cone distribution estimate that preserves separate fourth- and sixth-power contributions in the double large sieve, and an explicit inversion of Taylor-coefficient constraints that cancels the linear error in a pair-counting argument. These refinements, together with the Robert--Sargos and Watt spacing estimates and the Vinogradov mean value theorem, yield the improvement.",
-   "batch_id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
-   "comments": "Comments are welcome. 34 pages!",
-   "paper_id": "arxiv:2610.21730",
-   "problem_id": "P2215",
    "reading": {
     "conditional": false,
-    "quote": "We prove that $E(X)=O_\\varepsilon(X^{209/670+\\varepsilon})$ for every $\\varepsilon>0$, uniformly for real $X\\ge4$.",
+    "quote": "We also show that the conjecture holds for all but a proportion $\\exp\\bigl(-c(\\log q)^{1/3}(\\log\\log q)^{-1/3}\\bigr)$ of the reduced classes.",
     "statement_ids": [],
     "verdict": "partial"
    },
    "retried": false,
    "rule": "name",
    "stage": "check",
-   "title": "A New Bound for the Gauss Circle Problem"
+   "title": "On the Erdős--Odlyzko--Sárközy conjecture for prime-power moduli"
   },
   {
    "abstract": "We prove that for every choice of five positive masses the planar five-body problem has finitely many central configurations up to similarity. This settles Smale's sixth problem for five bodies in the plane. Albouy and Kaloshin proved it for masses outside a closed algebraic subset of codimension two. We follow their method. Infinitely many central configurations would give an algebraic curve of complex solutions. At the places at infinity of the curve the valuations of the mutual distances must balance. We determine the possible valuation vectors at all positive masses, together with the mass conditions under which each can occur. We treat limits in which four bodies form a cluster of zero potential energy by expanding the potential, which is constant along the curve, at a place. This excludes, at every positive mass, one of the two diagrams in which such clusters occur, and part of the other. The same expansion excludes one further diagram at every positive mass. What remains is an exact analysis, by computer algebra, of the sets of mass conditions that can hold together at positive masses. Exact rational certificates show that the balance fails under each of them, except on a few one-parameter families of masses, which we treat separately. On the rays through $(1,4,4,4,4)$ and $(1,1,4,4,4)$ the certificates do not apply. On the first ray they cannot apply: there the complex equations have a continuum of solutions, as Albouy and Kaloshin observed. On these rays we count the real central configurations: there are 306 and 294 up to orientation-preserving similarity. The certificates, the programs that check them and a proof of the theorem in the Lean proof assistant are available.",
@@ -694,23 +669,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean"
-  },
-  {
-   "abstract": "For a set $V$ of $n$ distinct positive integers, let $\\mathrm{ML}(V)=\\max_{t\\in\\mathbb{R}/\\mathbb{Z}}\\min_{v\\in V}\\|vt\\|$, where $\\|x\\|$ is the distance from $x$ to the nearest integer. We prove that there is an absolute constant $c>0$ such that for every $n\\ge2$ and every $V$, \\[ \\mathrm{ML}(V)>\\frac{1+c}{2n}. \\] The proof combines a refinement of the large GCD argument of Green and Walker with a new physical spillover inequality for interval multiplicities.",
-   "batch_id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
-   "comments": "25 pages, 2 figures. Comments are welcome",
-   "paper_id": "arxiv:2610.23790",
-   "problem_id": "P2264",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove that there is an absolute constant $c>0$ such that for every $n\\ge2$ and every $V$, \\[ \\mathrm{ML}(V)>\\frac{1+c}{2n}. \\]",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Near optimal gap in the Lonely Runner Conjecture"
   },
   {
    "abstract": "This article analyzes the idempotence of Giuga numbers and Carmichael numbers. The first sections will lead us to define an arithmetic function through which we will find a new characterization of Giuga numbers. The following sections will lead us to generalize Carmichael numbers, finding numbers that are Fermat pseudoprimes in certain specific cases, and to formulate various statements and open questions regarding their properties. Finally, we will find a new alternative condition, based on idempotence, that a number must satisfy to be a counterexample to the Agoh-Giuga conjecture and which, therefore, presumably, no number will ever satisfy. We will almost always work under the premise that n is square-free, since both numbers always have that property, but in certain situations we will extend some of the results to the general case.",
@@ -798,7 +756,7 @@
   },
   {
    "abstract": "Let lambda(n) denote the infimum of -min_x sum_{a in A} cos(ax) over all sets A of n positive integers. While the classical Sidon-difference construction yields lambda(n) <= (1 + o(1))sqrt(n/2), we construct sets achieving a leading constant of 1/2: lambda(n) <= (1/2)sqrt(n) + O(n^(1/4)sqrt(log n)), establishing limsup_{n->infinity} lambda(n)/sqrt(n) <= 1/2. This construction combines a two-sided Sidon square identity, a Singer difference set, a Fejer-kernel majorant, a parity-biased deletion, and an exact-cardinality probabilistic selection. We also provide an L^4 criterion and a multiplicity bound constraining any construction with a smaller leading constant. In the opposite direction, we incorporate the L^1 norm into Bedert's boundary estimate with an explicit constant, yielding two lower bounds for f_A(x) = sum_{a in A} cos(ax): (1) -min f_A >= cn^(1/4) for every n-element set A subset of [1, Cn]; and (2) (-min f_A)^3 ||f_A||_1^2 >= cn for every n-element set A subset of N. The second bound recovers the 1/5 exponent of Bedert and Shankar and improves it whenever ||f_A||_1 is small relative to -min f_A. Numerical values of the construction are reported up to |A| = 25,440.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01XLujhG9LgmFR4q36kb4VHr",
    "comments": "",
    "paper_id": "arxiv:2610.17160",
    "problem_id": "P510",
@@ -807,25 +765,6 @@
    "rule": "name",
    "stage": "read",
    "title": "A Half-Constant Upper Bound for Chowla's Cosine Problem"
-  },
-  {
-   "abstract": "In October 2026, OpenAI released two preprints \\cite{openai-brennan,openai-kraetzer}, establishing Brennan's celebrated conjecture~\\cite{brennan,brennan2} and disproving Kraetzer's more general $t^2/4$ conjecture at $t=-1$ \\cite{kraetzer, kraetzer-thesis}. While checking these results, we observed that much of the original argument was redundant and arrived at a drastically shorter proof of a significantly stronger statement. The purpose of this note is to give a concise presentation of the argument. In this particular case, the human-AI interaction was fruitful and quite satisfactory. Hoping that similar interactions will prove equally fruitful in other areas of mathematics, we paraphrase Rick Blaine: {\\em ``AI, we hope this is the beginning of a beautiful friendship.''}",
-   "batch_id": "msgbatch_017F3KFJXeS35cqToDzV9GxU",
-   "comments": "v2: expanded the proof. Added complete proof of strict inequality",
-   "paper_id": "arxiv:2610.23853",
-   "problem_id": "P2157",
-   "reading": {
-    "conditional": false,
-    "quote": "While checking these results, we observed that much of the original argument was redundant and arrived at a drastically shorter proof of a significantly stronger statement.",
-    "statement_ids": [
-     "S5808"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Brennan's Conjecture and the Universal Integral Means Spectrum"
   },
   {
    "abstract": "We prove the Erdős matching conjecture for every fixed $k\\ge3$, all sufficiently large $s$, and every $n\\ge k(s+1)$. In this range, the maximum number of edges in an $n$-vertex $k$-uniform hypergraph containing no $s+1$ pairwise disjoint edges is \\[ \\max\\left\\{ \\binom{k(s+1)-1}{k}, \\binom nk-\\binom{n-s}{k} \\right\\}, \\] and every extremal family consists either of all $k$-sets meeting a fixed $s$-set or of all $k$-sets contained in a fixed $(k(s+1)-1)$-set. We also establish uniform cover--clique stability across the transition between these two constructions. The proof is driven by the resolution of a conjecture of Łuczak, Mieczkowska and Šileikis on the maximum tail probability of sums of nonnegative independent and identically distributed random variables. Specifically, for every integer $k\\ge1$ and every real $0\\le x\\le1/k$, we prove \\[ \\sup_{\\mathbb{E} X_1\\le x}\\Pr(X_1+\\cdots+X_k\\ge1) =\\max\\{1-(1-x)^k,(kx)^k\\}, \\] where the supremum is taken over all nonnegative i.i.d. random variables $X_1,\\ldots,X_k$. We also determine the supremum and characterize all maximizing Borel distributions for every $k\\ge1$ and $x\\ge0$.",

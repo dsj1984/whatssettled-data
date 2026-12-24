@@ -366,6 +366,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/PQShield/nist-sigs-zoo/blob/main/LICENSE.md>
 - **Kept here:** title, ngcc, primitive, category, version, version_date, sets, broken_sets, broken, warning, code_findings, papers, programmes
 
+## Published lists of research priorities
+
+- **Credit:** The authors of each list, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. Checked 2026-12-24
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
+
 ## QIQCOP Zoo
 
 - **Credit:** Contributors to the QIQCOP Zoo, CC BY 4.0

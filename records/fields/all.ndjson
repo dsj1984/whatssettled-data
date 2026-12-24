@@ -71,6 +71,7 @@
 {"id":"environment/ecology","parent_id":"environment","name":"Ecology","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
 {"id":"environment/global-and-planetary-change","parent_id":"environment","name":"Global and Planetary Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
 {"id":"environment/management-monitoring-policy-and-law","parent_id":"environment","name":"Management, Monitoring, Policy and Law","scheme_code":null,"openalex_id":"subfields/2308","tier":"empirical"}
+{"id":"environment/nature-and-landscape-conservation","parent_id":"environment","name":"Nature and Landscape Conservation","scheme_code":null,"openalex_id":"subfields/2309","tier":"empirical"}
 {"id":"environment/pollution","parent_id":"environment","name":"Pollution","scheme_code":null,"openalex_id":"subfields/2310","tier":"empirical"}
 {"id":"environment/water-science-and-technology","parent_id":"environment","name":"Water Science and Technology","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
 {"id":"health-professions","parent_id":null,"name":"Health professions","scheme_code":null,"openalex_id":"fields/36","tier":"empirical"}
@@ -150,8 +151,10 @@
 {"id":"medicine/complementary-and-alternative-medicine","parent_id":"medicine","name":"Complementary and alternative medicine","scheme_code":null,"openalex_id":"subfields/2707","tier":"empirical"}
 {"id":"medicine/critical-care-and-intensive-care-medicine","parent_id":"medicine","name":"Critical Care and Intensive Care Medicine","scheme_code":null,"openalex_id":"subfields/2706","tier":"empirical"}
 {"id":"medicine/dermatology","parent_id":"medicine","name":"Dermatology","scheme_code":null,"openalex_id":"subfields/2708","tier":"empirical"}
+{"id":"medicine/emergency-medicine","parent_id":"medicine","name":"Emergency Medicine","scheme_code":null,"openalex_id":"subfields/2711","tier":"empirical"}
 {"id":"medicine/endocrinology-diabetes-and-metabolism","parent_id":"medicine","name":"Endocrinology, Diabetes and Metabolism","scheme_code":null,"openalex_id":"subfields/2712","tier":"empirical"}
 {"id":"medicine/epidemiology","parent_id":"medicine","name":"Epidemiology","scheme_code":null,"openalex_id":"subfields/2713","tier":"empirical"}
+{"id":"medicine/family-practice","parent_id":"medicine","name":"Family Practice","scheme_code":null,"openalex_id":"subfields/2714","tier":"empirical"}
 {"id":"medicine/gastroenterology","parent_id":"medicine","name":"Gastroenterology","scheme_code":null,"openalex_id":"subfields/2715","tier":"empirical"}
 {"id":"medicine/genetics-clinical","parent_id":"medicine","name":"Genetics (clinical)","scheme_code":null,"openalex_id":"subfields/2716","tier":"empirical"}
 {"id":"medicine/geriatrics-and-gerontology","parent_id":"medicine","name":"Geriatrics and Gerontology","scheme_code":null,"openalex_id":"subfields/2717","tier":"empirical"}
@@ -159,7 +162,9 @@
 {"id":"medicine/hepatology","parent_id":"medicine","name":"Hepatology","scheme_code":null,"openalex_id":"subfields/2721","tier":"empirical"}
 {"id":"medicine/immunology-and-allergy","parent_id":"medicine","name":"Immunology and Allergy","scheme_code":null,"openalex_id":"subfields/2723","tier":"empirical"}
 {"id":"medicine/infectious-diseases","parent_id":"medicine","name":"Infectious Diseases","scheme_code":null,"openalex_id":"subfields/2725","tier":"empirical"}
+{"id":"medicine/internal-medicine","parent_id":"medicine","name":"Internal Medicine","scheme_code":null,"openalex_id":"subfields/2724","tier":"empirical"}
 {"id":"medicine/nephrology","parent_id":"medicine","name":"Nephrology","scheme_code":null,"openalex_id":"subfields/2727","tier":"empirical"}
+{"id":"medicine/obstetrics-and-gynecology","parent_id":"medicine","name":"Obstetrics and Gynecology","scheme_code":null,"openalex_id":"subfields/2729","tier":"empirical"}
 {"id":"medicine/oncology","parent_id":"medicine","name":"Oncology","scheme_code":null,"openalex_id":"subfields/2730","tier":"empirical"}
 {"id":"medicine/ophthalmology","parent_id":"medicine","name":"Ophthalmology","scheme_code":null,"openalex_id":"subfields/2731","tier":"empirical"}
 {"id":"medicine/orthopedics-and-sports-medicine","parent_id":"medicine","name":"Orthopedics and Sports Medicine","scheme_code":null,"openalex_id":"subfields/2732","tier":"empirical"}
@@ -171,9 +176,11 @@
 {"id":"medicine/public-health-environmental-and-occupational-health","parent_id":"medicine","name":"Public Health, Environmental and Occupational Health","scheme_code":null,"openalex_id":"subfields/2739","tier":"empirical"}
 {"id":"medicine/pulmonary-and-respiratory-medicine","parent_id":"medicine","name":"Pulmonary and Respiratory Medicine","scheme_code":null,"openalex_id":"subfields/2740","tier":"empirical"}
 {"id":"medicine/radiology-nuclear-medicine-and-imaging","parent_id":"medicine","name":"Radiology, Nuclear Medicine and Imaging","scheme_code":null,"openalex_id":"subfields/2741","tier":"empirical"}
+{"id":"medicine/rehabilitation","parent_id":"medicine","name":"Rehabilitation","scheme_code":null,"openalex_id":"subfields/2742","tier":"empirical"}
 {"id":"medicine/reproductive-medicine","parent_id":"medicine","name":"Reproductive Medicine","scheme_code":null,"openalex_id":"subfields/2743","tier":"empirical"}
 {"id":"medicine/rheumatology","parent_id":"medicine","name":"Rheumatology","scheme_code":null,"openalex_id":"subfields/2745","tier":"empirical"}
 {"id":"medicine/surgery","parent_id":"medicine","name":"Surgery","scheme_code":null,"openalex_id":"subfields/2746","tier":"empirical"}
+{"id":"medicine/transplantation","parent_id":"medicine","name":"Transplantation","scheme_code":null,"openalex_id":"subfields/2747","tier":"empirical"}
 {"id":"neuroscience","parent_id":null,"name":"Neuroscience","scheme_code":null,"openalex_id":"fields/28","tier":"empirical"}
 {"id":"neuroscience/behavioral-neuroscience","parent_id":"neuroscience","name":"Behavioral Neuroscience","scheme_code":null,"openalex_id":"subfields/2802","tier":"empirical"}
 {"id":"neuroscience/biological-psychiatry","parent_id":"neuroscience","name":"Biological Psychiatry","scheme_code":null,"openalex_id":"subfields/2803","tier":"empirical"}
@@ -183,6 +190,7 @@
 {"id":"neuroscience/neurology","parent_id":"neuroscience","name":"Neurology","scheme_code":null,"openalex_id":"subfields/2808","tier":"empirical"}
 {"id":"neuroscience/sensory-systems","parent_id":"neuroscience","name":"Sensory Systems","scheme_code":null,"openalex_id":"subfields/2809","tier":"empirical"}
 {"id":"nursing","parent_id":null,"name":"Nursing","scheme_code":null,"openalex_id":"fields/29","tier":"empirical"}
+{"id":"nursing/leadership-and-management","parent_id":"nursing","name":"Leadership and Management","scheme_code":null,"openalex_id":"subfields/2911","tier":"empirical"}
 {"id":"nursing/nutrition-and-dietetics","parent_id":"nursing","name":"Nutrition and Dietetics","scheme_code":null,"openalex_id":"subfields/2916","tier":"empirical"}
 {"id":"nursing/research-and-theory","parent_id":"nursing","name":"Research and Theory","scheme_code":null,"openalex_id":"subfields/2922","tier":"empirical"}
 {"id":"pharmacology","parent_id":null,"name":"Pharmacology and toxicology","scheme_code":null,"openalex_id":"fields/30","tier":"empirical"}
@@ -227,4 +235,5 @@
 {"id":"social-sciences/transportation","parent_id":"social-sciences","name":"Transportation","scheme_code":null,"openalex_id":"subfields/3313","tier":"empirical"}
 {"id":"social-sciences/urban-studies","parent_id":"social-sciences","name":"Urban Studies","scheme_code":null,"openalex_id":"subfields/3322","tier":"empirical"}
 {"id":"veterinary-medicine","parent_id":null,"name":"Veterinary medicine","scheme_code":null,"openalex_id":"fields/34","tier":"empirical"}
+{"id":"veterinary-medicine/equine","parent_id":"veterinary-medicine","name":"Equine","scheme_code":null,"openalex_id":"subfields/3402","tier":"empirical"}
 {"id":"veterinary-medicine/small-animals","parent_id":"veterinary-medicine","name":"Small Animals","scheme_code":null,"openalex_id":"subfields/3404","tier":"empirical"}
