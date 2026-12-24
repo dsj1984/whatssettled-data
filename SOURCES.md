@@ -114,3 +114,66 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Covers the descriptions. Each paper has a license of its own, and we link to it. Checked 2026-12-24
 - **Terms:** <https://info.arxiv.org/help/oa/index.html>
 - **Kept here:** title, authors, version_date, withdrawn, quote
+
+## OpenAI news
+
+- **Credit:** OpenAI news
+- **Home:** <https://openai.com/news/>
+- **License:** None stated. Only the titles and summaries in its public feed are read. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Google DeepMind blog
+
+- **Credit:** Google DeepMind blog
+- **Home:** <https://deepmind.google/blog/>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Google Research blog
+
+- **Credit:** Google Research blog
+- **Home:** <https://research.google/blog/>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Harmonic news
+
+- **Credit:** Harmonic news
+- **Home:** <https://www.harmonic.fun/news/>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Axiom research
+
+- **Credit:** Axiom research
+- **Home:** <https://axiommath.ai/research/blog/>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Terence Tao’s blog
+
+- **Credit:** Terence Tao’s blog
+- **Home:** <https://terrytao.wordpress.com>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Gil Kalai’s blog
+
+- **Credit:** Gil Kalai’s blog
+- **Home:** <https://gilkalai.wordpress.com>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Xena Project blog
+
+- **Credit:** Xena Project blog
+- **Home:** <https://xenaproject.wordpress.com>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote
+
+## Lean community blog
+
+- **Credit:** Lean community blog
+- **Home:** <https://leanprover-community.github.io/blog/>
+- **License:** None stated. A link and one short quote are kept, and never the post. Checked 2026-12-24
+- **Kept here:** title, version_date, quote

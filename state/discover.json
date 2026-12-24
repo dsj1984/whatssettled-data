@@ -43,6 +43,12 @@
     "usd": 0.32500399999999996
    },
    "submitted_at": "2026-12-24T13:52:36.320Z"
+  },
+  {
+   "id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "reserved_usd": 2.0226640000000007,
+   "settled": null,
+   "submitted_at": "2026-12-24T14:35:59.880Z"
   }
  ],
  "cursors": {
@@ -51,7 +57,7 @@
  "leads": [
   {
    "abstract": "We give an elementary proof that every positive rational number $a/b$ with $b$ squarefree is a finite sum of distinct unit fractions $1/n$, where each $n$ is a product of two distinct primes (Erdős Problem #306). After a reduction to small targets, we take a single complete bipartite graph between the primes in $(y^2,2y^2]$, together with $2$ and the primes of $b$, and a tuned initial segment of the primes in $(y^8,y^9]$, and show that some subgraph has reciprocal sum congruent to $a/b$ modulo $1$; the small total mass then forces equality. Writing the number of such subgraphs as a finite Fourier sum, we sort the frequencies into three cases using a table indexed by the two sides of the graph. The small integer frequencies give a positive main term, and all other frequencies are negligible by a divisor-counting argument and a no-wrap-around form of the Chinese remainder theorem. The only inputs about primes are Chebyshev-type bounds. The circle-method framework comes from Tang's Lean development, which gave the first proof; our construction removes its anchor-synchronisation step. The proof has been formalised in Lean 4, apart from a cited inequality of Ramanujan. This work is a human-AI collaboration: AI tools contributed substantially to the construction, the experiments and the writing.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "13 pages. Lean 4/Mathlib formalisation included as ancillary files (anc/lean)",
    "paper_id": "arxiv:2609.32140",
    "problem_id": "P306",
@@ -70,7 +76,7 @@
   },
   {
    "abstract": "Let $F$ be the set of positive cube-full integers. We prove that, for every $\\varepsilon>0$, there is a reduced residue class in which $F+F+F$ has upper relative density at most $\\varepsilon$. Consequently, the positive integers not representable as sums of at most three cube-full numbers have positive lower natural density. This proves the infinitude assertion in Erdős Problem \\#940 for $r=3$. The argument combines a cubic-character estimate with a truncation of the parametrisation by the canonical 4-full part.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2609.35772",
    "problem_id": "P940",
@@ -87,7 +93,7 @@
   },
   {
    "abstract": "Call a set $A$ of positive integers admissible if, whenever $a_1\\cdots a_r=b_1\\cdots b_s$ with $a_1,\\dots,a_r$ distinct elements of $A$ and $b_1,\\dots,b_s$ distinct elements of $A$, necessarily $r=s$. Erdős asked whether admissible sets can have density $1-\\varepsilon$ for every $\\varepsilon>0$, and whether $\\{1,\\dots,N\\}$ always contains an admissible subset of size $(1-o(1))N$. For the variant in which repetitions are allowed both questions were answered negatively by Erdős, Ruzsa and Sárközy and by Granville and Soundararajan; for products of distinct elements, the first question was answered only recently (with density bound $7/8$), and the second has remained open. We show that every admissible $A\\subseteq\\{1,\\dots,N\\}$ satisfies $\\sum_{a\\in A}1/a\\le\\tfrac12\\log N+(\\log\\log N+2)^2$, and that there is an absolute constant $η>0$ such that every admissible $A\\subseteq\\{1,\\dots,N\\}$ has $|A|<(1-η)N$ for all large $N$. Both questions therefore have negative answers. The proofs are elementary; the second rests on a coupling that replaces the largest divisor of an integer composed of small primes, which avoids the divisor-function losses inherent in counting quotients along a multiplication table. Both negative answers are formally verified in Lean 4 against the statements of the Formal Conjectures project.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "6 pages. Lean 4 formalization: https://github.com/daizisheng/erdos-786",
    "paper_id": "arxiv:2609.37471",
    "problem_id": "P786",
@@ -203,7 +209,7 @@
   },
   {
    "abstract": "For a finite forest $F$ let $i_k(F)$ be the number of independent sets of $F$ with $k$ vertices. Zhang and Li proved that the sequence $i_0(F),i_1(F),\\dots,i_{α(F)}(F)$ is unimodal for every finite forest $F$, which answers Erdős Problem 993. We give a second proof. It starts from their decomposition relative to a fixed independent set and from the bounds of Zhang and Li and of Fang, Lu, Nevo, Yao and Zheng that confine a valley of the sequence to an explicit window of ranks. For a forest with at least $25$ vertices, one moment argument excludes a valley at every rank of the window: at the activity where the hard-core mean equals the rank, the size of a random independent set is a mixture of binomial laws over an independent set of maximum weight, a valley is a moment inequality for this mixture, and it is excluded by duality given three bounds that hold for every forest, on the variance of the number of free vertices and on its Laplace transforms, and on the variance ratio. The variance bound is proved by hand up to finitely many interval checks and the other two bounds are verified by computer on finite interval-arithmetic coverings; on the resulting parameter domain a valley is excluded by exact tests on finitely many rational boxes while the mean number of free vertices is below an explicit starting mean between $19$ and $50$, and above it by one inequality, with explicit constants, for the fibers of a weighted valley kernel, proved by hand up to a finite list of explicit checks and averaged over the mixture. Forests with at most $24$ vertices are treated by exact counting, by hand except for exact rational evaluations of two explicit formulas at $43$ parameter triples. No forest is enumerated. A formal proof of the theorem in Lean 4 accompanies the paper.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "81 pages, 0 figures. Provisional manuscript being rewritten before journal submission. A Lean 4 formalization is described in Section 8. Supplementary data and code are available at the fixed GitHub revision cited in Section 7. Substantial AI contributions are disclosed",
    "paper_id": "arxiv:2610.07943",
    "problem_id": "P993",
@@ -316,7 +322,7 @@
   },
   {
    "abstract": "We resolve Erdős Problem #522, posed in 1961, by proving that for random Littlewood polynomials the proportion of zeros in the closed unit disk converges almost surely to $1/2$. More generally, for partial sums of random power series with i.i.d. coefficients that are bounded, nondegenerate, and centrally symmetric, real Gaussian, or circular complex Gaussian, we prove that the proportion of zeros in the disk of radius $1+x/n$ converges almost surely to $\\frac12(1+\\coth x-1/x)$, uniformly in $x\\in\\mathbb{R}$. Thus almost all zeros lie at distance $O(1/n)$ from the unit circle. For random Littlewood polynomials, even with arbitrary dependence between degrees, the convergence at the unit circle holds at the almost-sure rate $O(n^{-1/4}\\sqrt{\\log n})$. We establish a law-of-the-iterated-logarithm criterion for dependent sequences and, for real Gaussian coefficients, obtain the sharp law of the iterated logarithm over all integer degrees, variance and cross-degree covariance asymptotics, quantitative central limit theorems, joint Gaussian limits, and increment bounds. For symmetric coefficient laws with bounded density and all moments finite, the number of zeros in the closed unit disk has variance $(c_G+κ_4/12)n+O_ξ(n^{399/400})$, and for random signs the constant is $c_G-1/6$. Thus the radial law is universal, while the fluctuations depend on the coefficient law through its fourth cumulant $κ_4$. All our main results are formally verified in Lean 4, and our proof of Erdős Problem #522 has been accepted as a solution to its formal statement in Google DeepMind's Formal Conjectures project.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "82 pages, 4 figures, 2 tables. Lean 4 proofs of all main results and the data behind the figures and tables at https://github.com/chreia/erdos-522",
    "paper_id": "arxiv:2610.11324",
    "problem_id": "P522",
@@ -479,7 +485,7 @@
   },
   {
    "abstract": "Let $h(x)$ be the number of pairs $1\\le a<b<x$ with $\\gcd(a,b)=1$ and $σ(a)=σ(b)$. Erdős Problem #824 asks whether $h(x)>x^{2-o(1)}$. By an argument of Pollack and Pomerance, this follows if for every fixed $δ>0$ there are $y^{1-o(1)}$ primes $p\\le5y$ with $p+1$ free of prime factors exceeding $y^δ$. We write this implication out with explicit parameters and formalize it in Lean 4. We then check that the argument of the recent OpenAI preprint \"Weighted dilation graphs, smooth shifted primes and totient fibers\", which claims the corresponding statement for $p-1$, applies to $p+1$ after a change of sign in two of its sections. Consequently $h(x)=x^{2-o(1)}$, conditionally on the correctness of that preprint, which has not been refereed and whose main new estimates we have not independently verified.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "4 pages. Lean 4 formalization of the conditional lower bound available at https://github.com/daizisheng/erdos-824",
    "paper_id": "arxiv:2610.15674",
    "problem_id": "P824",
@@ -587,7 +593,7 @@
   },
   {
    "abstract": "We present short proofs for the main parts of the recently completed solution of Erdős Problem 506, which asks for the minimum number of distinct circles determined by a finite planar point set that is neither collinear nor concyclic. An inversion argument and a seven-point line lemma show that eight points determine at least $17$ circles, and an explicit configuration attains this bound. A single argument combining Melchior's inequality with Langer's incidence bound establishes the sharp formula for every $n\\ge15$. The proofs give concise alternatives to longer arguments in the recent literature; the remaining finite cases are cited separately.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "6 pages, 2 figures",
    "paper_id": "arxiv:2610.18918",
    "problem_id": "P506",
@@ -652,7 +658,7 @@
   },
   {
    "abstract": "We give a negative answer to the second question of Erdős Problem #1117: can the number $ν_f(r)$ of maximum-modulus points of a nonzero, non-monomial entire function on $|z|=r$ tend to infinity as $r\\to\\infty$? Write $f(z)=z^m g(z)$ with $g(0)\\ne0$, and let $k$ be the first positive exponent with a nonzero coefficient in the Taylor expansion of $g$. We prove that $\\{r>0:ν_f(r)>2k\\}$ is locally finite in $(0,\\infty)$, and that the constant $2k$ is sharp. In particular, $\\liminf_{r\\to\\infty}ν_f(r)\\le2k<\\infty$, without a growth assumption. The proof combines finite local parametrizations of a logarithmic-derivative correspondence with analytic continuation and a local description of stationary points.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2610.15067",
    "problem_id": "P1117",
@@ -779,7 +785,7 @@
   },
   {
    "abstract": "We determine the size Ramsey number of a two-component star forest versus an arbitrary star forest. Let $q,a,b,n_1,\\ldots,n_q$ be positive integers with $a\\ge b$ and $n_1\\ge\\cdots\\ge n_q$. We prove that \\[ \\begin{split} \\rhat\\left(K_{1,a}\\sq K_{1,b}, \\bigsqcup_{i=1}^{q}K_{1,n_i}\\right) ={}&(a+n_1-1) +\\sum_{i=1}^{q-1}\\max\\{a+n_{i+1}-1,b+n_i-1\\}\\\\ &+(b+n_q-1). \\end{split} \\] This proves the conjecture of Burr, Erdős, Faudree, Rousseau and Schelp (Erdős Problem~\\#561) in the case where one of the two star forests has exactly two components. The formula holds without any restriction on the parity of the star sizes. The proof combines vertex deletion, iterated matching deletion, and Lovász's factor theorem.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2610.25958",
    "problem_id": "P561",
@@ -1024,7 +1030,7 @@
   },
   {
    "abstract": "We prove that every set $\\mathcal{B}\\subseteq\\mathbb{Z}_{\\ge0}$ for which $\\mathbb{P}+\\mathcal{B}$ contains all sufficiently large integers satisfies $B(X)\\gg\\log X\\log\\log X$, where $B(X)=\\#(\\mathcal{B}\\cap[0,X])$ and the implied constant is absolute. This proves a quantitative form of Ruzsa's Conjecture 2 and gives a negative answer to the $O(\\log X)$ question in Erdős Problem 32. The bound follows from a more general result: for an arbitrary set $\\mathcal{B}\\subseteq\\mathbb{Z}_{\\ge0}$ and sufficiently large $X$, we construct a block of $\\lfloor c\\log X\\log\\log X/(B(X)+1)\\rfloor$ consecutive integers in $[X/2,X]$ outside $\\mathbb{P}+\\mathcal{B}$, provided this length is positive. As an application, we obtain $G_{\\mathcal R}(X)\\gg\\log\\log X$ for the longest block in $[1,X]$ containing no Romanoff number $p+2^n$, improving the bound $G_{\\mathcal R}(X)\\gg\\log\\log X/\\log\\log\\log X$ of Kalmynin and Konyagin. The argument also applies to $p+a^n$ for every fixed integer $a\\ge2$. The key step is a lemma on large shifts, proved using truncated products of divisor sums and the removal of auxiliary primes dividing differences of shifts.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "32 pages. Substantially revised and expanded version of \"A lower bound for additive complements to the primes\", with a new title. Includes a detailed proof of a large-shift lemma and new results on gaps between Romanoff numbers",
    "paper_id": "arxiv:2610.14127",
    "problem_id": "P32",
@@ -1257,7 +1263,7 @@
   },
   {
    "abstract": "We classify triangles that can be tiled only into a square number of congruent triangles, settling Erdős Problem 633.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "33 pages, 18 figures",
    "paper_id": "arxiv:2604.03609",
    "problem_id": "P633",
@@ -3184,7 +3190,7 @@
   },
   {
    "abstract": "On November 24th, 2026, OpenAI released \"Euclidean geometry in the asymptotic spectrum of tensors\" on GitHub. The manuscript introduced concepts underpinning subsequent manuscripts claiming proofs for some of the most famous conjectures in theoretical computer science and number theory, including the complexity of matrix multiplication, VNP $\\neq$ VP, the Extended Riemann Hypothesis, the $abc$ conjecture and Schanuel's conjecture. Here we show how several of the key concepts in this theory can be simply and elegantly reformulated using spectral diversities. The connection with diversity theory was made only implicitly in the November manuscript and confirmed only afterwards. As an example, we show that the matrix multiplication exponent is given by taking the supremum over all nontrivial three-point spectral semidiversities of the sum of the distances between the three pairs of points divided by the diversity of all three points. We review the necessary background from algebraic complexity and diversity theory, compare our reformulation with results provided by OpenAI, and suggest directions for future investigation.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "19 pages, no figures",
    "paper_id": "arxiv:2612.34058",
    "problem_id": "P2327",
@@ -3232,7 +3238,7 @@
   },
   {
    "abstract": "The lonely runner conjecture asserts that for every set $V$ of $k$ distinct positive integers there is a real number $t$ with $\\|vt\\|\\ge 1/(k+1)$ for all $v\\in V$, where $\\|x\\|$ denotes the distance from $x$ to the nearest integer. Tao proved the conjecture when every speed is at most $1.2k$. Bohman and Peng reached $2k-\\exp(C(\\log\\log k)^2)$ for large $k$, and Pomerance improved the deficit to $c(\\log k)^2$. We prove that there are absolute constants $ε>0$ and $k_0$ such that whenever $k\\ge k_0$ and every speed is at most $(2+ε)k$, a rational time satisfies the conjecture. The proof classifies the configurations near height $2k$ for which strict inequality becomes rare. If all but $o(k)$ speeds are at most $2k+2$ and the measure of times in $[0,1]$ with $\\min_{v\\in V}\\|vt\\|>1/(k+1)$ tends to zero, then $o(k)$ replacements suffice to obtain either $\\{1,\\dots,k\\}$ or $\\{2,4,\\dots,2k\\}$. We prove this stability statement by counting residues on grids on both sides of $2(k+1)$. For all sufficiently large $k$, replacing at most $α(k+1)$ speeds in either configuration preserves a lonely time if the resulting speeds are at most $7(k+1)/3$, where $α>0$ is computable. The compactness argument gives no numerical values for $ε$ or $k_0$. The main theorem and both intermediate statements have been formally verified in the Lean proof assistant.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2612.35780",
    "problem_id": "P2264",
@@ -3244,7 +3250,7 @@
   },
   {
    "abstract": "We study a generalization of the Riemann zeta function obtained by summing over subsets of integer partitions. We provide sufficient conditions for the existence of an analytic continuation for zeta functions over partitions with parts from subsets of positive integers by expressing them in terms of classical Dirichlet series. We also investigate the existence and locations of singularities and roots for these partition zeta functions. In particular, we show that partition zeta functions with analytic continuation to the right half-plane need not have roots, and we provide specific examples without roots in this domain, answering a question of Schneider. Finally, we argue that if the Riemann Hypothesis is true, then every point on the imaginary axis is a limit of singularities of these partition zeta functions, preventing further analytic continuation.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2612.35922",
    "problem_id": "P1584",
@@ -3256,7 +3262,7 @@
   },
   {
    "abstract": "For the sum-difference constant $SD(R;s)$ of interest in the arithmetic Kakeya problem, we show that \\[ SD\\left(\\{0,1,\\infty\\};\\frac{a}{b}\\right) \\geq 2-\\frac{\\log(4/3)}{\\log(a^2-ab+b^2)+\\log(4/3)} \\] for relatively prime $a$ and $b$ with $\\frac{a}{b}\\notin\\{0,1,\\infty\\}$. This improves the lower bound on $SD(\\{0,1,\\infty\\};-1)$ to $\\frac{\\log12}{\\log4}=1.79248{\\dots}$. This is done by establishing an entropy approximation result to formulate a continuous equivalent on which we apply a Gaussian construction.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "12 pages",
    "paper_id": "arxiv:2612.36044",
    "problem_id": "P2244",
@@ -3268,7 +3274,7 @@
   },
   {
    "abstract": "Let \\(P\\in\\ZZ[x]\\) be nonconstant, with no fixed prime divisor and \\(r\\) distinct irreducible factors over \\(\\QQ\\). We construct an exponential sum with rational frequencies and evaluate it at every integer \\(n\\) with \\(P(n)\\ne0\\). Summed in order of increasing denominator, the series has a finite positive limit exactly when \\(P(n)\\) has \\(r\\) distinct prime divisors. For simultaneous prime values, the truncated sums yield an upper bound of the order predicted by Bateman--Horn. We characterize the conjectured asymptotic by an interchange of limits. For \\(x^2+1\\), localized sums on the circle give separate criteria for the infinitude of prime values and for the full asymptotic formula.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2612.37578",
    "problem_id": "P2144",
@@ -3292,7 +3298,7 @@
   },
   {
    "abstract": "We prove that for some absolute $c>0$ and every sufficiently large $T$, at least $T^c$ squarefree composites $n\\le T$ have an odd number of prime factors and satisfy $p^2-1\\mid n-p$ for every prime $p\\mid n$. In particular $p-1\\mid n-1$ and $p+1\\mid n+1$ simultaneously. This answers a question of H.~C. Williams and gives infinitely many Carmichael numbers of order two. We can require all these integers to pass the strong and enhanced Baillie--PSW tests and to refute Agrawal's conjecture simultaneously for any fixed finite set of primes $r\\equiv1\\pmod4$. We also refute the variant proposed by Agrawal, Kayal and Saxena with $r>\\log_2 n$. For each fixed $A\\ge1$ we obtain infinitely many pairs of a Williams number $n$ and a prime $r$ with $r>(\\log_2 n)^A$, $n^2\\equiv-1\\pmod r$ and $(X-1)^n\\equiv X^n-1\\pmod{n,X^r-1}$. We select $r$ as a common divisor of $p^2+1$ for many candidate factors $p$ and use interchangeable products to prescribe residues modulo several divisors of a single $p+1$. The analytic inputs include Hughes's comparison theorem for one shifted prime and OpenAI's extended Riemann hypothesis theorem. For Popovych's additional congruence we give an exact order criterion and a conditional construction.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "49 pages. This version adds counterexamples to Agrawal's conjecture for $r>\\log_2 n$. An earlier version appeared on December 20, 2026 at https://hexagonmath.org/2612.04961v2",
    "paper_id": "arxiv:2612.38104",
    "problem_id": "P2132",
@@ -3304,7 +3310,7 @@
   },
   {
    "abstract": "The recently announced proofs of the extended Riemann hypothesis by Alpöge and collaborators and by OpenAI measure placed tensors by geometric functionals and need one arithmetic estimate for one such functional. We study what the geometric axioms give, how the two theories are connected, and what OpenAI's proofs of several conjectures have in common. Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen's spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open. Alpöge's preorder coincides with OpenAI's on integral tensors, and his functionals and OpenAI's local functionals at finite places are instances of one definition. For a given functional, the upper-bound form of OpenAI's product inequality implies Alpöge's estimate for its restriction to rational tensors; this does not prove that such a functional exists. A positive answer to an open comparison problem for spectral points on nine points would give Alpöge's input from any functional satisfying his axioms. In OpenAI's proofs of this hypothesis, the $abc$ conjecture, the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer rank equality and Beal's conjecture, arithmetic tensor geometry supplies a product inequality between local and global functionals, applied to tensor powers with errors uniform in their size; the arithmetic constructions differ. It occurs in four forms, which the known implications do not arrange in one order of strength. Results on the axioms, the preorders and the square are formalized in Lean, partly relative to Alpöge's development; the comparison across the proofs is an analysis of the sources.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2612.39031",
    "problem_id": "P2130",
@@ -3316,7 +3322,7 @@
   },
   {
    "abstract": "Fleischner conjectured that every uniquely hamiltonian graph has vertex connectivity at most three, and Thomassen asked whether the minimum degree of uniquely hamiltonian graphs is bounded by an absolute constant. For every integer $k \\ge 2$, we construct triangle-free uniquely hamiltonian graphs with vertex connectivity and minimum degree both equal to $k$. This disproves Fleischner's conjecture and answers Thomassen's question in the negative. In contrast, planar uniquely hamiltonian graphs must contain vertices of small degree. Bondy and Jackson conjectured that every such graph has at least two vertices of degree two. We prove this conjecture.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "",
    "paper_id": "arxiv:2612.39501",
    "problem_id": "P2023",
@@ -3335,7 +3341,7 @@
   },
   {
    "abstract": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $Δ(G)\\ge 9$ satisfies $χ(G)\\le\\max\\{ω(G),Δ(G)-1\\}$. The main step is to partition a $K_9$-free graph of maximum degree at most nine into two $4$-colorable subgraphs. We do this by exchanging vertices between the parts. We choose the exchanges so that a return to an earlier $5$-critical subgraph would give an edge cut of size at most three in another $5$-critical graph. The exceptional case reduces to a list coloring problem on eleven vertices. We obtained our first Lean proof independently of Wang. The proof given here combines ideas from his endgame with ours.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "35 pages, 2 figures. Appendix C gives a four-page proof skeleton. Links to both Lean 4 proofs are included",
    "paper_id": "arxiv:2612.39535",
    "problem_id": "P2018",
@@ -3354,7 +3360,7 @@
   },
   {
    "abstract": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
    "comments": "8 pages, Formalised in Lean (https://doi.org/10.5281/zenodo.25565337), comments welcome",
    "paper_id": "arxiv:2612.39753",
    "problem_id": "P512",
@@ -3368,6 +3374,234 @@
    "rule": "name",
    "stage": "check",
    "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem"
+  },
+  {
+   "abstract": "Beyond these, it also generated the first formalization of the Birkhoff conjecture, a dynamical-systems problem open since 1927. Moreover, it formalized for the first time the 3D Bochner–Riesz conjecture, a central problem in harmonic analysis open for more than 50 years, finding and fixing a gap in a recently released informal proof along the way. Additional machine-checked breakthroughs include resolving the C¹ regularity of infinity-harmonic functions in three and higher dimensions (an open question for about 20 years), formalizing Killip and Vişan's theorem that the KdV water-wave equation is well-posed in H⁻¹ and verifying a UCLA group's informal proofs of the 40-year-old Jamison Caterpillar Conjecture, the Ağırseven-Ollis conjecture, and an improved upper bound on Erdős Problem #1063.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "google-research-blog:bea6f68aca51de60",
+   "problem_id": "P1063",
+   "reading": null,
+   "retried": false,
+   "rule": "number",
+   "stage": "read",
+   "title": "Advancing science & engineering with Antigravity’s /teamwork"
+  },
+  {
+   "abstract": "Beyond these, it also generated the first formalization of the Birkhoff conjecture, a dynamical-systems problem open since 1927. Moreover, it formalized for the first time the 3D Bochner–Riesz conjecture, a central problem in harmonic analysis open for more than 50 years, finding and fixing a gap in a recently released informal proof along the way. Additional machine-checked breakthroughs include resolving the C¹ regularity of infinity-harmonic functions in three and higher dimensions (an open question for about 20 years), formalizing Killip and Vişan's theorem that the KdV water-wave equation is well-posed in H⁻¹ and verifying a UCLA group's informal proofs of the 40-year-old Jamison Caterpillar Conjecture, the Ağırseven-Ollis conjecture, and an improved upper bound on Erdős Problem #1063.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "google-research-blog:bea6f68aca51de60",
+   "problem_id": "P2152",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Advancing science & engineering with Antigravity’s /teamwork"
+  },
+  {
+   "abstract": "(One can also define multi-zeta functions $\\zeta(k_1,\\ldots,k_r)$ in several variables too, or when $q$ is a prime power instead of just a prime — but that’s beyond the scope of this blog post.)\nLike its Riemann counterpart, the Carlitz–Goss zeta function also has a Riemann hypothesis about the zeros of the zeta function, among other results. But this version of the Riemann hypothesis is much easier to prove, and in fact it follows directly from one of the three hypotheses we establish in our paper.\nDegrees of the parts\njust so that we don’t have to keep writing minus signs everywhere. So for example, $s_1(5) = 9$.\nWe’ve seen that controlling the combinatorics of $s_d (k)$ can be tricky. But as a reward, Thakur shows that understanding $s_d (k)$ pays in spades. His paper shows how proving results about $s_d (k)$ “quickly leads to many interesting structural facts, such as Riemann hypothesis for Carlitz–Goss zeta function, monotonicity in degree, non-vanishing and special identity classification for function field multizeta, as easy consequences”.\nThakur lists three specific conjectures, which are called Hypotheses H1, H2, and H3. These remained open, and solving these conjectures is the main goal of our paper. We’ll describe the three hypotheses in a moment; first, though, we’ll walk through the simplest case $d = 1$.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "axiom-research:9953dbeb1a422569",
+   "problem_id": "P1584",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Weight Comes Last"
+  },
+  {
+   "abstract": "— 1. Seeing patterns, building scaffolds —\nOn 20 November, Levent Alpöge announced a proof of the Riemann Hypothesis, and of GRH for Dirichlet {L}-functions, found with Claude. It came as a Lean archive of about 17 million lines in 175,187 files and a four-page note, not as a paper. The note is short enough that the most instructive thing in it is easy to miss: how the idea was built up.\nThe architecture, as he tells it, is a descendant of Stepanov’s elementary proof of the Riemann Hypothesis for curves over finite fields. Stepanov builds an auxiliary polynomial vanishing to high order {m} at every rational point; multiplicity is what turns a trivial bound into a square-root one. Over {{\\bf Z}} there is no obvious notion of multiplicity — Alpöge compares it to differentiating whole numbers. The replacement is a chain of theta lifts between totally definite unitary groups, {U(X_0) \\rightarrow U(X_1) \\rightarrow \\dots \\rightarrow U(X_m)}, each lift standing in for one unit of multiplicity, with {m} of order {\\sqrt{X}} for a von Mangoldt sum of length {X}.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "terence-tao:b1a2b89a9b0a908b",
+   "problem_id": "P1584",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Who owns the embedding of your mathematics?"
+  },
+  {
+   "abstract": "AI and the Infinite Beach of Mathematics\nA motivated explanation of the negative solution to the invariant subspace problem\nFrankenstein; or, What Not To Do When Creating New Gods",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "terence-tao:fdb52fc71eb3b709",
+   "problem_id": "P2238",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Anonymath.ai"
+  },
+  {
+   "abstract": "“Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library & Arboretum, Kansas City, December 3, 2026.\n“Reading the negative answer to the invariant subspace problem“, from my personal Youtube channel, Dec 7, 2026.\n“The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail“, interview with Ronny Chieng, The Daily Show, December 9, 2026.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "terence-tao:814e772f9b89562d",
+   "problem_id": "P2238",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "More posts, repositories, interviews"
+  },
+  {
+   "abstract": "I’ve uploaded to the arXiv my paper “A motivated explanation of the negative solution to the invariant subspace problem“. This (somewhat experimental) paper builds upon my recent reading of the AI-generated negative solution to the invariant subspace problem, which I recorded here. The initial AI-generated paper is only five pages long, but very densely written without any motivation provided; it took close to an hour for me to read to the point where I could understand the basic strategy of argument, though there were still a few small steps that I had not gone through carefully. But once I had this “big picture” understanding of the proof, I was able to not only reconstruct the argument, but construct a plausible narrative of how this proof might have been discovered in the first place. Over the next few days, I decided to write this narrative up, resulting in this paper.\nMore generally, in the modern AI-assisted era where raw proofs have become extremely cheap to generate, I think it will be narrative aspects of a paper, such as explorations of roads not taken, that will become the more valuable content going forward.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "terence-tao:93beb94526b3094b",
+   "problem_id": "P2238",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A motivated explanation of the negative solution to the invariant subspace problem"
+  },
+  {
+   "abstract": "I have fond memories from Princeton. I was a member at IAS in the falls of 1995 and 2000, and visited both the institute and the university several other times. In my visits to Princeton I often stay with Edna and Avi Wigderson.\n17:00 My last meeting, over dinner, was with Peter Sarnak, whom I first met in the 80s. Naturally, AI and Math occupied part of the conversation and Peter is close to some leading players: Jacob Tsimerman is a former PhD student of his and he recently established an independent institute for AI safety. Levent Alpöge, who solved the Jacobian conjecture over the Mondial with Claude and moved on to prove many other major results, was also close to Peter in his Ph D days. Of course, Peter’s research is close to the amazing solution of the quasi Rieman Hypothesis and Peter told me a little about it. Peter sounded rather critical of OpenAI’s practices.\nWe talked about various other things and fondly discussed a polymath debate we both took part in. I did not get to discuss MOC (my most outrageous conjecture) with Peter, but years ago he told me that he does not see \\sqrt n as a barrier for analytic number theory methods. Quite amazingly, Peter’s wife Helen Nissenbaum, a Professor of Information Science at Cornell Tech, has studied and written about the threats from computers to privacy and to society in general for three decades!",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:f81148d7deadbb98",
+   "problem_id": "P2241",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Diaries for My Nostalgic 2026 US Tour: Princeton, Oct. 12–11."
+  },
+  {
+   "abstract": "Two unrelated updates: Tristan Buckmaster and Levent Alpöge announced today a counterexample for the regularity of the unforced Euler equation and Navier Stokes equation; Levent Alpöge also announced a proof of the Riemann Hypothesis. Good day for Levent!\nAnd now for the main news of today’s post about Chvátal’s conjecture.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:4ff13b1e550a0fdd",
+   "problem_id": "P1584",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Fan Chang, Hong Liu, and Maio Liu Proved Chvátal’s 1972 conjecture"
+  },
+  {
+   "abstract": "Chang-Liu-Liu’s solution\nA few weeks ago Fan Chang, Hong Liu, and Maio Liu (CLL) proved Chvátal’s conjecture.This is a remarkable breakthrough! Congratulations to Fan, Hong, and Maio.\nThe proof relies on the connections with the analysis of Boolean functions and with correlation inequalities that were proposed in a 2018 paper by Friedgut–Kahn–Kalai–Keller. CLL had an earlier result proving another correlation inequality from FKKK18.\nSubsequent developments regarding Chvatal’s conjecture:\nShortly after CLL’s proof, Peter Keevash extended it to prove the full generality of Kahn’s original conjecture. Ellis, Friedgut and Filmus found a simplified version “from the book” of the proof of Chvatal’s conjecture. (Both these developments primarily rely on AI.)\nA few other things about related correlation inequalities.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:4ff13b1e550a0fdd",
+   "problem_id": "P2056",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Fan Chang, Hong Liu, and Maio Liu Proved Chvátal’s 1972 conjecture"
+  },
+  {
+   "abstract": "The big news of today is that Claude, and a few hours later ChatGPT, proved that VP ≠ VNP. This conjecture of Valiant is the analog for algebraic circuits of the NP≠P (non uniform) conjecture for Boolean circuits!\nBy some nice coincidence, a few days ago Ben Lee Volk gave the inaugural lecture for our new TCS seminar at RUNI precisely on the topic of algebraic complexity. By another nice coincidence, my most recent paper uploaded to the arXiv Möbius-Pseudorandomness for Algebraic Circuits by Gil Kalai, Mrinal Kumar, and Ben Lee Volk is about algebraic circuit complexity and number theory: It is closely related to algebraic complexity and, to some extent, also to the day before yesterday’s news regarding the resolution of RH.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:06bc6f3acd74e29f",
+   "problem_id": "P1584",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Algebraic complexity, VP ≠ VNP, Möbius Pseudorandomness, the Riemann Hypothesis, and TYI 61"
+  },
+  {
+   "abstract": "The polynomial Hirsch Conjecture that we tried to prove or disprove in polymath3 is false!\nThe Erdos-Rado sunflower conjecture that we tried to solve in Polymath10 is correct!\nI will devote this post to big progress on linear programming:",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:213ea1c3ae42c9a0",
+   "problem_id": "P20",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming"
+  },
+  {
+   "abstract": "There are major AI-driven results and AI-assisted results in all areas of mathematics, and many results are related to questions that I posed or studied over the years and to questions discussed here on the blog. In this post I will discuss the recent solution by OpenAI of the Erdős-Rado sunflower conjecture (the topic of our polymath10 in 2015-2016), and the result about the surprising exact complexity of matrix multiplication. The proofs of these two results are based on similar mathematical developments, and some connections between them were known early on. I will move on to discuss some important results about the complexity of factoring achieved by Google and high-girth graphs by Double AI. At the end of the post I will discuss eighteen other developments related to earlier posts, and in a few cases to my conjectures.\nThe techniques used for proving the sunflower conjecture are related to those used to establish the precise (surprising) constant for matrix multiplication ω=9/4.\nω=9/4\nWhat about my homological approach to sunflowers? A Commentator, Mingrui Wang, asked:\nHi, now the sunflower conjecture may have been solved by Openai, what do you think about your homological approach to that conj? Do you think it is still worth pursuing? i am particularly curious whether you see any connection between the new tensor-geometric approach and algebraic shifting. Thanks!\nMy reply:",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:de00aac56e0c26db",
+   "problem_id": "P20",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
+  },
+  {
+   "abstract": "Notable advances of the last few days are the (6-page) resolution by Claude of the invariant subspace problem, the disproof by OpenAI of the smooth Poincaré conjecture in four dimensions, (and by now there are two additional disproofs), and more recently (three days ago) the anonymous proof of resolution of singularities in arbitrary characteristic. And yesterday – a tweet by Alpöge about the (undocumented) resolution of 15 major conjectures in number theory including the abc conjecture! For an outrageous prediction about number-theory barriers even for AI, see this post.\nThere were also notable (but not catastrophic) advances in finding weaknesses of certain cryptographic methods. (The old RSA seems safe for now.)",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:de00aac56e0c26db",
+   "problem_id": "P2238",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
+  },
+  {
+   "abstract": "Notable advances of the last few days are the (6-page) resolution by Claude of the invariant subspace problem, the disproof by OpenAI of the smooth Poincaré conjecture in four dimensions, (and by now there are two additional disproofs), and more recently (three days ago) the anonymous proof of resolution of singularities in arbitrary characteristic. And yesterday – a tweet by Alpöge about the (undocumented) resolution of 15 major conjectures in number theory including the abc conjecture! For an outrageous prediction about number-theory barriers even for AI, see this post.\nThere were also notable (but not catastrophic) advances in finding weaknesses of certain cryptographic methods. (The old RSA seems safe for now.)",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:de00aac56e0c26db",
+   "problem_id": "P1582",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
+  },
+  {
+   "abstract": "Notable advances of the last few days are the (6-page) resolution by Claude of the invariant subspace problem, the disproof by OpenAI of the smooth Poincaré conjecture in four dimensions, (and by now there are two additional disproofs), and more recently (three days ago) the anonymous proof of resolution of singularities in arbitrary characteristic. And yesterday – a tweet by Alpöge about the (undocumented) resolution of 15 major conjectures in number theory including the abc conjecture! For an outrageous prediction about number-theory barriers even for AI, see this post.\nThere were also notable (but not catastrophic) advances in finding weaknesses of certain cryptographic methods. (The old RSA seems safe for now.)",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:de00aac56e0c26db",
+   "problem_id": "P2130",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
+  },
+  {
+   "abstract": "9. Multicolored triangle Ramsey numbers.\nMy 2020 post on Conlon and Ferber’s work highlighted the famous question whether the triangle Ramsey number with k colors grows exponentially or superexponentially. OpenAI’s August 1 result proves R_k(3)=k^{\\Theta(k)}, settling the superexponential-growth question (Erdős problem 183).\nDiscrepancy theory",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:de00aac56e0c26db",
+   "problem_id": "P183",
+   "reading": null,
+   "retried": false,
+   "rule": "number",
+   "stage": "read",
+   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
+  },
+  {
+   "abstract": "10. The Komlós conjecture and the Beck–Fiala conjecture\nI mentioned Komlós’ conjecture in my 2020 post on Tomaszewski’s problem and discussed the related Beck–Fiala conjecture in this 2011 post. In their September paper, Shengtao Guo, Ethan X. Fang, and Junwei Lu, crediting the Odin AI agent with discovering the proof, show that vectors of Euclidean norm at most one admit signs for which the sum has every coordinate smaller than 3\\sqrt{2\\pi} in absolute value; this also proves the O(\\sqrt t) discrepancy bound conjectured by Beck and Fiala. A simplified proof (with a larger constant) was subsequently presented by Sankeerth Rao Karingula and Shachar Lovett in An elementary proof of the Komlós conjecture.\n11. Neighboring sets of simplices",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "gil-kalai:de00aac56e0c26db",
+   "problem_id": "P2248",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
+  },
+  {
+   "abstract": "Lean verification of the Riemann Hypothesis\nJoint statement by the Lean FRO and the Mathlib Initiative.\nOn November 20, 2026, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code.\nWe have full confidence that Alpöge's proof of the Riemann Hypothesis is correct, and we congratulate him on this achievement.\nOur rationale is outlined below.\nThe codebase depends directly only on Mathlib. Over the past day, the Lean and Mathlib communities have rallied to verify the proof's correctness. We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct. The four criteria in https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/ are all satisfied.\nThe statement of the Riemann Hypothesis is correct. This statement is part of Mathlib: RiemannHypothesis and has been carefully vetted by experts in Lean and number theory.\nThe code proves the correct statement. Crucially, the community has added a file that isolates the statement of the Riemann Hypothesis and imports only Mathlib. That statement was compared against the theorem proved by Alpöge using two independent tools (comparator and con-leche –compare), both confirming that the theorem proved in Alpöge’s library is exactly Mathlib’s statement of the Riemann Hypothesis.",
+   "batch_id": "msgbatch_01GWe6QtB3dygaehHBfgGcAt",
+   "comments": "",
+   "paper_id": "lean-community-blog:bf485886c9d7da81",
+   "problem_id": "P1584",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Lean verification of the Riemann Hypothesis"
   }
  ],
  "seen": {
@@ -3683,5 +3917,140 @@
   "arxiv:2612.39525": "08997fc98b57b8c1",
   "arxiv:2612.39535": "e3a9e4f9fea939e2",
   "arxiv:2612.39753": "e48901f2068dd8ca"
+ },
+ "visited": {
+  "axiom-research": [
+   "https://axiommath.ai/research/attacking-hard-open-problems/",
+   "https://axiommath.ai/research/beyond-the-classification-what-the-cfsg-corpus-unlocks/",
+   "https://axiommath.ai/research/cluster-algebras-formalized-in-lean/",
+   "https://axiommath.ai/research/collatz-the-long-way-home/",
+   "https://axiommath.ai/research/conductors-insulators-and-a-referee-made-of-silicon/",
+   "https://axiommath.ai/research/cut-to-the-same-measure/",
+   "https://axiommath.ai/research/faltings-theorem-formalized/",
+   "https://axiommath.ai/research/primes-almost-surely-partially-regular/",
+   "https://axiommath.ai/research/proof-of-concept/",
+   "https://axiommath.ai/research/ramanujan-tau-function/",
+   "https://axiommath.ai/research/releasing-axle/",
+   "https://axiommath.ai/research/the-address-before-the-room/",
+   "https://axiommath.ai/research/the-enormous-theorem-formalized/",
+   "https://axiommath.ai/research/the-figure-and-the-remainder/",
+   "https://axiommath.ai/research/the-minimal-model-program-formalized/",
+   "https://axiommath.ai/research/the-reveal/",
+   "https://axiommath.ai/research/the-same-ground/",
+   "https://axiommath.ai/research/the-stacks-project-formalized/",
+   "https://axiommath.ai/research/the-weight-comes-last/",
+   "https://axiommath.ai/research/the-weil-conjectures-formalized-in-lean/"
+  ],
+  "deepmind-blog": [
+   "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+   "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+   "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+   "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+   "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+   "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "https://deepmind.google/blog/genie-4-is-now-available/",
+   "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "https://deepmind.google/blog/introducing-gemini-4-argon/",
+   "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+   "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/"
+  ],
+  "gil-kalai": [
+   "https://gilkalai.wordpress.com/2026/11/02/celebrating-100-years-avi-70-csdm-30/",
+   "https://gilkalai.wordpress.com/2026/11/06/ran-razs-60th-birthday-lower-bounds-randomness-space-complexity-and-quantum-computation/",
+   "https://gilkalai.wordpress.com/2026/11/07/diaries-for-my-nostalgic-2026-us-tour-princeton-oct-12-11/",
+   "https://gilkalai.wordpress.com/2026/11/17/test-your-intuition-double-edition/",
+   "https://gilkalai.wordpress.com/2026/11/20/fan-chang-hong-liu-and-maio-liu-proved-chvatals-1972-conjecture/",
+   "https://gilkalai.wordpress.com/2026/11/24/algebraic-complexity-vp-%e2%89%a0-vnp-mobius-pseudorandomness-the-riemann-hypothesis-and-tyi-61/",
+   "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+   "https://gilkalai.wordpress.com/2026/12/09/the-sunflower-conjecture-matrix-multiplication-factoring-large-girth-graphs-and-a-million-other-things/",
+   "https://gilkalai.wordpress.com/2026/12/16/alek-vainshteins-fest-tomorrow-thursday-december-17-2026/",
+   "https://gilkalai.wordpress.com/2026/12/21/svetlana-jitomirskaya-gives-dvoretzkys-lectures/"
+  ],
+  "google-research-blog": [
+   "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+   "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+   "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+   "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+   "https://research.google/blog/does-better-work-always-mean-better-workers/",
+   "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+   "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+   "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+   "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+   "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+   "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+   "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+   "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+   "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+   "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+  ],
+  "harmonic-news": [
+   "https://www.harmonic.fun/news/aristotle-cpp-verification/",
+   "https://www.harmonic.fun/news/aristotle-rust-verification/",
+   "https://www.harmonic.fun/news/aristotle-software-hardware-verification/",
+   "https://www.harmonic.fun/news/celeste-classic-speedrun/",
+   "https://www.harmonic.fun/news/ibex-mul-div-verification/",
+   "https://www.harmonic.fun/news/libcrux-ml-kem-verification/",
+   "https://www.harmonic.fun/news/multiclock-verification/"
+  ],
+  "lean-community-blog": [
+   "https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure/",
+   "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  ],
+  "openai-news": [
+   "https://openai.com/index/advancing-computer-use-with-ironclad",
+   "https://openai.com/index/albertsons-reimagining-retail",
+   "https://openai.com/index/asana-browser-agent",
+   "https://openai.com/index/atlassian-partnership",
+   "https://openai.com/index/chatham-financial",
+   "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+   "https://openai.com/index/eu-text-provenance",
+   "https://openai.com/index/gpt-6-for-everyone",
+   "https://openai.com/index/jump-trading",
+   "https://openai.com/index/legalon-halves-codex-costs",
+   "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+   "https://openai.com/index/oracle",
+   "https://openai.com/index/pollo-ai",
+   "https://openai.com/index/practical-guide-building-gpt-6",
+   "https://openai.com/index/radisson",
+   "https://openai.com/index/sharing-ai-progress-in-mathematics",
+   "https://openai.com/index/sophos",
+   "https://openai.com/index/teens-learn-and-plan",
+   "https://openai.com/index/the-den-family-social",
+   "https://openai.com/index/the-eternal-complement"
+  ],
+  "terence-tao": [
+   "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
+   "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/",
+   "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/",
+   "https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/",
+   "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/",
+   "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/",
+   "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/",
+   "https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/",
+   "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/"
+  ],
+  "xena-project": [
+   "https://xenaproject.wordpress.com/2026/10/01/to-grieve-or-not-to-grieve/",
+   "https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/",
+   "https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/",
+   "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+   "https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/",
+   "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
+  ]
  }
 }
