@@ -31,7 +31,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://github.com/teorth/erdosproblems>
 - **License:** Apache-2.0. Checked 2026-12-23
 - **Terms:** <https://github.com/teorth/erdosproblems/blob/main/LICENSE>
-- **Kept here:** title, comments, formal_note, formal_state, formal_updated, formal_url, informal_note, informal_state, informal_updated, oeis, prize, status, tags
+- **Kept here:** title, comments, formal_note, formal_state, formal_updated, formal_url, informal_note, informal_state, informal_updated, oeis, prize, status, table_row, tags
 
 ## Formal Conjectures
 
