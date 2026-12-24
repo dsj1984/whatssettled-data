@@ -1,0 +1,68 @@
+# Rebuilds the records from the saved raw responses and compares them with the
+# ones on record. It changes nothing. Use it to test a restore, or to see what a
+# parser fix on a branch would change.
+name: Replay
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or tag of dsj1984/whatssettled whose parsers to use
+        default: main
+        type: string
+
+permissions: {}
+
+# Named, so that a failure inside a pipe fails the step.
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  replay:
+    name: Replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: data
+          persist-credentials: false
+      # Before the code is fetched, so nothing from a branch runs with the token.
+      - name: Fetch the raw responses
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/snapshots"
+          cd "$RUNNER_TEMP/snapshots"
+          cat "$GITHUB_WORKSPACE"/data/records/snapshots/*.ndjson | jq -r .r2_key | while read -r key; do
+            # The token goes in through standard input, so no process list shows it.
+            printf 'header = "Authorization: Bearer %s"\n' "$CLOUDFLARE_API_TOKEN" |
+              curl --config - --silent --show-error --fail --retry 3 --max-time 300 \
+                --create-dirs --output "$key" \
+                "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/whatssettled-data/objects/$key"
+            echo "Fetched $key"
+          done
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dsj1984/whatssettled
+          ref: ${{ inputs.ref }}
+          path: code
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: code/package.json
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: code/.nvmrc
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+        working-directory: code
+      - name: Replay
+        working-directory: code
+        run: |
+          pnpm replay --data ../data --snapshots "$RUNNER_TEMP/snapshots" | tee replay.txt
+          { echo '```text'; cat replay.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
