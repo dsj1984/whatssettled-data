@@ -1,5 +1,5 @@
-# Writes plain-language explanations for problems that should have one. It ends
-# at once, and costs nothing, when there is none to write. The code and its
+# Writes plain-language explanations and one-line questions for problems that
+# should have one. It ends at once, and costs nothing, when there is none to write. The code and its
 # spending cap are in packages/explain of dsj1984/whatssettled.
 name: Explain
 
@@ -10,6 +10,10 @@ on:
     inputs:
       limit:
         description: How many problems may have an explanation in total. Empty means the limit in the code
+        required: false
+        type: string
+      questions_limit:
+        description: How many one-line questions this run may start. Empty means every one that is needed
         required: false
         type: string
       trial_writers:
@@ -78,7 +82,18 @@ jobs:
           LIMIT: ${{ inputs.limit }}
         run: |
           set -o pipefail
-          pnpm explain run --data ../data --wait 300 ${LIMIT:+--limit "$LIMIT"} |
+          pnpm explain run --data ../data --wait 120 ${LIMIT:+--limit "$LIMIT"} |
+            tee -a "$GITHUB_STEP_SUMMARY"
+      # After the explanations, which come first for the money they share.
+      - name: Write one-line questions
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers
+        working-directory: code
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LIMIT: ${{ inputs.questions_limit }}
+        run: |
+          set -o pipefail
+          pnpm explain questions run --data ../data --wait 180 ${LIMIT:+--limit "$LIMIT"} |
             tee -a "$GITHUB_STEP_SUMMARY"
       - name: Compare models on one-line questions
         if: env.HAS_KEY == 'true' && inputs.trial_writers
