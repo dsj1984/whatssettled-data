@@ -68,7 +68,13 @@ jobs:
           git commit --quiet --message "data: run of $(date -u +'%Y-%m-%d %H:%M') UTC"
           git show --stat --format=%s | tail -n 40
           gh auth setup-git
-          git push origin HEAD:main
+          # Reading takes a while, so something else may have been merged meanwhile.
+          for _ in 1 2 3; do
+            git pull --quiet --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1
 
   # After every run, because the site also shows when each source was last checked.
   deploy:
