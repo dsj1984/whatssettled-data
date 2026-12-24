@@ -77,6 +77,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Written for this site. Checked 2026-12-24
 - **Kept here:** title, about, by, claimed_on, evidence, findings, not_shown, read_on, recheck_after, role, same_as
 
+## Wikipedia’s timeline of decipherments
+
+- **Credit:** Wikipedia contributors, “Decipherment”
+- **Home:** <https://en.wikipedia.org/wiki/Decipherment>
+- **License:** CC-BY-SA-4.0. Facts only: names, who deciphered it, the year and links. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, by, year
+
+## Wikipedia’s list of superseded theories
+
+- **Credit:** Wikipedia contributors, “Superseded theories in science”
+- **Home:** <https://en.wikipedia.org/wiki/Superseded_theories_in_science>
+- **License:** CC-BY-SA-4.0. Facts only: names, subjects and links. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, section
+
 ## Epoch AI benchmark runs
 
 - **Credit:** Epoch AI, “Capabilities & benchmarking”, epoch.ai/benchmarks
@@ -309,6 +325,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-SA-4.0. Facts only: names, who proved it, the year and links. No text is copied. Checked 2026-12-24
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, result, by, year, field
+
+## Wikipedia’s list of solved games
+
+- **Credit:** Wikipedia contributors, “Solved game”
+- **Home:** <https://en.wikipedia.org/wiki/Solved_game>
+- **License:** CC-BY-SA-4.0. Facts only: names, how it was solved, the year and links. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, how, year
+
+## Wikipedia’s list of solved physics problems
+
+- **Credit:** Wikipedia contributors, “List of unsolved problems in physics”
+- **Home:** <https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics>
+- **License:** CC-BY-SA-4.0. Facts only: names, years and links. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, years, section
 
 ## Lean re-checks by Andrew Sutherland
 

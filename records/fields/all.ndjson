@@ -9,6 +9,7 @@
 {"id":"agriculture-and-biology/plant-science","parent_id":"agriculture-and-biology","name":"Plant Science","scheme_code":null,"openalex_id":"subfields/1110","tier":"empirical"}
 {"id":"arts-and-humanities","parent_id":null,"name":"Arts and humanities","scheme_code":null,"openalex_id":"fields/12","tier":"interpretive"}
 {"id":"arts-and-humanities/archeology-arts-and-humanities","parent_id":"arts-and-humanities","name":"Archeology (arts and humanities)","scheme_code":null,"openalex_id":"subfields/1204","tier":"interpretive"}
+{"id":"arts-and-humanities/language-and-linguistics","parent_id":"arts-and-humanities","name":"Language and Linguistics","scheme_code":null,"openalex_id":"subfields/1203","tier":"interpretive"}
 {"id":"biology","parent_id":null,"name":"Genetics and molecular biology","scheme_code":null,"openalex_id":"fields/13","tier":"empirical"}
 {"id":"biology/aging","parent_id":"biology","name":"Aging","scheme_code":null,"openalex_id":"subfields/1302","tier":"empirical"}
 {"id":"biology/biophysics","parent_id":"biology","name":"Biophysics","scheme_code":null,"openalex_id":"subfields/1304","tier":"empirical"}
@@ -30,8 +31,10 @@
 {"id":"chemistry","parent_id":null,"name":"Chemistry","scheme_code":null,"openalex_id":"fields/16","tier":"empirical"}
 {"id":"chemistry/inorganic-chemistry","parent_id":"chemistry","name":"Inorganic Chemistry","scheme_code":null,"openalex_id":"subfields/1604","tier":"empirical"}
 {"id":"chemistry/organic-chemistry","parent_id":"chemistry","name":"Organic Chemistry","scheme_code":null,"openalex_id":"subfields/1605","tier":"empirical"}
+{"id":"chemistry/physical-and-theoretical-chemistry","parent_id":"chemistry","name":"Physical and Theoretical Chemistry","scheme_code":null,"openalex_id":"subfields/1606","tier":"empirical"}
 {"id":"computer-science","parent_id":null,"name":"Computer science","scheme_code":null,"openalex_id":"fields/17","tier":"computational"}
 {"id":"computer-science/artificial-intelligence","parent_id":"computer-science","name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
+{"id":"computer-science/computational-theory-and-mathematics","parent_id":"computer-science","name":"Computational Theory and Mathematics","scheme_code":null,"openalex_id":"subfields/1703","tier":"computational"}
 {"id":"computer-science/security","parent_id":"computer-science","name":"Security and privacy","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"computer-science/systems","parent_id":"computer-science","name":"Computer systems","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"cryptography","parent_id":null,"name":"Cryptography","scheme_code":null,"openalex_id":null,"tier":"security"}
@@ -45,6 +48,7 @@
 {"id":"dentistry/periodontics","parent_id":"dentistry","name":"Periodontics","scheme_code":null,"openalex_id":"subfields/3506","tier":"empirical"}
 {"id":"earth-science","parent_id":null,"name":"Earth and planetary science","scheme_code":null,"openalex_id":"fields/19","tier":"empirical"}
 {"id":"earth-science/atmospheric-science","parent_id":"earth-science","name":"Atmospheric Science","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
+{"id":"earth-science/geology","parent_id":"earth-science","name":"Geology","scheme_code":null,"openalex_id":"subfields/1907","tier":"empirical"}
 {"id":"earth-science/oceanography","parent_id":"earth-science","name":"Oceanography","scheme_code":null,"openalex_id":"subfields/1910","tier":"empirical"}
 {"id":"economics","parent_id":null,"name":"Economics and finance","scheme_code":null,"openalex_id":"fields/20","tier":"empirical"}
 {"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
@@ -167,6 +171,9 @@
 {"id":"physics","parent_id":null,"name":"Physics and astronomy","scheme_code":null,"openalex_id":"fields/31","tier":"empirical"}
 {"id":"physics/acoustics-and-ultrasonics","parent_id":"physics","name":"Acoustics and Ultrasonics","scheme_code":null,"openalex_id":"subfields/3102","tier":"empirical"}
 {"id":"physics/astronomy-and-astrophysics","parent_id":"physics","name":"Astronomy and Astrophysics","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
+{"id":"physics/atomic-and-molecular-physics-and-optics","parent_id":"physics","name":"Atomic and Molecular Physics, and Optics","scheme_code":null,"openalex_id":"subfields/3107","tier":"empirical"}
+{"id":"physics/condensed-matter-physics","parent_id":"physics","name":"Condensed Matter Physics","scheme_code":null,"openalex_id":"subfields/3104","tier":"empirical"}
+{"id":"physics/general-physics","parent_id":"physics","name":"General physics","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"physics/nuclear-and-high-energy-physics","parent_id":"physics","name":"Nuclear and High Energy Physics","scheme_code":null,"openalex_id":"subfields/3106","tier":"empirical"}
 {"id":"psychology","parent_id":null,"name":"Psychology","scheme_code":null,"openalex_id":"fields/32","tier":"empirical"}
 {"id":"psychology/applied-psychology","parent_id":"psychology","name":"Applied Psychology","scheme_code":null,"openalex_id":"subfields/3202","tier":"empirical"}
