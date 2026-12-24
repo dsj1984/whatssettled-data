@@ -395,6 +395,127 @@
     "usd": 0.009578
    },
    "submitted_at": "2026-12-24T14:49:00.721Z"
+  },
+  {
+   "id": "msgbatch_01XNFFsfcs1cJiXxKp3XttTp",
+   "reserved_usd": 34.459911999999974,
+   "settled": {
+    "at": "2026-12-24T15:07:23.709Z",
+    "input_tokens": 1581174,
+    "output_tokens": 71999,
+    "usd": 3.8823380000000025
+   },
+   "submitted_at": "2026-12-24T15:03:03.284Z"
+  },
+  {
+   "id": "msgbatch_01BMDKBwoGBMg6dJR6HirTjJ",
+   "reserved_usd": 25.200240000000004,
+   "settled": {
+    "at": "2026-12-24T15:08:25.119Z",
+    "input_tokens": 1162182,
+    "output_tokens": 92453,
+    "usd": 3.248893999999999
+   },
+   "submitted_at": "2026-12-24T15:06:22.475Z"
+  },
+  {
+   "id": "msgbatch_01GpGbx3b2ejyQoc6sX1AUEx",
+   "reserved_usd": 30.555536000000046,
+   "settled": {
+    "at": "2026-12-24T15:09:26.446Z",
+    "input_tokens": 1300632,
+    "output_tokens": 125856,
+    "usd": 3.8598240000000024
+   },
+   "submitted_at": "2026-12-24T15:07:23.971Z"
+  },
+  {
+   "id": "msgbatch_016C9k7CAe9doM722eLSkPvB",
+   "reserved_usd": 21.945517999999986,
+   "settled": {
+    "at": "2026-12-24T15:10:40.744Z",
+    "input_tokens": 1013486,
+    "output_tokens": 117365,
+    "usd": 3.200621999999999
+   },
+   "submitted_at": "2026-12-24T15:08:25.346Z"
+  },
+  {
+   "id": "msgbatch_01YKrVPgPEDTn5AiJZN9uZf1",
+   "reserved_usd": 19.129648000000014,
+   "settled": {
+    "at": "2026-12-24T15:11:42.019Z",
+    "input_tokens": 817077,
+    "output_tokens": 104215,
+    "usd": 2.676304
+   },
+   "submitted_at": "2026-12-24T15:09:39.506Z"
+  },
+  {
+   "id": "msgbatch_01RZdKYmUWay92YmYaZ8Mrhy",
+   "reserved_usd": 10.328647999999998,
+   "settled": {
+    "at": "2026-12-24T15:13:43.688Z",
+    "input_tokens": 545424,
+    "output_tokens": 82996,
+    "usd": 1.9208079999999996
+   },
+   "submitted_at": "2026-12-24T15:10:40.952Z"
+  },
+  {
+   "id": "msgbatch_01Gu2H1L89coswEszVhd8tCM",
+   "reserved_usd": 17.231994,
+   "settled": {
+    "at": "2026-12-24T15:13:44.231Z",
+    "input_tokens": 712226,
+    "output_tokens": 115091,
+    "usd": 2.5753619999999993
+   },
+   "submitted_at": "2026-12-24T15:11:42.224Z"
+  },
+  {
+   "id": "msgbatch_01Ai3HHv3QRbsXsyDQsd1RgR",
+   "reserved_usd": 19.879494000000005,
+   "settled": {
+    "at": "2026-12-24T15:15:45.653Z",
+    "input_tokens": 869747,
+    "output_tokens": 147399,
+    "usd": 3.2134840000000002
+   },
+   "submitted_at": "2026-12-24T15:13:44.301Z"
+  },
+  {
+   "id": "msgbatch_01RQA5HUoiuvk7ULbUpdr1CK",
+   "reserved_usd": 15.010346000000002,
+   "settled": {
+    "at": "2026-12-24T15:18:47.363Z",
+    "input_tokens": 681378,
+    "output_tokens": 165110,
+    "usd": 3.013856
+   },
+   "submitted_at": "2026-12-24T15:15:45.716Z"
+  },
+  {
+   "id": "msgbatch_01RHaEJHcgR74ACniCajchuD",
+   "reserved_usd": 10.051757999999996,
+   "settled": {
+    "at": "2026-12-24T15:21:48.801Z",
+    "input_tokens": 410338,
+    "output_tokens": 78246,
+    "usd": 1.6031359999999995
+   },
+   "submitted_at": "2026-12-24T15:18:47.423Z"
+  },
+  {
+   "id": "msgbatch_01RaWESduL7krZB2AZD1z6Rg",
+   "reserved_usd": 0.47510199999999997,
+   "settled": {
+    "at": "2026-12-24T15:23:50.064Z",
+    "input_tokens": 21798,
+    "output_tokens": 3878,
+    "usd": 0.082376
+   },
+   "submitted_at": "2026-12-24T15:21:48.848Z"
   }
  ],
  "dropped": [
@@ -1213,6 +1334,2010 @@
    "prompt_version": "question-498a0ae9",
    "reasons": [
     "wrong_statement: \"However many colors are used\" lets the reader give every number from 1 to N its own color, so that no sums of two same-colored numbers exist and the answer is plainly no. The statement fixes the number of colors first and takes N large depending on it; saying that N is huge compared with the number of colors would fix this."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:11:42.031Z",
+   "based_on": [
+    "S4206.v1"
+   ],
+   "problem_id": "P1427",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "stopped with refusal"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:13:44.232Z",
+   "based_on": [
+    "S1600.v1"
+   ],
+   "problem_id": "P554",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:13:44.237Z",
+   "based_on": [
+    "S2784.v1"
+   ],
+   "problem_id": "P954",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.654Z",
+   "based_on": [
+    "S1439.v1"
+   ],
+   "problem_id": "P498",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The bound \"$n$ choose half of $n$\" is unexplained binomial jargon that a reader with only school arithmetic would have to look up. Say it in plain words, e.g. \"the number of ways to pick half of $n$ objects (rounding down)\".",
+    "unclear_question: \"Flat arrows\" laid \"end to end\" with \"forward-or-backward choices\" does not say that the arrows have fixed, possibly different directions in the plane, so it can be read as arrows along one straight line, and it is hard to see what is being counted. Say that there are $n$ given arrows in the plane, each of which may be kept or reversed, and ask how many of these choices make the total path end inside a given circle of radius 1."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.656Z",
+   "based_on": [
+    "S1766.v1"
+   ],
+   "problem_id": "P616",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.658Z",
+   "based_on": [
+    "S2770.v1"
+   ],
+   "problem_id": "P949",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 32 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"If no two numbers in a set add up to another member, must the numbers outside include a collection, as large as the whole number line, whose pairwise sums also stay outside?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.658Z",
+   "based_on": [
+    "S2846.v1"
+   ],
+   "problem_id": "P974",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the condition that one of the numbers is 1, so taking all n numbers equal to 0 makes every power sum zero without forming any polygon, and the answer is trivially no. Saying \"n complex numbers, one of them 1\" (or at least \"not all zero\") would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.658Z",
+   "based_on": [
+    "S2878.v1"
+   ],
+   "problem_id": "P981",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the remainders come from dividing squares by each prime, or that the \"point\" is a place reached when counting 1, 2, 3, … and comparing the two kinds of number so far. A lay reader cannot tell what is being averaged; fix it by saying that for each prime one counts upward, comparing numbers that are remainders of squares on division by that prime with those that are not, and then asking whether the average stopping point settles to a fixed number."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.662Z",
+   "based_on": [
+    "S3799.v1",
+    "S3800.v1"
+   ],
+   "problem_id": "P1333",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"If points in the plane are linked when one unit step at a whole-number multiple of a fixed angle joins them, do four colors always suffice to make linked points differ?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:15:45.663Z",
+   "based_on": [
+    "S4165.v1"
+   ],
+   "problem_id": "P1418",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "stopped with refusal"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.364Z",
+   "based_on": [
+    "S1506.v1"
+   ],
+   "problem_id": "P516",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question mentions no coefficients and no convergence, so a reader will take the sum to be z + z^4 + z^9 + ..., which blows up at every point of a huge circle and makes the question meaningless or trivially false. Say that the powers carry coefficients chosen so that the sum converges for every z, e.g. 'If a sum like a·z + b·z^4 + c·z^9 + ... converges for every z, ...'."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.364Z",
+   "based_on": [
+    "S1549.v1"
+   ],
+   "problem_id": "P534",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"collect the most smaller numbers\" and \"multiples of its smallest primes, doubled or multiplied together\" are too compressed to follow in one reading. A reader cannot tell that the goal is the largest set of numbers up to N, containing N, in which every two share a factor above 1, or that the proposed set consists of all multiples of certain numbers built from N's prime factors. State the goal first, then say that some largest set consists of all multiples of either twice one of N's first few prime factors or the product of those primes."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.364Z",
+   "based_on": [
+    "S1550.v1"
+   ],
+   "problem_id": "P535",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The statement bounds the size by N^(c/log log N), which is eventually smaller than every fixed power of N, but the question only asks for \"far shorter than √N\". That is a clearly weaker claim, which a bound like N^0.4 would satisfy, and it makes √N look like the conjectured threshold; ask instead whether such sets must be smaller than any fixed power of N, such as N^0.01, once N is large, or give the actual bound."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1559.v1"
+   ],
+   "problem_id": "P538",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the set lies in {1,…,N}, so it seems to ask for one maximum depending only on r. Without that limit the sum can be made arbitrarily large, while the problem asks how the largest sum grows with N; fix it by saying the set consists of whole numbers from 1 to N and asking how large the sum of their reciprocals can be as N grows."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1586.v1"
+   ],
+   "problem_id": "P545",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "reversed: The statement says the near-complete graph has the largest Ramsey number, so it needs the most points before a one-color copy is forced, which makes it the easiest to avoid. The question says \"hardest to avoid\", so \"yes\" would contradict the statement; fix it by asking whether the most compact network is the easiest to avoid, or needs the most points before a one-color copy is unavoidable."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1620.v1"
+   ],
+   "problem_id": "P559",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what \"proportionally many\" is proportional to (the number of dots in the original network), and \"forcing a one-color copy within any two-coloring of a bigger network's lines\" is too compressed to follow in one reading. Fix it by saying that we want a bigger network where every two-coloring of its lines contains a one-color copy of the small network, and asking whether the number of lines needed is at most a constant times the small network's number of dots when each dot has a bounded number of lines."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1630.v1"
+   ],
+   "problem_id": "P561",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Star collection\" is unexplained jargon: a lay reader will not know that a star here is a hub joined by lines to several endpoints, or that the two collections are fixed in advance, so \"one star collection in red or another in blue\" is not understandable on one reading. Describe the stars plainly, e.g. \"given two sets of separate hub-and-spoke shapes\", and say that the lines are what get colored red or blue."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1633.v1"
+   ],
+   "problem_id": "P563",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that every pair of the n dots is joined by a link coloured red or blue, or that we choose the colouring to make m as small as possible. As a result, \"any m or more of n dots need 40% red and 40% blue links\" and \"the least m\" are hard to follow on one reading. State the setup first, e.g. \"Colour every link between n dots red or blue so that any m or more dots have over 40% of their links in each colour; does the smallest possible m grow in proportion to log n?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1641.v1"
+   ],
+   "problem_id": "P568",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The closing condition \"if tree-like and complete B do\" cannot be understood in one reading: \"do\" has no clear referent, and \"complete B\" is an unexplained graph theory term. Say plainly that the guarantee is already known to hold for pattern A whenever B is a tree (no loops) or a network with every pair of points linked, and then ask whether it must hold for every network B."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.365Z",
+   "based_on": [
+    "S1669.v1"
+   ],
+   "problem_id": "P581",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Always ... about m/2 + m^{4/5} links cross, at best\" reads as saying that the best split of every triangle-free network has about that many crossing links, which is plainly false: in a star or any two-group network, all m links can cross. The problem asks for the largest number guaranteed for every such network, i.e. the worst case over networks; fix it by asking whether the number of crossing links that can be guaranteed in every triangle-free network with m links is m/2 plus an amount of order m^{4/5}."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S1713.v1"
+   ],
+   "problem_id": "P596",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks for pairs where no fixed finite number of colors works for all A-free networks, and yet a countably infinite list of colors always does. The question keeps only the first half, so it describes a different, larger class of pairs, including those where even countably many colors can fail; add the contrast, e.g. 'For which patterns A and B can no fixed finite number of colors always avoid a one-color B in A-free networks, though an endless list 1, 2, 3, ... always can?'"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S1732.v1"
+   ],
+   "problem_id": "P601",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question asks \"for which infinitely long lines of dots\" without saying that such lines can differ in length or order. A reader who knows only one kind of endless line cannot tell what is being sorted, or what \"equally long\" adds beyond \"infinite\". Say briefly that infinite ordered lists come in different lengths, some continuing after an endless run, and that the unlinked selection must have the same ordered length as the whole list."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S1756.v1",
+    "S1757.v1"
+   ],
+   "problem_id": "P611",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The statement assumes every maximal group contains at least a fixed share (cn) of the whole network, but the question only says the groups are \"large\". A reader may take this as large in absolute numbers, such as 100 people in a network of billions, which is a much stronger claim and fails according to the lower bound in the file; say instead that each group contains at least a fixed percentage of everyone, e.g. 1%."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S1796.v1"
+   ],
+   "problem_id": "P627",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Follow a precise growth law\" does not tell the reader what is being asked, since no law is named, and \"the maximum ratio\" never says what is divided by what. Say that it is the number of colors needed divided by the size of the largest all-linked group, and ask whether its maximum for n dots, divided by n/(log n)^2, settles toward a fixed number as n grows."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S1848.v1",
+    "S1849.v1"
+   ],
+   "problem_id": "P644",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Covered by two people, one from each group\" does not make sense for seven groups: two people cannot be one from each of seven, and \"covered\" is not explained, so the reader cannot tell that each group must contain at least one of the two. Say instead something like \"If among any seven groups of $k$ people in a collection, some two people are enough to have a member in every one of the seven, are about $\\frac{3}{4}k$ people always enough, and sometimes needed, to have a member in every group?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S1914.v1"
+   ],
+   "problem_id": "P667",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question speaks of the \"guaranteed all-friends group's growth\" but never says what it grows with, since the total number of people is not mentioned. A reader may think the group grows over time or as $q$ rises; say that it is the largest all-friends group guaranteed among $n$ people, and that its growth is measured as $n$ increases."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S2173.v1"
+   ],
+   "problem_id": "P753",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The compressed wording ('once so linked pairs differ, once so unlinked pairs differ, must needed list sizes total over') is hard to parse in one reading. It does not say that the list size must be large enough to work whatever lists the dots are given, and the trailing 'fixed c>0' does not say whether c is some constant or any constant. Fix it by using plain sentences: say each dot gets its own list of allowed colors, describe the smallest list size that always works for linked pairs and for unlinked pairs, and ask whether there is some constant c>0 for which the two sizes always add up to more than n^{1/2+c}."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.366Z",
+   "based_on": [
+    "S2186.v1"
+   ],
+   "problem_id": "P760",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks whether the subgraph must need nearly as many colors as the original, at least a constant times m/log m, but the question only says \"many\" both times. That is a clearly weaker claim, already covered by the earlier square-root bound of Erdős and Gimbel; say \"almost as many\" or \"at least about m/log m\" for the network inside."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2192.v1"
+   ],
+   "problem_id": "P762",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the condition that at least four colors are still needed under the relaxed rule, which makes the answer trivially no: four mutually linked dots need 4 colors normally but only 1 when fully linked groups may share a color, saving three. Add the condition, e.g. \"if no five are all linked and at least four colors are still needed when fully linked groups may share a color, are at most two colors saved?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2228.v1"
+   ],
+   "problem_id": "P774",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Such sets\" has no clear referent: the only set named is the infinite one, while the property meant belongs to the \"share\", and \"no two equal subset sums\" is compressed jargon, so a lay reader could not tell what is being asked. Fix it by first describing the property plainly (different selections of its numbers always have different sums), then asking whether the whole infinite set can be split into finitely many sets with that property."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2229.v1"
+   ],
+   "problem_id": "P775",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The key phrase \"clash-free groups that can't grow without clashing have all but a fixed number of sizes\" stacks several negatives and never says which sizes are meant, so a reader is unlikely to grasp after one reading that the count of different group sizes is compared with the crowd size. Split it up and say it directly, e.g. choose which trios clash, look at clash-free groups that nobody else can join, and ask whether their sizes can include all but a fixed number of the sizes from 1 up to the whole crowd, however large the crowd."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2262.v1",
+    "S2263.v1"
+   ],
+   "problem_id": "P784",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question does not say that the chosen numbers must be greater than 1. If 1 is allowed, its multiples cross out everything and the answer is trivially no whenever the sum limit is at least 1; saying \"multiples of chosen numbers greater than 1\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2318.v1"
+   ],
+   "problem_id": "P800",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Junctions\" is never explained, and a reader may take it to mean any dot, so that \"without directly linked junctions\" describes a network with no links at all. Say it directly, e.g. \"any n-dot network in which no two dots with three or more links are linked to each other\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2365.v1"
+   ],
+   "problem_id": "P814",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never sets the scene of a network of n people with a given number of friendships, and \"one more friendship than guarantees a group\" is so compressed that a reader could not tell on one reading what is counted or what is guaranteed. Introduce the people first, say the number of friendships is one above the minimum that forces a group where everyone has at least $k$ friends inside, then ask whether some such group must leave out a fixed share of the people, however many there are."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2416.v1"
+   ],
+   "problem_id": "P832",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"does forcing many colors with the fewest teams require every possible team from a small group\" is too compressed. A reader cannot tell on one reading that the teams are chosen so that at least a given number of shirt colors is needed overall, or what \"every possible team from a small group\" refers to. Say it in plain steps, e.g. people wear colored shirts and no team may be all one color; to make a given large number of colors necessary with as few teams as possible, must you take all teams of that size from one group of people?"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.367Z",
+   "based_on": [
+    "S2547.v1",
+    "S2548.v1",
+    "S2549.v1",
+    "S2550.v1"
+   ],
+   "problem_id": "P878",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The wording is too compressed to follow in one reading: \"sharing none\" dangles, it is never said that the built numbers are added together, and \"the largest sum over all n ≤ x\" can be read as summing over n. To fix it, say plainly that for each n you add up numbers no larger than n, made only from n's primes (repeats allowed) with no prime used in two of them, then ask whether the best total among all n up to x can always be reached using only powers of single primes."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.368Z",
+   "based_on": [
+    "S2689.v1"
+   ],
+   "problem_id": "P926",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question only says every two of the k dots share \"another neighbor\", so one common extra dot could serve all pairs, whereas in H_k each pair needs its own separate extra dot. Read this way, the network must also avoid two dots with k common neighbors, which is a clearly weaker claim that follows from a classical bound; say that each pair has \"its own separate extra shared neighbor\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.368Z",
+   "based_on": [
+    "S2821.v1"
+   ],
+   "problem_id": "P967",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem concerns every choice of distinct whole numbers above 1 whose reciprocals have a finite sum, but the question shows only the halving path 1, 1/2, 1/4, ..., with \"like\" giving no hint of what else is allowed. A reader will take it to be about that one path with a constant turn at each step, which is a simple geometric series that plainly never returns to its start. Say that the steps are 1 followed by any different unit fractions with a finite total, with the direction turning by the same angle each time the length halves, and drop the halving example or use a less regular one such as 1, 1/2, 1/3, 1/7."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.368Z",
+   "based_on": [
+    "S2893.v1",
+    "S2894.v1"
+   ],
+   "problem_id": "P987",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says the distance is measured from the starting point, so \"keep reaching it forever\" is hard to parse and could mean total length walked, which any endless equal-step walk trivially exceeds. Say that the walker gets at least that far from the start again and again, and that the multiplier may be chosen for each walk and distance."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.368Z",
+   "based_on": [
+    "S3051.v1"
+   ],
+   "problem_id": "P1046",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the condition that the leading coefficient is 1, and \"a polynomial like z^2 + z\" does not tell the reader that this matters. Without it the answer is trivially no: z/100 has size below 1 on a disc of radius 100. Saying \"a polynomial with leading coefficient 1, such as z^2 + z\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.368Z",
+   "based_on": [
+    "S3201.v1"
+   ],
+   "problem_id": "P1094",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem claims that only finitely many pairs (n, k) are exceptions, but \"nearly always\" reads as \"in most cases\", which would allow infinitely many exceptions and is a clearly weaker claim. Say \"with only finitely many exceptions\" or \"for all but finitely many pairs n, k\" instead."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.368Z",
+   "based_on": [
+    "S3211.v1"
+   ],
+   "problem_id": "P1098",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the collections contain or what \"order\" refers to, and \"the order of any two matters are never infinite\" is easily misparsed, so a lay reader is unlikely to get the idea in one reading. Say that they are collections of moves in which doing any two in the opposite order gives a different result, then ask: if no such collection is infinite, must there be a single upper limit on their sizes?"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.369Z",
+   "based_on": [
+    "S3356.v1"
+   ],
+   "problem_id": "P1146",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.369Z",
+   "based_on": [
+    "S3384.v1"
+   ],
+   "problem_id": "P1159",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"In any finite system of points and lines where every two lines cross, can we pick points so each line contains at least one but never more than some universal number?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.370Z",
+   "based_on": [
+    "S3427.v1"
+   ],
+   "problem_id": "P1176",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.371Z",
+   "based_on": [
+    "S3692.v1"
+   ],
+   "problem_id": "P1281",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The wording is too compressed to follow in one reading: \"a chosen one\" can sound like a single fixed string, \"does n+1 need under twice the choices\" never says that n+1 is the new string length, and the smallest possible number of chosen strings is never mentioned. Say that we pick as few n-digit 0-1 strings as possible so that every string is within one digit-change of a picked one, then ask whether length n+1 always takes fewer than twice as many, apart from certain lengths near powers of 2."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.372Z",
+   "based_on": [
+    "S3763.v1",
+    "S3764.v1",
+    "S3765.v1"
+   ],
+   "problem_id": "P1318",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.372Z",
+   "based_on": [
+    "S3766.v1",
+    "S3767.v1",
+    "S3768.v1"
+   ],
+   "problem_id": "P1319",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Blended with its half-turned copy\" does not tell the reader what is done to the two shapes; it could mean overlaying them, in which case a disc turned about an edge point also doubles the area and the answer is plainly no. Say briefly that the two shapes are combined by a kind of addition (an L_p-type sum of convex shapes), and that the half-turn is about a point in the shape."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.373Z",
+   "based_on": [
+    "S3953.v1",
+    "S3954.v1",
+    "S3955.v1"
+   ],
+   "problem_id": "P1386",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The hypothesis reads as 'any two points of the space can be separated', a much weaker condition than the real one, which is that in the space of all pairs (the square), whole sets of pairs can be separated, even inside every subspace. Compactness is also dropped, so the answer is plainly no: an uncountable space of isolated points is a counterexample. Say that the space is compact, and that the separation concerns collections of pairs in its square, not two individual points."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.374Z",
+   "based_on": [
+    "S4238.v1"
+   ],
+   "problem_id": "P1440",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.375Z",
+   "based_on": [
+    "S4355.v1"
+   ],
+   "problem_id": "P1485",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what a \"small symmetry collection\" is, or what it means for \"rotated copies\" of it to \"fill a medium one inside a large one\"; it sounds like turning shapes to fill space, not conjugating a subgroup by elements of the large group. Fix it by saying plainly that these are groups of symmetries nested in one another, that the copies are the small group's versions as seen from the viewpoint of each symmetry in the large group, and that together they include every symmetry in the medium group, then ask whether the one size ratio bounds the other."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.376Z",
+   "based_on": [
+    "S4396.v1"
+   ],
+   "problem_id": "P1516",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the fixed bound: all finite subgroups must be nilpotent of class at most 3, the same limit for all. Without it the hypothesis is automatic, since every finite 2-group is nilpotent, and the answer is a plain no; say that the finite subsystems all meet one fixed limit (three levels), and ask whether the whole system meets some finite limit.",
+    "unclear_question: \"Close to order-not-mattering\" does not tell a lay reader what property is meant, and the n in \"$2^n$ times\" is never explained, so it could be one fixed number or vary by move. Describe the property concretely, for example that repeatedly measuring how much the order of moves matters ends in nothing after a set number of steps, and say \"some power of 2, depending on the move\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.376Z",
+   "based_on": [
+    "S4402.v1"
+   ],
+   "problem_id": "P1522",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:18:47.377Z",
+   "based_on": [
+    "S4437.v1"
+   ],
+   "problem_id": "P1549",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Tame\" is an invented stand-in for \"solvable\" that carries the whole question but is never explained, and \"core built into it\" and \"shifted\" (for conjugation) are equally opaque, so a lay reader cannot say what is being asked. Give a brief plain gloss of solvable, such as \"can be broken down into simple commuting pieces\", and say that each subgroup is replaced by a version of itself seen from another viewpoint within the group."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.801Z",
+   "based_on": [
+    "S3229.v1",
+    "S3230.v1"
+   ],
+   "problem_id": "P1101",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question leaves out that the list's numbers share no common factors pairwise, so the answer is plainly no: the list 2, 4, 6, 8, ... grows only like n, yet crossing out its multiples leaves the evenly spaced odd numbers. Saying that no two numbers in the list share a factor, and that the largest gaps are about as small as such a list allows, would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.801Z",
+   "based_on": [
+    "S3270.v1"
+   ],
+   "problem_id": "P1115",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"A smooth formula gives each point of a plane a value\" also covers constant and bounded functions, such as 1/(1+x²+y²), whose values never grow along any route, so the answer is plainly no for a reason unrelated to the problem. The problem concerns non-constant entire functions of finite order, where a route to infinite values is known to exist and only its length is in question. To fix it, say the function is a non-constant one of a complex variable, such as a polynomial or an endless power series with limited growth, and ask whether some route along which its values grow without limit can have length within distance r of the origin at most a fixed multiple of r."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.801Z",
+   "based_on": [
+    "S3280.v1"
+   ],
+   "problem_id": "P1119",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The statement is about entire functions (complex-differentiable on the whole complex plane), but the question says \"smooth functions\", which a reader takes as ordinary smooth real functions. For those the claim is plainly false, since smooth bump functions can give continuum many functions with few values at each point. Say something like \"functions given by everywhere-convergent power series on the complex numbers\" instead.",
+    "unclear_question: The phrase \"at most some infinity of values between counting numbers and all decimals\" does not say that sizes of infinity are being compared, and it can be read as values lying between numbers. \"No larger\" also has no clear reference. Say explicitly that an infinite size is fixed that is larger than the set of whole numbers but smaller than the set of all real numbers, and ask whether the collection has at most that size."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.801Z",
+   "based_on": [
+    "S3296.v1"
+   ],
+   "problem_id": "P1127",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"A list of pieces\" reads as a finite list, but the problem allows countably infinitely many sets; with finitely many pieces the splitting is plainly impossible whatever sizes of infinity exist. Say \"an infinite list of pieces\", and preferably \"space of every dimension\", since \"space\" alone suggests only three dimensions."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3325.v1",
+    "S3326.v1"
+   ],
+   "problem_id": "P1132",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks for a lower bound: error magnification at least roughly (2/π) log n for infinitely many n. \"By about\" suggests the size is approximately that, which fails for badly placed points where it is far larger; say \"by at least about\".",
+    "wrong_statement: \"Curves fitted through them\" omits that these are the lowest-degree polynomials through the points. For arbitrary curves, such as joined straight segments, errors need not be magnified at all, so the answer would be plainly no; say \"polynomials\".",
+    "unclear_question: The symbol n is never explained, and the phrase \"must some fixed spot inside keep having curves fitted through them magnify errors\" is hard to parse in one reading. Say that n is the number of points so far, and rephrase so it is clear that errors in the values at the points are magnified at one fixed spot for infinitely many n."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3365.v1"
+   ],
+   "problem_id": "P1152",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The sentence is hard to parse in one reading: \"that matching formulas like $x^3-2x$, kept nearly as simple as possible, almost everywhere fail to approach\" never says that the formulas must agree with the curve at the chosen sample points, nor that \"simple\" means low degree. Fix it by saying this directly, e.g. \"However we choose more and more sample points in an interval, is there always an unbroken curve such that polynomials of nearly the lowest possible degree agreeing with it at those points fail to approach it almost everywhere?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3378.v1",
+    "S3379.v1"
+   ],
+   "problem_id": "P1156",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"If coin flips link dots\" never says that each pair of dots is joined or not by its own coin flip, and \"the fewest colors making linked dots differ be narrowed to\" is so compressed that a lay reader is unlikely to grasp the setup in one reading. Spell it out, e.g. \"Join each pair of dots or not by a coin flip, then color so joined dots differ: does the fewest colors needed almost always take one of a bounded number of values, however many dots?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3402.v1"
+   ],
+   "problem_id": "P1167",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks about every finite r ≥ 2, stepping down from colorings of (r+1)-element sets on 2^N points to r-element sets on N points. The question asks only about triples and pairs (r = 2) as if that were the whole problem, which is a clearly weaker claim; ask about groups of r+1 and r points, or mark triples and pairs as just an example."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3407.v1"
+   ],
+   "problem_id": "P1168",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question allows \"infinitely many colors\" without saying that there are only countably many, far fewer than the dots. A reader could give every line its own color, which avoids both patterns and makes the answer trivially yes. Say that the colors are limited to a list numbered 1, 2, 3, ..., or that they form a much smaller infinity than the dots."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3429.v1",
+    "S3430.v1",
+    "S3431.v1"
+   ],
+   "problem_id": "P1177",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say what is being asked: the question never says what is colored or by what rule, so \"need uncountably many colors\" has no meaning, and the ending \"can one with no more dots than sets of real numbers?\" is clipped and hard to parse. Say that dots are colored so that no three-dot link is all one color, and end with something like \"must there be such a network with at most as many dots as there are sets of real numbers?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3433.v1"
+   ],
+   "problem_id": "P1179",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that totals come from adding up different selections (subsets) of the randomly chosen elements, so \"reach every total\" and \"make all totals about equally often\" have no clear meaning, and the packed phrase \"barely enough random elements to reach every total\" is hard to parse in one reading. Say that a few random elements are picked and every possible selection of them is added up, then ask whether barely more elements than the minimum needed to reach every total usually makes each total come up about equally often."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3435.v1"
+   ],
+   "problem_id": "P1180",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the remainders are on division by p, and the packed phrase \"numbers that, times some n far below p, leave remainder 1\" is hard to parse in one reading. Say \"leave remainder 1 when divided by p\", introduce the small n first, and make clear that the same limit on how many numbers are added must work for all primes."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3488.v1",
+    "S3489.v1"
+   ],
+   "problem_id": "P1191",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: Part i says the count up to x, compared with √x/√(log x), must drop below every positive fraction again and again as x grows. \"Sometimes sparser by more than a certain slowly growing factor\" is a clearly weaker claim, already covered by Erdős's known bound with a constant; say that the list must fall arbitrarily far below that specific benchmark, at arbitrarily large sizes.",
+    "unclear_question: \"Sparser than squares by more than a certain slowly growing factor\" never says what the factor is or what is being compared, so a lay reader cannot tell what is asked. Say that one counts the list's members up to x and compares this with the number of squares up to x, and name or describe the factor (the square root of the logarithm of x)."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3491.v1"
+   ],
+   "problem_id": "P1192",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"the average squared count of ways staying bounded\" is too compressed: a lay reader cannot tell what the ways are ways of doing, or that the average runs over the numbers up to a growing limit. Say it plainly, e.g. \"is there a set of whole numbers such that every large number is a sum of r of them, while the number of ways to write n this way, squared and averaged over n up to x, stays bounded?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3560.v1"
+   ],
+   "problem_id": "P1218",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never limits the number of colors, so the answer is plainly yes: give every triple its own non-red color, and no foursome's triples share a color and nothing is red. The problem allows only countably many colors, far fewer than the set's size; saying something like \"using only a countable list of colors (color 1, color 2, color 3, ...)\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.802Z",
+   "based_on": [
+    "S3590.v1"
+   ],
+   "problem_id": "P1224",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops \"up to symmetry\". Rotations and reflections of the known arrays already give more than 12 patterns, so the answer as worded is plainly no; add \"counting rotations and reflections as the same\".",
+    "wrong_statement: \"One dot per row\" on a honeycomb grid reads as every row of an endless grid, which would need infinitely many dots, while the problem concerns finite patterns filling n consecutive rows in each direction. Say \"finite patterns\" or \"n dots, one in each of n consecutive rows in all three directions\", for any n."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3606.v1"
+   ],
+   "problem_id": "P1236",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"each multiplied by its shifted copy, have sums canceling at every shift\" is too compressed: a lay reader cannot tell that entries are multiplied term by term where the list overlaps its shifted copy, nor that the two lists' totals must add to zero rather than each being zero. Say this directly, e.g. \"Slide each of two equal-length ±1 lists along itself, multiply overlapping entries and add; can the two totals always sum to zero when the length is not a product of 2s, 10s and 26s?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3626.v1"
+   ],
+   "problem_id": "P1242",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Zero overall match with its shifted copies\" is never explained; a lay reader would likely take it to mean that no arrow agrees with the one in the same position, not that the arrows given by the angle differences between the ring and each shifted copy add up to zero. Say this concretely, e.g. that for every shift the turns from each arrow to its shifted counterpart, drawn as unit arrows, cancel out, and mention that the $h$ directions are equally spaced."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3650.v1",
+    "S3651.v1",
+    "S3652.v1",
+    "S3653.v1"
+   ],
+   "problem_id": "P1256",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Perpendicular pure waves\" will make a lay reader picture waves travelling at right angles, but the problem means waves that are orthogonal as functions, i.e. they do not overlap or duplicate each other when averaged over the shape. Replace it with plain wording such as \"a set of pure waves, none overlapping with another, that combine to build every signal on it\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3655.v1"
+   ],
+   "problem_id": "P1257",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"equally spaced entries never repeat a difference, however rotated\" is too compressed to follow in one reading. It does not say that pairs of entries the same distance apart are compared, and it can be read as only forbidding evenly spaced entries from forming an arithmetic progression. Say it in plain steps, e.g. \"In an ordering of 1 to n, and in all its rotations, any two pairs the same distance apart have different differences. Must it list a number's successive powers modulo a prime?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3663.v1"
+   ],
+   "problem_id": "P1260",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The reader is never told that the four symbols are the numbers 1, -1, i and -i, or that a list is scored by multiplying entries with those of its rotated copy (conjugated) and adding up, so \"combined match\" and a score of -2 have no graspable meaning; \"lists of four symbols\" can also be read as lists of length four. Name the entries as 1, -1, i, -i and say briefly that each list is multiplied entry by entry with a rotated copy of itself and the two totals add to -2."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3664.v1",
+    "S3665.v1"
+   ],
+   "problem_id": "P1261",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"pointless-clump-free spread\" is garbled: a lay reader cannot tell that it means a distribution with no single point carrying positive weight, and \"must it be even?\" next to whole numbers can be misread as even versus odd. Say it plainly, e.g. \"Some mass is spread around a circle with no lump at any single point. If multiplying all angles by 2, or by 3, leaves the distribution unchanged, must it be uniform?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3674.v1",
+    "S3675.v1"
+   ],
+   "problem_id": "P1269",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A rainbow shape\" never says that it is a fixed, chosen pattern of links whose links all have different colors, and \"the cutoff share's limit\" is too compressed to show that it means the fraction of all dot pairs each color must link to force that pattern. A lay reader could not say after one reading what number is being asked about. Fix it by saying that each color must link a certain share of all pairs to force a given pattern with every link a different color, then ask whether that share, for ever more dots, always solves a whole-number equation like $x^3+2x=1$."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3681.v1",
+    "S3682.v1",
+    "S3683.v1",
+    "S3684.v1"
+   ],
+   "problem_id": "P1273",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question does not exclude starting points that share a factor with the step. Counting 4, 14, 24, ... never reaches a prime, so the \"slowest starting point\" has no first prime and the answer is plainly no for a trivial reason. Restrict it to starting numbers that share no factor with the step.",
+    "wrong_statement: The statements say the worst-case first prime stays within constant factors of a specific formula, roughly the step's count of coprime residues times two logarithms, and the first statement is a lower bound. \"Only slightly outgrowing the step\" reads as a vague upper bound, so the reader misses that the size is predicted from below as well. Ask whether the worst-case first prime always stays close to, or at least half of, a predicted size based on the step.",
+    "unclear_question: \"Does the slowest starting point reach its first prime at a number only slightly outgrowing the step\" is hard to follow in one reading. It is unclear that all starting points for one step are being compared, or what \"slightly outgrowing\" means as the step varies. Say plainly that for each step one takes the starting number whose first prime is largest, and ask how big that prime is."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3685.v1"
+   ],
+   "problem_id": "P1274",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"2.3 ways per digit\" is hard to grasp on one reading: it does not say that the number of ways to write n as such a sum is compared with how many digits n has, and \"from one set\" does not say that a and b are drawn from a fixed set of whole numbers. Fix it by saying, for example, that a set of whole numbers is given whose sums a+b reach every large number, and asking whether infinitely many numbers must have a count of such sums at least about 2.3 times their number of digits."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.803Z",
+   "based_on": [
+    "S3689.v1"
+   ],
+   "problem_id": "P1278",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic knows primes as numbers that do not factor, so \"at most one prime splitting into repeated factors\" reads as a contradiction, and nothing says that the factoring happens in the enlarged number system. \"Adding numbers like √2 to systems like the fractions\" can also be read as ordinary addition. Say that the fractions are enlarged to a bigger number system containing new numbers such as √2, and that at most one prime becomes divisible by a square there, as 2 = (√2)² does."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3708.v1"
+   ],
+   "problem_id": "P1290",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops both the requirement that the network be connected and the exclusion of four mutually linked dots, so the answer is plainly no for a trivial reason: with four mutually linked dots k=1, and 2 colored dots each have two blank neighbors and get stuck; several separate copies fail even more badly. Say the network is connected and signal the exception, e.g. 'apart from four dots all linked together'.",
+    "unclear_question: The phrase 'filling only-blank neighbors' does not convey the coloring rule; a reader could take it as coloring any blank neighbors, rather than a colored dot coloring a neighbor only when that is its single blank one. State the rule plainly, e.g. 'a colored dot with exactly one blank neighbor colors it', and make clear that the k+1 starting dots are chosen well and the rule is repeated."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3729.v1"
+   ],
+   "problem_id": "P1305",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The \"border between shared and tailored products\" has no stated location, so a reader cannot tell what shape could be fractal or have a dimension. Say that customers are points in a plane given by their two traits, and that the border separates those who share a product with others from those who get their own."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3735.v1",
+    "S3736.v1",
+    "S3737.v1"
+   ],
+   "problem_id": "P1309",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Few enough\" gives no threshold and never says that the bound depends on the number of different primes dividing the size of the system. Read as written, the answer is trivially yes, since a system with only one such subsystem is trivial; the fix is to say that the count is small compared with a bound that doubles with each distinct prime factor of the system's size, e.g. fewer than 2^(t+2) for t primes."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3738.v1"
+   ],
+   "problem_id": "P1310",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"the count of lowest-terms fractions over Fibonacci numbers n apart, where remainders by q repeat\" packs the totient, the Pisano period and a residue class into one clause. A reader cannot tell what is counted, what n is, or that the condition covers every Fibonacci number in an endless sequence of positions spaced n apart. Fix it by first saying that Fibonacci remainders by q repeat every n steps, then asking about q dividing the totient (the count of smaller numbers sharing no factor) of every n-th Fibonacci number from some starting point."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3739.v1",
+    "S3740.v1",
+    "S3741.v1"
+   ],
+   "problem_id": "P1311",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"a machine, stacking or unstacking notes by move type alone\" is too compressed: a lay reader cannot tell what the notes are, what a move type is, or that the stack is the machine's only unbounded memory. Say plainly that a machine with fixed memory plus one stack of notes reads a sequence of moves, that each kind of move always adds, removes or leaves a note, and that it must decide whether the whole sequence returns to the start."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3806.v1"
+   ],
+   "problem_id": "P1339",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A number system's equations never have symmetry counts\" is a coined phrase that a reader with school algebra cannot decode, since nothing says that the symmetries are rearrangements of an equation's solutions; \"a point there\" also does not say that the point's coordinates lie in the number system. Say instead that the number of symmetries among the solutions of any one-variable equation over the system is never divisible by a given prime, and ask whether a smooth curve with one point whose coordinates are in the system must have infinitely many such points."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3812.v1"
+   ],
+   "problem_id": "P1345",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"infinite border contributions\" are, what it means for an inequality to leave them \"uncancelled\", or what a \"hologram-like universe\" is, so the question cannot be grasped in one reading. Say plainly that entanglement between touching regions becomes infinite at their shared border, and ask whether some fundamental six-region inequality, other than \"whole ≤ sum of parts\", fails to have these infinities cancel."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.804Z",
+   "based_on": [
+    "S3816.v1"
+   ],
+   "problem_id": "P1349",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The condition is an exact one on the two rings combined: at every nontrivial rotation the matches in both rings together must total exactly (2ℓ−4)/3, and the two kinds of color mismatch must occur equally often. \"Almost a third of places\" turns this into a vague approximate condition, suggests each ring meets it separately (so the pair seems pointless), drops the balance of mismatches, and does not fit length 2, where there are no matches at all. Fix it by saying that, for every rotation, the counts from both rings are added together and must hit the same exact total, with the two kinds of color change equally common."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3821.v1"
+   ],
+   "problem_id": "P1352",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader could not say after one reading what is being counted: \"the number missing the busiest person\" does not say it means the number of teams that leave out the person who is on the most teams, and the \"three leaders\" appear without explanation. No fixed pool of people is mentioned either, so it is unclear what \"largest\" ranges over. Say that teams of one size are chosen from a fixed, much larger group so that every two overlap, and ask whether the number of teams avoiding the most-used person is greatest when the teams are all those containing at least two of three chosen people."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3850.v1",
+    "S3851.v1"
+   ],
+   "problem_id": "P1362",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"grid of number-weighted symmetries\", a \"never-repeating symmetry\" or its \"equivalents\" are, or how such a grid is multiplied by itself, so the question cannot be understood in one reading. Say plainly that each cell holds a sum of symmetries with number coefficients, that the chosen symmetry never returns to the start however often it is repeated, and that \"equivalents\" are the versions of it seen from another viewpoint within the same group."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3856.v1"
+   ],
+   "problem_id": "P1365",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that votes and outcomes count as +1 or -1, so a reader cannot tell what number the \"average result\" of a vote is or why it would be squared. The packed phrase \"correlation with the result total at least\" is also easy to misread. State the +1/-1 scoring and split the sentence, e.g. first describe the weighted vote with random ±1 ballots, then ask whether the squared average outcome plus the squared voter-outcome correlations always add up to at least $2/\\pi$."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3866.v1"
+   ],
+   "problem_id": "P1370",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The ending \"can one endless list always hold every $x$ leaving unevenly spread decimal parts\" is too compressed to follow in one reading: it is unclear what the list is, whether one list must serve all the sequences or each sequence gets its own, and what has the uneven decimal parts. Fix it by fixing one sequence first, saying that some $x$ make the decimal parts of the differences spread unevenly, and then asking whether, for each such sequence, all those $x$ can be numbered first, second, third, and so on."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3913.v1",
+    "S3914.v1",
+    "S3915.v1",
+    "S3916.v1"
+   ],
+   "problem_id": "P1380",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Orderly shrinking surroundings\", \"basic building blocks\" and \"well-behaved families\" are vague stand-ins that never say what is shrinking, what the blocks are or what makes a family well-behaved, so a lay reader could not say what is being asked. Say plainly that closed sets can be closed in on by open regions in a consistent way (bigger sets get bigger regions), and ask whether one can choose basic open regions, in a sequence of families, so that merging any regions from one family creates no unexpected new edge points."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3956.v1",
+    "S3957.v1"
+   ],
+   "problem_id": "P1387",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"a well-behaved notion of nearness among things we can combine\" is, what it means for it to \"match no measure of distance\", or what \"one\" refers to for finite sets, since no way of combining those sets is given. Say plainly that nearness is meant to respect the combining operation, and that finite sets of whole numbers are combined by keeping the elements that lie in exactly one of the two."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3958.v1",
+    "S3959.v1",
+    "S3960.v1"
+   ],
+   "problem_id": "P1388",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question only asks for a countably compact, noncompact space, and such spaces are well known (e.g. the first uncountable ordinal with its order topology), so the answer is plainly yes for a reason unrelated to the problem. It should add the restrictions that make it hard: a countable set of points comes arbitrarily close to every point (separable), and countably many shrinking neighbourhoods describe closeness at each point (first countable)."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3961.v1",
+    "S3962.v1",
+    "S3963.v1",
+    "S3964.v1"
+   ],
+   "problem_id": "P1389",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the countably many regions must be picked from a given, possibly much larger, collection that already covers the space, so a reader cannot tell what they 'suffice' for; 'countably many' is also a technical term, and 'overlapping' does not contrast with 'nested', since nested regions overlap too. Fix it by describing the selection, e.g. whenever nested regions cover a space, a list of them numbered 1, 2, 3, … already covers it; must the same hold for any collection of covering regions, nested or not?"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.805Z",
+   "based_on": [
+    "S3983.v1",
+    "S3984.v1",
+    "S3985.v1",
+    "S3986.v1"
+   ],
+   "problem_id": "P1390",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say after one reading what \"an abstract space of the next infinite size after the whole numbers\" is, since \"size\" sounds like extent rather than number of points, and \"adding thickness\" and \"fence apart\" are unexplained metaphors. Say that the space has as many points as the smallest infinity beyond the whole numbers, that any two separate closed regions in it can be given non-overlapping surroundings, and ask whether this can fail once each point is stretched into a line segment."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S3996.v1",
+    "S3997.v1"
+   ],
+   "problem_id": "P1391",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The key phrase \"destroy even looser clustering\" is never explained: a lay reader cannot tell what is clustering, what it is looser than, or what would count as destroying it. Say it concretely, e.g. ask whether the combined space can contain an endless sequence that does not keep returning arbitrarily near any point."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4087.v1",
+    "S4088.v1"
+   ],
+   "problem_id": "P1401",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what it means for the steps of an L to \"use one symmetry\", or how a symmetry moves you from one row or column to another, so the pattern being counted stays obscure. Say explicitly that the other two cells come from the first by combining its row label, or its column label, with the same symmetry."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4134.v1",
+    "S4135.v1",
+    "S4136.v1"
+   ],
+   "problem_id": "P1412",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question replaces 'K-approximate group' with any set whose pairwise products grow it K-fold, dropping that the set contains the identity and is closed under inverses. Without this the answer is plainly no: under addition of integers, the set {1} has K = 1 and its only fourfold sum is 4, but no integer s has 8s = 4. Fix it by saying the set is 'almost a group', or that it contains the identity and all inverses.",
+    "unclear_question: The question never says what is being multiplied (elements of a group), and it packs 'grow a set K-fold', 'fourfold products', 'eightfold product from some set' and 'smaller by only a fixed power of K' into one sentence. A reader with school maths could not say what it asks after one reading. Name the setting, such as a finite set that is nearly closed under multiplication, and ask plainly whether there is a not-much-smaller set whose products of eight elements are all products of four elements of the original."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4181.v1",
+    "S4182.v1",
+    "S4183.v1",
+    "S4184.v1"
+   ],
+   "problem_id": "P1423",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Average matches per string\" is never explained: a reader cannot tell that a match is a list entry within $r$ flips of a given string, and \"closed under carry-free addition\" is packed in without explanation. Say plainly that the list holds 0-1 strings of the same length, that adding two entries digit by digit without carrying gives another entry, and ask whether the average number of list entries within $r$ flips of a string must grow without limit as $r$ grows."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4216.v1"
+   ],
+   "problem_id": "P1431",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question leaves out that the addition-closed collection (the subspace) must be no larger than the original collection. Without this, the set of all 0/1 strings of that length is addition-closed and covers everything with one copy, so the answer is trivially yes; adding \"no larger than the original\" would fix it.",
+    "wrong_statement: \"A few shifted copies\" loses the point of the problem, which is that the number of copies is bounded by a fixed power of the growth factor K. With just some bound depending on K, it is a much weaker claim; say that the number of copies grows only like a fixed power of the growth factor."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4221.v1"
+   ],
+   "problem_id": "P1433",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Perfectly regular block\" does not tell the reader what is being sought: it could mean a repeating stretch inside one string, whereas the problem asks for a shifted subspace, i.e. a large family of strings closed under this addition up to a fixed shift. Say this plainly, e.g. ask whether the sums must include every string satisfying a small number of even/odd conditions, with few conditions needed when the collection is dense."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4228.v1",
+    "S4229.v1"
+   ],
+   "problem_id": "P1435",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"flat slice\" of a space of 0-1 strings is, or how strings are \"shifted\" and \"summed\"; shifting a string even suggests moving its digits along. Say that strings of a fixed length are added position by position without carrying (1+1=0), and replace \"flat slice\" with something concrete, such as all strings satisfying a few parity conditions."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4230.v1"
+   ],
+   "problem_id": "P1436",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says how two 0-1 strings are added, so a reader may think of ordinary addition with carries or digits equal to 2, whereas the problem adds digit by digit modulo 2. Saying so briefly, e.g. \"adding two strings digit by digit with 1+1=0\", would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4234.v1"
+   ],
+   "problem_id": "P1439",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Repeated-shift test\" is an unexplained coinage, and \"strength at least a fixed power of the hint's\" is hard to parse, so a lay reader could not say what is measured or compared. Say plainly that the function is compared with shifted copies of itself, and ask whether a weak pattern found this way forces a not-much-weaker match with a single polynomial.",
+    "unclear_question: \"A real polynomial\" is meant as \"a genuine polynomial\" but reads naturally as one with real-number values, while the problem concerns polynomials in many variables over arithmetic modulo a prime. Write \"an actual polynomial\" and mention remainders modulo a prime."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.806Z",
+   "based_on": [
+    "S4300.v1",
+    "S4301.v1"
+   ],
+   "problem_id": "P1465",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The curve is never identified, so the question loses its content: some smooth curve can always be fitted to the values, and the file cites a proved asymptotic using an explicit smooth function with a small periodic wobble, so the answer to the question as worded is yes. The problem asks whether the chance approaches a constant multiple of one simple formula, k^(-δ)(log k)^(-3/2); fix it by naming that formula or by asking whether the ratio to the known simple power-and-logarithm formula settles to a single constant rather than wobbling forever."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4325.v1"
+   ],
+   "problem_id": "P1473",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what \"only very smooth formulas keep patterns allowed\" means, because the question never says that a formula is applied to each strength in a pattern or what makes a pattern \"allowed\". Say first that a signal's strengths at the chosen frequencies form a pattern, then describe the two cases: every fading pattern occurs, or only very smooth formulas applied to the strengths always turn occurring patterns into occurring patterns."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4346.v1",
+    "S4347.v1"
+   ],
+   "problem_id": "P1478",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question leaves out that the base must not be 0 or 1. Since 1 to the power √2 is 1, which solves x-1=0, a reader can answer plainly \"no\" for a trivial reason, although the actual statement is meant to be answered \"yes\"; adding \"with a base other than 0 or 1\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4348.v1"
+   ],
+   "problem_id": "P1479",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the symmetries form a group, i.e. that combining or undoing them stays in the collection and that every combination other than the identity also moves everything but zero. For an arbitrary collection the answer is plainly no, since two such symmetries that do not commute are a counterexample; say that it is a collection closed under combining and undoing.",
+    "unclear_question: It does not say what the symmetries act on, so \"everything but zero\" has no referent, and \"must one give the same result done before or after any other\" is hard to parse in one reading. Name the setting, e.g. symmetries of a system with addition, and ask whether some symmetry other than \"do nothing\" can be swapped in order with every other one."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4350.v1"
+   ],
+   "problem_id": "P1480",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader meets \"puzzle move\" with no setting, and \"can trade order with four special ones\" does not say that doing the moves in either order gives the same result, so the condition cannot be understood in one reading. Fix it by introducing a collection of reversible moves and saying that only finitely many give the same result whether done before or after each of four special moves, which are self-cancelling and closed under combination."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4352.v1"
+   ],
+   "problem_id": "P1482",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Indivisible symmetry systems\" is an unexplained stand-in for finite simple groups, and \"divisible by every move's?\" breaks off without saying every move's what. A lay reader could not say what is being compared; say plainly that the number of repetitions after which any single move returns to the start should divide the cycle length of the process.",
+    "wrong_statement: \"The cycle length\" reads as the cycle for one chosen pair x, y, but the problem means one common period that works for all pairs at once. For a single pair the answer is plainly no (if y does nothing, the process settles at once with cycle length 1), so the question should say the period is shared by all choices of x and y.",
+    "wrong_statement: The question drops the condition that the order of moves matters (nonabelian). Rotations of prime order also form an indivisible system, and there the process collapses to \"do nothing\" with cycle length 1, making the answer trivially no; add that the order of moves can matter."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4354.v1"
+   ],
+   "problem_id": "P1484",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"all distinguishable using finite models\" is opaque to a lay reader, who cannot tell what a finite model of a system of moves is or what it means to distinguish moves with one. Say it in plain words, for example that any two different moves can still be told apart in some simplified version of the system with only finitely many moves, and mention that moves can be combined."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4356.v1",
+    "S4357.v1"
+   ],
+   "problem_id": "P1486",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: It says the symmetry systems themselves break into basic pieces with equal lists of sizes, which suggests composition factors; under that reading the answer is plainly yes, since solvability can be read off from those sizes. The problem compares the dimensions of the groups' irreducible complex representations, so the question should say that the lists give the dimensions of the basic ways each group can act on complex space (as matrices).",
+    "unclear_question: \"Built from order-doesn't-matter layers\" is cryptic: a lay reader cannot tell whether it is the order of the layers or the order of combining symmetries within a layer that is irrelevant. Say instead that the group can be built up in stages from commutative groups, where combining two elements in either order gives the same result."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4358.v1"
+   ],
+   "problem_id": "P1487",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the rules respect joining strings together, and \"rewriting of the letters\" sounds like swapping letters for other letters, as in a cipher. Read that way the answer is plainly no, whereas the problem allows each letter to be replaced by a whole string; say that the rules respect joining and that letters may be reversibly replaced by strings.",
+    "unclear_question: \"Relate them\" does not say what the rewriting must achieve, so a reader cannot tell what is being asked. Say that rewriting the input first and then applying one rule should always give the same result as the other rule."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4359.v1",
+    "S4360.v1"
+   ],
+   "problem_id": "P1488",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The ending \"does one repeat count cancel all chains of these?\" is too compressed: a lay reader cannot tell on one reading that it asks whether there is a single number n such that any sequence of these combinations, repeated n times as a whole, has no effect. Spell this out, e.g. \"is there one fixed number of repetitions that makes every sequence of such combinations have no effect?\", and say \"done three times in a row\" instead of \"tripled\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4361.v1"
+   ],
+   "problem_id": "P1489",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Built from layers where order doesn't matter\" is cryptic: a lay reader cannot tell what a layer of shuffles is, or whether the order is that of the points, the triples or the shuffles performed. Say that the shuffles form a group built in finitely many steps from commutative pieces, where doing two moves in either order gives the same result, and that triples of points count as the same when an allowed shuffle carries one to the other."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.807Z",
+   "based_on": [
+    "S4362.v1"
+   ],
+   "problem_id": "P1490",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say what is asked after one reading: \"harmless after enough repeats\" does not clearly mean that repeating the move brings everything back to the start, \"disguising\" is an unexplained metaphor, C is never introduced, and \"does that survive infinitely many ways\" is hard to parse. Say plainly that each move, repeated enough times, returns everything to the start and that together they give infinitely many results, then ask whether there are infinitely many combinations C of the two moves for which replacing the second move by \"undo C, do the move, redo C\" still gives infinitely many results."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4363.v1"
+   ],
+   "problem_id": "P1491",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Built from simple layers\" does not convey solubility, which means built from layers in which the order of combining does not matter. Every finite group is built from simple groups, so read that way the answer is trivially yes; say \"layers where order doesn't matter\" instead.",
+    "unclear_question: A lay reader cannot tell what \"pattern-keeping shuffle\", \"those whose order never matters\" and \"simple layers\" mean, since the question never says that symmetries are combined one after another. Say that the shuffle respects combining symmetries, that the unmoved ones can be combined with any other in either order, and what the layers are."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4364.v1"
+   ],
+   "problem_id": "P1492",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Types\" is never explained, so a reader cannot tell that it means classes of symmetries that are the same move seen from different positions (conjugacy classes), and may think combining a types with b types trivially gives at most ab. Say briefly when two symmetries count as the same type, e.g. when one becomes the other after repositioning the shape by one of its symmetries.",
+    "unclear_question: The phrase \"with a and b types and sizes sharing no factor\" is hard to parse: it is unclear whether the sizes belong to the groups, the types or the shape, and \"combine moves from two groups\" does not clearly say that every symmetry is a move from one group followed by one from the other. State that each symmetry is such a two-step combination and that the numbers of moves in the two groups share no common factor."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4365.v1"
+   ],
+   "problem_id": "P1493",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"matching from symmetric viewpoints\" is too cryptic for a lay reader to tell when two symmetries count as the same type, and \"primes dividing type sizes divide one size\" is so compressed that it is hard to parse and could be read as \"exactly one size\". Say plainly that two symmetries share a type when one becomes the other after the object is moved by one of its symmetries, then ask whether some single type's size must be divisible by at least a third of all primes that divide any type's size."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4367.v1"
+   ],
+   "problem_id": "P1495",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Trimmed and merged into\" does not tell a lay reader what is allowed: it stands for passing to a subgroup and then to a quotient, but it reads as discarding and combining moves at will, and \"system\" does not say that doing two moves in a row gives another move in the system. Say that the moves can be combined and undone within the collection, and that one picks a smaller self-contained collection and treats some moves as the same in a way consistent with combining them."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4368.v1"
+   ],
+   "problem_id": "P1496",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not tell what \"swap order with\" or \"rounds of ignoring always-swappable ones\" means: it is never said that two symmetries are done one after the other with the same result either way, or that ignoring some means treating symmetries that differ only by them as the same. Fix it by saying in plain words that the order of doing two symmetries does not matter, and by describing one round of the collapsing process concretely.",
+    "wrong_statement: The question says each symmetry commutes with 1/p^b of them, but the statement only bounds class sizes by p^b, so each commutes with at least that fraction. Read as an exact share, the do-nothing symmetry, which commutes with all, forces b=0 and makes the answer trivially yes; write \"at least 1/p^b of them\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4369.v1"
+   ],
+   "problem_id": "P1497",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"only four can swap order with those four\" refers to \"those four\" without ever introducing them, so a reader cannot tell which moves are meant or what the condition says. Introduce the set first, e.g. \"suppose some four moves form a closed set, and the only moves whose order can be swapped with every one of them are those four themselves\", and then ask whether combining any finite selection of moves gives only finitely many results."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4371.v1"
+   ],
+   "problem_id": "P1499",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question stacks up unexplained coded phrases ('rotation-like layers', 'lossless number-grid descriptions', 'unsplittable', 'product' of descriptions), so a reader with school maths could not say what is being asked after one reading. Say plainly that each symmetry in a finite collection is represented by a grid of numbers, drop or simplify the 'layers' and 'lossless' wording, and say that two such irreducible descriptions are combined into one larger one, which is asked to be irreducible too."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4372.v1"
+   ],
+   "problem_id": "P1500",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the \"moves\" act on, that x and y stand for any two moves, or what \"takes 5 repeats\" and \"take some power 5^n\" count, so a lay reader cannot tell what is being asked after one reading. Set the scene and spell out the ending, e.g. \"In a system of reversible moves where repeating any move eventually resets everything, suppose doing 'x, y, undo x, undo y' 5 times always resets it. Must every chain of such combinations reset after 5, 25, 125 or some other power of 5 repeats?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4375.v1"
+   ],
+   "problem_id": "P1503",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Building every move take at most twice as many basic moves\" reads as the number of steps needed to make a move, whereas the problem compares the smallest sizes of two generating sets: one for the whole group and one for its center. Say something like \"can a set of basic moves that generates all moves be at most twice as large as the smallest set needed to generate the moves that commute with every other\".",
+    "unclear_question: \"Certain systems\" gives no hint of which systems are meant, so the reader cannot tell what is being asked or why a factor of two might hold. Name the key condition in plain words, e.g. finite systems whose number of moves is a power of 2 and where any move that undoes itself can be swapped in order with every other move."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.808Z",
+   "based_on": [
+    "S4378.v1",
+    "S4379.v1",
+    "S4380.v1"
+   ],
+   "problem_id": "P1505",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"preserved by its mirrored copies\" means: \"mirrored\" suggests reflections, while the statement is about conjugates, the versions of the family seen from the viewpoint of the other symmetries, and nothing says how a copy could preserve a family. Say plainly that the copies come from doing a symmetry, then a family member, then undoing the symmetry, and ask whether rearranging the family in this same way by members of those copies always gives back the same family."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4381.v1"
+   ],
+   "problem_id": "P1506",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what an \"unbreakable symmetry system\" is, or what makes two moves the same \"kind\", so the question cannot be understood in one reading. Say in plain words that the system cannot be broken down into simpler symmetry systems, and that two moves are of the same kind when they are the same action seen from different viewpoints within the system."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4382.v1"
+   ],
+   "problem_id": "P1507",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"All products of two unrelated number grids\" reads as if just two grids are multiplied once, and \"unrelated\" does not tell a lay reader that no combination of the two grids and their inverses cancels unexpectedly. Say that the collection is everything built by repeatedly multiplying two grids and their inverses, with no unexpected coincidences, and ask whether multiplying by a third grid on the left and its inverse on the right can carry that whole collection onto just a part of itself."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4383.v1"
+   ],
+   "problem_id": "P1508",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the 1/p part and the guaranteed fraction must be subgroups, i.e. smaller symmetry systems closed under combining moves. Without that the answer is plainly yes: the set of all moves cancelled by p repeats is preserved by every relabeling and already fills at least 1/p of the system. Say that both parts are self-contained subsystems, and that the guaranteed fraction depends only on the prime p.",
+    "unclear_question: Phrases such as \"p repeats cancel every move in 1/p of a finite symmetry system\" and \"fraction that structure-preserving relabelings never move\" are too compressed for a lay reader to decode in one reading, and \"this\" and \"guaranteed\" have no clear meaning. Introduce a finite collection of symmetries with a smaller self-contained collection inside it, say that doing any of its moves p times returns to the start, and then ask plainly whether there is such a collection, not too small in terms of p, that every relabeling preserves as a whole."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4384.v1"
+   ],
+   "problem_id": "P1509",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the hypothesis that the group is residually finite, so it asks a clearly stronger claim that is already false: in the Prüfer p-group every proper subgroup is finite, yet no cyclic subgroup has finite index. Add the hypothesis in plain words, e.g. a system of symmetries 'whose elements can all be told apart using finite versions of it'."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4386.v1",
+    "S4387.v1"
+   ],
+   "problem_id": "P1511",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Mirror-like copies\" and \"built from simple layers\" are vague metaphors that a lay reader cannot decode, and \"mirror-like\" wrongly suggests reflections, whereas the copies are conjugates: the same subgroup seen from another viewpoint within the larger system. Describe them plainly, e.g. as copies obtained by moving the smaller system around using the larger system's own symmetries.",
+    "wrong_statement: \"Can seven copies ... always share only\" does not say that the seven copies are to be chosen, so it can be read as asking whether any seven copies meet trivially, which is a different and plainly false claim. Say that one can always choose or find seven copies whose only common move is \"do nothing\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4389.v1"
+   ],
+   "problem_id": "P1512",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the symmetries form a group, meaning that combining any two gives another in the collection. Without this, one can pick two unrelated symmetries of order 3 that fix only zero, and the answer is plainly no; say that the collection is closed under combining.",
+    "unclear_question: The ending \"are all repeats of one?\" is cryptic: \"one\" could be the number one, and \"number-like system\" gives the reader little to picture. Say something like \"must every symmetry in the collection come from repeating a single one of them?\" and describe the system as one where things can be added and subtracted."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4390.v1"
+   ],
+   "problem_id": "P1513",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what an \"unsplittable system of reversible moves\" is, what a move's \"cycle length\" means, or that A and B are moves to be chosen from the same system for each given move. Introduce the system concretely (e.g. moves like those of a puzzle, which cannot be broken down into smaller systems), ask whether every move can be written as \"A, B, undo A, undo B\" for some moves A and B, and say that the numbers of repeats that bring A and B back to the start share no factor."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4397.v1"
+   ],
+   "problem_id": "P1517",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Certain systems of N symmetries written as d × d number tables\" does not tell a lay reader which systems are meant or how a symmetry becomes a table, and \"performing one N/d² times\" is hard to parse on one reading. Say that the number of symmetries N is a power of an odd prime, that each symmetry is represented by a d × d grid of numbers, and then ask whether repeating a symmetry whose grid has a nonzero diagonal sum N/d² times always brings everything back to the start."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4399.v1"
+   ],
+   "problem_id": "P1519",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell on one reading what a \"symmetry system\", its \"moves\" or their \"types\" are, or what is being counted, and \"can ... never yield fewer\" blurs whether this is claimed always or only possibly. Fix it by saying that moves are grouped into types when they are the same up to a symmetry of the system, and by asking directly: \"must combining a collection of types with one more type always give at least as many types as at the start, in every such system?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.809Z",
+   "based_on": [
+    "S4400.v1"
+   ],
+   "problem_id": "P1520",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The sentence packs in unexplained ideas: \"setup-move-undo versions of one\" has no clear referent, \"puzzle moves eventually cycle\" is not explained, and \"cycle lengths like 3, 9, 27\" does not say that powers of a fixed odd prime are meant. A reader could not say what is being asked after one reading. Fix it by first saying that repeating any move sequence eventually restores the puzzle, then describing the variants of one move (do a setup, make the move, undo the setup), and then asking whether, if mixing any two variants always gives sequences that restore after a power of 3 repeats, mixing many must too."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.810Z",
+   "based_on": [
+    "S4406.v1"
+   ],
+   "problem_id": "P1525",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"every partial ranking that combining moves never upsets extends to a full ranking it never upsets\" is hard to parse in one reading. It never says that the moves themselves are being ranked, and \"unsplittable\" is left unexplained. Say that the moves are ranked and split up the clause, e.g. \"Can a system of reversible moves that cannot be collapsed to a simpler one let every partial ranking of its moves, if preserved when moves are combined, be completed to a full ranking that is also preserved?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.810Z",
+   "based_on": [
+    "S4407.v1"
+   ],
+   "problem_id": "P1526",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The order of moves matters only weakly\" and \"special subsystems\" are too vague for a reader to say what property is being asked about; the phrase could equally mean nilpotent or nearly commuting. Say the actual idea in plain words: for any two moves, repeatedly comparing the result with the second move (do, then undo in swapped order) eventually gives no change, and ask whether this passes from two subsystems, each unchanged when viewed from any other move, to the whole they generate."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4408.v1"
+   ],
+   "problem_id": "P1527",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The closing clause \"though smaller such systems containing every move they approach never do\" is too compressed: a lay reader cannot tell what it means for a system to \"approach\" a move, that the smaller systems sit inside the original one, or what \"never do\" refers to. Say it more plainly, e.g. ask which systems of reversible moves, like all rotations of a circle, contain arbitrarily tiny moves while no smaller system inside them does, unless its moves come arbitrarily close to a move it lacks."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4412.v1"
+   ],
+   "problem_id": "P1530",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the \"items\" are or that the property belongs to a particular group, so a reader will think of ordinary numbers and cannot tell what the \"if\" is a condition on. Name the setting, e.g. \"In a system with a reversible, possibly order-dependent multiplication (a group), if any two finite collections of its elements always have some product obtainable in exactly one way, must the same hold for three or more collections?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4413.v1"
+   ],
+   "problem_id": "P1531",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"finite models of how certain shuffles of infinitely many objects combine\" is dense and never says what a \"finite model\" is, and \"one model per object\" sounds like a model of each object rather than a count, so a lay reader could not say what is being asked after one reading. Split it up: first describe a collection of shuffles of an infinite set that can be combined and undone, then say that any two can be told apart by some simplified finite system that respects combining, and then ask whether as many such systems as there are objects always suffice to tell all the shuffles apart."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4414.v1"
+   ],
+   "problem_id": "P1532",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"has 12 members, or any $a \\times b$\" is garbled because 12 is never split into factors, and \"cross-pairings produce every member\" does not say that a symmetry from the first collection is combined with one from the second. Say, for example, that a system of $a \\times b$ symmetries is given, and ask whether one can always choose $a$ of them and $b$ of them so that doing one from each choice in turn gives every symmetry."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4415.v1",
+    "S4416.v1"
+   ],
+   "problem_id": "P1533",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"symmetry system\" is, what it means for it to \"interchange\" moves that are \"repeats of each other, allowing reversal\", or what \"do so alone\" asks of the subsystems. Say plainly that the moves are symmetries of an object, that two moves are paired when repeating either one gives the other, and that some symmetry in the collection turns one into the other or its reverse; then ask whether the largest sub-collections whose size is a power of 3 always have this property using only their own symmetries."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4417.v1"
+   ],
+   "problem_id": "P1534",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the key setting that the total number of moves is finite and a power of a prime p, and that the repeat count asked about is that same p. Without it the prime comes from nowhere and the answer can be plainly no (e.g. shifts of an infinite grid split into lines through the origin, reversal alters every shift, yet none ever cancels); say that the number of moves is a power of a prime and ask whether that prime number of repeats cancels every move.",
+    "unclear_question: \"Self-contained families\" and \"some symmetry alters every move\" are too vague for a lay reader to picture: it is not said that combining moves within a family stays in it, that families share only the do-nothing move, or that the symmetry is a relabelling that preserves how moves combine. Describe these briefly in plain words."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4418.v1"
+   ],
+   "problem_id": "P1535",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"whose combinations alone need as many repeats to all return to start as the whole system\" is too compressed: a lay reader cannot tell on one reading what is repeated, or that one common number of repeats must bring every symmetry back to the start. Say first that some smallest number of repeats undoes every symmetry in the system, then ask whether two symmetries can always be chosen so that their combinations already require that same number."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4421.v1"
+   ],
+   "problem_id": "P1536",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A and B are never introduced, \"where order matters\" does not say order of what, and \"types\" does not say types of what, so a lay reader cannot tell what is being counted. Say that the symmetries are combined one after another, that the result can depend on the order, and that symmetries are sorted into types, with \"A then B\" and \"B then A\" always sharing a type; then ask whether every odd number of types above 3 occurs for some such collection of odd size."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.811Z",
+   "based_on": [
+    "S4425.v1"
+   ],
+   "problem_id": "P1538",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: In a puzzle, \"moves\" reads as the basic moves, but the hypothesis must hold for any two elements of the group, including all combinations of moves. With only basic moves the answer is plainly no: reflections in the three sides of an equilateral triangle give at most 6 results pairwise but infinitely many together. Fix it by saying that any sequence of moves also counts as a move, or by asking about any two elements of a group or collection of reversible transformations closed under combination."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4426.v1"
+   ],
+   "problem_id": "P1539",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"symmetrically placed subsystems\" of \"$p^n$ symmetries\" are, or that the symmetries form a closed system in which $ab$ means doing one after the other. Say plainly that it is a finite system of symmetries that can be combined, and describe the special subsystems in everyday words, e.g. ones that look the same from the viewpoint of every symmetry in the system.",
+    "unclear_question: \"The others\" has no clear referent: it could mean the other subsystems where $ab=ba$ holds, or all remaining subsystems, including non-commuting ones such as the whole system, which would make the bound fail for trivial reasons. Say explicitly \"does every subsystem where $ab=ba$ always holds have at most $m^2$ members?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4427.v1"
+   ],
+   "problem_id": "P1540",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The closing phrase \"even in abstract number systems\" gives the reader no idea what evenly spaced lists or spacings would mean there, and it misdescribes the setting, since the statement is about cosets in arbitrary groups, which need not be number systems. Fix it by asking about shifted copies (cosets) of subgroups in any group, with a brief plain gloss, or by presenting the whole-number lists explicitly as an example of a more general question about groups."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4428.v1"
+   ],
+   "problem_id": "P1541",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"a particular count based on any chosen prime\" never says what is being counted, and \"modeled by multiplying grids of numbers\" is hard to picture, so a reader could not say what is being asked. Say what is counted: for each symmetry, the number of symmetries that commute with it and whose order is a power of the prime (with zero when the prime divides that symmetry's own order). Then ask whether these counts always arise as the diagonal sums of matrices that multiply the way the symmetries combine."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4429.v1"
+   ],
+   "problem_id": "P1542",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A certain family\" never says what singles out these groups, and \"how deeply the order of moves can matter\" has no meaning a lay reader could pin down, so the reader cannot tell what is being asked. Say that no subsystem has a larger order-ignoring (commutative) version than the whole system, and describe depth as the number of times one must pass to the moves generated by order-swapping differences before nothing is left."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4430.v1"
+   ],
+   "problem_id": "P1543",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"symmetry\" of a \"ranked family of ways to stretch a line\" is, or what it means for a stretch to \"produce\" one; it could be taken for a symmetry of the line itself, such as a flip. Say that the stretches can be combined and ordered, that the symmetry reshuffles them while preserving both combination and order, and that the question is whether it always comes from undoing one fixed stretch, applying the given one, then redoing the fixed one (keeping \"yes\" for the existence of an exception)."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4432.v1"
+   ],
+   "problem_id": "P1544",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Unbreakable group\" is an invented stand-in for \"simple group\" with no hint of what breaking a group means, and \"cycle length\" of a symmetry is also unexplained, so a lay reader could not say what is being asked. Say briefly that the group cannot be broken down into smaller groups, and describe the order as the number of repeats needed for a symmetry to return everything to its start."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4433.v1"
+   ],
+   "problem_id": "P1545",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem fixes any two primes dividing the size of the group and asks for generating subgroups of the largest possible power of each of those primes. The question drops the choice of primes, so it reads as asking whether some two prime-power-size subcollections generate everything (a much weaker claim), or whether any two do (plainly false). Fix it by saying that for any two primes dividing the total size, one can pick a subcollection for each, of the largest possible power of that prime, that together produce everything.",
+    "wrong_statement: The word \"smaller\" requires proper subcollections, but the statement includes simple groups of prime order, where the subgroups are the whole group. With \"smaller\" the answer is trivially no for those groups, so drop the word or say \"subcollections\" that may be the whole."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4435.v1"
+   ],
+   "problem_id": "P1547",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what a \"shuffle family not built from simpler ones\" is, whether \"order matters\" refers to the items or to the order of performing shuffles, or what \"combine two that move everything\" means. Say plainly that the family is a finite collection of shuffles closed under combining and undoing, and ask whether each one equals two shuffles from the same collection done in a row, each leaving no item in its place."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4438.v1"
+   ],
+   "problem_id": "P1550",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what an \"indivisible finite system\" generated by lists of symmetries is, or what \"match them, apart from renaming\" means, so the question is hard to grasp in one reading. Say plainly that every symmetry in a finite collection that cannot be broken into simpler ones can be built by combining those on either list, and ask whether one list can always be turned into the other by step-by-step moves (swap two, reverse one, combine one with another), up to relabelling the collection."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4440.v1"
+   ],
+   "problem_id": "P1551",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not tell what an \"indivisible finite symmetry system\" is, or what it means to \"recombine\" moves to \"change which sequences have no overall effect\". Fix it by using a concrete picture, such as a finite collection of symmetries that cannot be broken into simpler ones, and by saying that the old moves are replaced by new ones built from them in a reversible way, so that different move sequences cancel out."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.812Z",
+   "based_on": [
+    "S4442.v1"
+   ],
+   "problem_id": "P1553",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"a certain layering condition\", \"form one core\" and \"preserved by all\" are vague, so a reader with school maths could not say what is assumed or what is being asked for. Say plainly that the condition is that every smaller self-contained collection of symmetries can be enlarged to one in which it is still preserved, and ask whether there must be a self-contained collection, more than just \"do nothing\", that is preserved by all the symmetries and whose members can be combined in any order.",
+    "wrong_statement: The question omits that the object must have some symmetry besides \"do nothing\". With only the trivial symmetry the condition holds but no collection of two or more exists, so the answer is plainly no for a reason unrelated to the problem; add that the object has at least one non-trivial symmetry."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.813Z",
+   "based_on": [
+    "S4443.v1"
+   ],
+   "problem_id": "P1554",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not tell on one reading what a \"system of moves where p repeats do nothing\" is (repeats of what?), or what it means for a system to be \"built from 'A, B, undo A, undo B' inside larger such systems\". Say that doing any one move p times in a row changes nothing, and ask whether every such finite system sits inside a larger finite one of the same kind where each of its moves is a combination of \"A, B, undo A, undo B\" sequences."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.813Z",
+   "based_on": [
+    "S4444.v1"
+   ],
+   "problem_id": "P1555",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what \"symmetry of prime length\" or \"does order matter at most $(p^2-1)/4$ layers deep\" means; \"order\" could be size or sequence, and \"layers\" is never explained. Say that the symmetry rearranges the moves, respects their combination and returns to the start after $p$ repeats, and describe the depth concretely, e.g. that nesting commutators (comparing doing two moves in either order) always gives \"do nothing\" after $(p^2-1)/4$ rounds."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.813Z",
+   "based_on": [
+    "S4445.v1"
+   ],
+   "problem_id": "P1556",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"nearly order-independent subsystems\" and \"nearly buildable from order-independent layers\" are compressed stand-ins for technical terms, and nothing says that it is the order of performing moves that does not matter, so a lay reader could not say what is being asked after one reading. Fix it by saying this plainly, e.g. \"If every move in a system of reversible moves is a move from one collection followed by one from another, and within each collection order almost never matters, must the whole system be built, up to a finite factor, from layers where order doesn't matter?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.813Z",
+   "based_on": [
+    "S4446.v1",
+    "S4447.v1"
+   ],
+   "problem_id": "P1557",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"System\" is never said to be a collection of symmetries, and \"endlessly shrinking systems inside it\" sounds like single systems that keep shrinking rather than an endless chain of collections, each strictly inside the last. A lay reader could not say what is being asked after one reading; say \"collection of symmetries\" and describe the endless chain of ever-smaller collections nested one inside another."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.813Z",
+   "based_on": [
+    "S4449.v1",
+    "S4450.v1"
+   ],
+   "problem_id": "P1559",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the \"moves\" act on or that they form a system of reversible actions, and it packs \"not all repeats of one move\", \"every result\" and the X/Y recipe into one clause, so a lay reader could not say after one reading what is being asked. Set the scene first, e.g. a puzzle-like system of undoable moves built from finitely many basic ones and not just repeats of a single move, then ask whether one fixed move X can exist such that every combination equals doing some Y, repeating X some number of times (or its reverse), and undoing Y."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.813Z",
+   "based_on": [
+    "S4454.v1"
+   ],
+   "problem_id": "P1561",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Nearly minimal influence\" gives no benchmark, so a reader cannot tell whether it means minimal over the range of heads chances (trivially achievable), close to zero, or minimal among all games. The problem compares the total influence of single flips with the least possible for a game with the same chance of winning; saying \"nearly as little as possible for a game with that chance of winning\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:21:48.814Z",
+   "based_on": [
+    "S4532.v1"
+   ],
+   "problem_id": "P1602",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem claims that the count of such lengths up to n, minus about 0.785n, always stays inside a specific window of width 1 (about -1.33 to -0.33). \"Never drifting far\" is a much weaker and vaguer claim; say instead that the tally always stays below 78.5% of n (approximately), by less than 1.33.",
+    "wrong_statement: The list \"1, 2, 3, 5, 8, …\" shows exactly five one-digit Fibonacci numbers, so n = 1 would count, but the file counts 1 twice, giving six and a(1) = 0. This shifts every tally by one and would break the stated bounds; write the list as 1, 1, 2, 3, 5, 8, …"
+   ]
+  },
+  {
+   "at": "2026-12-24T15:23:50.065Z",
+   "based_on": [
+    "S4478.v1"
+   ],
+   "problem_id": "P1572",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks whether the whole shape is a product, i.e. one fixed slice times the line, with a smooth symmetry-respecting flow sliding slices along. \"Are all its slices alike?\" is a weaker claim, since slices can all be alike without fitting together as a product; ask instead whether the whole shape must be just one slice carried smoothly along the line, respecting the symmetry.",
+    "wrong_statement: The hypothesis says only that slabs can be \"smoothly reshaped into each other\", but the reshaping must carry slices to slices and respect the symmetry. Without this a reader pictures arbitrary deformations, a much weaker assumption that changes the problem; adding \"slice by slice, keeping the symmetry\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:23:50.065Z",
+   "based_on": [
+    "S4483.v1",
+    "S4484.v1"
+   ],
+   "problem_id": "P1575",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"left multiplication have only one maximal self-contained part\" does not tell a lay reader what is being counted: multiplication does not have parts, and \"self-contained\" does not convey that multiplying a member by any element of the system stays inside the part. Say it directly, e.g. ask about collections smaller than the whole system, closed under addition and under multiplication by anything on the left (or on the right), and whether there can be just one largest-possible collection of the left kind but several of the right kind."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:23:50.065Z",
+   "based_on": [
+    "S4485.v1"
+   ],
+   "problem_id": "P1576",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Look locally like the whole\" carries the whole point of the problem (the ideal being an invertible module), but a reader with school maths cannot tell what \"locally\" means in a number system or what kind of likeness is meant. Replace it with a plain description of invertibility, for example that the smaller part can be combined with a partner structure, in a kind of multiplication, to give back the whole system."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:23:50.066Z",
+   "based_on": [
+    "S4507.v1",
+    "S4508.v1",
+    "S4509.v1"
+   ],
+   "problem_id": "P1585",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Continued by the same rule\" never says what the rule is, and it cannot be guessed from four terms, so the reader cannot tell what the lists are; \"each pair swapped and one sign flipped\" also leaves unclear which pairs and which sign. State the rule (each term is -6 times the term two back minus the term four back) and say that the lists are added term by term, with neighbours swapped as in 1, -3 becoming 3, 1."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:23:50.066Z",
+   "based_on": [
+    "S4517.v1"
+   ],
+   "problem_id": "P1591",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"a rule of adding and comparing digits\" does not say what the rule is, and nothing says that each slanted line is read as a binary number forming a sequence, so a reader cannot tell what is being claimed. Say that the slanted lines give numbers, and that each comes from the previous one by adding the step number n and marking with 1s the binary places where the sum differs from the previous number."
+   ]
+  },
+  {
+   "at": "2026-12-24T15:23:50.066Z",
+   "based_on": [
+    "S4527.v1"
+   ],
+   "problem_id": "P1598",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The sequence is shown only as \"1, 2, 16, 146, …\" with no rule or source, and \"one special equation\" does not say what kind of equation is meant, so the reader cannot tell what is being asked. Say where the numbers come from (e.g. the coefficient of x^(2n) in ((1+x)/(1-x))^n) and describe the equation as a recurrence whose coefficients are polynomials in the position.",
+    "wrong_statement: The statement asks for a recurrence with polynomial coefficients of a prescribed form, including symmetry and real zeros in a fixed interval, for each m. With only \"special equation\", any formula in the position would do, so the answer looks trivially yes, and \"one\" can also suggest the same equation for every m; say that each m has its own recurrence, built from polynomials whose zeros are all real and lie in a small fixed range."
    ]
   }
  ],
