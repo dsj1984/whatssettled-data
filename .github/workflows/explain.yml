@@ -137,7 +137,8 @@ jobs:
   deploy:
     name: Deploy
     needs: explain
-    if: needs.explain.outputs.published == 'true'
+    # Also after a failure partway: what was saved belongs on the site.
+    if: ${{ !cancelled() && needs.explain.outputs.published == 'true' }}
     permissions:
       contents: read
     # The workflow belongs to the same owner, and must match the code just used.
