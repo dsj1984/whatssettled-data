@@ -1060,6 +1060,138 @@
     "usd": 0.032846
    },
    "submitted_at": "2026-12-24T20:08:41.972Z"
+  },
+  {
+   "id": "msgbatch_01Nt8LgcUa5fzdsm6ZwdY9K3",
+   "reserved_usd": 37.73154439999998,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:35:05.326Z",
+    "input_tokens": 1413391,
+    "output_tokens": 41844,
+    "usd": 3.2452219999999996
+   },
+   "submitted_at": "2026-12-24T20:30:09.714Z"
+  },
+  {
+   "id": "msgbatch_01Bbqao8hEq1kKykF5QhjVma",
+   "reserved_usd": 11.583519200000008,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:35:05.949Z",
+    "input_tokens": 423382,
+    "output_tokens": 11131,
+    "usd": 0.9580740000000002
+   },
+   "submitted_at": "2026-12-24T20:34:03.753Z"
+  },
+  {
+   "id": "msgbatch_018L1J1jbBxAK9Qe6RsWfBSv",
+   "reserved_usd": 45.10161040000002,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:38:09.273Z",
+    "input_tokens": 1551486,
+    "output_tokens": 149052,
+    "usd": 4.593492000000003
+   },
+   "submitted_at": "2026-12-24T20:35:06.161Z"
+  },
+  {
+   "id": "msgbatch_01DnE2qasWGQ3z1WXSo5VoEV",
+   "reserved_usd": 40.52273279999998,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:46:33.001Z",
+    "input_tokens": 1517217,
+    "output_tokens": 92288,
+    "usd": 3.957314000000002
+   },
+   "submitted_at": "2026-12-24T20:43:30.518Z"
+  },
+  {
+   "id": "msgbatch_01YbQMXVBzNRNEqRJ3VQPKt7",
+   "reserved_usd": 36.50656899999997,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:48:35.289Z",
+    "input_tokens": 1246885,
+    "output_tokens": 145332,
+    "usd": 3.947090000000002
+   },
+   "submitted_at": "2026-12-24T20:46:33.175Z"
+  },
+  {
+   "id": "msgbatch_01WBYMSwmihSzsSw6XHUqCF7",
+   "reserved_usd": 32.585623399999974,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:54:52.015Z",
+    "input_tokens": 1222325,
+    "output_tokens": 99732,
+    "usd": 3.441970000000004
+   },
+   "submitted_at": "2026-12-24T20:51:49.699Z"
+  },
+  {
+   "id": "msgbatch_013QsXH7HZTUTCWAmXiKF2f1",
+   "reserved_usd": 29.144506600000014,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T20:57:54.544Z",
+    "input_tokens": 986315,
+    "output_tokens": 122189,
+    "usd": 3.1945199999999985
+   },
+   "submitted_at": "2026-12-24T20:54:52.169Z"
+  },
+  {
+   "id": "msgbatch_017UbWV76qktaAnePxwUESbf",
+   "reserved_usd": 12.800048800000004,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T21:00:37.875Z",
+    "input_tokens": 478523,
+    "output_tokens": 42736,
+    "usd": 1.3844060000000002
+   },
+   "submitted_at": "2026-12-24T20:58:36.018Z"
+  },
+  {
+   "id": "msgbatch_01TsErPbwa2ELYUyvJMp9vFx",
+   "reserved_usd": 10.865758200000004,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T21:02:39.757Z",
+    "input_tokens": 360764,
+    "output_tokens": 46077,
+    "usd": 1.1822979999999998
+   },
+   "submitted_at": "2026-12-24T21:00:38.030Z"
+  },
+  {
+   "id": "msgbatch_01YHu2P9CbAYpL8AFVdGsUeG",
+   "reserved_usd": 2.9838644000000007,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T21:04:41.384Z",
+    "input_tokens": 112474,
+    "output_tokens": 13450,
+    "usd": 0.35944800000000005
+   },
+   "submitted_at": "2026-12-24T21:02:39.845Z"
+  },
+  {
+   "id": "msgbatch_01KTQUZhLWuFa96iPGcsnfVg",
+   "reserved_usd": 2.4589597999999997,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-24T21:06:43.104Z",
+    "input_tokens": 80701,
+    "output_tokens": 15065,
+    "usd": 0.3120520000000001
+   },
+   "submitted_at": "2026-12-24T21:04:41.461Z"
   }
  ],
  "dropped": [
@@ -6387,6 +6519,2306 @@
    "reasons": [
     "wrong_statement: The problem asks whether one specific bound always holds: the largest mutually unlinked set is at most 1 plus the smallest even-distance count times (the largest number of mutually unlinked neighbors of a dot, minus 1). Asking only whether these things \"together limit\" the size is a much weaker claim with no definite content; say that a particular formula or product built from the two counts is always an upper bound.",
     "unclear_question: \"Even-step distances from a dot\" does not say that the dots at even distance are being counted, and \"unlinked neighbors around single dots\" does not say that the neighbors are unlinked to each other. A lay reader cannot tell which quantities are compared; name them plainly, e.g. \"the number of dots an even number of steps away\" and \"the most neighbors of one dot with no links among them\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:22:06.936Z",
+   "based_on": [
+    "S27644.v1"
+   ],
+   "problem_id": "P23479",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:24:46.143Z",
+   "based_on": [
+    "S27791.v1"
+   ],
+   "problem_id": "P23626",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:27:34.962Z",
+   "based_on": [
+    "S27949.v1"
+   ],
+   "problem_id": "P23784",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:27:49.496Z",
+   "based_on": [
+    "S27962.v1"
+   ],
+   "problem_id": "P23797",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:28:12.994Z",
+   "based_on": [
+    "S27983.v1"
+   ],
+   "problem_id": "P23818",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:28:32.044Z",
+   "based_on": [
+    "S28000.v1"
+   ],
+   "problem_id": "P23835",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:28:51.115Z",
+   "based_on": [
+    "S28018.v1"
+   ],
+   "problem_id": "P23853",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:31:34.653Z",
+   "based_on": [
+    "S28111.v1"
+   ],
+   "problem_id": "P23946",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:32:24.164Z",
+   "based_on": [
+    "S28156.v1"
+   ],
+   "problem_id": "P23991",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.332Z",
+   "based_on": [
+    "S27575.v1"
+   ],
+   "problem_id": "P23410",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.339Z",
+   "based_on": [
+    "S27637.v1"
+   ],
+   "problem_id": "P23472",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.339Z",
+   "based_on": [
+    "S27650.v1"
+   ],
+   "problem_id": "P23485",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.341Z",
+   "based_on": [
+    "S27686.v1"
+   ],
+   "problem_id": "P23521",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.341Z",
+   "based_on": [
+    "S27691.v1"
+   ],
+   "problem_id": "P23526",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.343Z",
+   "based_on": [
+    "S27724.v1"
+   ],
+   "problem_id": "P23559",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.344Z",
+   "based_on": [
+    "S27755.v1"
+   ],
+   "problem_id": "P23590",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.346Z",
+   "based_on": [
+    "S27834.v1"
+   ],
+   "problem_id": "P23669",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.347Z",
+   "based_on": [
+    "S27865.v1"
+   ],
+   "problem_id": "P23700",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.348Z",
+   "based_on": [
+    "S27875.v1"
+   ],
+   "problem_id": "P23710",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.348Z",
+   "based_on": [
+    "S27886.v1"
+   ],
+   "problem_id": "P23721",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.348Z",
+   "based_on": [
+    "S27887.v1"
+   ],
+   "problem_id": "P23722",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.350Z",
+   "based_on": [
+    "S27950.v1"
+   ],
+   "problem_id": "P23785",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.352Z",
+   "based_on": [
+    "S28040.v1"
+   ],
+   "problem_id": "P23875",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.353Z",
+   "based_on": [
+    "S28082.v1"
+   ],
+   "problem_id": "P23917",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.354Z",
+   "based_on": [
+    "S28087.v1"
+   ],
+   "problem_id": "P23922",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.952Z",
+   "based_on": [
+    "S28214.v1"
+   ],
+   "problem_id": "P24049",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:35:05.952Z",
+   "based_on": [
+    "S28226.v1"
+   ],
+   "problem_id": "P24061",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:39:38.112Z",
+   "based_on": [
+    "S28327.v1"
+   ],
+   "problem_id": "P24162",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "there is no article to read"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:46:33.007Z",
+   "based_on": [
+    "S27931.v1"
+   ],
+   "problem_id": "P23766",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:46:33.015Z",
+   "based_on": [
+    "S28343.v1"
+   ],
+   "problem_id": "P24178",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:46:33.016Z",
+   "based_on": [
+    "S28345.v1"
+   ],
+   "problem_id": "P24180",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:46:33.016Z",
+   "based_on": [
+    "S28346.v1"
+   ],
+   "problem_id": "P24181",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:48:35.291Z",
+   "based_on": [
+    "S27685.v1"
+   ],
+   "problem_id": "P23520",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"As number systems extending the fractions grow more complex, does one basic measure of complexity roughly predict how badly unique factoring fails, combined with how sparse the divisors of 1 are?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T20:48:35.292Z",
+   "based_on": [
+    "S27702.v1"
+   ],
+   "problem_id": "P23537",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question uses the word \"solved\", which is not allowed."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.015Z",
+   "based_on": [
+    "S27574.v1"
+   ],
+   "problem_id": "P23409",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Loop types\", \"loop patterns of a doughnut\" and \"unsplittable along spheres\" are unexplained stand-ins for technical terms, so a lay reader could not say what it means for a space to \"contain\" such patterns. Say it more concretely and drop the sphere condition, e.g. ask whether a doughnut-like surface can always be mapped into the space so that loops that cannot be shrunk to a point on the surface still cannot be shrunk in the space."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.018Z",
+   "based_on": [
+    "S27663.v1"
+   ],
+   "problem_id": "P23498",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Its two nearest marks\" picks out the wrong points: the theorem uses the marks on the two sides that meet at the corner, but the mark on the opposite side can be closer than one of these, and with the literally nearest marks the claim can fail. Say instead that each circle passes through a corner and the marks on the two sides meeting there."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.018Z",
+   "based_on": [
+    "S27698.v1"
+   ],
+   "problem_id": "P23533",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The reader is not told what the \"difference\" between two points is or how it can be added to itself; with ordinary differences, repeated adding never gives zero unless the points coincide, so the question seems meaningless or plainly false. Say that the points are combined in a special arithmetic attached to the surface, one that can loop back to zero as hours do on a clock, and ask whether the difference of two such boundary points always returns to zero after finitely many additions."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.018Z",
+   "based_on": [
+    "S27703.v1"
+   ],
+   "problem_id": "P23538",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem covers the entire polynomial hierarchy, meaning any fixed number of alternating \"for every\" and \"there is\" steps, but the question mentions only one move and one reply, which is just the second level and a clearly weaker claim. Say that the problems may have any fixed number of alternating moves and replies.",
+    "unclear_question: The quoted phrase \"for every move, is there a reply\" problems appears with no game or context, so a lay reader cannot tell what kind of problem is meant. Describe it plainly, for example as deciding whether a player can force a win in a game lasting a fixed number of moves."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.019Z",
+   "based_on": [
+    "S27768.v1"
+   ],
+   "problem_id": "P23603",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.019Z",
+   "based_on": [
+    "S27808.v1"
+   ],
+   "problem_id": "P23643",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question depends on \"ideal\" numbers becoming \"actual numbers\", but a reader with school arithmetic has no idea what an \"ideal\" number is and would have to look it up. A short plain gloss would fix it, e.g. that these are collections of numbers closed under addition and under multiplication by the system's whole numbers, and that the question is whether each becomes just the multiples of a single number in the larger system."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.019Z",
+   "based_on": [
+    "S27939.v1"
+   ],
+   "problem_id": "P23774",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say what is being matched: \"system of things with sizes that can be added and scaled\" is hard to parse (are the things or the sizes added?), \"reasonably small\" suggests few items, and nothing says what the \"size\" of a graph is. Name the objects more concretely, e.g. a possibly infinite-dimensional space of vectors with lengths, and say that each vector becomes a continuous curve over one fixed interval whose greatest distance from zero equals the vector's length."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.020Z",
+   "based_on": [
+    "S27969.v1"
+   ],
+   "problem_id": "P23804",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths would have to look up \"finite group\", and \"turned into one big polynomial\" gives no idea how a table becomes a polynomial. Describe the group in plain words, such as the symmetries of an object and the table of how they combine, and say that each entry is replaced by a variable and the determinant of the grid is taken."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.020Z",
+   "based_on": [
+    "S28008.v1"
+   ],
+   "problem_id": "P23843",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with only school arithmetic and simple equations would have to look up \"complex numbers\", and \"a function of complex numbers with a slope at every point near a region\" gives them no picture, since a slope suggests a graph on paper. Say it more plainly, e.g. that a smooth enough rule assigning numbers to points of a flat region can be imitated there, as closely as one likes, by one polynomial divided by another."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.021Z",
+   "based_on": [
+    "S28095.v1"
+   ],
+   "problem_id": "P23930",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The only example uses whole-number multipliers, and for these a computable minimum is plain: only finitely many totals have multipliers up to a given size, and 5 log 2 − 3 log 3 is just log(32/27). The theorem's content is lost, namely that multipliers may be algebraic numbers such as √2 and that the gap shrinks no faster than a fixed power of their size. Fix it by using an example with a multiplier like √2, or by asking whether nonzero totals must stay further from zero than a fixed power of the multipliers' size allows."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.021Z",
+   "based_on": [
+    "S28105.v1"
+   ],
+   "problem_id": "P23940",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "stopped with refusal"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.022Z",
+   "based_on": [
+    "S28114.v1"
+   ],
+   "problem_id": "P23949",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say what is being asked: \"matching symmetries\", \"differences\" between them, \"a largest self-contained, prime-power-sized part\" and \"all its effects there\" are unexplained, and \"its\" has no clear referent. Name the setting plainly (a finite collection of symmetries and a smaller collection inside it), say that two symmetries match when a symmetry of the whole turns one into the other, and ask whether comparing such pairs in the smaller collection yields everything in it that is built from order-of-combination discrepancies in the whole."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.022Z",
+   "based_on": [
+    "S28127.v1"
+   ],
+   "problem_id": "P23962",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question uses the word \"solved\", which is not allowed."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.022Z",
+   "based_on": [
+    "S28157.v1"
+   ],
+   "problem_id": "P23992",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what it means for a space to \"gain new points defined by linear measurements\", or how a point can be \"no larger\" than another, since the size of a point is never explained. Say plainly that the objects are vectors with lengths, that an enlarged space adds idealized vectors known only through their measurements, and ask whether an original vector of no greater length can come as close as we like on any finite list of measurements."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.023Z",
+   "based_on": [
+    "S28210.v1"
+   ],
+   "problem_id": "P24045",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The ways to choose each base-$p$ digit of $n$ from $m$'s matching digit\" sounds like picking a digit out of another digit, and \"base-$p$\" is unexplained, so a reader with school arithmetic could not follow it in one reading. Say first that $m$ and $n$ are written in base $p$ (place values 1, $p$, $p^2$, ...), then ask whether the number of ways to choose $n$ things from $m$ has the same remainder on division by $p$ as the product of the counts obtained digit by digit, or use a small worked example."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.027Z",
+   "based_on": [
+    "S28542.v1"
+   ],
+   "problem_id": "P24377",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:54:52.028Z",
+   "based_on": [
+    "S28553.v1"
+   ],
+   "problem_id": "P24388",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.545Z",
+   "based_on": [
+    "S27568.v1"
+   ],
+   "problem_id": "P23403",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Complexity number\", \"leaves no trace\" and \"remainder patterns\" are invented stand-ins for level, unramified and mod p Galois representation, and none is explained, so a lay reader could not say what is being asked after one reading. Fix it by saying plainly that certain symmetric functions (modular forms) each carry a whole number called a level and have arithmetic data modulo a prime, then asking whether a prime factor of the level that does not affect that data can be removed, giving a function of lower level with the same data."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.545Z",
+   "based_on": [
+    "S27579.v1"
+   ],
+   "problem_id": "P23414",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The stacked phrase \"a largest possible set of mutually undisturbing measurements with separate, listable outcomes\" is compressed jargon that a reader with school maths could not unpack in one reading, so it is unclear what is known and what is to be settled. Simplify it, e.g. ask whether complete knowledge of a full set of quantum measurements that can be made together without disturbing each other leaves only one possible prediction for all other measurements, and drop \"separate, listable outcomes\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.545Z",
+   "based_on": [
+    "S27587.v1"
+   ],
+   "problem_id": "P23422",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Two yes-or-no summaries\" is cryptic: the reader cannot tell what is being summarised or what it means for the two to match, and may think each is a single yes/no answer, whereas they are whole mod-2 algebraic structures (groups in every degree). Say instead that two families of algebraic structures, one built from multiplying and adding the system's numbers and one from the symmetries of its equations' solutions, agree when even multiples are ignored."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.545Z",
+   "based_on": [
+    "S27602.v1"
+   ],
+   "problem_id": "P23437",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what a surface \"in arithmetic that wraps around at a prime\" is, or what its \"multi-sheeted coverings\" and their \"symmetry patterns\" are, so the question cannot be grasped in one reading. Start from a curve given by an equation in a number system where adding 1 to itself a prime number of times gives 0, and say plainly that other curves are layered over it, with symmetries that shuffle the layers."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.545Z",
+   "based_on": [
+    "S27607.v1"
+   ],
+   "problem_id": "P23442",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question leaves out that the odd ring must have at least five dots and no extra links across it. With triangles or rings with shortcuts allowed, the answer is trivially yes, since any network needing more than two colors contains an odd ring; say something like \"a shortcut-free ring of five or more dots, odd in number\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.545Z",
+   "based_on": [
+    "S27624.v1"
+   ],
+   "problem_id": "P23459",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Up-down pattern\" suggests a sequence of rises and falls between neighbouring entries, but the problem forbids a given relative order among any entries, not necessarily adjacent. For neighbouring entries the count can grow faster than any C^n, so the reader gets a different and false claim; say instead that no selection of entries, adjacent or not, may appear in the same relative order as a chosen shorter ordering."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.546Z",
+   "based_on": [
+    "S27628.v1"
+   ],
+   "problem_id": "P23463",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The opening phrase \"the larger space built from a curve for adding points\" is hard to parse: it can read as \"a curve for adding points\", and it never says plainly that the curve sits in a space where any two points can be added. Set the scene first, e.g. \"Some curves sit inside a larger space where points can be added like numbers. Do only finitely many points on such a curve give zero when added to themselves repeatedly?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.546Z",
+   "based_on": [
+    "S27635.v1"
+   ],
+   "problem_id": "P23470",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the expressions must be finite sums of terms (number times a product of powers of the symbols). Since the example allows $\\frac{1}{2x}$, a reader will think of $1+x$ and $\\frac{1}{1+x}$, which multiply to 1 and make the answer plainly no. Say that only finite sums of such terms, with negative powers allowed, are considered, and write the example as $2x$ and $\\frac{1}{2}x^{-1}$."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.546Z",
+   "based_on": [
+    "S27639.v1"
+   ],
+   "problem_id": "P23474",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what \"symmetry systems built from indivisible, non-commuting blocks\" are, what an element's \"repeated action\" acts on, or what the \"basic three-element pattern\" is, so the thing being asked stays opaque. Name the setting plainly (e.g. an algebra of infinitesimal symmetries such as rotations) and say that the element is to be completed by two partners to a copy of the smallest such algebra, that of 2-by-2 matrices with zero trace."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.546Z",
+   "based_on": [
+    "S27669.v1"
+   ],
+   "problem_id": "P23504",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: A parallelogram of any desired area can be built on the third side just by choosing its height, so \"does a simple recipe build one\" is trivially yes and misses the theorem's claim about one specific construction. Name the construction: extend the two parallelograms' outer sides until they meet, use the segment from that point to the triangle's shared corner as the new parallelogram's other side, and ask whether its area always equals the sum."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.546Z",
+   "based_on": [
+    "S27679.v1"
+   ],
+   "problem_id": "P23514",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question only asks whether some two unnamed conditions can guarantee a unique solution, which is a much weaker claim, almost trivially yes, and fits the older Lax–Milgram theorem equally well. It should convey what this theorem claims: that a unique solution, changing only slightly when the data do, is still guaranteed when the candidate solutions and the test functions come from different spaces, provided that no candidate or test function is nearly or wholly invisible to the other side."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27680.v1"
+   ],
+   "problem_id": "P23515",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with only school arithmetic and simple equations would have to look up \"complex-differentiable function\" and \"complex-number space\", and would not know what it means for a function to be unable to \"extend beyond the region\". Describe these in plain words, e.g. a very smooth kind of function on points given by several complex numbers that cannot be continued past the region's edge, and say that each region contains the one before."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27681.v1"
+   ],
+   "problem_id": "P23516",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths pictures a curve as a thin line, so a curve \"wrapped over a sphere\" in \"layers\" that merge makes no sense; the question never says that the curve's complex-number solutions form a surface. Say that the equation's complex solutions form a surface, and ask whether that surface can always be spread over a sphere in layers that merge above at most three points."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27684.v1"
+   ],
+   "problem_id": "P23519",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Building blocks of a finite system of symmetries\" suggests the pieces the group itself is made of, but Brauer's blocks are pieces of its group algebra, which sort the ways the group can act on spaces in arithmetic modulo a prime. Say that it is these representations, or algebraic actions, that fall into families tied to a prime, and ask whether those families correspond to families for certain subgroups."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27687.v1"
+   ],
+   "problem_id": "P23522",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what the \"variety\" of functions is, how it can be compared with half a number of points, or what \"when unusually large\" is measured against. Say that it counts the independent functions of the allowed kind (beyond constants), and that the case in question is when there are more of them than the usual count predicts."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27689.v1"
+   ],
+   "problem_id": "P23524",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say what this is about after one reading: \"scoring arrows\" suggests archery, and \"size-limited, sum-respecting rules\" and \"nearly match on any few arrows\" are unexplained compressed jargon. Say plainly that each rule gives a number to every arrow (vector), that the score of a sum is the sum of the scores, and that one common limit relative to arrow length holds for all the rules, then ask whether infinitely many such rules must cluster around a single rule."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27693.v1"
+   ],
+   "problem_id": "P23528",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"no added rules\", \"rule-free moves\" or \"copies of the originals' parts\" mean, and may picture two independent puzzles side by side, where the order of moves between them does not matter. Say plainly that moves from the two systems are strung together in sequences with no new shortcuts or cancellations between them, and ask whether every self-contained smaller collection is built the same way from pieces of the originals plus moves that satisfy no relations."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.547Z",
+   "based_on": [
+    "S27706.v1"
+   ],
+   "problem_id": "P23541",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say what is asked: \"special part A\", \"A-preserved parts\" and \"interchange all\" are unexplained, and \"one other prime\" refers to a first prime that is never mentioned. Say plainly that the symmetries form a finite group, that A is a commuting subgroup tied to one prime p, and ask whether any one of the maximal A-preserved subgroups of size a power of a different prime can always be carried to any other by a symmetry commuting with all of A."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27716.v1"
+   ],
+   "problem_id": "P23551",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the \"rule\" turns points of one space into points of another, and \"spaces with no missing points\" and \"respects adding and scaling\" are compressed jargon that a lay reader could not decode in one reading. Say that a function sends each point of one space to a point of another and that sums go to sums and multiples to multiples, then ask whether a graph that includes all its limiting points forces nearby inputs to give nearby outputs."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27726.v1"
+   ],
+   "problem_id": "P23561",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic does not know what multiplying two number grids means, so \"AB - BA\" is opaque, and \"one coordinate change\" that clears entries below the diagonals of grids makes no sense without knowing that matrices represent linear transformations. Fix it by saying that the grids describe transformations of space whose order of application matters, and by asking in plain words whether a single choice of axes puts them all in triangular form, or whether they all share a direction that each only stretches."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27732.v1"
+   ],
+   "problem_id": "P23567",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what the \"opposite\" of a set is, or how \"endless growing or shrinking chains\" would \"yield\" anything, so the comparison at the end cannot be followed in one reading. Say \"everything outside a set\" instead of \"opposites\", and say plainly that the chains are sequences of ever larger or ever smaller sets whose limits are added to the collection."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27737.v1"
+   ],
+   "problem_id": "P23572",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem covers only selections given by a subgroup H between P_m and I_m, not every remainder rule. For example, no extension of the rationals has exactly the primes that leave remainder 3 on division by 4 splitting completely, so the literal answer is \"no\" although the theorem holds. Limit the question to rules whose allowed remainder classes are closed under multiplication and division, or ask whether every such group of classes comes from a larger number system.",
+    "unclear_question: A reader with school arithmetic knows primes as numbers that do not factor, so \"primes fully split into factors\" in a \"larger system\" sounds contradictory, and \"remainder-based rule for selecting primes\" is not explained. A short concrete example would fix this, such as 5 = (2+i)(2−i) once i is added, which happens for the primes that leave remainder 1 on division by 4."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27740.v1"
+   ],
+   "problem_id": "P23575",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"A polynomial in one variable\" drops the fact that the coefficients are functions of the remaining variables. Read literally, the claim is plainly false: x + y near the origin is not a polynomial in x alone times something never zero. Say that it is a polynomial in one variable whose coefficients depend on the other variables.",
+    "wrong_statement: The theorem is about analytic functions, those given by convergent power series, but \"smooth\" names a wider class that the article treats separately and for which this factorization can fail. Replace \"smooth formula\" with something like \"a function given by an endless sum of powers of several variables\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27746.v1"
+   ],
+   "problem_id": "P23581",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about holomorphic (complex-differentiable) functions, but the question says only \"smooth\", which makes the claim much stronger and plainly false: a smooth bounded function such as sin(1/(1-r)) keeps oscillating toward every edge point. Replace \"smooth function\" with something that conveys the special class, e.g. \"a function of complex numbers given by an endless polynomial (a power series) inside a circle\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.548Z",
+   "based_on": [
+    "S27748.v1"
+   ],
+   "problem_id": "P23583",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what the \"power-of-two part\" of a system of symmetries is, or what \"special patterns\" in it would be, and \"a short, fully described list\" does not say what is on the list (it is really two infinite families plus one exception). Say it plainly, e.g. that finite symmetry systems that cannot be broken into simpler ones, and whose subsystems of power-of-two size have one of two particular structures, must come from two known families or be one exceptional case."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.549Z",
+   "based_on": [
+    "S27772.v1"
+   ],
+   "problem_id": "P23607",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Systems of number grids allowing division of entries\" is hard to decode: a reader cannot tell that it means all square grids of a given size, added and multiplied as matrices, with entries from a system where one can divide by anything except zero. \"Splits completely into simplest parts\" followed by \"break up\" also sounds circular; fix it by saying that an algebraic system with addition and multiplication is built from finitely many systems of square grids, and that the entries come from systems where division by nonzero elements works."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.549Z",
+   "based_on": [
+    "S27781.v1"
+   ],
+   "problem_id": "P23616",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not tell what it means for a system to \"push substantially along its input\", or what \"responds in proportion\" adds to \"linear\", so the key condition is lost on one reading. Say it in plain terms, e.g. that the system turns each input arrow into an output arrow, never magnifies beyond a fixed factor, and always keeps at least a fixed share of the input's length in the input's own direction, then ask whether each target output comes from exactly one input."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.549Z",
+   "based_on": [
+    "S27784.v1"
+   ],
+   "problem_id": "P23619",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Similarly for other totals\" never says that 8 and 3 are the largest powers of the primes 2 and 3 dividing 24, so a reader will take it that any factor of the total works. That is a clearly stronger claim and it is false: some objects with 12 symmetries have no self-contained set of 6. Say that the sizes are the full prime-power parts of the total, for example \"the highest power of each prime dividing the total\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.549Z",
+   "based_on": [
+    "S27788.v1"
+   ],
+   "problem_id": "P23623",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what \"a weighted total of input heights, allowing infinitely concentrated weights\" means: the output is itself a curve, yet it is called a total, and \"infinitely concentrated weights\" is an unexplained technical idea. Say that a rule turns one curve into another, and ask whether each point of the new curve can always be found by adding up the old curve's heights, each multiplied by a weight from one fixed table, if weight may be piled up at single points."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.549Z",
+   "based_on": [
+    "S27807.v1"
+   ],
+   "problem_id": "P23642",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Given enough variables\" drops the threshold that is the point of the theorem: more variables than the square of the degree. With an unspecified number of variables the claim is clearly weaker, and it holds for every prime, so the restriction to large primes loses its purpose. Say \"with more variables than the square of the degree\" instead."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.549Z",
+   "based_on": [
+    "S27815.v1"
+   ],
+   "problem_id": "P23650",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Smooth enough\" suggests ordinary smoothness, but no amount of that suffices: the distance from the centre is perfectly smooth on the ring and has no such expansion, so the claim as asked is stronger and false. Say instead that the function takes complex numbers z and has a derivative in the complex sense, e.g. \"every function of a complex number z that can be differentiated throughout the ring between two circles\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27833.v1"
+   ],
+   "problem_id": "P23668",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The reader cannot tell what is being asked: \"certain natural equations\" names nothing, and \"always ordinary functions\" makes no sense without knowing that the solutions may be generalized objects, such as an infinitely sharp spike at a point. Say that the objects are generalized functions on a group of continuous symmetries, unchanged by the group's own symmetry and satisfying its natural differential equations, and ask whether they must come from ordinary functions with finite area under any spikes."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27839.v1"
+   ],
+   "problem_id": "P23674",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Negative twisting\" and \"patching mismatches\" are unexplained stand-ins for the inverse line bundle and first cohomology, so a reader with school maths cannot tell what is being twisted, what is being patched, or what is asked. Describe it in plain terms, e.g. attaching to each point of a smooth shape a line of possible values that varies from point to point, and asking whether locally chosen values that disagree on overlaps can always be adjusted to agree."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27840.v1"
+   ],
+   "problem_id": "P23675",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"each group of them that gradual changes cannot remove\" means: \"them\" points loosely back to unmoved points, how they are grouped is not hinted at, and it is not said that the movement itself is what gradually changes. Say plainly that the map is gradually deformed and that its fixed points are sorted into groups, some of which survive every such deformation.",
+    "wrong_statement: As worded, the answer is plainly yes by wording alone: a group of unmoved points that cannot be removed obviously contains at least one unmoved point. The content is that a count worked out from the original map (the number of essential classes) is a lower bound on fixed points, also after any continuous deformation; asking whether that count always gives such a minimum would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27850.v1"
+   ],
+   "problem_id": "P23685",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"One sideways step size that never exceeds it\" literally says that the step size stays below the height tolerance, not that the change in height over such a step does, so a reader cannot tell what is being asked. Say plainly that a single step size should work everywhere along the curve, e.g. \"can you always find one sideways step so small that, wherever on the curve you take it, the height changes by less than any tolerance chosen beforehand?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27852.v1"
+   ],
+   "problem_id": "P23687",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say after one reading what is being asked: \"unbreakable\", \"subsystem combinable in any order\" and \"largest subsystem short of the whole\" are unexplained stand-ins for simple, abelian and maximal subgroup, packed into one sentence. Say plainly that a finite collection of symmetries has an odd number of members and no simpler building blocks, then ask whether a smaller collection inside it, whose members can be applied in any order with the same result and which has three independent directions, always sits in exactly one maximal smaller collection."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27878.v1"
+   ],
+   "problem_id": "P23713",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The premise says the system already \"splits into two parts\", which is essentially the conclusion of the theorem, so being rebuilt from two smaller systems sounds automatically true. The theorem assumes only a normal subgroup and the quotient left when it is factored out, with coprime sizes, and asks whether a copy of that quotient also sits inside the group. Fix it by saying that one special part lies inside the system and the other is what remains when that part is ignored or collapsed, then asking whether a matching copy of the second must also exist inside."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.550Z",
+   "based_on": [
+    "S27888.v1"
+   ],
+   "problem_id": "P23723",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"geometric world of functions\", \"passes a positivity test\" or a score that \"reads off\" a function's values mean, nor what the score compares, so the question is not understandable after one reading. Say plainly that the score is a rule giving a number to each pair of points, and replace the metaphors with a concrete description, such as a space of functions with lengths and angles in which that rule recovers each function's value at any point."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27900.v1"
+   ],
+   "problem_id": "P23735",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: Compatible local pieces of a sheaf always glue to a global one by definition, on any space, so as worded the answer is a trivial yes that has nothing to do with Stein manifolds. The theorems say that global sections generate the sheaf everywhere locally and that higher cohomology vanishes; ask instead about a concrete consequence, such as whether every holomorphic function on a closed complex submanifold of such a space extends to the whole space.",
+    "unclear_question: \"Compatible local data about functions\" being \"assembled into data for the whole space\" never says what the data are or what is being built, so a lay reader could not say what is asked. Naming a concrete task, such as extending a smooth complex function from a smaller curved piece to the whole space, would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27926.v1"
+   ],
+   "problem_id": "P23761",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Without ever stretching anything more\" reads as a bound on each vector separately, so that no vector is stretched more than the target stretches it. That is a stronger claim and false in general; the theorem only keeps the overall maximum stretch within the target's limit. Say that the approximating transformations' greatest stretch need not exceed the target's greatest stretch.",
+    "unclear_question: \"Another one\" could mean another family or a single transformation, \"more\" has no stated comparison, and \"imitate\" does not say that the match is only approximate, to any desired closeness. A lay reader could not say what is being asked; name a single target transformation, say it is approximated ever more closely at each point, and state what the stretching is compared with."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27927.v1"
+   ],
+   "problem_id": "P23762",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Does adding up denominator times error decide whether...\" never says what about the sum matters (whether it grows without bound or stays finite), and \"fractions that close\" is hard to parse, so a lay reader could not say after one reading what is being asked. Say first that fractions approximate a number within an error that shrinks as the denominator grows, then ask whether almost all numbers have endlessly many such fractions when the total of denominator times error is infinite, and almost none when it is finite."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27932.v1"
+   ],
+   "problem_id": "P23767",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader cannot tell what 'a shape' whose points 'stand for some points on a curved surface' is, what 'roughness' measures as a number, or which functions are counted, since a surface has endlessly many functions. Say that the shape is built from groups of a fixed number of points on the surface, and that the question is whether how singular it is at a point equals the number of independent functions allowed to blow up only at that group's points."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27934.v1"
+   ],
+   "problem_id": "P23769",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The reader cannot tell what is being counted: \"solutions\" has no equation or condition attached, and \"how data attached to it twists\" and \"plus-and-minus count\" are unexplained, so the sentence cannot be understood in one reading. Name the thing in plain words, for example shapes defined by polynomial equations, with a family of spaces attached to the points of one of them, and say that the count is of independent functions or sections of that family, with corrections added and subtracted."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27937.v1"
+   ],
+   "problem_id": "P23772",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths knows \"algebra\" as a subject, not as an object that can be \"finite-dimensional\" and have a product, and would expect $AB - BA$ to be zero, so they could not say what is being represented. Describe the object plainly, e.g. a system of elements described by finitely many coordinates, with a special product used to study symmetry, and say that A and B are grids (matrices) whose multiplication depends on order."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.551Z",
+   "based_on": [
+    "S27941.v1"
+   ],
+   "problem_id": "P23776",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Smooth-running rule on numbers\" is not an understandable stand-in for a continuous function, and \"repeating a rule cycles through m values\" is hard to parse, so a lay reader cannot tell what is being repeated or what a cycle is. Say instead that a continuous function (a graph with no jumps) is applied over and over to its own output, and that some starting number first returns after m steps.",
+    "unclear_question: \"Does one fixed ordering of whole numbers show which other cycle lengths must occur\" does not say how an ordering would show this, so the reader cannot tell what is claimed. State that whole numbers can be listed in one order so that a cycle of one length forces cycles of every length later in the list, or use the example of a cycle of length 3 forcing all other lengths."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.552Z",
+   "based_on": [
+    "S27952.v1"
+   ],
+   "problem_id": "P23787",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the number of teams is given, so a reader cannot tell what \"fewest\" is compared with, and \"one fixed order, like 123, 124, ...\" does not say what the order is or that it is a particular one. Ask instead whether, for any given number of different same-size teams, using up the lowest-numbered players before bringing in a new one gives the fewest distinct pairs of teammates."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.552Z",
+   "based_on": [
+    "S27953.v1"
+   ],
+   "problem_id": "P23788",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question speaks of rotations and stretches of ordinary space and never says that complex numbers are allowed, so the claim it asks about is false: all rotations of a plane about a point form a connected family in which order does not matter, yet they share no fixed line. This is the article's own counterexample, while the theorem holds only over algebraically closed fields; say that the space uses complex coordinates and drop rotations as the lead example."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.552Z",
+   "based_on": [
+    "S27960.v1"
+   ],
+   "problem_id": "P23795",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about real analytic systems and solutions, and the article says analyticity is necessary, but the question says \"smooth\", which names a weaker condition and so asks a stronger claim that fails in general. Replace \"smooth\" with wording for analytic, such as \"given by convergent power series\", and apply it to the equations as well.",
+    "unclear_question: The question never says that a \"solution\" here is a curve or surface whose directions must obey the equations, so a reader who knows solutions as numbers cannot tell what \"room for one more direction\" or \"one dimension bigger\" means. Say that the solution is a shape, for example a curve that is to be widened into a surface still obeying the same rules on its directions."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.552Z",
+   "based_on": [
+    "S27961.v1"
+   ],
+   "problem_id": "P23796",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Measuring rules\" is an unexplained stand-in for differentials and suggests distances or lengths, and \"come from a single curve\" does not say that the surface is mapped onto a curve and the rules are carried back from it, so a lay reader could not say what is being asked. Say briefly that the rules assign numbers to tiny steps on the surface, and ask whether the surface can be mapped to a curve so that both rules are copied from rules on that curve."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.552Z",
+   "based_on": [
+    "S27985.v1"
+   ],
+   "problem_id": "P23820",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what \"a consistent set of measurements\" is, what is being measured, or what it means for it to \"belong to an actual point\"; it is also puzzling that balls could have flat spots at all. Say briefly that distance can be defined in different ways, so that balls may have flat sides, and that the measurements are linear readings (like coordinates) taken of a point, then ask whether every bounded, compatible assignment of such readings comes from a real point of the space."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.552Z",
+   "based_on": [
+    "S27989.v1"
+   ],
+   "problem_id": "P23824",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic could not tell what an \"unsplittable\" number grid is, how grids \"multiply as a shape's flips and turns combine\", or that there is one grid for each flip or turn. Say plainly that each symmetry of a shape is given a grid of numbers, with combining symmetries matching multiplying grids, then ask whether multiplying the entries at two different positions in each grid and adding over all symmetries gives zero; replace or explain \"unsplittable\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28002.v1"
+   ],
+   "problem_id": "P23837",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Among all such estimates\" reads as only those estimates that use the summary and are right on average, but the theorem compares against every estimate that is right on average, including those using the full data in any way. Within the narrower group there is essentially only one estimate, so the claim becomes empty; say \"among all estimates that are right on average, however they use the data\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28037.v1"
+   ],
+   "problem_id": "P23872",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the functions are of complex variables and complex-differentiable (holomorphic), and \"very smooth formulas\" suggests ordinary smoothness, for which the answer is plainly no: 0 on the left half of a plane and x on the right agree along the dividing line but form a crease. Say that the functions take complex numbers as inputs and have a derivative in the complex-number sense, and ask whether matching along the shared edge forces them to join into one such function."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28054.v1"
+   ],
+   "problem_id": "P23889",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never mentions the other variables x or that the coefficients a and b are smooth functions of them, so it reads as a claim about a one-variable function and a polynomial with constant coefficients. That version is an easy consequence of Taylor's theorem and misses the point; fix it by saying that the function also depends on other quantities and that the polynomial's coefficients vary smoothly with them."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28055.v1"
+   ],
+   "problem_id": "P23890",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Finitely many repeated slopes\" is meant to say finitely many successive derivatives (slope, slope of the slope, and so on), but a lay reader would take it as slopes that occur more than once. \"Preserves addition\" of curves and \"makes zero stretches nonzero\" are also too compressed to follow in one reading. Speak of a rule turning smooth functions into smooth functions, say that where the input is zero throughout an interval the output is zero too, and ask whether the output near each point is built from the function's value, its rate of change, the rate of change of that, and so on, up to a finite number of steps."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28064.v1"
+   ],
+   "problem_id": "P23899",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what \"similar flips\" are, what \"ignoring some odd-sized part\" of a collection of symmetries means, or what \"their order with every symmetry\" refers to. It would help to start from one flip in a finite symmetry group that commutes with none of its other conjugates (the same flip seen from another viewpoint), then ask in plain words whether it must commute with every symmetry once differences from a normal subgroup with an odd number of elements are disregarded."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28073.v1"
+   ],
+   "problem_id": "P23908",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic knows only 1 and -1 as divisors of 1, and the question neither says that a and b are whole numbers nor shows that such a system has more divisors of 1, so \"a predictable few generate the rest\" is hard to make sense of. Say that a and b are whole numbers and give a concrete case, such as (√2+1)(√2−1)=1, so it is clear which numbers are being generated."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.553Z",
+   "based_on": [
+    "S28079.v1"
+   ],
+   "problem_id": "P23914",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Endless sums of powers\" does not say powers of what, and a reader with school maths cannot picture a \"law of change\" being \"given by\" such a sum, so the question is hard to grasp in one reading. Say plainly that an equation links a quantity's rates of change in space and time, that the equation and the starting values are given by formulas like endless polynomials (1 + x + x² + …), and ask whether exactly one solution of that kind exists for a short time."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28096.v1"
+   ],
+   "problem_id": "P23931",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the square-summable condition on the coefficients (the Hardy space) and the closedness of the family. For arbitrary endless sums the answer is then plainly yes, because every member is a series multiple of one with the lowest starting power, while if \"multiples\" means number multiples it is plainly no. Say that the squares of the coefficients have a finite sum and that the family contains its limits, and ask whether it consists of all the products of one fixed function with such series."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28099.v1"
+   ],
+   "problem_id": "P23934",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Ignoring some of them\" reads as throwing symmetries away, whereas the theorem treats those in N as making no difference, so that symmetries differing only by one of them count as the same. With \"its smaller systems\" and \"the original's smaller systems containing everything ignored\" stacked on top, a lay reader could not say after one reading what is being matched with what. Say that some symmetries are counted as 'doing nothing', and ask whether each self-contained smaller collection in the simplified system comes from exactly one such collection in the original that includes all of those."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28101.v1"
+   ],
+   "problem_id": "P23936",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The functions' freedom\" and \"allowed blow-up points\" are never explained: the reader is not told which functions are meant, that they may become infinite only at chosen points, or that \"freedom\" means the number of independent functions of this kind. Introduce the functions first, e.g. smooth functions on a doughnut-like surface allowed to become infinite only at chosen points, and ask whether a formula using the number of holes and allowed infinities, with a correction term, counts how many independent ones exist."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28112.v1"
+   ],
+   "problem_id": "P23947",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about holomorphic (complex-differentiable) functions with finite mean square, but the question says \"every smooth complex-number function\". That is a much stronger and false claim: the mirror-image function sending x+iy to x−iy is smooth, yet polynomials in z cannot approximate it on average. Replace \"smooth\" with wording that conveys complex differentiability, such as \"every function of a complex number that has a derivative in the complex sense\", ideally adding that its average square size is finite."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28119.v1"
+   ],
+   "problem_id": "P23954",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"number systems grow step by step forever\", \"one overall bound on certain equations' solutions\" and \"with limited error\" are too vague for a lay reader to say what is being compared. The Selmer group is a structure that approximates the solutions, but \"bound\" suggests a single numerical limit on their size or number. Say instead that a tool for studying the rational points on certain curves or higher-dimensional shapes is attached to each number system in an infinite tower, and ask whether the version at the top recovers the version at each level up to a finite, uniformly limited discrepancy."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28129.v1"
+   ],
+   "problem_id": "P23964",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question asks only whether closed sets can be given some complete distance, which is trivially possible (for example, make any two different sets distance 1 apart). Beer's theorem says that a complete distance can match a particular notion of convergence, where sets converge when their distance from each fixed point does. Fix it by saying that the distances between sets must agree with this point-by-point notion of closeness, and if possible hint that the space is separable."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.554Z",
+   "based_on": [
+    "S28136.v1"
+   ],
+   "problem_id": "P23971",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"a weighted blend of all their orderings\" is or how orderings could \"cancel out\", since adding arrows in a different order changes nothing. Say plainly that each ordering of the list gives a separate product, and that these products are added with weights set by a chosen pattern and may total zero.",
+    "wrong_statement: The theorem says the sum is non-zero exactly when the vectors can be split into independent groups of prescribed sizes, set by the same partition that gives the weights. The question mentions no sizes, so any non-zero arrows could be sorted trivially into groups of one, and \"can sorting reveal\" loses the exact test. Ask whether the sum survives exactly when a split into groups of the prescribed sizes exists."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.555Z",
+   "based_on": [
+    "S28139.v1"
+   ],
+   "problem_id": "P23974",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question does not say that the solutions of $x^n=1$ include complex ones. A reader with school algebra will think only of 1 and -1, from which $\\sqrt{5}$ plainly cannot be built, so the answer looks like a trivial no; say \"complex solutions of $x^n=1$\" and that they are combined by adding and multiplying.",
+    "unclear_question: \"Whose equation has symmetries that give the same result in any order\" does not tell this reader what a symmetry of an equation is or what is being done in any order. Say briefly that the symmetries are ways of swapping the equation's solutions, and that doing two swaps in either order has the same effect."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.555Z",
+   "based_on": [
+    "S28143.v1"
+   ],
+   "problem_id": "P23978",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question says only \"a related x^2 equation\", but the theorem is about one specific quadratic, the derivative of the cubic. Any two points are the solutions of some quadratic, so as worded the answer is trivially yes; say that the quadratic comes from the cubic's derivative, or its slope formula set to zero.",
+    "unclear_question: A reader who knows simple equations thinks of solutions as numbers on a line and cannot see how they \"form a triangle\", and \"the two pins for drawing an oval\" assumes the unexplained pin-and-string construction. Say that the solutions are complex numbers plotted as points in a plane, and describe the two points as the oval's foci or mention the loop of string."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.555Z",
+   "based_on": [
+    "S28147.v1"
+   ],
+   "problem_id": "P23982",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Every other number\" has nothing to refer back to, so a reader cannot tell which numbers are meant and may even read it as \"every second number\". Say first that the number is a real number that does not itself solve any such equation with whole-number coefficients, then ask whether endlessly many solutions of such equations lie that close to it."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.555Z",
+   "based_on": [
+    "S28167.v1"
+   ],
+   "problem_id": "P24002",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"local data\" is or what \"combining\" it means, and if data is combined across the whole family it is unclear how one could then \"focus on one shape\". Say that the data is assembled into global information along each shape as the shapes vary, and ask whether the result at one member is what you get from that shape and its own data alone."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.555Z",
+   "based_on": [
+    "S28170.v1"
+   ],
+   "problem_id": "P24005",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"a sum of arrows built from a prime's remainders\" is or what \"its rule\" refers to, since nothing says that each remainder gives an arrow whose direction is set by a multiplicative rule. Say briefly that arrows of equal length, one per nonzero remainder, are turned by a rule that respects multiplication and then added up.",
+    "wrong_statement: \"A fractional number of degrees\" ordinarily suggests a non-whole number, but the condition is that the angle is a rational number of degrees, whole numbers included; in the quadratic case the sum points at exactly 0 or 90 degrees. Say instead that the angle is a rational fraction of a full turn, or a whole number or exact fraction of degrees."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.556Z",
+   "based_on": [
+    "S28172.v1"
+   ],
+   "problem_id": "P24007",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Number-grid parts\" does not tell a lay reader that a group of matrices is meant, and \"points combine by an equation-based rule\" is also cryptic, so the reader cannot say what the shape is being split into. Say plainly that the points can be multiplied together by polynomial formulas, and that one piece consists of matrices (square tables of numbers) under multiplication.",
+    "wrong_statement: \"Split into parts\" suggests the shape breaks into two separate pieces, but the theorem only gives a unique matrix-type normal subgroup whose quotient is an abelian variety, and the article notes that such extensions generally do not split. Ask instead whether there is always exactly one matrix-type group inside it that leaves a doughnut-like group when collapsed or factored out."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.556Z",
+   "based_on": [
+    "S28184.v1"
+   ],
+   "problem_id": "P24019",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Shuffles that preserve no grouping\" is a compressed stand-in for primitivity that a lay reader cannot decode, and \"one only cycles a prime number of cards\" is hard to parse. Say plainly that no way of splitting the deck into equal piles is respected by all the shuffles, and that one shuffle moves a prime number of cards round in a cycle and leaves the rest in place.",
+    "wrong_statement: The question drops the condition that the cycle leaves at least three cards fixed. Without it the answer is plainly no: cycling all the cards of a 5-card deck preserves no grouping but gives only 5 orderings. Adding that the shuffle leaves at least three cards in place would fix this."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.556Z",
+   "based_on": [
+    "S28186.v1"
+   ],
+   "problem_id": "P24021",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"loops that vanish when counted over the fractions\" has no meaning an ordinary reader could work out: it is not said what counting a loop over the fractions is, or what vanishing means. Describe the finite object in plain terms instead, for example the symmetries of coverings of the shape (with order not mattering) that do not come merely from enlarging the number system.",
+    "wrong_statement: The kernel consists of elements of the shape's abelianized fundamental group that become trivial in the abelianized fundamental group of the base field, not loops that vanish when counted with fractions. The wording suggests loops some multiple of which is trivial, which is a different and much more elementary claim; it should ask whether the part of the commutative covering symmetries not coming from the number field itself is finite."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.556Z",
+   "based_on": [
+    "S28190.v1"
+   ],
+   "problem_id": "P24025",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"form a closed system, up to gradual sliding\" is compressed mathematician's idiom: a lay reader cannot tell what \"closed system\" means, or that \"up to\" means maps count as the same when one can be gradually deformed into the other. Say plainly that combining any two of the maps gives another in the collection, if maps that can be slid into each other count as the same, and then ask whether the surface can always be given a shape that makes them all true symmetries."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.556Z",
+   "based_on": [
+    "S28212.v1"
+   ],
+   "problem_id": "P24047",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"function whose sets of inputs have measurable lengths\" does not say which sets of inputs are meant, so a lay reader cannot tell what condition is placed on the function and may take it to be about the domain only. Replace it with something plain, such as \"any function that can be described by a formula or limiting process, however erratic\", or say that the inputs giving outputs in any chosen range must form a set with a well-defined total length."
+   ]
+  },
+  {
+   "at": "2026-12-24T20:57:54.560Z",
+   "based_on": [
+    "S28491.v1"
+   ],
+   "problem_id": "P24326",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.876Z",
+   "based_on": [
+    "S28231.v1"
+   ],
+   "problem_id": "P24066",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"overall twisting\" of arrows means, or what it is to \"transfer\" them to another shape, so the question gives no graspable idea of what is being predicted from what. Say plainly that a family of spaces attached to the points of one shape is pushed along a map to a second shape, and ask whether a measure of its twisting there can be computed from data on the first.",
+    "wrong_statement: \"Arrows sit at every point\" suggests one arrow per point, a vector field, whereas the theorem concerns vector bundles, with a whole space of arrows (and a way of measuring lengths) attached to each point. Describe a space of possible arrows over each point, carried along a map between the shapes, instead of individual arrows being moved."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.876Z",
+   "based_on": [
+    "S28233.v1"
+   ],
+   "problem_id": "P24068",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: Phrases such as \"layers of hole-like measurements\", \"twisted in a natural way\" and \"indivisible symmetry pattern\" are vague stand-ins for cohomology, line bundles and irreducible representations, so a lay reader could not say what is being measured or asked. Use a concrete picture instead, e.g. say that functions-like objects attached to a very symmetric space are sorted into levels, and ask whether at most one level is nonempty and whether its symmetries form a single basic building block."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.876Z",
+   "based_on": [
+    "S28234.v1"
+   ],
+   "problem_id": "P24069",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Rising chain in an ordering\", \"a least item at or above it\" and \"sending items nowhere lower leave one fixed\" are compressed jargon that a reader with school maths could not unpack in one reading. Say plainly that some items may not be comparable, that a rule assigns to each item itself or a higher one, and ask whether some item must be assigned to itself.",
+    "wrong_statement: The theorem is about partial orders and needs f(x) to be at or above x, but \"nowhere lower\" also allows a move to an incomparable item, and then the claim is false (two incomparable items above a bottom one can be swapped, with the bottom sent to either). The question also never signals that items may be incomparable; say that the rule sends each item to itself or to something above it, in an ordering where some items may not be comparable."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.877Z",
+   "based_on": [
+    "S28235.v1"
+   ],
+   "problem_id": "P24070",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school algebra cannot tell how a map between curved surfaces could \"look like\" $z^2$ or $z^3$, since nothing says that $z$ is a complex number marking a point in the plane or that local coordinates may be chosen. Say this in plain words, e.g. that in suitable local coordinates the map just raises complex numbers to a fixed whole-number power, with the first power (no change) allowed."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.877Z",
+   "based_on": [
+    "S28239.v1"
+   ],
+   "problem_id": "P24074",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"mirror-image family\" of operations is or what \"giving the same result before or after them\" refers to, so the question is hard to grasp in one reading. Use a concrete case, such as multiplying on the left versus on the right in a group, and say plainly that the order of the two operations does not matter: is every operation that can be swapped with all left multiplications built from right multiplications?"
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.877Z",
+   "based_on": [
+    "S28244.v1"
+   ],
+   "problem_id": "P24079",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the curves are approximated by, or that the \"shared limit on wiggling\" applies to those approximating curves, so a lay reader cannot work out the condition in one reading. Say it directly, e.g. \"If, for any error margin, every curve in an endless list lies that close to a curve whose total up-and-down movement stays under a common limit, must some endless sublist settle point by point towards one curve?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.877Z",
+   "based_on": [
+    "S28245.v1"
+   ],
+   "problem_id": "P24080",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Mirror-image partner\" stands for the adjoint, but a lay reader cannot tell what it means and will likely picture a geometric reflection; \"a well-behaved one\" also leaves unclear which transformation is meant and in what sense. Say plainly that one of the two operations has an associated companion operation (its adjoint, roughly a matrix flipped across its diagonal with entries conjugated) and that it commutes with that companion, then ask whether the other operation must commute with the companion too."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.877Z",
+   "based_on": [
+    "S28252.v1"
+   ],
+   "problem_id": "P24087",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"If a flat cut through a cone touches two snugly fitting balls, one on each side, do distances from those two points to the cut's oval edge always total the same?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.879Z",
+   "based_on": [
+    "S28316.v1"
+   ],
+   "problem_id": "P24151",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The key phrase \"one quarter the size its central stretching suggests\" is too cryptic: a lay reader cannot tell what size the stretching at the centre \"suggests\", or whether a quarter refers to radius or area. Say it concretely, e.g. if the map does not magnify at the centre, must the warped unit disk still contain a round disk of radius 1/4 about the image of the centre?"
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.880Z",
+   "based_on": [
+    "S28423.v1"
+   ],
+   "problem_id": "P24258",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.880Z",
+   "based_on": [
+    "S28430.v1"
+   ],
+   "problem_id": "P24265",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question omits that the rewriting must use whole-number changes of variables that can be undone in whole numbers. With real coefficients, any such form that never changes sign becomes ±(x²+y²+⋯) by completing squares, so the answer is plainly yes for a reason unrelated to smooth four-dimensional spaces; adding something like \"using only reversible whole-number changes of variables\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.880Z",
+   "based_on": [
+    "S28449.v1"
+   ],
+   "problem_id": "P24284",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.880Z",
+   "based_on": [
+    "S28499.v1"
+   ],
+   "problem_id": "P24334",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 34 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"If each point of a curve adds a cost set by its height, does averaging out rapid wiggles never raise the total exactly when the cost graph has no straight chord dipping below it?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.883Z",
+   "based_on": [
+    "S28765.v1"
+   ],
+   "problem_id": "P24600",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T21:00:37.883Z",
+   "based_on": [
+    "S28823.v1"
+   ],
+   "problem_id": "P24658",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.758Z",
+   "based_on": [
+    "S28253.v1"
+   ],
+   "problem_id": "P24088",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Totals of any three successive batches\" never says what a batch is, so a reader cannot tell that it means any finite selection of numbers from the list, with gaps allowed, each selection lying wholly after the previous one; \"successive\" even suggests adjacent unbroken runs, a weaker claim. Say that you pick any three groups of numbers from the list, each group coming entirely later than the one before, and add up each group, and that all the resulting trios share one color."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.758Z",
+   "based_on": [
+    "S28254.v1"
+   ],
+   "problem_id": "P24089",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The combined growth needed to reach others in each dimension\" is hard to decode in one reading: \"others\" has no clear referent, and nothing says that \"combined\" means multiplying the separate enlargement factors at which grid points in new independent directions are first reached. Say plainly that the shape is enlarged until it reaches grid points in one, then two, then more independent directions, and ask whether its volume fixes the product of those enlargement factors within set limits."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.758Z",
+   "based_on": [
+    "S28267.v1"
+   ],
+   "problem_id": "P24102",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The only property the question gives for the exponent is that no fraction equals it, but the theorem also needs the base and exponent to be algebraic, that is, to solve such whole-number equations themselves. As worded, the claim is stronger and false: 2 raised to the irrational power log₂3 is 3, which solves x = 3. Fix it by saying that the base and the exponent both solve equations of this kind, with the exponent not a fraction and the base not 0 or 1."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.758Z",
+   "based_on": [
+    "S28268.v1"
+   ],
+   "problem_id": "P24103",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question asks only about the two-point case (x and x + 1/2), which is the duplication formula, while the multiplication theorem covers k evenly spaced points for every whole number k. Ask about k values spaced 1/k apart, with the two-point case at most as an example.",
+    "wrong_statement: \"Suitably scaled\" puts no limit on the scaling factor, and any nonzero number can be scaled to match another, so the answer is trivially yes. Say that the factor is a simple explicit one, such as a constant times a fixed number raised to a power linear in x.",
+    "unclear_question: \"The value near 2x\" does not say which value is meant and suggests an approximation, although the identity is exact. With factorials the product at x and x + 1/2 matches the value at exactly 2x + 1, so name that point."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28274.v1"
+   ],
+   "problem_id": "P24109",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The list \"at most 3 triangle-shaped dot counts, 4 square ones, 5 pentagonal ones, and so on\" reads naturally as one sum mixing all the shapes, which is a much weaker and nearly trivial claim. The theorem says each shape alone suffices, so say \"using only one shape at a time\" or put \"or\" between separate cases, e.g. \"at most 3 triangular numbers, or instead at most 4 squares, or instead at most 5 pentagonal numbers, and likewise for every polygon\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28280.v1"
+   ],
+   "problem_id": "P24115",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"its points separate cleanly\" and \"its regions build from thinly scattered collections\" are vague metaphors, so a lay reader cannot tell what condition is being tested or what is thinly scattered. Say it more plainly, e.g. ask whether nearness in an abstract space can be described by a distance exactly when points can be fenced off from regions and all regions can be assembled from a countable list of families of well-spread building blocks."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28284.v1"
+   ],
+   "problem_id": "P24119",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question asks whether the shape must \"be a cylinder\" and never says that this is only up to stretching and bending. A bent or bulging tube can be squeezed onto either end but is not literally a cylinder, so the answer looks like a plain no for a reason unrelated to the theorem. Asking whether it can always be smoothly reshaped, without tearing or gluing, into a plain cylinder over one end would fix this."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28290.v1"
+   ],
+   "problem_id": "P24125",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about holomorphic functions of a complex variable, but the question says only \"smooth\" and never mentions complex numbers. For ordinary smooth functions, close approximation works whether or not the part has holes, so the \"exactly when\" claim would be plainly false for an unrelated reason. Fix it by saying the functions are of complex numbers and differentiable in the complex sense, or given locally by power series, instead of \"smooth\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28296.v1"
+   ],
+   "problem_id": "P24131",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about analytic (complex-differentiable) functions, but the question says only \"smooth\". For merely smooth functions a and b can be chosen independently, so capping a says nothing about b and the answer is plainly no; say that the function is differentiable in the complex-number sense, or that a and b are tied together by such a rule.",
+    "unclear_question: A reader with school arithmetic is given \"outputs a+bi\" with no hint that these are complex numbers, and \"knowing the center's output limit b too\" is easily misread, with \"limit\" taken as a noun. Mention complex numbers with real and imaginary parts, and ask plainly whether an upper bound on the real part, plus the value at the center, bounds the size of the whole output on smaller disks."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28309.v1"
+   ],
+   "problem_id": "P24144",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question says that for any number of starting circles, the circles drawn through their other crossings all meet at one point, but this holds only for four. With five circles, each set of four gives its own point and the theorem says these five points lie on one circle; with six, the circles that meet are those built in the previous step, not circles through the original crossings. To fix it, ask only about four circles through a point (do the four circles through the crossings of each three also share a point?), or say that the pattern alternates between a shared point and a shared circle as circles are added."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28322.v1"
+   ],
+   "problem_id": "P24157",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what \"return to themselves under repeated line-drawing\" means, since no lines or rule are described, and \"one of 15 patterns\" does not say what is being classified. Say briefly that a line through two points of the curve gives a new point, and ask whether the fraction-coordinate points that yield only finitely many points when this is repeated can fit together in only 15 ways, or ask more simply whether there can never be more than 16 such points, counting the one at infinity."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.759Z",
+   "based_on": [
+    "S28323.v1"
+   ],
+   "problem_id": "P24158",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question leaves out that the operation is unbounded and defined only on a dense part of the space, which is the whole difficulty. For an operation defined everywhere, as the number-grid comparison suggests, the answer is a plain yes by the routine rule for flipping a product. Say that the operation works only on some inputs, though these come arbitrarily close to every point, and ask whether the combination is still defined on enough inputs and exactly its own mirror image."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28326.v1"
+   ],
+   "problem_id": "P24161",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"They\" most naturally refers to the two finite sets, but the theorem says that the set of sums A+B is made of full repeating blocks (cosets of its stabilizer); the original sets need not repeat, so the claim as read is false. Name the sums explicitly, e.g. \"must the set of sums itself repeat in a regular pattern?\", and make clear that \"unusually few\" means clearly fewer than the two sets' sizes added together."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28337.v1"
+   ],
+   "problem_id": "P24172",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question hinges on \"calling a set compact\", a technical term that a reader with school maths would have to look up or would misread as \"small\" or \"dense\", and \"three standard ways\" gives no hint of what is compared. Say the idea in plain words, e.g. whether every sequence in a set having a subsequence that settles down, in a weak sense, amounts to the same as the set being coverable by finitely many pieces of any open cover."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28355.v1"
+   ],
+   "problem_id": "P24190",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about holomorphic (complex-differentiable) functions, but the question speaks only of a \"smoothly varying quantity\". A smooth bump in the middle of the strip that is zero on the edges can exceed the limit, so the answer to the question as worded is plainly no, although the theorem holds. Saying that the quantity is a function of complex numbers that is differentiable in the complex sense, or giving a plain hint of that special rigidity, would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28360.v1"
+   ],
+   "problem_id": "P24195",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say what it means for a transformation to 'lose and miss' directions or what a 'nearly finite-dimensional error' is, and 'undoable' can also be read as 'impossible to do'. Say it plainly, e.g. that the transformation collapses only finitely many independent directions to zero and fails to reach only finitely many, and ask whether this is the same as another transformation being able to reverse it, apart from an error that finitely many directions nearly capture; also drop 'small', since the error need not be small in size."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28361.v1"
+   ],
+   "problem_id": "P24196",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"pattern on a group of symmetries\", a \"level\" or an \"overlap\" is, and the question never says that one pattern must be carried up to the larger group or the other cut down to the smaller one before they can be compared. Name those two moves plainly, e.g. ask whether extending the smaller group's pattern to the whole group and comparing there gives the same number as restricting the larger group's pattern to the smaller group and comparing there."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28364.v1"
+   ],
+   "problem_id": "P24199",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question says a whole number \"has sums\" without ever saying that these are the ways of writing that number as a sum of positive whole numbers, so a lay reader cannot tell on one reading what is being counted. Say it directly, e.g. \"Can every whole number be written as a sum of positive whole numbers, none a multiple of $d$, in as many ways as with no number used $d$ or more times?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28371.v1"
+   ],
+   "problem_id": "P24206",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Points carrying numbers move\" suggests that each point takes its own number along, so its running average never changes and the answer is trivially yes. In the theorem the numbers belong to fixed locations and a moving point reads a new one at each step; say, for example, that every place in a region has a fixed number and a point averages the numbers at the places it visits, then ask whether the starting places whose running average ever tops 5 have numbers averaging at least 5."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.760Z",
+   "based_on": [
+    "S28373.v1"
+   ],
+   "problem_id": "P24208",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the \"solutions found on small patches\" are solutions to, and \"a certain geometric condition\" gives no hint of what is required, so a lay reader cannot tell what is being asked. Say what the local pieces are (e.g. functions or similar algebraic data given on overlapping patches of the surface) and hint at the condition, such as a kind of positivity of a curve on the surface."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28390.v1"
+   ],
+   "problem_id": "P24225",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never mentions complex numbers and says only \"smooth formulas\", so a reader will think of real functions, where the claim is plainly false: x² + 1/n approaches x², yet it has no real solutions near the double solution 0. Say that the functions are of a complex variable, or that solutions are counted among the complex numbers.",
+    "unclear_question: The phrase \"does each solution of limit = 0, counting repeats, eventually have equally many of theirs nearby\" is garbled: it is unclear what \"theirs\" refers to and what number \"equally many\" is compared with. Say plainly that if the limiting function has a zero repeated m times at a point, the later functions should have exactly m zeros close to that point."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28405.v1"
+   ],
+   "problem_id": "P24240",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Fit together into one polynomial equation\" does not say what satisfies the equation, so a reader may think the counts follow a polynomial formula in the word length, or are the equation's coefficients. Say that the counts are used as the coefficients of an endless power series in x, and ask whether that series must always satisfy a polynomial equation."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28409.v1"
+   ],
+   "problem_id": "P24244",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The Cauchy–Riemann equations say that the up-down rate of change is the left-right one turned by a quarter turn, but \"stretching match perfectly\" suggests only equal amounts of stretching. That is a different, weaker condition, under which the map need not be smooth; say that the two stretches are equal and at right angles, in the same orientation, at every point."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28411.v1"
+   ],
+   "problem_id": "P24246",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic cannot tell what \"prime-like sets\" are or what a \"partial copy\" of a chain is, and the question never says that the copy lives in the larger system. Say in plain words that each set in the larger system matches one in the smaller system, that only the first few links have been matched so far, and ask whether the rest can always be matched too, with a short gloss of the sets, such as \"collections that behave like the multiples of a prime\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28425.v1"
+   ],
+   "problem_id": "P24260",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic could not tell what \"a system with no smaller one inside\" means, what \"that\" is which should \"survive\", or which \"certain primes\" are meant, so the question cannot be grasped in one reading. Say plainly that a finite group of symmetries is represented by grids of numbers that cannot be broken into smaller independent pieces, and ask whether they stay unbreakable modulo a prime when the grid size contains the full power of that prime found in the number of symmetries."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28427.v1"
+   ],
+   "problem_id": "P24262",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem counts points that are back at their start after one and the same fixed time (fixed points of the end map), but the question gives no time, so a reader will think of points that return eventually, each at its own moment, which is a weaker claim. Saying that the motion runs for a set time and asking whether more points than there are dimensions must end exactly where they began would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28429.v1"
+   ],
+   "problem_id": "P24264",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The clause \"swap order ... with everything a suitable family can\" is so compressed that a lay reader cannot tell on one reading what is swapped with what, or that the family is itself made of transformations. Say first that there is a family of transformations, then ask about one that commutes with every transformation that all family members commute with, e.g. \"gives the same result in either order\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28446.v1"
+   ],
+   "problem_id": "P24281",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Loosely matches a sphere, allowing squashing\" does not tell a lay reader what is assumed, and it sounds almost the same as \"reshaped into one without tearing or gluing\", so the question seems empty or trivially yes. Make the contrast plain, for example by saying that the shape looks like ordinary space near every point and shares the sphere's basic overall structure (as when parts may be collapsed to thinner ones), and then asking whether it must really be a sphere up to stretching and bending."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.761Z",
+   "based_on": [
+    "S28448.v1"
+   ],
+   "problem_id": "P24283",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The scores are built entirely from the points, so \"do the points alone limit the spread\" is either trivially yes or suggests a fixed cap on the spread, which the theorem does not claim. The theorem says that the average squared distance from an expected value, over numbers up to x, is at most a universal constant times a simple sum of the squared points, each weighted by how rare its prime power is. Ask whether one such formula, with the same constant for every scoring scheme, always bounds the typical spread."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.762Z",
+   "based_on": [
+    "S28453.v1"
+   ],
+   "problem_id": "P24288",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Its slope's zeros\" has no clear referent: grammatically \"its\" points to the polygon or the equation, neither of which has a slope, so the reader cannot tell which points should lie inside. Say that they are the points where the derivative (the slope formula) of the polynomial, here $3x^2$ for $x^3+1$, equals zero.",
+    "unclear_question: The question never says that complex solutions are meant, and a reader with school algebra knows only one solution of $x^3+1=0$, namely $-1$, so plotting solutions on a plane and surrounding them with a polygon makes no sense. Mention that all solutions, including complex ones, are plotted as points in the plane."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.762Z",
+   "based_on": [
+    "S28490.v1"
+   ],
+   "problem_id": "P24325",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what it means for the center to \"see\" a point or what could block the view, so a lay reader cannot tell that it asks whether straight segments from the center's image stay inside the warped image of the smaller disk. Say this directly, e.g. ask whether straight lines from the warped center to every point of the warped smaller disk always stay inside that warped shape."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.762Z",
+   "based_on": [
+    "S28494.v1"
+   ],
+   "problem_id": "P24329",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what is asked: \"a system built from two elements\" sounds like a system with only two members rather than one generated from two, \"a weak bracketing rule\" conveys nothing definite, and two different multiplications are run together with letters switching from x, y to a, b. Say that everything is generated from two starting elements by adding, scaling and multiplying, and name the two products separately, e.g. a new product x∘y that must come from an ordinary order-dependent product as (xy+yx)/2."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.762Z",
+   "based_on": [
+    "S28495.v1"
+   ],
+   "problem_id": "P24330",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The gloss \"compact (roughly, limited in extent)\" describes boundedness, which in infinitely many dimensions is much weaker than compactness; read that way, the question asks a clearly stronger claim that fails, for example for some continuous maps of the unit ball of an infinite-dimensional Hilbert space into itself. Replace the gloss with one that conveys compactness, such as \"a part that can be approximated as closely as you like by finitely many of its points\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.762Z",
+   "based_on": [
+    "S28504.v1"
+   ],
+   "problem_id": "P24339",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the functions are defined on, so a reader with school maths cannot tell which \"points\" are meant or what it means for functions to \"tell all points apart\". Name the setting and spell the condition out, e.g. functions on a closed interval or similar bounded shape where, for any two different points, some basic function takes different values, and drop \"a few\", since the starting family need not be small."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:02:39.763Z",
+   "based_on": [
+    "S28537.v1"
+   ],
+   "problem_id": "P24372",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"Fill ever larger square grids with a repeating wave's frequency strengths, constant along diagonals: does a type of average of the wave's height set how fast the grids' volume-scaling factor grows?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T21:04:41.385Z",
+   "based_on": [
+    "S28522.v1"
+   ],
+   "problem_id": "P24357",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what it means for \"real numbers\" or \"division remainders\" to rule out turning one formula into another, and \"formula like $x^2+y^2$\" does not say that only quadratic expressions are meant. Name the objects as sums of terms such as $x^2$ and $xy$, and say plainly that the obstacles are checks using real-number substitutions and checks using remainders; or use the related version about whether a quadratic equation has a nonzero solution in fractions."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:04:41.385Z",
+   "based_on": [
+    "S28523.v1"
+   ],
+   "problem_id": "P24358",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The closing phrase \"split into layers, each with order-independent combining\" is too compressed: a lay reader cannot tell what a layer of symmetries is or what is being combined in which order. Say it plainly, e.g. that the collection of symmetries can always be broken down step by step into simpler ones in which doing two moves in either order gives the same result."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:04:41.385Z",
+   "based_on": [
+    "S28535.v1"
+   ],
+   "problem_id": "P24370",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what is being compared: \"layer of 'for every' and 'there exists' in describing number sets\" is unexplained, and \"match giving computers answers to a harder will-this-program-ever-stop question\" does not say in what sense the two match. Say plainly that the sets of numbers you can describe by adding one more alternation of \"for every\" and \"there exists\" are exactly those a computer could list if it were handed answers to the next harder halting question."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:04:41.386Z",
+   "based_on": [
+    "S28602.v1"
+   ],
+   "problem_id": "P24437",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 33 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"If a quantity spread around a circle is a blend of simple waves all turning the same way, must it avoid piling up at isolated points or on other sets of zero length?\""
+   ]
+  },
+  {
+   "at": "2026-12-24T21:04:41.386Z",
+   "based_on": [
+    "S28607.v1"
+   ],
+   "problem_id": "P24442",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The original sums already \"solve polynomial equations\", so a lay reader cannot tell on one reading what is gained by sums \"each solving its own polynomial equation\", nor whether the replacements must still solve the original equations. Say plainly that the new sums must solve the same system and agree with the old ones up to any chosen power of x, and describe the special kind of sum more concretely, e.g. each one being on its own a root of a single equation whose coefficients are ordinary polynomials in x."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.105Z",
+   "based_on": [
+    "S28544.v1"
+   ],
+   "problem_id": "P24379",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not work out \"the best minimum stretch any flat plane through the center can have\" in one reading: it does not say that \"best\" means largest, or that the minimum is taken over directions lying in the plane, and \"similarly for the others\" is left vague. Spell it out, e.g. take the least-stretched direction in each plane through the center, and ask whether the largest value this can reach over all planes equals the second-largest stretch factor."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.105Z",
+   "based_on": [
+    "S28551.v1"
+   ],
+   "problem_id": "P24386",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the function is an analytic function of a complex variable, so a reader will think of a smooth curve on the number line. Then the answer is plainly no: the wave sin(πx) is zero at every whole number and never grows at all, whereas the theorem excludes it only because it grows too fast in the imaginary direction. Say that the function is given by a power series or formula extended to complex numbers, and that the growth limit applies across the whole complex plane, including the imaginary direction."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.105Z",
+   "based_on": [
+    "S28555.v1"
+   ],
+   "problem_id": "P24390",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell that the \"measure of non-unique factoring\" is a whole number attached to each system, and \"gain factors of prime $p$ only steadily\" does not say what is counted or what the alternative to \"steadily\" is. Say that a whole number measures how badly unique factorization fails, and ask whether the power of $p$ dividing it grows by at most a roughly fixed amount at each step rather than exponentially."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.105Z",
+   "based_on": [
+    "S28558.v1"
+   ],
+   "problem_id": "P24393",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not say what \"positive self-crossing in only one independent direction\" means: it is not explained how a weighted combination of curves crosses itself, or what a \"direction\" is among such combinations. Nothing says the curves and surface are given by polynomial equations, so the reader will picture loops drawn on an ordinary surface. A fix would say that they are given by polynomial equations and put the claim concretely, e.g. if a combination of curves has zero total crossings with a flat slice of the surface, can its crossing number with itself never be positive?"
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.105Z",
+   "based_on": [
+    "S28562.v1"
+   ],
+   "problem_id": "P24397",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question says only \"short stretches\", so very short ones count, and the answer is then plainly yes: a tiny stretch around a prime beats the average, and one inside a long prime-free gap falls below it. The theorem is about stretches whose length grows as a fixed power (above 1) of the logarithm, so the expected number of primes grows without limit and one might expect the deviations to even out. Say that the stretches get longer, so that they should hold more and more primes, and ask whether some still hold clearly more or fewer than predicted."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.105Z",
+   "based_on": [
+    "S28571.v1"
+   ],
+   "problem_id": "P24406",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A certain exponential formula\" does not say what is done with the two grids, and \"pure fading curves\" is not explained, so a reader could not say what is being asked. Say that a growing multiple of one matrix (number grid) is subtracted from another, the exponential is taken and the diagonal added up, and ask whether the result is always a blend of simple exponential decays with no negative amounts."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28573.v1"
+   ],
+   "problem_id": "P24408",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic would not know how a table of numbers \"transforms arrows\" or what \"pure stretch factors\" are, so the comparison with \"the diagonal ones\" cannot be followed in one reading. Say plainly that a square grid of numbers can act on arrows, that some arrows are only stretched and keep their line, and ask whether each such stretch amount must lie near some diagonal entry, within the total size of the other numbers in that row."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28584.v1"
+   ],
+   "problem_id": "P24419",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about a family of functions: every sequence drawn from it has a weakly convergent subsequence exactly when the whole family is uniformly integrable. The question ties the condition to a list having some settling sublist, which is false as an equivalence, since a list alternating a fixed curve with ever-thinner spikes has a settling sublist although area escapes; say that every endless list drawn from a given collection has such a sublist.",
+    "unclear_question: A lay reader would not grasp in one reading what it means for 'sublists' to have 'areas' that 'settle over every region', or what area 'escaping' refers to. Introduce a collection of curves first, then say plainly that the area under the curves over each fixed region approaches a limit along the sublist."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28585.v1"
+   ],
+   "problem_id": "P24420",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that a number grid acts on anything, so a reader with school maths cannot tell what \"the grid that undoes its effect\" means, and may take it as undoing the added change, which is trivial. Say first that the grid is a matrix that turns one list of numbers into another, and that a second grid reverses this, then ask whether a simple change to the first needs only an equally simple change to the second."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28608.v1"
+   ],
+   "problem_id": "P24443",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Fair share\" is not explained, and a reader will likely take it as one tenth of the primes for a list with step 10. The example list 3, 13, 23, 33 really gets about a quarter of them, two and a half times that, so the answer looks plainly no; say that the share is counted only among the lists with that spacing that can hold many primes, or ask whether there is a general upper limit on the primes in such a list."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28616.v1"
+   ],
+   "problem_id": "P24451",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Energy-driven motions\" and \"area- or volume-like measure\" are coined phrases that a lay reader cannot pin down, and the text suggests the motions of one given system rather than those from every possible energy rule. Say plainly that the way of measuring must stay unchanged whatever formula for the energy drives the motion, and ask whether it must then come from one basic area by multiplying it with itself and scaling."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28621.v1"
+   ],
+   "problem_id": "P24456",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem is about holomorphic functions of a complex variable, but the question says only \"smooth formula\". An ordinary smooth function can have a bump in the middle of the ring and be small at both edges, so the answer would plainly be no; say that it is a function of complex numbers that has a derivative in the complex sense, or is built like a power series.",
+    "unclear_question: \"Smooth formula on a flat ring\" and \"radius-based weighted average (multiplicative)\" are compressed phrases that a reader with school arithmetic could not decode in one reading. Say plainly that the largest size on a circle between two others is limited by a blend of the largest sizes on the inner and outer circles, and drop the parenthetical jargon."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28625.v1"
+   ],
+   "problem_id": "P24460",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A symmetry system's infinite network\" is an invented phrase that is never explained: a lay reader cannot tell what the links join or how a collection of symmetries comes to have a network. Saying that the network joins symmetries that differ by one basic move, and calling the system a collection of symmetries that can be combined, would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28628.v1"
+   ],
+   "problem_id": "P24463",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what \"each point's value\" belongs to, and \"overall size\" and \"one factor in every dimension\" are left vague, so a lay reader cannot tell what is being averaged or that the point is one cap shared by all dimensions. Set the scene first, e.g. numbers assigned to all points of a space, each replaced by the largest average size over balls centred there, and then ask whether the same limit on the growth works however many dimensions the space has."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.106Z",
+   "based_on": [
+    "S28640.v1"
+   ],
+   "problem_id": "P24475",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The condition \"any patches covering each shape include finitely many that suffice\" is too compressed to follow in one reading, and \"is this true of the space of lists\" leaves the reader to work out what \"this\" is and what patches on a space of lists would be. Spell out the property first (however a shape is covered by patches, finitely many of them already cover it), then ask whether combining any number of such shapes, even infinitely many, into one space whose points choose a point from each shape keeps that property."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28658.v1"
+   ],
+   "problem_id": "P24493",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what it means for \"stretched spheres\" or \"closed surfaces\" to \"catch\" holes, or what the \"simplest holes\" are, so the comparison has no clear meaning after one reading. Say plainly that there are two ways of detecting holes, one by wrapping spheres around them and one by using any closed surface, and ask whether they agree.",
+    "wrong_statement: The question covers only the two-dimensional case (loops shrink, surfaces compared with spheres), while the theorem is about every dimension: if all lower-dimensional spheres shrink to a point, the two ways of counting holes agree in the first dimension where holes can appear. Ask about the lowest dimension with holes in general, or mark the surface case as an example."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28666.v1"
+   ],
+   "problem_id": "P24501",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic could not tell what \"versions with solutions symmetrically swapped\" are, what \"build\" allows, or what \"all such sums\" covers. Say plainly which swaps are meant (those that preserve all algebraic relations, such as replacing every root by its k-th power) and that building means adding and subtracting whole-number multiples.",
+    "wrong_statement: The theorem is about every finite abelian extension of the rationals, but the question covers only the full field generated by the n-th roots of unity, which is a clearly weaker claim. Ask about all number systems with commuting symmetries, or at least include those sitting inside the ones built from roots of unity.",
+    "wrong_statement: The question never says that only whole-number combinations are allowed. With fractional multiples a suitable element always exists, whatever n is, so the \"exactly when\" would fail for a reason unrelated to the theorem; adding \"using whole-number multiples\" would fix this."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28670.v1"
+   ],
+   "problem_id": "P24505",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what is being totalled along the paths, what a \"formula\" on a holed surface is, or what its \"infinities\" are, so the question stays opaque after one reading. Say that a function on the surface is zero at some points and blows up at others, and ask whether path sums (integrals) between chosen points tell exactly when such a function exists."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28671.v1"
+   ],
+   "problem_id": "P24506",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Twisted layers\" is an unexplained stand-in for vector bundles (K-theory), and \"algebra from the original symmetries capture\" does not say what is computed or compared, so a lay reader could not say what is being asked. Say plainly that the bundles are families of vector spaces attached to each point of a shape, and ask whether those on the merged shape are determined, after a limiting process, by the symmetric families on the original shape."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28675.v1"
+   ],
+   "problem_id": "P24510",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: Curves have no area of their own, and the question never says that the area under each curve is meant; \"long-run lower and upper outlines\" is also a coined phrase that a lay reader cannot picture on one reading. Say \"the areas under the curves\" and describe the outlines plainly, for example as the lowest and highest heights the curves keep returning near at each point."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28680.v1"
+   ],
+   "problem_id": "P24515",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Split into parts\" reads as sorting the squared numbers into groups, and then each part is trivially a sum of such squares and the parts are plainly independent, so the answer is an empty yes. Say that each part is itself a quadratic expression mixing the numbers, for example built from squares and products of all of them, so that independence is a real question."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.107Z",
+   "based_on": [
+    "S28693.v1"
+   ],
+   "problem_id": "P24528",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem needs complete positivity: positivity must survive when the map is applied to block matrices whose entries come from the algebra. \"Reliably keeping positive ones positive\" reads as ordinary positivity, a clearly stronger claim that fails for the transpose map; a reader may also take \"positive\" to mean positive entries. Say that the rule keeps positivity even when the grid is part of any larger system."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.108Z",
+   "based_on": [
+    "S28696.v1"
+   ],
+   "problem_id": "P24531",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Equally complex, with complexity above a certain level\" does not say what is measured, and a school-level reader would probably think of the degree of the equations, which is not what is meant. Describe the genus in plain terms, e.g. \"have the same number of holes, at least two, when viewed as surfaces over the complex numbers\".",
+    "wrong_statement: \"Any fraction-of-polynomials map\" includes the map that sends the whole curve to a single point, which is plainly not reversible, so the answer becomes a trivial no. Exclude this case, e.g. \"any such map that does not squash the curve to a single point\"."
+   ]
+  },
+  {
+   "at": "2026-12-24T21:06:43.108Z",
+   "based_on": [
+    "S28699.v1"
+   ],
+   "problem_id": "P24534",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The theorem says that in every finite group meeting the conditions, for any Sylow p-subgroup, the specified subgroup is always normal. \"Can one special piece ... look the same\" only asks whether this is possible in some case, which is plainly yes from trivial examples; ask instead whether the piece built this way must always be unchanged.",
+    "unclear_question: \"One special piece\", \"a small part of the system\" and \"look the same from every viewpoint within it\" are so vague that a reader could not say what is being built or what is being tested. Say that the piece is a smaller collection of symmetries, built by a fixed recipe from a part tied to an odd prime, and ask whether it always stays the same when rearranged by any symmetry of the whole system."
    ]
   }
  ],
