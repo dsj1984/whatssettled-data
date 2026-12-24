@@ -302,6 +302,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://reprodb.github.io/robots.txt>
 - **Kept here:** authors, badges, category, conference, doi, link, title, year
 
+## Wikipedia’s list of conjectures
+
+- **Credit:** Wikipedia contributors, “List of conjectures”
+- **Home:** <https://en.wikipedia.org/wiki/List_of_conjectures>
+- **License:** CC-BY-SA-4.0. Facts only: names, who proved it, the year and links. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, result, by, year, field
+
 ## Lean re-checks by Andrew Sutherland
 
 - **Credit:** Andrew Sutherland, MIT
@@ -316,6 +324,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://arxiv.org/abs/2511.01790>
 - **License:** CC-BY-4.0. The table in one figure of the paper, version 1. Checked 2026-12-24
 - **Kept here:** comment, database, formed, formula
+
+## 1000+ theorems
+
+- **Credit:** The contributors to 1000+ theorems
+- **Home:** <https://1000-plus.github.io/>
+- **License:** Unlicense. Checked 2026-12-24
+- **Terms:** <https://github.com/1000-plus/1000-plus.github.io/blob/main/LICENSE>
+- **Kept here:** title, article, subject, formalized
 
 ## The Open Problems Project
 
