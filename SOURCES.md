@@ -65,3 +65,11 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Checked 2026-12-24
 - **Terms:** <https://palomar-registry.org/about.html>
 - **Kept here:** title, authors, commit, project_path, published_at, repository, status, theorem_names, trust, version
+
+## Lean re-checks by Andrew Sutherland
+
+- **Credit:** Andrew Sutherland, MIT
+- **Home:** <https://math.mit.edu/~drew/>
+- **License:** None stated. No license stated. Names, results, dates and links only. Checked 2026-12-24
+- **Terms:** <https://math.mit.edu/robots.txt>
+- **Kept here:** title, family, challenge, result, updated, finished, commit, same_text
