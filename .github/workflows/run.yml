@@ -78,7 +78,7 @@ jobs:
       - name: Attach claims and checks
         working-directory: code
         run: pnpm claims --data ../data
-      # Goes through new arXiv papers, and collects what the model said about earlier
+      # Goes through new arXiv papers and posts, and collects what the model said about earlier
       # ones. A failure here is an alert and does not stop the run.
       - name: Look for new papers
         working-directory: code
@@ -96,6 +96,13 @@ jobs:
           ALERTS_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: pnpm discover --send --data ../data
+      # Once in 30 days, inside the same $5. Proposes repositories in an issue.
+      - name: Look for new sources
+        working-directory: code
+        env:
+          ALERTS_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: pnpm scout --data ../data
       - name: Commit
         working-directory: data
         env:
