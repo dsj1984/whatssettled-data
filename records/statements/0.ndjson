@@ -1,0 +1,428 @@
+{"id":"S1000","problem_id":"P345","role":"variant","label":"Kth Powers is Add Complete","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1006","problem_id":"P347","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1007","problem_id":"P348","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1012","problem_id":"P349","role":"variant","label":"Dyadic two is Good Pair","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S1026","problem_id":"P353","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1032","problem_id":"P354","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1055","problem_id":"P358","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1063","problem_id":"P359","role":"variant","label":"Variant: is Good For 1 asymptotic","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1066","problem_id":"P360","role":"variant","label":"Variant: vu","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1076","problem_id":"P366","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1078","problem_id":"P366","role":"variant","label":"Variant: weaker","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S113","problem_id":"P30","role":"variant","label":"Variant: lindstrom","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S1131","problem_id":"P383","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1148","problem_id":"P389","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1156","problem_id":"P393","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S116","problem_id":"P31","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1162","problem_id":"P394","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1163","problem_id":"P394","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1166","problem_id":"P394","role":"variant","label":"Variant: hall bound","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S1187","problem_id":"P402","role":"variant","label":"Variant: szegedy zaharescu weak","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1193","problem_id":"P405","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1224","problem_id":"P413","role":"variant","label":"Variant: big Omega largest barrier lt 100k","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1227","problem_id":"P415","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S1233","problem_id":"P416","role":"variant","label":"Variant: Maier Pomerance","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S1263","problem_id":"P423","role":"variant","label":"Variant: upper bound","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S1264","problem_id":"P424","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1277","problem_id":"P431","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1278","problem_id":"P431","role":"variant","label":"Variant: ostmann","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1291","problem_id":"P436","role":"variant","label":"Variant: four two","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S13","problem_id":"P3","role":"variant","label":"Variant: three","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S131","problem_id":"P36","role":"variant","label":"Variant: upper","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1339","problem_id":"P451","role":"variant","label":"Variant: van doorn tang","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S135","problem_id":"P36","role":"variant","label":"Variant: lower, white 2022","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S136","problem_id":"P36","role":"variant","label":"Variant: upper, MRS 1956","sort":9,"lifecycle":"active","successor_id":null}
+{"id":"S1436","problem_id":"P495","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S144","problem_id":"P39","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1457","problem_id":"P503","role":"variant","label":"Variant: R3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1477","problem_id":"P507","role":"variant","label":"Variant: lower kps82","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S1479","problem_id":"P507","role":"variant","label":"Variant: upper cpz24","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S1495","problem_id":"P513","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1516","problem_id":"P522","role":"variant","label":"Variant: number real roots","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1541","problem_id":"P531","role":"variant","label":"Variant: erdos spencer","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S157","problem_id":"P46","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1574","problem_id":"P542","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1579","problem_id":"P542","role":"variant","label":"Variant: only two","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S1581","problem_id":"P542","role":"variant","label":"Variant: sharp","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S1582","problem_id":"P543","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S1598","problem_id":"P552","role":"variant","label":"Variant: succ le add two","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1601","problem_id":"P554","role":"variant","label":"Variant: acjmr","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1603","problem_id":"P554","role":"variant","label":"Variant: jenssen skokan","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1605","problem_id":"P554","role":"variant","label":"Variant: n eq two","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S1617","problem_id":"P557","role":"variant","label":"Variant: tight","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1622","problem_id":"P559","role":"variant","label":"Variant: draganic petrova","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1634","problem_id":"P564","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1639","problem_id":"P567","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S164","problem_id":"P49","role":"variant","label":"Variant: primes maximal","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1645","problem_id":"P572","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1653","problem_id":"P576","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1664","problem_id":"P579","role":"variant","label":"Variant: ehss large delta","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1713","problem_id":"P596","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1734","problem_id":"P601","role":"variant","label":"Variant: erdos hajnal milner 1970","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1742","problem_id":"P604","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1759","problem_id":"P611","role":"variant","label":"Variant: bollobas erdos sharp","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1766","problem_id":"P616","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1775","problem_id":"P619","role":"variant","label":"Variant: h three le","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1784","problem_id":"P624","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1785","problem_id":"P625","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1788","problem_id":"P626","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1792","problem_id":"P626","role":"variant","label":"Variant: h lower","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S1822","problem_id":"P633","role":"variant","label":"Is Cuttable iff is Square of linear Independent","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1826","problem_id":"P635","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1862","problem_id":"P650","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1880","problem_id":"P654","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S192","problem_id":"P62","role":"variant","label":"Variant: aleph0","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1948","problem_id":"P675","role":"part","label":"Part iii","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1965","problem_id":"P682","role":"variant","label":"Variant: exceptional count","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2023","problem_id":"P698","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2037","problem_id":"P700","role":"variant","label":"Variant: prime power divisor","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S2055","problem_id":"P707","role":"variant","label":"Variant: counterexample mian chowla","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2074","problem_id":"P713","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2113","problem_id":"P727","role":"variant","label":"Variant: k 2","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2115","problem_id":"P729","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2116","problem_id":"P730","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2141","problem_id":"P742","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S216","problem_id":"P71","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2191","problem_id":"P761","role":"variant","label":"Variant: parts ii imp i","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2211","problem_id":"P768","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S222","problem_id":"P75","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2220","problem_id":"P771","role":"variant","label":"Variant: alon freiman upper","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2245","problem_id":"P778","role":"variant","label":"Variant: clique succ","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S2246","problem_id":"P778","role":"variant","label":"Variant: star density","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S229","problem_id":"P78","role":"variant","label":"Variant: little o sqrt","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S2292","problem_id":"P789","role":"variant","label":"Variant: sq is Big O","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S2302","problem_id":"P792","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2332","problem_id":"P805","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S2342","problem_id":"P808","role":"variant","label":"Variant: ars lower bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2377","problem_id":"P819","role":"variant","label":"Variant: erdos freud lower","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2417","problem_id":"P833","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S242","problem_id":"P83","role":"variant","label":"Variant: extremal","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2424","problem_id":"P835","role":"variant","label":"Div johnson Bound le chromatic Num johnson","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2480","problem_id":"P857","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2499","problem_id":"P865","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2526","problem_id":"P873","role":"variant","label":"Variant: supplement all scale","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2532","problem_id":"P875","role":"variant","label":"Variant: erdos nicolas sarkozy","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2542","problem_id":"P877","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2558","problem_id":"P878","role":"variant","label":"Variant: original formula 17","sort":12,"lifecycle":"active","successor_id":null}
+{"id":"S2569","problem_id":"P882","role":"variant","label":"Variant: lower bound explicit","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2581","problem_id":"P886","role":"variant","label":"Variant: rosenfeld bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2603","problem_id":"P891","role":"variant","label":"Variant: case k 2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2626","problem_id":"P902","role":"variant","label":"Variant: erdos upper","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2630","problem_id":"P902","role":"variant","label":"Variant: szekeres lower","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S2633","problem_id":"P905","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S264","problem_id":"P91","role":"variant","label":"Variant: nine","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S2641","problem_id":"P910","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2643","problem_id":"P910","role":"variant","label":"Variant: rudin CH","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2653","problem_id":"P915","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2676","problem_id":"P919","role":"variant","label":"Variant: aleph 1 of CH","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2707","problem_id":"P933","role":"variant","label":"Variant: lower bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2746","problem_id":"P940","role":"variant","label":"Variant: two","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S2754","problem_id":"P944","role":"variant","label":"Variant: dirac conjecture, k eq four","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2761","problem_id":"P945","role":"variant","label":"Variant: upper bound","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2796","problem_id":"P958","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S280","problem_id":"P97","role":"variant","label":"Variant: three equidistant","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2810","problem_id":"P963","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2811","problem_id":"P963","role":"variant","label":"Variant: greedy","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2815","problem_id":"P963","role":"variant","label":"Variant: within three","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S2819","problem_id":"P965","role":"variant","label":"Variant: generalization","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2830","problem_id":"P968","role":"variant","label":"Variant: sum abs diff is Theta log sq","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S2874","problem_id":"P979","role":"variant","label":"Variant: k2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2878","problem_id":"P981","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2882","problem_id":"P982","role":"variant","label":"Variant: near circle","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2891","problem_id":"P986","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2893","problem_id":"P987","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2921","problem_id":"P997","role":"variant","label":"Variant: lacunary","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S2953","problem_id":"P1010","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2978","problem_id":"P1021","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S2989","problem_id":"P1026","role":"variant","label":"Variant: hanani","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S2995","problem_id":"P1028","role":"variant","label":"Variant: erdos spencer","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3000","problem_id":"P1031","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S3014","problem_id":"P1034","role":"variant","label":"Variant: upper bound","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S3020","problem_id":"P1037","role":"variant","label":"Variant: cambie chan hunter","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3024","problem_id":"P1038","role":"variant","label":"Variant: inf lower Bound","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3040","problem_id":"P1043","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S305","problem_id":"P107","role":"variant","label":"Nonempty card Set","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3050","problem_id":"P1045","role":"variant","label":"Variant: pommerenke","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S3077","problem_id":"P1052","role":"variant","label":"Variant: subbarao warren","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3079","problem_id":"P1053","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3089","problem_id":"P1056","role":"variant","label":"Variant: noll simmons","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S310","problem_id":"P109","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3104","problem_id":"P1062","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S3122","problem_id":"P1065","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3125","problem_id":"P1066","role":"variant","label":"Variant: higher dim","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3151","problem_id":"P1074","role":"variant","label":"Variant: EHSNumbers infinite","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S3152","problem_id":"P1074","role":"variant","label":"Variant: EHSNumbers one","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S3162","problem_id":"P1079","role":"variant","label":"Variant: bondy","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S32","problem_id":"P6","role":"variant","label":"Variant: increasing","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3206","problem_id":"P1095","role":"variant","label":"Variant: ratio liminf","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S3227","problem_id":"P1100","role":"variant","label":"Variant: normal order","sort":9,"lifecycle":"active","successor_id":null}
+{"id":"S3233","problem_id":"P1102","role":"part","label":"Exists sequence with P","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3280","problem_id":"P1119","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3338","problem_id":"P1136","role":"variant","label":"Variant: upper bound","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S3348","problem_id":"P1142","role":"variant","label":"Variant: mientka weitzenkamp","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3384","problem_id":"P1159","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3392","problem_id":"P1162","role":"variant","label":"Variant: roney dougal tracey","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S34","problem_id":"P8","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3402","problem_id":"P1167","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3428","problem_id":"P1177","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S3429","problem_id":"P1177","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3461","problem_id":"P1184","role":"variant","label":"Variant: lower","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3470","problem_id":"P1187","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S3477","problem_id":"P1189","role":"part","label":"Part iii","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3500","problem_id":"P1194","role":"variant","label":"Variant: exists perfect difference set","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3514","problem_id":"P1201","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3543","problem_id":"P1209","role":"part","label":"Part iii, d","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S3578","problem_id":"P1222","role":"main","label":"Is Generic Rank of le critical","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S358","problem_id":"P124","role":"part","label":"Ne zero","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3594","problem_id":"P1228","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3600","problem_id":"P1230","role":"main","label":"Infinitely many second Kind chains","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3629","problem_id":"P1245","role":"main","label":"Kotzig conjecture large","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3651","problem_id":"P1256","role":"main","label":"Is Spectral right of product of convex Body","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3675","problem_id":"P1269","role":"main","label":"Rainbow turan density tree algebraic","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3681","problem_id":"P1273","role":"main","label":"Least prime lower","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3730","problem_id":"P1306","role":"main","label":"Reverse strategy wins","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S376","problem_id":"P128","role":"variant","label":"Variant: constant 39","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3804","problem_id":"P1337","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3813","problem_id":"P1346","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3814","problem_id":"P1347","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3852","problem_id":"P1363","role":"main","label":"Infinite carmichael Of Order","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3855","problem_id":"P1364","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3858","problem_id":"P1367","role":"main","label":"Problem 10 1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3862","problem_id":"P1368","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3877","problem_id":"P1373","role":"main","label":"Pollington de mathan","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S3889","problem_id":"P1376","role":"variant","label":"Variant: quadratic","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3891","problem_id":"P1377","role":"variant","label":"Variant: dim H lt one","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3913","problem_id":"P1380","role":"main","label":"Problem 353","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S3918","problem_id":"P1380","role":"main","label":"Problem 357","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S3923","problem_id":"P1380","role":"main","label":"Problem 361","sort":11,"lifecycle":"active","successor_id":null}
+{"id":"S393","problem_id":"P133","role":"variant","label":"Variant: furedi seress","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3942","problem_id":"P1384","role":"main","label":"Problem 416","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3943","problem_id":"P1384","role":"main","label":"Problem 417","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S3969","problem_id":"P1389","role":"main","label":"Problem 472","sort":9,"lifecycle":"active","successor_id":null}
+{"id":"S40","problem_id":"P10","role":"variant","label":"Variant: grechuk","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S4001","problem_id":"P1392","role":"main","label":"Is Equidistributed Modulo One transcendental three halves pow","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S4017","problem_id":"P1396","role":"variant","label":"Variant: symmetric Colouring Conjecture","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S4019","problem_id":"P1397","role":"main","label":"W 3 11","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4073","problem_id":"P1397","role":"main","label":"Green 14 upper bound kelley meka","sort":56,"lifecycle":"active","successor_id":null}
+{"id":"S4080","problem_id":"P1399","role":"main","label":"Green 16 upper bound","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4085","problem_id":"P1400","role":"variant","label":"Variant: exponential","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S4088","problem_id":"P1401","role":"main","label":"Bmz corners","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S409","problem_id":"P138","role":"variant","label":"Mono AP guarantee set nonempty","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S4090","problem_id":"P1402","role":"main","label":"Lower","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4095","problem_id":"P1403","role":"main","label":"Green 2 upper bound erdos","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S4104","problem_id":"P1405","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4138","problem_id":"P1414","role":"main","label":"Lower","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4143","problem_id":"P1414","role":"variant","label":"Variant: sidon 01n clz01","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S4188","problem_id":"P1423","role":"variant","label":"Variant: all n","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S4195","problem_id":"P1424","role":"variant","label":"Variant: polynomial bound","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S4226","problem_id":"P1434","role":"main","label":"Upper","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S4241","problem_id":"P1441","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4242","problem_id":"P1442","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4255","problem_id":"P1450","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4262","problem_id":"P1451","role":"variant","label":"Variant: elekes szabo","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4272","problem_id":"P1455","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4295","problem_id":"P1462","role":"variant","label":"Variant: littlewood","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S433","problem_id":"P145","role":"variant","label":"Variant: le two","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4333","problem_id":"P1475","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4352","problem_id":"P1482","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4360","problem_id":"P1488","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4362","problem_id":"P1490","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4386","problem_id":"P1511","role":"main","label":"Kourovka 17 41a","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4387","problem_id":"P1511","role":"main","label":"Kourovka 17 41b","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4405","problem_id":"P1524","role":"variant","label":"Variant: classes","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4419","problem_id":"P1535","role":"variant","label":"Variant: solvable","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4421","problem_id":"P1536","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4443","problem_id":"P1554","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4484","problem_id":"P1575","role":"main","label":"Exists semiring unique left right maximal ne","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4497","problem_id":"P1581","role":"main","label":"Breakdown with an outside force, in all of space","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S450","problem_id":"P150","role":"variant","label":"Variant: seymour","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S4527","problem_id":"P1598","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4536","problem_id":"P1604","role":"variant","label":"Variant: moll p mod 4 eq 1","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4546","problem_id":"P1614","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4549","problem_id":"P1617","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4551","problem_id":"P1619","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4569","problem_id":"P1633","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4572","problem_id":"P1636","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4599","problem_id":"P1658","role":"main","label":"Conjecture1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4608","problem_id":"P1663","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4638","problem_id":"P1681","role":"main","label":"Conjecture2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S464","problem_id":"P156","role":"variant","label":"Variant: greedy lower bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4641","problem_id":"P1683","role":"main","label":"Conjecture1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4648","problem_id":"P1684","role":"main","label":"Conjecture3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4665","problem_id":"P1695","role":"main","label":"Conjecture lt","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4666","problem_id":"P1696","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4672","problem_id":"P1700","role":"main","label":"Conjecture 3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4678","problem_id":"P1704","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4682","problem_id":"P1706","role":"main","label":"Conjecture 2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4698","problem_id":"P1716","role":"main","label":"Conjecture 1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4732","problem_id":"P1728","role":"main","label":"Conjecture 2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4754","problem_id":"P1734","role":"main","label":"Conjecture 3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S477","problem_id":"P161","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4789","problem_id":"P1750","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4794","problem_id":"P1754","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4800","problem_id":"P1756","role":"main","label":"Conjecture 1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S481","problem_id":"P161","role":"variant","label":"Variant: erdos 1964 diagonal","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S4813","problem_id":"P1761","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S483","problem_id":"P161","role":"variant","label":"Variant: nikiforov graphs","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S4854","problem_id":"P1775","role":"main","label":"Conjecture 6","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S4862","problem_id":"P1780","role":"main","label":"Conjecture 3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4865","problem_id":"P1781","role":"main","label":"Conjecture 2","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4876","problem_id":"P1785","role":"main","label":"Conjecture 3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4890","problem_id":"P1791","role":"main","label":"Conjecture 5","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S4899","problem_id":"P1795","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4904","problem_id":"P1798","role":"main","label":"Conjecture 2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S4906","problem_id":"P1800","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4924","problem_id":"P1814","role":"main","label":"Conjecture 1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S4926","problem_id":"P1814","role":"main","label":"Conjecture 3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4944","problem_id":"P1825","role":"main","label":"Conjecture 3","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S4946","problem_id":"P1826","role":"main","label":"Conjecture 1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5031","problem_id":"P1889","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5033","problem_id":"P1891","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5042","problem_id":"P1898","role":"main","label":"Conjecture formula","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5054","problem_id":"P1905","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5064","problem_id":"P1915","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5071","problem_id":"P1921","role":"main","label":"Conjecture2","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5097","problem_id":"P1942","role":"main","label":"Exists primitive of a","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5100","problem_id":"P1943","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5117","problem_id":"P1956","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5118","problem_id":"P1957","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S512","problem_id":"P170","role":"part","label":"Erdos170","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5123","problem_id":"P1961","role":"main","label":"Conjecture1","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5151","problem_id":"P1982","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5160","problem_id":"P1989","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5189","problem_id":"P2003","role":"main","label":"Has SICPOVM 56","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5197","problem_id":"P2003","role":"main","label":"Has SICPOVM 71","sort":9,"lifecycle":"active","successor_id":null}
+{"id":"S5224","problem_id":"P2005","role":"main","label":"Ame 4 2 not exists","sort":15,"lifecycle":"active","successor_id":null}
+{"id":"S5253","problem_id":"P2009","role":"part","label":"Part lower","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S527","problem_id":"P176","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S5270","problem_id":"P2011","role":"main","label":"C14 upper bound improved","sort":10,"lifecycle":"active","successor_id":null}
+{"id":"S5280","problem_id":"P2013","role":"main","label":"C6a lower bound intermediate","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S5281","problem_id":"P2013","role":"main","label":"C6a upper bound","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S5308","problem_id":"P2019","role":"variant","label":"Variant: dunkum hamburger por","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5330","problem_id":"P2025","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S538","problem_id":"P183","role":"variant","label":"Variant: explicit lower bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5383","problem_id":"P2040","role":"main","label":"Exists has Add VCNDim At Most n of convex rn add one","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5397","problem_id":"P2042","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5399","problem_id":"P2043","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S54","problem_id":"P12","role":"variant","label":"Variant: baier","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S5424","problem_id":"P2052","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5426","problem_id":"P2053","role":"main","label":"Positive char counterexample","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5429","problem_id":"P2054","role":"main","label":"Fifth from top nonloss","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5432","problem_id":"P2055","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5443","problem_id":"P2061","role":"main","label":"De Giorgi five","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5467","problem_id":"P2067","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5480","problem_id":"P2069","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5506","problem_id":"P2081","role":"main","label":"Irving leather growth rate","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5515","problem_id":"P2082","role":"variant","label":"Variant: not five","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S553","problem_id":"P187","role":"variant","label":"Exists admissible tendsto","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S554","problem_id":"P187","role":"variant","label":"Exists uniform difference bound","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S5541","problem_id":"P2089","role":"main","label":"Num Transversals Zn","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S5556","problem_id":"P2097","role":"main","label":"Eq System10 no solution d3 int","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5605","problem_id":"P2101","role":"variant","label":"Variant: one to thirty","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S5611","problem_id":"P2102","role":"main","label":"Even explicit","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S5613","problem_id":"P2102","role":"main","label":"Kolberg","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S5631","problem_id":"P2105","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5654","problem_id":"P2111","role":"main","label":"Moment is Equiv","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5676","problem_id":"P2113","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5697","problem_id":"P2124","role":"variant","label":"Variant: strict decrease","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S5699","problem_id":"P2124","role":"variant","label":"Variant: two spectral values","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S5715","problem_id":"P2131","role":"main","label":"Agoh giuga","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5719","problem_id":"P2131","role":"variant","label":"Variant: 1000 le digits length of is Strong Giuga","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S5737","problem_id":"P2136","role":"variant","label":"Variant: huang sudakov","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S575","problem_id":"P196","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5754","problem_id":"P2141","role":"variant","label":"Variant: part ii square or minus one","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S5756","problem_id":"P2141","role":"variant","label":"Variant: part ii power squarefree Part not modeq one (conditional artin primitive roots)","sort":9,"lifecycle":"active","successor_id":null}
+{"id":"S5761","problem_id":"P2143","role":"main","label":"Balanced primes order","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S578","problem_id":"P198","role":"variant","label":"Baumgartner headline","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5786","problem_id":"P2152","role":"main","label":"Bochner riesz conjecture","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5797","problem_id":"P2154","role":"main","label":"Not nine","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S5801","problem_id":"P2154","role":"main","label":"Not sixty three","sort":11,"lifecycle":"active","successor_id":null}
+{"id":"S5803","problem_id":"P2154","role":"main","label":"Two","sort":13,"lifecycle":"active","successor_id":null}
+{"id":"S5819","problem_id":"P2162","role":"main","label":"Not forall odd prime mul exists","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5833","problem_id":"P2167","role":"variant","label":"Variant: averaged two point uniform","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5889","problem_id":"P2184","role":"main","label":"Dickson conjecture","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5891","problem_id":"P2184","role":"main","label":"Infinite cousin primes","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5899","problem_id":"P2186","role":"main","label":"Divisor error hardy","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5913","problem_id":"P2189","role":"main","label":"Twentyone le rank height count asymptotic","sort":10,"lifecycle":"active","successor_id":null}
+{"id":"S5938","problem_id":"P2196","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5946","problem_id":"P2198","role":"main","label":"N dim euler brick existence","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S5950","problem_id":"P2199","role":"main","label":"False for k5","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5979","problem_id":"P2214","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5981","problem_id":"P2215","role":"main","label":"Error le","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S5998","problem_id":"P2226","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6000","problem_id":"P2226","role":"variant","label":"Variant: radius two","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6006","problem_id":"P2228","role":"variant","label":"Variant: five six","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6014","problem_id":"P2231","role":"main","label":"Second hardy littlewood conjecture","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6022","problem_id":"P2234","role":"main","label":"Mccranie odd hyperperfect conjecture","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6041","problem_id":"P2239","role":"variant","label":"Variant: cyclic","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S6070","problem_id":"P2245","role":"variant","label":"Variant: char zero","sort":10,"lifecycle":"active","successor_id":null}
+{"id":"S6077","problem_id":"P2247","role":"variant","label":"Variant: general matrix","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S608","problem_id":"P208","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6080","problem_id":"P2247","role":"variant","label":"Variant: general matrix of matrix Over Kother Radical","sort":7,"lifecycle":"active","successor_id":null}
+{"id":"S6104","problem_id":"P2256","role":"main","label":"Exists nonabelian leinster group","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6130","problem_id":"P2264","role":"variant","label":"Variant: two entry modifications","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S6133","problem_id":"P2264","role":"variant","label":"Variant: zhang question 8 4","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S617","problem_id":"P210","role":"variant","label":"Variant: even upper bound","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S6198","problem_id":"P2283","role":"main","label":"Boyd mahler measure set closed conjecture","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6200","problem_id":"P2283","role":"main","label":"Lawton multivariable mahler measure limit","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6218","problem_id":"P2289","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6237","problem_id":"P2296","role":"variant","label":"Variant: normal five edge coloring","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6250","problem_id":"P2302","role":"main","label":"Pcp three decidable","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6263","problem_id":"P2306","role":"variant","label":"Variant: kummer","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S6274","problem_id":"P2311","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6279","problem_id":"P2313","role":"main","label":"Ramsey number five five upper bound","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6281","problem_id":"P2313","role":"main","label":"Ramsey number four four","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S6306","problem_id":"P2318","role":"main","label":"Reinhardt","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6311","problem_id":"P2320","role":"main","label":"Resolution of singularities of topological Krull Dim le three","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6332","problem_id":"P2325","role":"variant","label":"Variant: multiplicity","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6346","problem_id":"P2331","role":"main","label":"Selfridge seq conjecture","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6376","problem_id":"P2336","role":"variant","label":"Variant: complete bipartite","sort":14,"lifecycle":"active","successor_id":null}
+{"id":"S6381","problem_id":"P2337","role":"main","label":"Sierpinski counterexamples has Density zero","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6392","problem_id":"P2341","role":"main","label":"Skewes crossover known bounds","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6410","problem_id":"P2348","role":"main","label":"Least eleven square packing in square","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6423","problem_id":"P2352","role":"main","label":"Hardy littlewood conjecture I","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6424","problem_id":"P2352","role":"main","label":"Hardy littlewood conjecture I zero allowed","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6468","problem_id":"P2366","role":"main","label":"Transcendental euler Mascheroni Constant or gompertz Constant","sort":15,"lifecycle":"active","successor_id":null}
+{"id":"S6486","problem_id":"P2369","role":"variant","label":"Variant: singleton mem","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S6498","problem_id":"P2374","role":"main","label":"Exists is Wall Sun Sun Prime","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6499","problem_id":"P2374","role":"main","label":"Infinite is Wall Sun Sun Prime","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6512","problem_id":"P2379","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6516","problem_id":"P2380","role":"variant","label":"Variant: strict asymptotic density gap","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S6523","problem_id":"P2385","role":"variant","label":"Variant: exact","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6537","problem_id":"P2399","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6542","problem_id":"P2401","role":"variant","label":"Variant: is Tree","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S6553","problem_id":"P2411","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6557","problem_id":"P2415","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S66","problem_id":"P15","role":"variant","label":"Variant: weighted prime gaps","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6607","problem_id":"P2456","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6620","problem_id":"P2469","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6622","problem_id":"P2471","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6639","problem_id":"P2485","role":"variant","label":"Variant: ceil","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S6676","problem_id":"P2514","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6677","problem_id":"P2515","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S6682","problem_id":"P2518","role":"main","label":"Conjecture66 floor global","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S6685","problem_id":"P2520","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S674","problem_id":"P232","role":"variant","label":"Variant: acmvz set","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S682","problem_id":"P235","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S686","problem_id":"P237","role":"variant","label":"Variant: infinite","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S743","problem_id":"P258","role":"variant","label":"Variant: constant","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S75","problem_id":"P18","role":"part","label":"Erdos 18 vose","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S779","problem_id":"P267","role":"variant","label":"Variant: specialization pow two","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S781","problem_id":"P269","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S802","problem_id":"P278","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S841","problem_id":"P292","role":"variant","label":"Variant: martin","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S85","problem_id":"P20","role":"variant","label":"Variant: erdos rado bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S858","problem_id":"P300","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S87","problem_id":"P21","role":"variant","label":"Variant: f four","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S876","problem_id":"P304","role":"variant","label":"Variant: lower 1950","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S9","problem_id":"P3","role":"variant","label":"Variant: gowers","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S901","problem_id":"P312","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S916","problem_id":"P318","role":"variant","label":"Variant: univ","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S934","problem_id":"P323","role":"variant","label":"Variant: k gt 2","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S939","problem_id":"P325","role":"variant","label":"Variant: wooley","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S955","problem_id":"P331","role":"variant","label":"Variant: ruzsa","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S959","problem_id":"P335","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S961","problem_id":"P336","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S970","problem_id":"P338","role":"variant","label":"Variant: bounded by order","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S977","problem_id":"P338","role":"variant","label":"Variant: same order after finite removal","sort":11,"lifecycle":"active","successor_id":null}
+{"id":"S981","problem_id":"P340","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
