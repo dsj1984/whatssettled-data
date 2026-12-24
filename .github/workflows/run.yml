@@ -4,7 +4,7 @@ name: Run
 
 on:
   schedule:
-    - cron: '17 5,17 * * *'
+    - cron: '17 5,11,17,23 * * *'
   workflow_dispatch:
     inputs:
       accept:
@@ -78,9 +78,24 @@ jobs:
       - name: Attach claims and checks
         working-directory: code
         run: pnpm claims --data ../data
+      # Goes through new arXiv papers, and collects what the model said about earlier
+      # ones. A failure here is an alert and does not stop the run.
+      - name: Look for new papers
+        working-directory: code
+        env:
+          ALERTS_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: pnpm discover --data ../data
       - name: Compute disagreements and headlines
         working-directory: code
         run: pnpm derive --data ../data
+      # Costs money, at most $5 a month. Last, so that a run that fails spends nothing.
+      - name: Send new papers to the reader
+        working-directory: code
+        env:
+          ALERTS_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: pnpm discover --send --data ../data
       - name: Commit
         working-directory: data
         env:
