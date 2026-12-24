@@ -164,6 +164,72 @@
     "usd": 0.076574
    },
    "submitted_at": "2026-12-24T02:07:12.375Z"
+  },
+  {
+   "id": "msgbatch_01R28LRiV2vBBxPvN19FzBym",
+   "reserved_usd": 1.47446,
+   "settled": {
+    "at": "2026-12-24T02:36:25.463Z",
+    "input_tokens": 81121,
+    "output_tokens": 19407,
+    "usd": 0.356312
+   },
+   "submitted_at": "2026-12-24T02:34:23.569Z"
+  },
+  {
+   "id": "msgbatch_019T2nSSz3zK7BnEEVZwUjzE",
+   "reserved_usd": 1.497424,
+   "settled": {
+    "at": "2026-12-24T02:38:27.510Z",
+    "input_tokens": 85742,
+    "output_tokens": 16332,
+    "usd": 0.334804
+   },
+   "submitted_at": "2026-12-24T02:36:25.754Z"
+  },
+  {
+   "id": "msgbatch_019CtA9Y5kcX1DjmtutjfbZd",
+   "reserved_usd": 1.292362,
+   "settled": {
+    "at": "2026-12-24T02:41:30.008Z",
+    "input_tokens": 69165,
+    "output_tokens": 14794,
+    "usd": 0.28627
+   },
+   "submitted_at": "2026-12-24T02:38:27.763Z"
+  },
+  {
+   "id": "msgbatch_019zVZRSZDS5DfLGJpGPcEsT",
+   "reserved_usd": 1.1082180000000001,
+   "settled": {
+    "at": "2026-12-24T02:43:32.117Z",
+    "input_tokens": 59334,
+    "output_tokens": 10400,
+    "usd": 0.222668
+   },
+   "submitted_at": "2026-12-24T02:41:30.257Z"
+  },
+  {
+   "id": "msgbatch_018FuorMKQWGdqtmBMxN5yN7",
+   "reserved_usd": 0.911664,
+   "settled": {
+    "at": "2026-12-24T02:45:34.077Z",
+    "input_tokens": 44968,
+    "output_tokens": 10849,
+    "usd": 0.198426
+   },
+   "submitted_at": "2026-12-24T02:43:32.363Z"
+  },
+  {
+   "id": "msgbatch_01SctTQBmbkquv3VsDz8oieY",
+   "reserved_usd": 0.35573,
+   "settled": {
+    "at": "2026-12-24T02:47:35.867Z",
+    "input_tokens": 14565,
+    "output_tokens": 1940,
+    "usd": 0.04853
+   },
+   "submitted_at": "2026-12-24T02:45:34.242Z"
   }
  ],
  "dropped": [
@@ -182,6 +248,18 @@
     "reading_level: \"A special collection of elements in a number system, closed under addition and under multiplication by any element of the system.\" \"Closed under\" is technical language that a reader without mathematics after school is unlikely to know, and it is not explained. Say it in plain words with an example: adding two members, or multiplying a member by any number in the system, always gives another member, as with the even numbers among the whole numbers."
    ],
    "usd": 0.21037
+  },
+  {
+   "at": "2026-12-24T02:45:34.077Z",
+   "based_on": [
+    "S272.v1"
+   ],
+   "problem_id": "P94",
+   "prompt_version": "mathematics-f5d59e95",
+   "reasons": [
+    "wrong_statement: \"For a fixed number of points, it is larger when the pairs share fewer distances.\" This is false as a general rule. The score depends on how unevenly the pairs are spread over the distances, not only on how many distances there are. Take four corners of a regular pentagon: they give 2 distances with counts 3 and 3, so the score is 9 + 9 = 18. A rhombus whose diagonals differ from each other and from the side gives 3 distances with counts 4, 1 and 1, so the score is 16 + 1 + 1 = 18. Fewer distances did not give a larger score. Two shapes with the same number of distances can also differ: the square scores 20, while a rhombus made of two equilateral triangles has counts 5 and 1 and scores 26. The pack does not state this rule either. Say instead that the score is large when some distances are shared by many pairs, and that it is smallest when all pairs have different distances."
+   ],
+   "usd": 0.126372
   }
  ],
  "items": [],
@@ -885,6 +963,235 @@
    "notes": [],
    "pack_sha256": "7ef4944a81fcaa413a1495aa08d6e995a9805aaf37c47861f25f091ee1a11afe",
    "usd": 0.16621999999999998
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8262c0e89286793c0dbfa8e7ab402c2f09da34d7dad93677d828bd605d9186de",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/BSD.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392957658",
+     "sha256": "82913570349a8097d93da93bf95eb3a9370cbb55313be38fc1e44b1ad4c2b460",
+     "title": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+     "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392024919",
+     "sha256": "508835e0a4f5a01f8aaa1b24a486ed4e5a2a5203e3b105af74631f2f23710f12",
+     "title": "Wikipedia: Elliptic curve",
+     "url": "https://en.wikipedia.org/wiki/Elliptic_curve"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392648559",
+     "sha256": "1bb8e48cc78e5b99ed5af19c28f845b639a3f6bbb861101846c83a0551bec8ec",
+     "title": "Wikipedia: Congruent number",
+     "url": "https://en.wikipedia.org/wiki/Congruent_number"
+    },
+    {
+     "id": "wikipedia-4",
+     "kind": "reference",
+     "revision": "1391194293",
+     "sha256": "6ce66b478a38ff3732cb27018760824c45900d729ded2f63aaba0a8ccd2f39fa",
+     "title": "Wikipedia: Elliptic-curve cryptography",
+     "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+    }
+   ],
+   "explanation_id": "P1580.en.v3",
+   "notes": [
+    "reading_level: \"The full formula also predicts the function's first nonzero coefficient there.\" \"First nonzero coefficient\" is never explained, here, in `parts` (S4492, S4494) or in `terms`. A reader without later mathematics cannot tell what a function's coefficient at a point is. The pack means the leading coefficient of the expansion of L(s) around s = 1, i.e. the number c for which L(s) behaves like c·(s−1)^r near s = 1, with r the order of vanishing. Say this in plain words or add a term for it.",
+    "reading_level: \"The number of independent solutions of endless type needed, along with finitely many others, to build all solutions\" \"Solutions of endless type\" is not an ordinary phrase and is not explained, so the definition of the central term cannot be followed. It should say that these are solutions which, when repeatedly combined with themselves, keep giving new solutions without end (points of infinite order), and that \"independent\" means none can be obtained from the others by combining.",
+    "reading_level: \"measures how far information from local checks can fail to give true solutions\" \"Local checks\" is technical wording that is not explained anywhere in the draft, so the definition does not tell a lay reader what the group measures. Say what is checked, for example whether related equations are solvable in the real numbers and in remainders for every prime and its powers, and that such equations may still have no solution in fractions."
+   ],
+   "pack_sha256": "45f90cbf96b582c706897f66968cc8dd2b6d716f59e9f1aecd2deb5e411d8dfe",
+   "usd": 0.132312
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "b8f37c3fe29c891d616071308061ec80c36bac5b9358c3cd8b34917893ac3c0a",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BeckFialaConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1285173572",
+     "sha256": "f3e5be72af7767b441d00e04b4729322fc63dc7c502424998be1bcb3b1820757",
+     "title": "Wikipedia: Beck–Fiala theorem",
+     "url": "https://en.wikipedia.org/wiki/Beck%E2%80%93Fiala_theorem"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1390474824",
+     "sha256": "0425692f5d83983fc0148bb1386a5c99da902392b5dd4516bce964525121325a",
+     "title": "Wikipedia: Discrepancy theory",
+     "url": "https://en.wikipedia.org/wiki/Discrepancy_theory"
+    }
+   ],
+   "explanation_id": "P2146.en.v1",
+   "notes": [
+    "reading_level: \"That subject has uses in image halftoning, numerical integration and the design of randomized controlled trials.\" \"Halftoning\" and \"numerical integration\" are technical terms that are not explained here or in `terms`. A reader without mathematics after school would not know them. Add short plain glosses, for example printing shades of gray with patterns of dots, estimating areas or totals by computer from sample points, and medical-style tests that assign people to groups at random."
+   ],
+   "pack_sha256": "9facde525a9eae21b2d28d6b00b9a4e004355b9d4a573e3c373bf3a4b2e3a2aa",
+   "usd": 0.10766399999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "080825cd518673440d846a456a9bddb41a4521caf32e50959309f06a4e2497f2",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Millennium/Poincare.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391848875",
+     "sha256": "72db23918fa0541c4e709102db8f20735896b6352b6a4426316fc31898a2cae2",
+     "title": "Wikipedia: Generalized Poincaré conjecture",
+     "url": "https://en.wikipedia.org/wiki/Generalized_Poincar%C3%A9_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1391231224",
+     "sha256": "5a2d11091737322b1963770d147dfd8d80236e2579ebf189a5d3c2e5cab8a863",
+     "title": "Wikipedia: Exotic sphere",
+     "url": "https://en.wikipedia.org/wiki/Exotic_sphere"
+    }
+   ],
+   "explanation_id": "P1582.en.v2",
+   "notes": [],
+   "pack_sha256": "869af3123ffc43cddfb1cc2708756039148b03b0880cfa7d8391a377e4a2d372",
+   "usd": 0.17732799999999999
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "ae263d158ddd47c97122f206aa2f6b96fca7aba509e54c0737c05160058eadd3",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/59.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1309.2927v3",
+     "sha256": "f5ee1bbdaa23719e6094a9f9fb5cdff1e286f9e5977ef56b4f4349cfe73c1deb",
+     "title": "arXiv: The number of $C_{2l}$-free graphs",
+     "url": "https://arxiv.org/abs/1309.2927v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2610.39595v1",
+     "sha256": "50f09801534822c278b7575e773d46d716c4c40f7a5c5f6c99c0493788370b13",
+     "title": "arXiv: The number of $C_4$-free graphs",
+     "url": "https://arxiv.org/abs/2610.39595v1"
+    }
+   ],
+   "explanation_id": "P59.en.v2",
+   "notes": [],
+   "pack_sha256": "7ef4944a81fcaa413a1495aa08d6e995a9805aaf37c47861f25f091ee1a11afe",
+   "usd": 0.18508000000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1f8dfc8e36f01409ed4bfa7fcde70f5bcef9e1dcf3b2d8d564b6e21bf02748f7",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/JacobianConjecture.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392859999",
+     "sha256": "713a7642834cb07bed1a9ee2adf4adb5a08c86729b81cccd55312bbe85105bd8",
+     "title": "Wikipedia: Jacobian conjecture",
+     "url": "https://en.wikipedia.org/wiki/Jacobian_conjecture"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1385655685",
+     "sha256": "8986a9098f1e0d6e31d954a6990d8bc58898c187f943912c28e0ca3918647309",
+     "title": "Wikipedia: Jacobian matrix and determinant",
+     "url": "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant"
+    }
+   ],
+   "explanation_id": "P2241.en.v2",
+   "notes": [],
+   "pack_sha256": "3cce044420400a3f3de82c3a2edbe40cc949c9b57e394c9894919a27626ee9c5",
+   "usd": 0.270616
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "9132a9c2239bcfeae20e565714b8b4958cec33dcd28179b389c0a50f6de0bb66",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/111.lean"
+    }
+   ],
+   "explanation_id": "P111.en.v2",
+   "notes": [],
+   "pack_sha256": "d9947bc8d2a3e87f57a575557d430676911b8da0a20a1bdc503aa649b0177b12",
+   "usd": 0.229948
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e214235bf0f735a3c8cbec784c31a682940f3cd7501d6a57cb5c7b892e2bd9f4",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/117.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2611.15068v1",
+     "sha256": "7a6875aa819921cb137fc6c13c6dc0d0ba5c19b6d3e7e1f54b6eb96d60cbfa47",
+     "title": "arXiv: Abelian covers and the index of the centre in a group",
+     "url": "https://arxiv.org/abs/2611.15068v1"
+    }
+   ],
+   "explanation_id": "P117.en.v2",
+   "notes": [],
+   "pack_sha256": "55c8210d85b7b5b8a3a938df3c31a66c2d178153881eda0cc48397a9987657c5",
+   "usd": 0.21769000000000002
   }
  ]
 }
