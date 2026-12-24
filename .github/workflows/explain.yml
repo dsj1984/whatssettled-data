@@ -12,6 +12,14 @@ on:
         description: How many problems may have an explanation in total. Empty means the limit in the code
         required: false
         type: string
+      trial_writers:
+        description: Compare models on one-line questions instead, such as opus:low,haiku:medium. Publishes nothing
+        required: false
+        type: string
+      trial_problems:
+        description: How many problems the comparison covers
+        default: '30'
+        type: string
 
 # One at a time, or two runs could each spend the last of the month's money.
 concurrency:
@@ -63,7 +71,7 @@ jobs:
         run: pnpm install --frozen-lockfile
         working-directory: code
       - name: Explain
-        if: env.HAS_KEY == 'true'
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -71,6 +79,17 @@ jobs:
         run: |
           set -o pipefail
           pnpm explain run --data ../data --wait 300 ${LIMIT:+--limit "$LIMIT"} |
+            tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Compare models on one-line questions
+        if: env.HAS_KEY == 'true' && inputs.trial_writers
+        working-directory: code
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WRITERS: ${{ inputs.trial_writers }}
+          PROBLEMS: ${{ inputs.trial_problems }}
+        run: |
+          set -o pipefail
+          pnpm explain questions trial --data ../data --wait 300 --writers "$WRITERS" --limit "$PROBLEMS" |
             tee -a "$GITHUB_STEP_SUMMARY"
       # Also after a failure: the record of what was spent must not be lost.
       - name: Commit
@@ -85,7 +104,7 @@ jobs:
             echo "Nothing changed."
             exit 0
           fi
-          if ! git diff --cached --quiet -- records/explanations; then
+          if ! git diff --cached --quiet -- records/explanations records/questions; then
             echo "published=true" >> "$GITHUB_OUTPUT"
           fi
           git config user.name 'github-actions[bot]'
