@@ -117,6 +117,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://exoplanet.eu/readme/>
 - **Kept here:** title, status, names, keys, star, period_days, method, year, published
 
+## Wikipedia’s pages on famous problem lists
+
+- **Credit:** Wikipedia contributors, “Hilbert’s problems”, “Smale’s problems”, “Thurston’s 24 questions” and “Simon problems”
+- **Home:** <https://en.wikipedia.org/wiki/Lists_of_problems>
+- **License:** CC-BY-SA-4.0. Facts only: numbers, whether solved, by whom and the year. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, by, years
+
 ## FDA
 
 - **Credit:** U.S. Food and Drug Administration, lists of accelerated approvals
@@ -198,6 +206,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.itis.gov/citation.html>
 - **Kept here:** title, part_of, status, updated
 
+## Kourovka Notebook
+
+- **Credit:** The Kourovka Notebook, eds. E. I. Khukhro and V. D. Mazurov, as recorded in UnsolvedMath
+- **Home:** <https://arxiv.org/abs/1401.0300>
+- **License:** CC-BY-4.0. The license of UnsolvedMath. The notebook has none, so only facts are stored: numbers, names, years and papers. Checked 2026-12-24
+- **Terms:** <https://huggingface.co/terms-of-service>
+- **Kept here:** title, posed_by, posed_in, solution
+
 ## Left to Solve
 
 - **Credit:** Left to Solve
@@ -245,6 +261,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://ngcc.dev/>
 - **License:** None stated. No license stated. Names, finding numbers, severities, dates and links only. No text of a finding. Checked 2026-12-24
 - **Kept here:** title, candidate, primitive, family, findings
+
+## Nobel Prize in Physics
+
+- **Credit:** Nobel Prize Outreach, nobelprize.org
+- **Home:** <https://www.nobelprize.org/prizes/physics/>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/>
+- **Kept here:** title, laureates, motivation, on, year
 
 ## Open Problems in Quantum Mechanics
 
