@@ -23,6 +23,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Two tables of the paper, version 2. Checked 2026-12-24
 - **Kept here:** formula, group, outcome, symmetry
 
+## arXiv
+
+- **Credit:** arXiv, through DataCite
+- **Home:** <https://arxiv.org>
+- **License:** CC0-1.0. Covers titles, authors and abstracts. Each paper has a license of its own, and we link to it. Checked 2026-12-24
+- **Terms:** <https://support.datacite.org/docs/datacite-data-file-use-policy>
+- **Kept here:** title, authors, posted, area, says
+
 ## ChronOntology
 
 - **Credit:** ChronOntology, German Archaeological Institute (DAI)
@@ -239,6 +247,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, author, cites, countries, family, flagged, name, note, order, year
 
+## MathOverflow
+
+- **Credit:** MathOverflow, and the person who asked each question
+- **Home:** <https://mathoverflow.net>
+- **License:** CC-BY-SA-4.0. Older questions are under version 2.5 or 3.0. Titles, names and links only, with credit, and never the text of a question. Checked 2026-12-24
+- **Terms:** <https://stackoverflow.com/legal/api-terms-of-use>
+- **Kept here:** title, asker, asker_url, asked, votes, areas
+
 ## NASA Exoplanet Archive
 
 - **Credit:** NASA Exoplanet Archive, operated by the California Institute of Technology under contract with NASA under the Exoplanet Exploration Program
@@ -419,6 +435,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://topp.openproblem.net/>
 - **License:** None stated. No license stated. Titles, the word for the status and links only. Checked 2026-12-24
 - **Kept here:** title, status
+
+## UK public bodies
+
+- **Credit:** Areas of Research Interest of UK public bodies, collected by Overton. Contains public sector information licensed under the Open Government Licence v3.0
+- **Home:** <https://ari.org.uk>
+- **License:** OGL-UK-3.0. Contains public sector information licensed under the Open Government Licence v3.0. Checked 2026-12-24
+- **Terms:** <https://help.overton.io/article/the-ari-org-uk-dataset/>
+- **Kept here:** title, department, published, subfield
 
 ## arXiv
 
