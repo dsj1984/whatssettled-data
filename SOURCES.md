@@ -16,7 +16,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://github.com/google-deepmind/formal-conjectures>
 - **License:** Apache-2.0. Lean code is Apache-2.0. Docstrings are CC BY 4.0, some CC BY-SA 4.0, and are not stored. Checked 2026-12-23
 - **Terms:** <https://github.com/google-deepmind/formal-conjectures/blob/main/README.md#licensing>
-- **Kept here:** title, category, collection, file, lean_name, negated, proofs, question, references, statement, subjects, variables
+- **Kept here:** title, category, collection, file, independent, lean_name, negated, proofs, question, references, statement, subjects, variables
 
 ## Left to Solve
 
