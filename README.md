@@ -2,7 +2,7 @@
 
 The public record behind [What's Settled](https://github.com/dsj1984/whatssettled),
 a registry of problems, claims and their verification status.
-It is updated twice a day.
+It is updated twice a day. Explanations are written once a day, when one is due.
 
 ## Layout
 
