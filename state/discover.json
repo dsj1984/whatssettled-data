@@ -58,8 +58,19 @@
   {
    "id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
    "reserved_usd": 2.0262379999999998,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-24T15:05:52.250Z",
+    "input_tokens": 166909,
+    "output_tokens": 6713,
+    "usd": 0.40094799999999997
+   },
    "submitted_at": "2026-12-24T14:45:31.640Z"
+  },
+  {
+   "id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
+   "reserved_usd": 2.0515239999999997,
+   "settled": null,
+   "submitted_at": "2026-12-24T15:06:20.001Z"
   }
  ],
  "cursors": {
@@ -2240,7 +2251,7 @@
   },
   {
    "abstract": "Lagarias (2006) pointed out that, under the Riemann hypothesis and the assumption that the nontrivial zeros are simple, there exists a system of linear ordinary differential equations whose solution gives the Riemann xi-function and its derivative. In this paper, we use Weil's explicit formula to construct this system explicitly without assuming the Riemann hypothesis. We then study the evolution in reverse, following this system from the Riemann xi-function back to its initial state, and determine how the behavior at the endpoint depends on whether the Riemann hypothesis holds. We also give several results on the motion and distribution of the zeros of the entire functions that arise in this process.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "35 pages, 2 figures",
    "paper_id": "arxiv:2612.17242",
    "problem_id": "P1584",
@@ -2276,7 +2287,7 @@
   },
   {
    "abstract": "Chase, Hunter and Tao proved that the analogue of Gilbreath's conjecture holds almost surely when the normalized prime gaps are replaced by independent geometric random variables (Cramér's model), and left aside Granville's refinement of that model, in which integers with a small prime factor are discarded before the random selection. In Granville's model the gaps are neither independent nor free of local obstructions. We prove that the analogue of Gilbreath's conjecture holds almost surely for the gap sequence of a single random set of Granville type, in the dyadic specification of Banks, started at the first block on which the model sieves by 2. The proof uses the tower machinery of Chase-Hunter-Tao with three new ingredients: a weighted form of their tower lemma that needs conditional escape from 2-separated sets only on a positive proportion of indices; an explicit formula for the law of a gap given all later elements of the set; and an elementary second-moment count showing that a positive proportion of sieve survivors have a pair of survivors at distance 2 nearby on both sides. No lower-bound sieve is used. We also describe the argument geometrically: adjoining an element at either end of a sequence folds a half-line along a diagonal of the array, as in Muney's work on extensions of Gilbreath sequences, and the proof shows that for a positive proportion of the gaps the folded point has two adjacent positions, each with conditional probability at least a constant multiple of the selection probability. In these terms we prove a stronger statement: almost surely, from some point on, the values of the next gap that keep the new diagonal entry in {0,1} form a full interval [0, sigma_n + 1], where sigma_n, the sum of the last antidiagonal of the array, is at least cn/log n after n gaps.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "22 pages, 6 figures. Ancillary files contain the programs for the numerical checks",
    "paper_id": "arxiv:2612.17568",
    "problem_id": "P2217",
@@ -2288,7 +2299,7 @@
   },
   {
    "abstract": "The Burning Number Conjecture states that every connected graph on $N$ vertices can be burned in at most $\\left\\lceil\\sqrt{N}\\right\\rceil$ rounds. We prove the conjecture for a family of trees that we call rakes. Such a tree consists of a path, called the spine, with paths of equal length, called teeth, that are attached to the spine at equally spaced vertices. Furthermore, we give an algorithm for constructing a burning sequence of at most $\\left\\lceil\\sqrt{N}\\right\\rceil$ rounds that runs in time $O(N)$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.17645",
    "problem_id": "P2051",
@@ -2300,7 +2311,7 @@
   },
   {
    "abstract": "How large a planar shape can turn a corner in a hallway of unit width? For each turning angle $0<θ<π$ we determine the maximum area among compact connected shapes and identify all shapes attaining it. The maximum area is smallest at $θ_c\\approx136.672^\\circ$, where exactly two shapes are optimal up to congruence; at every other angle the optimal shape is unique. Below $θ_c$ the optimal shape belongs to a family that contains Gerver's sofa at a right angle, where we recover Baek's theorem. Up to $φ^*\\approx68.908^\\circ$ only the inner corner of the hallway touches this sofa during the turn; beyond $φ^*$ the inner walls touch it too, in five phases, which reduce to three above about $109.721^\\circ$. Above $θ_c$ the optimal shape is a convex teardrop that comes out of the corner back first. The proof follows Baek's strategy: bound the area of every sofa by a quantity that depends concavely on its shape, and show that the proposed shape maximizes it. For obtuse angles the path of the inner corner can loop, and we show that the bound still holds using an exact formula for its concavity. For the teardrop we construct a new concave bound. Equality in each bound gives uniqueness. All inequalities are proved analytically, and the main theorem and every numbered result are formally verified in Lean 4.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "291 pages, 30 figures. Lean 4 formalization: https://github.com/jerryanunroj/sofa-lean",
    "paper_id": "arxiv:2612.17938",
    "problem_id": "P2282",
@@ -2312,7 +2323,7 @@
   },
   {
    "abstract": "We construct a left and right noetherian complex algebra whose Jacobson radical has a nonzero intersection of its powers, thereby disproving Jacobson's conjecture. The construction and proof were discovered by Claude Fable 5.2 using research notes generated with the assistance of ChatGPT-6 Astra.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "15 pages",
    "paper_id": "arxiv:2612.17947",
    "problem_id": "P2242",
@@ -2324,7 +2335,7 @@
   },
   {
    "abstract": "Let $\\mathcal{F}$ be a family of $r$-element subsets of an $n$-element set with no three pairwise disjoint members. We prove that $|\\mathcal{F}| \\le \\binom{n}{r} - \\binom{n-2}{r}$ for every $r$ and every $n \\ge 3r + 10\\sqrt{r}$, and for every $n \\ge 3r+1$ provided $r$ is sufficiently large; in both cases equality holds only for the families of all $r$-sets meeting a fixed pair of points. Together with Kleitman's theorem for $n=3r$, this settles the case of matching number two of the Erdős Matching Conjecture for all sufficiently large $r$. The previous best range for general $r$ was $n \\ge 5r-2$, due to Frankl. We also prove the $p$-biased version on its full range: if $\\mathcal{A}$ is a family of non-empty subsets of a finite set with no three pairwise disjoint members, then $μ_p(\\mathcal{A}) \\le 1-(1-p)^2$ for all $0<p\\le 1/3$, with equality only for the analogous two-point families. This settles a case of a conjecture of Csóka on optimal stakes in simultaneous bets. The proofs are based on an induction over coordinates in which a shifted family is described by the measures of its link and its deletion at the first coordinate; the inclusion between the two halves forced by shifting turns the influence of the next coordinate into a supermartingale. The induction is closed by explicit polynomial potentials, and the near-extremal range is handled by a spectral argument on the Johnson scheme together with a discrete induction on slices. The finitely many numerical inequalities on which the proofs rely are verified in exact integer arithmetic; the proofs of the main theorems have in addition been formalised in the Lean 4 proof assistant.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "35 pages. The certificate data, scripts and a copy of the Lean 4 formalization are in the ancillary files; the formalization is also at https://github.com/bence-muk/emc-three-disjoint. Also deposited at doi:10.5281/zenodo.25025071",
    "paper_id": "arxiv:2612.18564",
    "problem_id": "P1020",
@@ -2360,7 +2371,7 @@
   },
   {
    "abstract": "The Riemann hypothesis states that every nontrivial zero of the Riemann zeta function has real part one half. Von Koch showed in 1901 that the hypothesis holds exactly when the count of primes stays within about a square root of its expected value, and in 1905 Landau showed that a one-sided bound on a smoothed version of that count suffices. Levent Alpöge, along these lines, proved the hypothesis for Dirichlet $L$-functions entirely in Lean, and Michael Rubinstein's account of his argument for the zeta function derives the one-sided bound from a weighted sum over prime powers, averaged over all cyclic shifts of its weights on whole intervals. We show that a bound on the weighted sum at a single shift, at sample points whose gaps grow more slowly than the points themselves, already proves the Riemann hypothesis. We check every numbered result of the paper in Lean, leaving a proof of the bound on the weighted sum at one shift as the next step toward understanding Alpöge's proof of the Riemann hypothesis.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.19682",
    "problem_id": "P1584",
@@ -2372,7 +2383,7 @@
   },
   {
    "abstract": "We show that every factor $M$ of type $II$ or $III$ with separable predual contains a nonzero quasinilpotent contraction $T$ whose only invariant projections in $M$ are $0$ and $1$. In the finite case we place a weighted irrational rotation in a coarse hyperfinite subfactor. A trace inequality for the moduli of selected powers forces every invariant projection to belong to that subfactor. In the properly infinite case we use a single generator of the CAR algebra. We choose its representation so that conjugations by certain binary signs converge ultraweakly to a conditional expectation. Polynomial approximation at the two endpoints of the finite blocks then excludes additional invariant projections in the ambient factor.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "13 pages; A link for Lean4 formalization is available in the last page of the manuscript",
    "paper_id": "arxiv:2612.20029",
    "problem_id": "P2238",
@@ -2384,7 +2395,7 @@
   },
   {
    "abstract": "We construct a contraction on a separable infinite-dimensional complex Hilbert space with spectrum $\\{1\\}$ for which every nonzero vector is cyclic. This answers the invariant subspace question studied by Foiaş, Pearcy and Sz.-Nagy for contractions of spectral radius one. Brown, Chevreau and Pearcy proved that a contraction whose spectrum contains the unit circle has a nontrivial closed invariant subspace. We show that every nonempty proper compact subset of the circle occurs as the peripheral spectrum of a contraction with no such subspace. One can even require the interior spectrum to approach every point of the prescribed set nontangentially. The construction uses fractional integration to produce a quasinilpotent operator $Q$ with numerical range in an arbitrarily narrow sector. For every nonconstant holomorphic germ $f$ at zero, $f(Q)$ and $Q$ generate the same norm-closed unital algebra. Each scalar resolvent coefficient between nonzero vectors has infinite order along the positive real axis. We also construct a uniformly continuous contraction semigroup whose operators first admit nontrivial closed invariant subspaces at a prescribed positive time $τ$. We characterize the sets of positive times for which these operators share such a subspace.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "40 pages, submitted",
    "paper_id": "arxiv:2612.20257",
    "problem_id": "P2238",
@@ -2396,7 +2407,7 @@
   },
   {
    "abstract": "Shimorin characterized Brennan's conjecture by the boundedness on $A^2(\\mathbb D)$ of the operators $W_{φ,b}f=(φ')^b(f\\circφ)$ for every univalent self-map $φ$ of $\\mathbb D$ and every $-1<b<0$. We give a proof of this equivalence using Carleson squares. The forward implication uses Bertilsson's integral-means theorem. The Bergman embedding theorem and Hölder's inequality then show that it suffices to test boundedness along any fixed sequence $b_n\\downarrow-1$ in $(-1,0)$. For symbols that extend holomorphically across the closed disk and whose boundary critical points are simple and map into $\\mathbb D$, we also determine the operator-norm limit of the rescaled operators $(1+b)W_{φ,b}^{*}W_{φ,b}$ as $b\\downarrow-1$. The limit is a finite sum of rank-one operators formed from the Bergman kernels at the images of the boundary critical points.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "14 pages",
    "paper_id": "arxiv:2612.20435",
    "problem_id": "P2157",
@@ -2456,7 +2467,7 @@
   },
   {
    "abstract": "We prove that every second Neumann eigenfunction on a bounded simply connected Lipschitz domain in a complete orientable Riemannian surface of nonpositive Gaussian curvature has no interior critical point. Consequently, both its maximum and minimum are attained only on the boundary, thereby verifying the strict hot spots conjecture for this class of domains. The key step is to establish a strict two-multiplier inequality on the disk by combining a weighted orthogonality argument with Hörmander's weighted $L^2$ estimate. To overcome the lack of global $H^2$ regularity, we apply the inequality on scaled disks and use compactness only for the zero-boundary corrections.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "17 pages",
    "paper_id": "arxiv:2612.20931",
    "problem_id": "P2080",
@@ -2468,7 +2479,7 @@
   },
   {
    "abstract": "We construct a contraction on complex $\\ell^2$ whose matrix in the standard basis has strictly positive entries and whose only closed invariant subspaces are zero and the whole space. This answers the question of Abramovich, Aliprantis and Burkinshaw about positive operators on $\\ell^p$ for $p=2$. The spectrum is $[0,1]$ and is entirely continuous. For every integer $m\\ge1$, the diagonal entries of the $m$th power sum to one. A finite Markov chain creates two copies of the orthogonal complement of a fixed vector while preserving each original coordinate. By controlling matrix polynomials along a path of finite matrices, we also prescribe a strong-star limit and the limiting norms of polynomials in the operator and its adjoint. For irreducible nonnegative matrices of spectral radius one, we obtain a sharp finite trace criterion for approximation by coordinate compressions.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "34 pages. Submitted",
    "paper_id": "arxiv:2612.21359",
    "problem_id": "P2238",
@@ -2480,7 +2491,7 @@
   },
   {
    "abstract": "We derive a sharp bound on arithmetic modes of the connected two-torus amplitude in ensembles of two-dimensional conformal field theories. In a three-dimensional bulk description where disconnected fillings factorize, the bound applies to a projection of the wormhole amplitude. We study two compact bosons and tune a pair of charged scalars toward the Virasoro threshold. As the gap scale $λ$ closes, the leading coefficient of the connected double Mellin transform at $ρ/2$ and $\\barρ/2$ grows as $λ^{\\Reρ-1}$ for each nontrivial Riemann zero $ρ$. The Riemann hypothesis is equivalent to a common upper bound on these coefficients after a fixed normalization in the small-gap limit. For any finite nonempty set of such zeros, we choose positive probabilities so that the one-torus mean matches the full principal part of a reference theory at each selected pole and its conjugate. Precisely these modes saturate the bound. The limiting ratios of their unnormalized coefficients are independent of the ensemble weights. We derive the thermal crossover at two independent temperatures and illustrate the results with five theories. The equivalence with the Riemann hypothesis, the sharp bound and its saturation criterion have been formally verified in Lean 4.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "37 pages, 6 figures. Numerical data and scripts are included as ancillary files",
    "paper_id": "arxiv:2612.21475",
    "problem_id": "P1584",
@@ -2492,7 +2503,7 @@
   },
   {
    "abstract": "For a norm $\\|\\cdot\\|$ on $\\mathbb{R}^2$, let $U_{\\|\\cdot\\|}(n)$ denote the maximum number of unit distances determined by $n$ points. Matoušek asked whether the almost-linear bounds known for a typical planar norm also hold for a typical member of the family of $\\ell_p$ norms. We prove that, for all but countably many real exponents $p>1$, \\[ U_{\\ell_p}(n)\\leq\\left(\\frac12+o(1)\\right)n(\\log_2 n)^2. \\] In the other direction, for every $p>1$ we construct $n$ points determining \\[ Ω\\!\\left(n\\frac{\\log n\\,\\log\\log n}{\\log\\log\\log n}\\right) \\] unit distances, with absolute implied constants. Thus the family of $\\ell_p$ norms differs from a typical planar norm, for which the maximum is $(1-o(1))n\\log_2 n$. The upper bound combines the power-Schanuel theorem of Bays--Kirby--Wilkie with a coordinate-span estimate, a layered-hypercube theorem of Axenovich--Sagdeev, and an independent-direction argument. The lower bound is elementary and has no exceptional exponents.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.22898",
    "problem_id": "P90",
@@ -2504,7 +2515,7 @@
   },
   {
    "abstract": "A numerical semigroup S is almost-positioned if for all $s\\in \\N\\backslash S$ we have that $\\F(S)+\\m(S)+1-s\\in S$. In this note we give algorithmics for computing the whole set of almost-positioned numerical semigroup with fixed multiplicity and Frobenius number. Moreover, we prove Wilf's conjecture for this type of numerical semigroups",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.22934",
    "problem_id": "P2380",
@@ -2516,7 +2527,7 @@
   },
   {
    "abstract": "In 2021, Agler and McCarthy proposed a remarkable two-step program for proving the celebrated Krzyż conjecture. The first step, an entropy inequality for polynomials with all their zeros on the unit circle, was established by Lei and the author. We complete the program by establishing a quantitative full degree theorem. More precisely, if $f(z)=\\sum_{k=0}^{\\infty}a_kz^k$ is a singular inner function whose singular measure is supported on $m<n$ points, then $$ |a_n|\\le \\frac{2}{e}-\\frac{1}{15}\\left(1-\\frac{m}{n}\\right). $$ As a consequence, we prove the Krzyż conjecture in full generality and characterize all cases of equality. A Lean 4 formalization of the main results is also provided.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "v2: add Lean 4 formalization; v1: 27 pages, 3 figures. All comments are welcome!",
    "paper_id": "arxiv:2612.21364",
    "problem_id": "P1340",
@@ -2528,7 +2539,7 @@
   },
   {
    "abstract": "The Erdős Matching Conjecture states that any family $\\mathcal F\\subset {[n]\\choose k}$ with no $s$ pairwise disjoint sets has size at most $\\max\\{{sk-1\\choose k},{n\\choose k}-{n-s+1\\choose k}\\}$. In this paper, we prove it for $n\\ge n_0$ and all values of $s,k.$",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.23446",
    "problem_id": "P1020",
@@ -2540,7 +2551,7 @@
   },
   {
    "abstract": "For every sufficiently large integer $d$, we construct a finite binary concept class $\\mathcal{H}$ of VC dimension $d$ whose recursive teaching dimension and non-clashing teaching dimension are both $Ω(d^2)$; in fact, every concept in $\\mathcal{H}$ has teaching dimension $Ω(d^2)$. Moreover, every stable sample compression scheme for $\\mathcal{H}$, even an improper one, must retain $Ω(d^2)$ examples, whereas $\\mathcal{H}$ admits a proper labeled sample compression scheme of total size $O(d)$ and an improper unlabeled sample compression scheme of size $O(d)$. These results refute the conjectures of Simon and Zilles (2015), revisited by Compton et al. (2025), and of Kirkpatrick et al. (2019) and Simon (2023) that recursive teaching dimension and non-clashing teaching dimension, respectively, are bounded linearly by the VC dimension. In particular, they show that the quadratic upper bounds of Hu et al. (2017) and Kirkpatrick et al. (2019) are optimal up to universal constant factors. Our results also refute the stable variant of the sample compression conjecture and establish a quadratic separation between stable and unrestricted sample compression. Whether every binary concept class of VC dimension $d$ admits a stable sample compression scheme of size $O(d^2)$ remains open.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.23478",
    "problem_id": "P2115",
@@ -2552,7 +2563,7 @@
   },
   {
    "abstract": "We prove the Erdős matching conjecture whenever $s$ exceeds an absolute constant, determining all maximum-sized families of $k$-subsets of an $n$-set with no $s+1$ pairwise disjoint members.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.23585",
    "problem_id": "P1020",
@@ -2564,7 +2575,7 @@
   },
   {
    "abstract": "The $n$-dimensional real Jacobian conjecture, formulated by Randall in 1983, claims that if a polynomial map $F=\\left(f_1,\\ldots ,f_n\\right):\\mathbb{R}^n\\rightarrow\\mathbb{R}^n$ satisfying $\\det DF\\left(\\mathbf{x}\\right)\\neq0$ for all $\\mathbf{x}\\in\\mathbb{R}^n$ is injective. However, Pinchuk gave a counterexample for the two-dimensional. Afterwards, Sabatini provided an essential dynamical tool to study the two-dimensional real Jacobian conjecture, that is, the dynamical condition of global injectivity. This paper is divided into two parts. Firstly, we introduce the generalized Hamiltonian vector field to extend the Sabatini's result to the $n$-dimensional. Namely, $F$ is injective if and only if each energy level of the corresponding generalized Hamiltonian vector field is a compact, connected, smooth hypersurface, and it bounds a bounded open set containing the origin. Secondly, we investigate the counterexamples for the two-dimensional real Jacobian conjecture from the dynamical systems point of view. The Pinchuk map considered by Campbell has at most two centers for its dynamical characteristics. We provide a new counterexample whose dynamical characteristics have $N$ centers for any given $N\\in\\mathbb{N}^+$. Moreover, we obtain a uniform upper bound on the number of centers for the family of all counterexamples of any given degree.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.24134",
    "problem_id": "P2241",
@@ -2575,44 +2586,8 @@
    "title": "On dynamical structures of the real Jacobian conjecture"
   },
   {
-   "abstract": "Every smooth homotopy four-sphere can be obtained by cutting $S^4$ along an integral homology three-sphere and regluing by a free involution. We choose the two pieces to be $P$ and $-Q$, where $P$ and $Q$ are homeomorphic contractible Stein domains which are nondiffeomorphic in either orientation. More generally, given $S^4=Σ_0,Σ_1,\\ldots,Σ_{m-1}$, we realize these spheres in the prescribed order by the powers of a generator of a free $\\mathbb{Z}_m$-action on the common boundary. The $m$ gluings are inequivalent under diffeomorphisms of the two pieces, even when every $Σ_k$ is standard. Under the geometric and analytic hypotheses specified for the construction of Alpöge-Claude, we can prescribe exactly which powers give spheres admitting no metric of nonnegative scalar curvature. For a fixed gluing, we characterize a prescribed connected-sum inverse by the exterior of a system of disks bounded by the dual attaching link. In particular, the gluing is standard if and only if the residual exterior admits a Stein structure compatible with its orientation for some such disk system. We also embed a fixed braided Stein domain smoothly in a pair of absolutely exotic Mazur-type manifolds. Enlarging this domain by an invertible homology cobordism gives homeomorphic complements which remain nondiffeomorphic after forgetting the boundary markings. We realize the marked torus filling by two surgeries on braided tori in the standard four-sphere. Under the geometric and analytic hypotheses above, its puncture is an exotic four-ball obtained also by regluing along a homology sphere in the standard four-ball.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "48 pages, 9 figures",
-   "paper_id": "arxiv:2612.24357",
-   "problem_id": "P1582",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Absolutely Exotic Stein Domains and the Smooth Four-Dimensional Poincaré Conjecture"
-  },
-  {
-   "abstract": "Let \\(ω(n)\\) denote the number of distinct prime divisors of \\(n\\). We prove that the unitary Möbius function \\(g(n)=(-1)^{ω(n)}\\) generates a symbolic system with topological entropy \\(\\log 2\\). The proof uses the sign changes induced by division at a prime-square multiple and is independent of Chowla's conjecture.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "5 pages",
-   "paper_id": "arxiv:2612.24742",
-   "problem_id": "P2167",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Topological Entropy of the Unitary Möbius Function"
-  },
-  {
-   "abstract": "We introduce the Nahm vertex operator algebra associated with an ordered pair of simply-laced simple Lie algebras as a generalization of parafermions. We show that the Nahm VOA associated with the pair $(\\mathfrak{g},\\mathfrak{sl}_n)$ gives the parafermion VOA $K(\\mathfrak{g},n)$. We prove that all Nahm VOAs are unitary and strongly rational. As an application, we prove the modularity conjecture for generalized Nahm sums attached to all ordered pairs of Dynkin diagrams including tadpoles.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "25 pages",
-   "paper_id": "arxiv:2612.25021",
-   "problem_id": "P2279",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Generalized parafermion and modularity of Nahm sums"
-  },
-  {
    "abstract": "We propose an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions and finite-order Hecke $L$-functions over number fields. The argument combines a covolume comparison inspired by Alpöge's construction for RH and Dirichlet GRH with OpenAI's adelic comparison and spectral geometry of tensors.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "Comments are welcome. This paper grew out of the author's earlier attempts to prove the extended Riemann hypothesis for all number fields. The argument is inspired by OpenAI's ERH proof. Lean formalization of this paper is in progress",
    "paper_id": "arxiv:2612.21460",
    "problem_id": "P1584",
@@ -2623,40 +2598,16 @@
    "title": "An alternative proof of the extended Riemann hypothesis for Dedekind zeta functions"
   },
   {
-   "abstract": "Thomassen conjectured that every Hamiltonian graph of minimum degree at least three has an edge whose deletion and contraction both preserve Hamiltonicity. We disprove the conjecture. For each integer $n\\geq 98$ we construct a 3-connected triangle-free graph on $n$ vertices with a unique Hamilton cycle and no cycle of length $n-1$. All degrees are three or four, and at most ten vertices have degree four. The longest cycle distinct from the Hamilton cycle has length $n-2$. We also obtain examples of girth five for every $n\\geq 488$. The proof reduces the cycle conditions to path counts in two graphs, each obtained from a path by adding seven edges.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "7 pages, 3 figures. Includes a Python verifier and two edge lists as ancillary files",
-   "paper_id": "arxiv:2612.25268",
-   "problem_id": "P2037",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Counterexamples to Thomassen's conjecture on Hamiltonian edge deletion and contraction"
-  },
-  {
    "abstract": "We establish a unified sieve-theoretic, spectral, and cohomological framework for the Twin Prime Conjecture discharging the equidistribution barrier unconditionally at fixed shift $2h=2$ and resolving both barriers across almost all shifts in one Chen--Möbius architecture. Pairing Chen's double sieve at $(z,y)=(x^{1/9},x^{37/100})$ with $\\frac{1}{2}(1-μ(p+2))$ and coupling Bombieri--Friedlander--Iwaniec ($θ=\\frac{4}{7}$) with Bombieri--Vinogradov ($θ=\\frac{1}{2}$) across $Q_*=x^{2/7-4η}$ yields $π_2(x)\\ge\\frac{1}{2}(M_{\\mathrm{Chen}}(x)-T_{\\mathrm{rem}}^{\\mathrm{Pareto}}(x))-O_A(x(\\log x)^{-A})$ with $M_{\\mathrm{Chen}}(x)\\ge 0.1538\\,\\mathfrak S_2 x(\\log x)^{-2}$. Here $T_{\\mathrm{rem}}^{\\mathrm{Pareto}}(x)$ excises $dr\\le 2x^{1/2-4η}$ and a finite-shell Iwaniec Pareto envelope penetrating down to $s>x^{3/7+5.25η}$ and up to $P^+(d)\\le x^{1/14-6η}$. With zero unproven distribution exponent, we weaken $\\mathrm{H}_{\\mathrm{SC}}$ to the logarithmic-gap criterion $\\mathrm{H}_{\\mathrm{SC}}^{\\mathrm{gap}}$ (pointwise, smooth-Mellin, Cesàro, and logarithmic averages), prove its logical minimality for $O_A(x(\\log x)^{-A})$ bounds, and refute it on a parity model equidistributed to $θ=1-\\varepsilon$. We prove joint signed compression, squareful-radical annihilation, Rosser--Iwaniec Buchstab boundary localization, divisor-density obstructions ($nΔ(n)\\le R$), and model localization to $r>x^{0.035}$; across almost all $h\\le H$, parity cancels for $H\\ge x^{11/14+\\varepsilon}$. Finally, proving self-containedly all inputs from our five-paper Kloosterman--monodromy series, we establish a composite $\\mathrm{SL}_4$ fourth moment, four-region semi-smooth Type~$\\mathrm{I}_3$/III equidistribution ($θ_{\\min}=\\frac{14}{27}$), Dickman collapse, $\\mathcal D_{\\mathrm{hyb}}$, and Type~II obstructions.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "55 pages, 5 tables",
    "paper_id": "arxiv:2612.25640",
    "problem_id": "P2368",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "name",
    "stage": "read",
    "title": "On the Proof of the Twin Prime Conjecture"
-  },
-  {
-   "abstract": "A $3$-connected graph is a brick if the deletion of any two distinct vertices leaves a graph with a perfect matching. A brick $G$ is minimal if $G-e$ is not a brick for any edge $e$ of $G$. Lovász conjectured that every minimal brick has two adjacent vertices of degree three. We confirm the conjecture in this paper.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "arxiv:2612.25806",
-   "problem_id": "P2265",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A proof of Lovász's conjecture on minimal bricks"
   },
   {
    "abstract": "We prove the Erdős matching conjecture for every fixed $k\\ge3$, all sufficiently large $s$, and every $n\\ge k(s+1)$. In this range, the maximum number of edges in an $n$-vertex $k$-uniform hypergraph containing no $s+1$ pairwise disjoint edges is \\[ \\max\\left\\{ \\binom{k(s+1)-1}{k}, \\binom nk-\\binom{n-s}{k} \\right\\}, \\] and every extremal family consists either of all $k$-sets meeting a fixed $s$-set or of all $k$-sets contained in a fixed $(k(s+1)-1)$-set. We also establish uniform cover--clique stability across the transition between these two constructions. The proof is driven by the resolution of a conjecture of Łuczak, Mieczkowska and Šileikis on the maximum tail probability of sums of nonnegative independent and identically distributed random variables. Specifically, for every integer $k\\ge1$ and every real $0\\le x\\le1/k$, we prove \\[ \\sup_{\\mathbb{E} X_1\\le x}\\Pr(X_1+\\cdots+X_k\\ge1) =\\max\\{1-(1-x)^k,(kx)^k\\}, \\] where the supremum is taken over all nonnegative i.i.d. random variables $X_1,\\ldots,X_k$. We also determine the supremum and characterize all maximizing Borel distributions for every $k\\ge1$ and $x\\ge0$.",
@@ -2672,38 +2623,53 @@
   },
   {
    "abstract": "For a graph $G$, let $ν(G)$ and $τ(G)$ denote the maximum number of edge-disjoint triangles in $G$ and the minimum size of an edge set intersecting every triangle of $G$, respectively. In 1981, Tuza conjectured that $τ(G)\\le 2ν(G)$ for every graph $G$. In this paper, we prove that $τ(G)\\le \\frac65ν(G)$ for every complete 4-partite graph $G$ with $|V(G)|\\geq 6$. Moreover, the constant $\\frac{6}{5}$ is best possible, with equality attained by $K_{2,2,2,1}$ and $K_{3,3,3,1}$.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "16 pages, 5 tables",
    "paper_id": "arxiv:2612.26692",
    "problem_id": "P2367",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "In this paper, we prove that $τ(G)\\le \\frac65ν(G)$ for every complete 4-partite graph $G$ with $|V(G)|\\geq 6$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "On Tuza's conjecture for complete 4-partite graphs"
   },
   {
    "abstract": "We establish an additive energy estimate for squares in arithmetic progressions. As an immediate consequence, every arithmetic progression of length $N$ contains at most $O_ε(N^{\\frac{1}{2}+ε})$ squares. This gives a direct proof (without any $abc$ input) of Rudin's conjecture up to $N^ε$-losses.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "12 pages",
    "paper_id": "arxiv:2612.27034",
    "problem_id": "P2324",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "every arithmetic progression of length $N$ contains at most $O_ε(N^{\\frac{1}{2}+ε})$ squares. This gives a direct proof (without any $abc$ input) of Rudin's conjecture up to $N^ε$-losses.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A note on additive energy for squares in arithmetic progressions"
   },
   {
    "abstract": "We prove the rainbow Erdős matching conjecture (REMC) whenever $k+t$ is sufficiently large. We show that there is an absolute constant $K$ such that for all integers $k,t\\ge2$ with $k+t\\ge K$ and all $n\\ge kt$, if $\\mathcal{F}_1,\\ldots,\\mathcal{F}_t\\subseteq\\binom{[n]}k$ have no rainbow matching, then $\\min_i|\\mathcal{F}_i|\\le\\max\\{\\binom{kt-1}k,\\binom nk-\\binom{n-t+1}k\\}$. We characterise all equality cases and, for $t\\ge3$, establish uniform linear stability of REMC. Taking all colours equal gives the Erdős matching conjecture with the same threshold. As a consequence, both conjectures hold for all but finitely many triples $(n,k,t)$.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.27190",
    "problem_id": "P1020",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Taking all colours equal gives the Erdős matching conjecture with the same threshold. As a consequence, both conjectures hold for all but finitely many triples $(n,k,t)$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "On the Erdős matching conjecture and its rainbow version"
   },
   {
@@ -2732,7 +2698,7 @@
   },
   {
    "abstract": "Herzog and Schönheim conjectured in 1974 that in every partition of a group into at least two cosets of subgroups, two of the cosets come from subgroups of the same index. We prove the conjecture for every finite almost simple group; for socles $PΩ_8^+(p^f)$ with $p$ odd and $f \\geq 60$ the proof uses Menon's unrefereed preprint on solvable groups. The proof is a reduction through a normal subgroup $N$: if $G/N$ satisfies the conjecture and $κ(G/N)\\cdot(\\mathscr{J}(N)-1)<1$, where $κ$ is the number of subgroup indices and $\\mathscr{J}$ the sum of their reciprocals, then $G$ satisfies the conjecture. We apply this criterion and two refinements of it with $N$ the socle, using the classification of finite simple groups, the bounds of Garonzi and Margolis on $\\mathscr{J}(S)$, and computations in GAP for the socles of order at most $10^7$ and for 18 larger ones. The second refinement also proves the conjecture for every extension of a nonabelian finite simple group by a group of prime-power order.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "29 pages. Code, data and Lean proofs: https://github.com/glwhart/herzog-schoenheim-almost-simple",
    "paper_id": "arxiv:2612.23369",
    "problem_id": "P274",
@@ -2743,51 +2709,58 @@
    "title": "The Herzog-Schönheim conjecture for almost simple groups"
   },
   {
-   "abstract": "Let $f=\\sum_{n\\geq1}a_f(n)q^n$ be a normalized cuspidal Hecke eigenform of level one and weight $2w$. We prove Zagier's conjecture that the central period of $f$ is nonzero when $w$ is even. More precisely, we show that $L(f,w)>0$. We also specify three quadratic twists whose central values are positive for every such eigenform: those of discriminants $5,13,29$ for even $w$ and $-3,-11,-19$ for odd $w$. If the parity of $w$ is given, the ratios of the second and third central values to the first determine both $w$ and $f$. If $d_0,d_1,d_2$ are the three conductors in this order, multiplying these ratios by $\\sqrt{d_0/d_1}$ and $\\sqrt{d_0/d_2}$, respectively, gives two elements that generate the Hecke field of $f$. For two forms with weights $2w$ and $2w'$, where $w\\equiv w'\\pmod2$, we compare the two central-value ratios under a common $2$-adic embedding. The minimum valuation of their differences is one more than the infimum of the valuations of the differences $n^{-w}a_f(n)-n^{-w'}a_{f'}(n)$ over positive odd $n$, with the valuation normalized by $v(2)=1$. This infimum is attained at $n=3$ or $5$. The proof uses the reduction modulo a prime above $2$ of Fourier series supported on individual residue classes of half-integral weight Fourier coefficients.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "15 pages",
-   "paper_id": "arxiv:2612.28377",
-   "problem_id": "P2128",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Zagier's central period conjecture and determination of eigenforms by fixed quadratic twists"
-  },
-  {
    "abstract": "We give two alternative proofs of Artin holomorphy and the extended Riemann hypothesis for Dedekind zeta functions and finite-order Hecke $L$-functions. Both use an interval inequality for Frobenius correlations that we derive from OpenAI's tensor theory. In the first proof, Gaussian tests place the nontrivial zeros of Dedekind zeta functions on the critical line, and a nonnegative character test rules out poles of the individual Artin factors there. In the second, positivity of a Laplace transform gives the critical line, and a two-phase residue calculation rules out poles on it. We also give a mean square criterion for holomorphy in terms of Dirichlet coefficients. For a totally real $A_5$-extension of $\\mathbb{Q}$, we determine which of the two degree-three Artin $L$-functions vanishes at each of the first $92$ conjugate pairs of nontrivial zeros of their product.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "Comments are welcome. Interestingly, this paper provides another proof of ERH via Frobenius correlations, more details, see a companion paper here: https://hexagonmath.org/2612.02752v1",
    "paper_id": "arxiv:2612.28560",
    "problem_id": "P1584",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give two alternative proofs of Artin holomorphy and the extended Riemann hypothesis for Dedekind zeta functions and finite-order Hecke $L$-functions.",
+    "statement_ids": [
+     "S4504",
+     "S4505",
+     "S4506"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications"
   },
   {
    "abstract": "We show that the Borsuk conjecture holds for subsets of the vertices of the cube $\\{-1,0,1\\}^n$ in dimensions $7$ and $8$: every subset with at least two points can be partitioned into $n+1$ parts of smaller diameter. Previously this was known for $n\\le 6$. For every squared diameter and every number of zero coordinates of a vertex of the set we construct a finite family of supersets that covers all relevant sets up to isometries of the cube, and verify by computer that the diameter graphs of these supersets are $(n+1)$-colourable. For $n=8$ the hardest cases are split according to the type of a diametral edge at a vertex with the fewest zero coordinates and are solved by a parallel cube-and-conquer enumeration with the SAT solver kissat and a local search; all colourings are checked independently.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.29020",
    "problem_id": "P505",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We show that the Borsuk conjecture holds for subsets of the vertices of the cube $\\{-1,0,1\\}^n$ in dimensions $7$ and $8$: every subset with at least two points can be partitioned into $n+1$ parts of smaller diameter.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The Borsuk Problem for Subsets of the Vertices of the {-1, 0, 1}-Cube in Dimensions 7 and 8"
   },
   {
    "abstract": "We show that the Borsuk conjecture holds for subsets of the vertices of the cube $\\{-1,0,1\\}^n$ in dimensions $7$ and $8$: every subset with at least two points can be partitioned into $n+1$ parts of smaller diameter. Previously this was known for $n\\le 6$. For every squared diameter and every number of zero coordinates of a vertex of the set we construct a finite family of supersets that covers all relevant sets up to isometries of the cube, and verify by computer that the diameter graphs of these supersets are $(n+1)$-colourable. For $n=8$ the hardest cases are split according to the type of a diametral edge at a vertex with the fewest zero coordinates and are solved by a parallel cube-and-conquer enumeration with the SAT solver kissat and a local search; all colourings are checked independently.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.29020",
    "problem_id": "P2154",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We show that the Borsuk conjecture holds for subsets of the vertices of the cube $\\{-1,0,1\\}^n$ in dimensions $7$ and $8$: every subset with at least two points can be partitioned into $n+1$ parts of smaller diameter.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The Borsuk Problem for Subsets of the Vertices of the {-1, 0, 1}-Cube in Dimensions 7 and 8"
   },
   {
@@ -2804,7 +2777,7 @@
   },
   {
    "abstract": "We provide a motivated explanation of the recent negative solution to the invariant subspace problem, which constructs a bounded linear operator on a Hilbert space with no non-trivial closed invariant subspaces. Our exposition focuses on the intuition and the strategic choices behind the construction.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "35 pages, 2 figures. Some corrections and additions",
    "paper_id": "arxiv:2612.21477",
    "problem_id": "P2238",
@@ -2816,55 +2789,24 @@
   },
   {
    "abstract": "We prove the Marcus--de Oliveira determinantal conjecture for every pair of real normal matrices of order four. Whenever at least one matrix has a nonreal eigenvalue, we prove that one set of nonnegative permutation weights represents all squared moduli of minors of the transition matrix between conjugation-compatible eigenbases. These weights depend only on the transition matrix. The proof combines conjugation symmetry with Holden's signed determinant formula and Drury's description of the cone of permutation incidence functions. A block calculation treats the case of two nonreal conjugate pairs in each spectrum. Fiedler's theorem covers the case of two real spectra.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "12 pages. A complete proof of the Marcus-de Oliveira conjecture for pairs of real normal 4x4 matrices",
    "paper_id": "arxiv:2612.28466",
    "problem_id": "P2182",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Marcus--de Oliveira determinantal conjecture for every pair of real normal matrices of order four.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A Proof of the Marcus-de Oliveira Conjecture for Real Normal Matrices of Order Four"
   },
   {
-   "abstract": "A sequence of letters is transmitted in parallel over several coloring channels. Each channel passes the letters in a prescribed subset of the alphabet and deletes the others. We study a fundamental problem concerning the capacity of coloring channels. Given $t$ coloring channels, each defined by a subset of size $k$ of a fixed alphabet, what is the maximum possible capacity, and which families of coloring channels attain it? We first establish a connection between the capacity of a family of coloring channels and the independence polynomial of its pairs graph via trace monoids. Using this connection, we determine the exact capacities of several families of coloring channels, including cycles of arbitrary length and sunflowers with petals of arbitrary sizes. We show that, for $t$ channels of prescribed sizes $2\\le k_i\\le K$, a sunflower with a core of size one is the unique optimal family up to a permutation of the alphabet whenever $t\\ge\\max\\{2^{14},2^{K-1}\\}$ and the alphabet contains at least $1+\\sum_{i=1}^t(k_i-1)$ letters. In particular, for each fixed channel size, this proves the sunflower conjecture of Bariffi et al.~ \\cite[Conjecture~VII.14]{BCWY26} for all sufficiently large numbers of channels. For three channels of equal size, we determine the maximum capacity over every admissible alphabet by comparing at most seven explicitly specified polynomials. We also identify parameter ranges in which incomplete pairwise balanced designs attain the upper bound obtained from the graph of covered pairs.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "arxiv:2612.29650",
-   "problem_id": "P20",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "On the Maximum Capacity of Coloring Channel Sequences"
-  },
-  {
-   "abstract": "The spectral approach to the Riemann hypothesis, whereby one attempts to establish its validity by proving the reality of the eigenvalues of an operator on Hilbert space, is known as the Hilbert-Pólya programme. This programme typically suffers from the problem that once the quantisation condition is imposed, eigenfunctions associated with nontrivial zeros of the zeta function off the critical line, if they existed, are taken outside of the Hilbert space. Hence even if the reality of the eigenvalues in that Hilbert space is established, the result offers little information on the validity of the Riemann hypothesis. Here, an alternative formulation that does not suffer from this problem is developed, based on the Hilbert space of entire functions over the classical phase space viewed as a complex plane. A quantisation condition is found such that the Riemann hypothesis holds if and only if a PT-symmetric Hamiltonian on a closed Hilbert subspace spanned by coherent states centred at nontrivial zeros of the zeta function has real eigenvalues.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "5 pages, no figure",
-   "paper_id": "arxiv:2612.31091",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Zeta annihilation operator on phase space and the Riemann zeros"
-  },
-  {
-   "abstract": "We prove that every bounded solution $U$ of the fractional Allen--Cahn equation $(-Δ)^{s} U = U - U^{3}$ in $\\mathbb{R}^{8}$ with $\\partial_{x_{8}}U > 0$ is one-dimensional when $1/2 \\leq s < 1$. The proof relies on a classification result in one lower dimension, which we also establish: every bounded stable solution of the equation in $\\mathbb{R}^{7}$ is either one of the constants $\\pm 1$ or a~one-dimensional layer.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "arxiv:2612.31096",
-   "problem_id": "P2061",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The fractional De Giorgi conjecture in dimension eight for $1/2\\leq s<1$"
-  },
-  {
    "abstract": "Toughness measures how a graph falls apart when vertices are deleted. For a graph $G$, let $c(G)$ be the number of components of $G$. For a real number $t\\ge0$, a graph $G$ is $t$-tough if $|S|\\ge t\\,c(G-S)$ for every vertex set $S$ whose deletion leaves at least two components. Every Hamiltonian graph is $1$-tough. As a converse, Chvátal conjectured in 1973 that there is a constant $t_0$ such that every $t_0$-tough graph on at least three vertices is Hamiltonian. We prove Chvátal's conjecture. In fact, every $10^{29}$-tough graph on at least three vertices is Hamilton-connected. Bondy's metaconjecture states that almost every nontrivial condition implying Hamiltonicity also implies pancyclicity, apart from a simple family of exceptional graphs. Brandt showed that graphs of arbitrarily large toughness need not even be weakly pancyclic. Brandt, Faudree and Goddard pointed out that a positive answer to Chvátal's conjecture would make toughness a striking exception to Bondy's metaconjecture. If we allow the toughness to depend on a parameter $\\varepsilon$, it does give a partial form of pancyclicity. For every $0<\\varepsilon\\le1$, every $(10^{64}/\\varepsilon)$-tough graph on $n\\ge3$ vertices has cycles of every length from $\\max\\{3,\\lceil\\varepsilon n\\rceil\\}$ to $n$ through any prescribed edge. For cycles through a prescribed edge, the order $1/\\varepsilon$ of the toughness is best possible up to a constant factor. Even without a prescribed edge, the toughness must depend on $\\varepsilon$: for every fixed $t$ there is an $\\varepsilon>0$ such that there exist Hamiltonian $t$-tough graphs of arbitrarily large order $n$ with a cycle of length $\\varepsilon n$ but no cycle of length $\\ell$ for $\\varepsilon n<\\ell\\le2\\varepsilon n$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "87 pages",
    "paper_id": "arxiv:2612.22466",
    "problem_id": "P2056",
@@ -2876,19 +2818,24 @@
   },
   {
    "abstract": "For a numerical semigroup $S$ with multiplicity $m$, conductor $c$ and depth $q=\\lceil c/m\\rceil$, Eliahou's number $W_0(S)$ is a lower bound for the Wilf number $W(S)=e\\,n-c$. It is nonnegative for $q\\le3$ but can be negative at depth four. We study depth four when every left primitive element other than $m$ lies in $(m,c-2m)$, the first of Eliahou's levels. Write $A$ for the number of minimal generators in $[c,c+m)$. In the examples of Eliahou and Fromentin with $W_0<0$, the left primitive elements other than $m$ lie in the upper half $[(c-m)/2,\\,c-2m)$ of this interval. For all such semigroups we prove $W_0+A\\ge x-1$, where $x+1$ is the number of left primitive elements. We then prove an exact identity that writes $W_0$ through the carries of sums of left primitive elements, for first-level profiles in every depth $q\\ge3$. It yields $W_0\\ge0$ on an interval that is longer than Eliahou's by the factor $(q-1)/(q-2)$, and, at depth four, when at most one left primitive element lies in the upper half, or exactly two under a mild condition. A closed formula for $W_0$ at depth four shows that $W_0<0$ with a left primitive element in the lower half needs at least five left primitive elements, and this bound is attained.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.31370",
    "problem_id": "P2380",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "It yields $W_0\\ge0$ on an interval that is longer than Eliahou's by the factor $(q-1)/(q-2)$, and, at depth four, when at most one left primitive element lies in the upper half",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Eliahou's number and Wilf's conjecture at depth four: the first level"
   },
   {
    "abstract": "We establish an extension of the classical Nyman--Beurling criterion for the Riemann Hypothesis to the setting of Lorentz spaces. For every $r \\in (1,2]$ and $1 < p < \\infty$, we show that the non-vanishing of the Riemann Zeta-function $ζ(s)$ in the open half-plane $\\Re(s) > 1/r$ is equivalent to the density of the constant function $1$ in the closure of the Beurling class $C$ in the weak Lorentz topology $L^{r,\\infty}(0,1)$ as well as in the strong Lorentz topology $L^{r,p}(0,1)$. At the endpoint space $L^{r,1}(0,1)$, density corresponds to non-vanishing in the closed half-plane $\\Re(s) \\ge 1/r$; in particular, $1$ never belongs to the closure of $C$ in $L^{2,1}(0,1)$. The proof combines Köthe duality for Lorentz spaces with Beurling's classical theorem in $L^p$ and a Tauberian argument adapted to Lorentz spaces. We also report numerical computations of the strong and weak norms of the Báez-Duarte error function for $n$ up to $65536$ and $p \\in \\{1.5, 1.6, 1.75, 1.8\\}$, and discuss the relation with the Báez-Duarte distance.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.21368",
    "problem_id": "P1584",
@@ -2900,7 +2847,7 @@
   },
   {
    "abstract": "We study a one-parameter family $\\mathtt {PF}^{(m)}$ of hyperpfaffians of tensors of order $mk$, defined by an alternating sum over $k$-tuples of permutations with increasing blocks of size $m$. It interpolates between the Cayley hyperdeterminant ($m=1$) and the hyperpfaffian of Barvinok ($k=1$), and contains the Pfaffian as a special case. Using the Grassmann--Berezin calculus, we prove a hyperminor formula and a Laplace-type expansion for $\\mathrm{PF}^{m}$. Evaluated on the fundamental antisymmetric tensor, $\\mathrm{PF}^{m}$ counts, with signs, the semi-Latin squares of type $(m,k)$. This generalizes a theorem of Gherardelli and places the Alon--Tarsi conjecture inside a family of conjectures indexed by $m$. We study the combinatorics of the hyperpfaffian minors in order to investigate this generalized version of the Alon--Tarsi conjecture.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.21942",
    "problem_id": "P2022",
@@ -2911,100 +2858,61 @@
    "title": "Hyperpfaffians of fundamental antisymmetric tensors and the Alon--Tarsi conjecture"
   },
   {
-   "abstract": "We formalize in Lean 4 a lower bound for a weighted M\"obius sum in a short-divisor approach to Goldbach's conjecture. For every even integer $n>50{,}000$, set $q(n)=\\lfloor n^{1/4}\\rfloor$ and $D(n)=\\lfloor\\sqrt{\\lfloor n/q(n)\\rfloor}\\rfloor$. We prove $-\\sum_{1\\le d\\le D(n), \\gcd(d,n)=1}μ(d)\\log d/φ(d)>1$. For $D<2^{20}$ we use finite arithmetic certificates. For larger cutoffs a Dirichlet convolution reduces the bound to explicit estimates for $\\sum_{d\\le x}μ(d)/d$. The proof for $D(n)\\le 10^{10}$ uses Mertens and Chebyshev certificates and covers every even integer from $50{,}002$ to $4.64\\times10^{26}$. For the full range we also use a port of an external Lean proof of the Riemann hypothesis. The resulting declaration has no unproved hypotheses. Lean reports only the axioms of propositional extensionality, classical choice and quotient soundness. We extensionality, classical choice and quotient soundness. We describe the transfer estimates, the exact integer checks and the scope of the source and kernel replays. The result establishes the main-term inequality H1. The prime distribution estimate required by the reduction remains open in this approach.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "19 pages, 1 figure, 2 tables. Lean 4 formalization with Mathlib. Source code and verification materials available at https://github.com/weishuyue/Goldbach-H1-Lean and archived at https://doi.org/10.5281/zenodo.25423772",
-   "paper_id": "arxiv:2612.32446",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction"
-  },
-  {
-   "abstract": "Let $ω^*(n)$ count the primes $p$ for which $p-1$ divides $n$. Fan and Pomerance conjectured that for every fixed integer $k\\ge2$, there is a constant $C_k>0$ such that \\[ \\sum_{n\\le x}ω^*(n)^k\\sim C_kx(\\log x)^{2^k-k-1}. \\] We establish this asymptotic for every fixed $k\\ge2$ under the Elliott--Halberstam conjecture. The constant $C_k$ can be expressed as the product of a convergent Euler product and an explicit $k$-dimensional integral. In particular, we have $C_2=ζ(2)^2ζ(3)/ζ(6)$, confirming the constant proposed by Fan in the conjecture of M. R. Murty and V. K. Murty. For $k=3$, we obtain a closed form for the integral involving $ζ(2)$, $ζ(3)$ and $\\log 2$. Along the way, we also obtain, for each $k\\ge2$, the corresponding asymptotic formula for the number of ordered prime tuples $(p_1,\\ldots,p_k)$ satisfying $[p_1-1,\\ldots,p_k-1]\\le x$.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "comments are welcome",
-   "paper_id": "arxiv:2612.32522",
-   "problem_id": "P2188",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Conditional asymptotic formulae for the moments of the shifted prime-divisor function"
-  },
-  {
    "abstract": "We use the recent resolution of Saxton's permanent conjecture to prove list versions of two conjectures of Bennett, Dudek, Frieze and Helenius. Color each vertex of an $r$-uniform hypergraph by the sum of its incident edge weights. If there are no isolated edges, lists of three positive real numbers per edge suffice to avoid monochromatic edges. For arbitrary real lists, $r$ choices suffice when $r\\geq3$, but three can fail for every $r\\geq4$, and asymptotically, some $r$-uniform hypergraphs require lists of size $Ω(r^{1/4})$. If no two adjacent vertices belong to exactly the same edges, lists of $r^{2}-r+1$ real numbers suffice to make every edge rainbow. This bound is sharp whenever a projective plane of order $r-1$ exists. For $r=2$, the strong weighting bound gives the list 1-2-3 conjecture. We also obtain additive colorings of graphs from real lists of size $d(v)+1$ at each vertex $v$.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.32632",
    "problem_id": "P2101",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "For $r=2$, the strong weighting bound gives the list 1-2-3 conjecture.",
+    "statement_ids": [
+     "S5602"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Weak and strong edge weightings of hypergraphs and the list 1-2-3 conjecture via Saxton's permanent conjecture"
   },
   {
-   "abstract": "On the unit circle the spectral zeta function in the frequency variable is $2ζ(s)$. The assertion that every nonreal zero has real part at least $1/2$ is then equivalent to the Riemann hypothesis. We conjecture the same bound for every compact rank-one symmetric space with its standard metric, with strict inequality in dimensions at least two. Write $b(M)$ for the infimum of the real parts of the nonreal zeros. In our companion paper~\\cite{XuXu} we proved the conjecture for every round sphere $S^n$ with $n\\ge2$ and showed that $b(S^n)>1/2$ for each such $n$. Here we give computer-assisted proofs that $b(M)>1/2$ for $\\mathbb{RP}^2$, $\\mathbb{RP}^3$ and $\\mathbb{CP}^m$ with $2\\le m\\le5$.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "34 pages",
-   "paper_id": "arxiv:2612.33218",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A spectral Riemann hypothesis for compact rank-one symmetric spaces"
-  },
-  {
    "abstract": "We give unconditional, machine-checked proofs in Lean 4 of two classifications that generalize the Brocard-Ramanujan conjecture and resolve equations (9) and (10) of Kihel and Luca (2008) as well as the odd double-factorial equation $(2m-1)!!+1=y^2$. First, setting $T(n)=\\prod_{d\\mid n}d$, we show that for all positive integers $n,Q$ with $Q\\mid T(n)$ and all $y\\in\\mathbb{N}$, the equation $n!/Q+1=y^2$ holds if and only if $(n,Q,y)$ is one of nine explicit triples. Second, for Gauss factorials $G(n,d)=\\prod_{1\\le k\\le n,\\,\\gcd(k,d)=1}k$, we show that for all positive integers $n,d$ with $d\\mid n$ and all $y\\in\\mathbb{N}$, the equation $G(n,d)+1=y^2$ holds if and only if $(n,d,y)$ is one of seven explicit triples. Analytically, we combine weighted spectral height inequalities at gaps $1$ and $2$ with self-contained Chebyshev and least-common-multiple estimates to reduce both families to explicit finite ranges. The remaining cases are discharged inside the Lean kernel via exact Farey-interval certificates over squarefree divisor cores and modular non-residue sieves. Both classifications depend solely on Lean's three standard axioms, with no additional hypotheses.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "14 pages. Lean 4 formalizations available at https://github.com/Tariolle/kihel-luca and archived at https://doi.org/10.5281/zenodo.25448144",
    "paper_id": "arxiv:2612.33466",
    "problem_id": "P398",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give unconditional, machine-checked proofs in Lean 4 of two classifications that generalize the Brocard-Ramanujan conjecture",
+    "statement_ids": [
+     "S1174"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Lean Proofs of Two Generalizations of the Brocard-Ramanujan Conjecture"
   },
   {
    "abstract": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.33470",
    "problem_id": "P2018",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.",
+    "statement_ids": [
+     "S5301"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A proof of the Borodin--Kostochka conjecture"
-  },
-  {
-   "abstract": "On November 24th, 2026, OpenAI released \"Euclidean geometry in the asymptotic spectrum of tensors\" on GitHub. The manuscript introduced concepts underpinning subsequent manuscripts claiming proofs for some of the most famous conjectures in theoretical computer science and number theory, including the complexity of matrix multiplication, VNP $\\neq$ VP, the Extended Riemann Hypothesis, the $abc$ conjecture and Schanuel's conjecture. Here we show how several of the key concepts in this theory can be simply and elegantly reformulated using spectral diversities. The connection with diversity theory was made only implicitly in the November manuscript and confirmed only afterwards. As an example, we show that the matrix multiplication exponent is given by taking the supremum over all nontrivial three-point spectral semidiversities of the sum of the distances between the three pairs of points divided by the diversity of all three points. We review the necessary background from algebraic complexity and diversity theory, compare our reformulation with results provided by OpenAI, and suggest directions for future investigation.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "19 pages, no figures",
-   "paper_id": "arxiv:2612.34058",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Euclidean Tensor Geometry and Diversity Theory"
-  },
-  {
-   "abstract": "On November 24th, 2026, OpenAI released \"Euclidean geometry in the asymptotic spectrum of tensors\" on GitHub. The manuscript introduced concepts underpinning subsequent manuscripts claiming proofs for some of the most famous conjectures in theoretical computer science and number theory, including the complexity of matrix multiplication, VNP $\\neq$ VP, the Extended Riemann Hypothesis, the $abc$ conjecture and Schanuel's conjecture. Here we show how several of the key concepts in this theory can be simply and elegantly reformulated using spectral diversities. The connection with diversity theory was made only implicitly in the November manuscript and confirmed only afterwards. As an example, we show that the matrix multiplication exponent is given by taking the supremum over all nontrivial three-point spectral semidiversities of the sum of the distances between the three pairs of points divided by the diversity of all three points. We review the necessary background from algebraic complexity and diversity theory, compare our reformulation with results provided by OpenAI, and suggest directions for future investigation.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "19 pages, no figures",
-   "paper_id": "arxiv:2612.34058",
-   "problem_id": "P2130",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Euclidean Tensor Geometry and Diversity Theory"
   },
   {
    "abstract": "Motivated by the polynomial Szemerédi theorem of Bergelson and Leibman, we study polynomial and real-analytic variants of the Erdős similarity problem. We show that if a sequence $A=(a_n)$ decreases strictly to zero and has positive Assouad dimension, then there exists a compact set $E\\subset[0,1]$ of measure arbitrarily close to one containing no tail of $(f(a_n))$ for any real-analytic function $f$ defined and nonconstant near zero. For polynomials, a weaker gap condition suffices, yielding a deterministic proof of a theorem of Kolountzakis on the Erdős similarity conjecture. For every integer $d\\geq1$ and infinite sets $A_1,\\ldots,A_{d+2}\\subset\\mathbb R$, we construct a compact set $E\\subset[0,1]$ of measure arbitrarily close to one containing no image of $A_1+\\cdots+A_{d+2}$ under any nonconstant polynomial of degree at most $d$. If each summand has a finite accumulation point, we also obtain a closed $1$-periodic set with the same property and measure arbitrarily close to one in every unit interval. For $d=1$, it gives a new deterministic proof of Bourgain's theorem on sums of three infinite sets, bypassing his integral criterion and general metric entropy estimates.",
@@ -3020,7 +2928,7 @@
   },
   {
    "abstract": "Let $C/\\mathbb{Q}$ be a smooth projective absolutely irreducible curve of genus $\\ge 2$. For a number field $L$, define the set of $L$-new points on $C$ as $C(L)_{\\mathrm{new}}=\\{P \\in C(L) \\; : \\; \\mathbb{Q}(P)=L\\}$; this is the set of points on $C$ defined over $L$, but not over any strictly smaller subfield of $L$. Let $n \\ge 2$. In a recent paper, we conjectured that $C(L)_{\\mathrm{new}}=\\emptyset$ for $100\\%$ of degree $n$ number fields $L$, when ordered by absolute discriminant. In this paper, we prove a general theorem that gives sufficient conditions for the conjecture to follow from the ABC conjecture and Malle's conjecture. The following are corollaries of our theorem, under the assumption of the ABC conjecture. (i) Let $C/\\mathbb{Q}$ be a hyperelliptic curve of genus at least $4$. Then $C(L)_{\\mathrm{new}}=\\emptyset$ for $100\\%$ of quadratic fields $L$. (ii) Let $C=X_0(N)$ with $N=22$, $28$ or $50$. Then $C(L)_{\\mathrm{new}}=\\emptyset$ for $100\\%$ of cubic fields $L$. (iii) Let $C/\\mathbb{Q}$ be the seventh Fermat curve $X^7+Y^7+Z^7=0$. Then $C(L)_{\\mathrm{new}}=\\emptyset$ for $100\\%$ of sextic number fields $L$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "",
    "paper_id": "arxiv:2612.18897",
    "problem_id": "P2130",
@@ -3032,7 +2940,7 @@
   },
   {
    "abstract": "We prove the lonely runner conjecture for $n$ distinct positive integer speeds up to $(2+ε)n$, whenever $n\\ge n_0$. Here $ε>0$ and $n_0$ are absolute constants. In this range, we show that every counterexample or tight instance is obtained from $[n]$ by doubling some of its elements. As an application, we show that in every tight instance other than $[n]$, the fastest speed is at least $2n-(2+o(1))\\log n$. The coefficient $2$ is best possible.",
-   "batch_id": null,
+   "batch_id": "msgbatch_016ShHMrPjW9oV3jW6nn5qC5",
    "comments": "26 pages",
    "paper_id": "arxiv:2612.20846",
    "problem_id": "P2264",
@@ -3041,240 +2949,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Reflections and lonely runners"
-  },
-  {
-   "abstract": "The lonely runner conjecture asserts that for every set $V$ of $k$ distinct positive integers there is a real number $t$ with $\\|vt\\|\\ge 1/(k+1)$ for all $v\\in V$, where $\\|x\\|$ denotes the distance from $x$ to the nearest integer. Tao proved the conjecture when every speed is at most $1.2k$. Bohman and Peng reached $2k-\\exp(C(\\log\\log k)^2)$ for large $k$, and Pomerance improved the deficit to $c(\\log k)^2$. We prove that there are absolute constants $ε>0$ and $k_0$ such that whenever $k\\ge k_0$ and every speed is at most $(2+ε)k$, a rational time satisfies the conjecture. The proof classifies the configurations near height $2k$ for which strict inequality becomes rare. If all but $o(k)$ speeds are at most $2k+2$ and the measure of times in $[0,1]$ with $\\min_{v\\in V}\\|vt\\|>1/(k+1)$ tends to zero, then $o(k)$ replacements suffice to obtain either $\\{1,\\dots,k\\}$ or $\\{2,4,\\dots,2k\\}$. We prove this stability statement by counting residues on grids on both sides of $2(k+1)$. For all sufficiently large $k$, replacing at most $α(k+1)$ speeds in either configuration preserves a lonely time if the resulting speeds are at most $7(k+1)/3$, where $α>0$ is computable. The compactness argument gives no numerical values for $ε$ or $k_0$. The main theorem and both intermediate statements have been formally verified in the Lean proof assistant.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "arxiv:2612.35780",
-   "problem_id": "P2264",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove that there are absolute constants $ε>0$ and $k_0$ such that whenever $k\\ge k_0$ and every speed is at most $(2+ε)k$, a rational time satisfies the conjecture.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The lonely runner conjecture for speeds slightly above twice the number of runners"
-  },
-  {
-   "abstract": "A continuous-time quantum walk on a graph admits uniform mixing if, at some time, the walk started at a vertex is equally likely to be found at every vertex. Ahmadi, Belk, Tamon and Wendler conjectured that $C_3$ and $C_4$ are the only cycles with this property. We prove two results. First, for every even $n\\ge 6$ and every time $t$, some vertex of $C_n$ has probability differing from $1/n$ by at least $1/n^2$. Hence no even cycle other than $C_4$ admits uniform or $\\varepsilon$-uniform mixing; this settles the cycles $C_{4a^2}$ with $a\\ge 2$, the only even cycles other than $C_4$ for which $\\varepsilon$-uniform mixing had not been ruled out. The same bound holds for every bipartite circulant Hamiltonian with real weights. Second, we give an independent proof of a recent theorem of Ye: assuming Schanuel's conjecture, no cycle $C_n$ with $n\\ge 5$ admits uniform mixing, so the conjecture of Ahmadi et al. follows from Schanuel's conjecture. For $n\\ge 26$ our proof combines Schanuel's conjecture with a norm estimate in cyclotomic fields; the odd cycles with $5\\le n\\le 25$ are handled by explicit certificates that track extreme monomials of the polynomials involved. Both theorems are formalized in Lean 4 with Mathlib, with Schanuel's conjecture as an explicit hypothesis.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "v2: credits Z. Ye's earlier, independent proof of the Schanuel-conditional result (Theorem 1.4); adds references to Ye, Aw-Cao-Ku, a Lean proof for C_21 and Sutherland's verification report; corrects the list of open cases. 11 pages, 1 table. Lean 4 formalization: https://github.com/rohanbalani/quantum-walk-mixing",
-   "paper_id": "arxiv:2612.33602",
-   "problem_id": "P2327",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture"
-  },
-  {
-   "abstract": "Beyond these, it also generated the first formalization of the Birkhoff conjecture, a dynamical-systems problem open since 1927. Moreover, it formalized for the first time the 3D Bochner–Riesz conjecture, a central problem in harmonic analysis open for more than 50 years, finding and fixing a gap in a recently released informal proof along the way. Additional machine-checked breakthroughs include resolving the C¹ regularity of infinity-harmonic functions in three and higher dimensions (an open question for about 20 years), formalizing Killip and Vişan's theorem that the KdV water-wave equation is well-posed in H⁻¹ and verifying a UCLA group's informal proofs of the 40-year-old Jamison Caterpillar Conjecture, the Ağırseven-Ollis conjecture, and an improved upper bound on Erdős Problem #1063.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "google-research-blog:bea6f68aca51de60",
-   "problem_id": "P1063",
-   "reading": {
-    "conditional": false,
-    "quote": "verifying a UCLA group's informal proofs of the 40-year-old Jamison Caterpillar Conjecture, the Ağırseven-Ollis conjecture, and an improved upper bound on Erdős Problem #1063.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Advancing science & engineering with Antigravity’s /teamwork"
-  },
-  {
-   "abstract": "Beyond these, it also generated the first formalization of the Birkhoff conjecture, a dynamical-systems problem open since 1927. Moreover, it formalized for the first time the 3D Bochner–Riesz conjecture, a central problem in harmonic analysis open for more than 50 years, finding and fixing a gap in a recently released informal proof along the way. Additional machine-checked breakthroughs include resolving the C¹ regularity of infinity-harmonic functions in three and higher dimensions (an open question for about 20 years), formalizing Killip and Vişan's theorem that the KdV water-wave equation is well-posed in H⁻¹ and verifying a UCLA group's informal proofs of the 40-year-old Jamison Caterpillar Conjecture, the Ağırseven-Ollis conjecture, and an improved upper bound on Erdős Problem #1063.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "google-research-blog:bea6f68aca51de60",
-   "problem_id": "P2152",
-   "reading": {
-    "conditional": false,
-    "quote": "it formalized for the first time the 3D Bochner–Riesz conjecture, a central problem in harmonic analysis open for more than 50 years, finding and fixing a gap in a recently released informal proof along the way",
-    "statement_ids": [
-     "S5787"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Advancing science & engineering with Antigravity’s /teamwork"
-  },
-  {
-   "abstract": "Chang-Liu-Liu’s solution\nA few weeks ago Fan Chang, Hong Liu, and Maio Liu (CLL) proved Chvátal’s conjecture.This is a remarkable breakthrough! Congratulations to Fan, Hong, and Maio.\nThe proof relies on the connections with the analysis of Boolean functions and with correlation inequalities that were proposed in a 2018 paper by Friedgut–Kahn–Kalai–Keller. CLL had an earlier result proving another correlation inequality from FKKK18.\nSubsequent developments regarding Chvatal’s conjecture:\nShortly after CLL’s proof, Peter Keevash extended it to prove the full generality of Kahn’s original conjecture. Ellis, Friedgut and Filmus found a simplified version “from the book” of the proof of Chvatal’s conjecture. (Both these developments primarily rely on AI.)\nA few other things about related correlation inequalities.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "gil-kalai:4ff13b1e550a0fdd",
-   "problem_id": "P2056",
-   "reading": {
-    "conditional": false,
-    "quote": "A few weeks ago Fan Chang, Hong Liu, and Maio Liu (CLL) proved Chvátal’s conjecture.",
-    "statement_ids": [
-     "S5433"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Fan Chang, Hong Liu, and Maio Liu Proved Chvátal’s 1972 conjecture"
-  },
-  {
-   "abstract": "The polynomial Hirsch Conjecture that we tried to prove or disprove in polymath3 is false!\nThe Erdos-Rado sunflower conjecture that we tried to solve in Polymath10 is correct!\nI will devote this post to big progress on linear programming:",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "gil-kalai:213ea1c3ae42c9a0",
-   "problem_id": "P20",
-   "reading": {
-    "conditional": false,
-    "quote": "The Erdos-Rado sunflower conjecture that we tried to solve in Polymath10 is correct!",
-    "statement_ids": [
-     "S84"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming"
-  },
-  {
-   "abstract": "There are major AI-driven results and AI-assisted results in all areas of mathematics, and many results are related to questions that I posed or studied over the years and to questions discussed here on the blog. In this post I will discuss the recent solution by OpenAI of the Erdős-Rado sunflower conjecture (the topic of our polymath10 in 2015-2016), and the result about the surprising exact complexity of matrix multiplication. The proofs of these two results are based on similar mathematical developments, and some connections between them were known early on. I will move on to discuss some important results about the complexity of factoring achieved by Google and high-girth graphs by Double AI. At the end of the post I will discuss eighteen other developments related to earlier posts, and in a few cases to my conjectures.\nThe techniques used for proving the sunflower conjecture are related to those used to establish the precise (surprising) constant for matrix multiplication ω=9/4.\nω=9/4\nWhat about my homological approach to sunflowers? A Commentator, Mingrui Wang, asked:\nHi, now the sunflower conjecture may have been solved by Openai, what do you think about your homological approach to that conj? Do you think it is still worth pursuing? i am particularly curious whether you see any connection between the new tensor-geometric approach and algebraic shifting. Thanks!\nMy reply:",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "gil-kalai:de00aac56e0c26db",
-   "problem_id": "P20",
-   "reading": {
-    "conditional": false,
-    "quote": "In this post I will discuss the recent solution by OpenAI of the Erdős-Rado sunflower conjecture (the topic of our polymath10 in 2015-2016)",
-    "statement_ids": [
-     "S84"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
-  },
-  {
-   "abstract": "Notable advances of the last few days are the (6-page) resolution by Claude of the invariant subspace problem, the disproof by OpenAI of the smooth Poincaré conjecture in four dimensions, (and by now there are two additional disproofs), and more recently (three days ago) the anonymous proof of resolution of singularities in arbitrary characteristic. And yesterday – a tweet by Alpöge about the (undocumented) resolution of 15 major conjectures in number theory including the abc conjecture! For an outrageous prediction about number-theory barriers even for AI, see this post.\nThere were also notable (but not catastrophic) advances in finding weaknesses of certain cryptographic methods. (The old RSA seems safe for now.)",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "gil-kalai:de00aac56e0c26db",
-   "problem_id": "P2238",
-   "reading": {
-    "conditional": false,
-    "quote": "Notable advances of the last few days are the (6-page) resolution by Claude of the invariant subspace problem",
-    "statement_ids": [
-     "S6032"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
-  },
-  {
-   "abstract": "9. Multicolored triangle Ramsey numbers.\nMy 2020 post on Conlon and Ferber’s work highlighted the famous question whether the triangle Ramsey number with k colors grows exponentially or superexponentially. OpenAI’s August 1 result proves R_k(3)=k^{\\Theta(k)}, settling the superexponential-growth question (Erdős problem 183).\nDiscrepancy theory",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "gil-kalai:de00aac56e0c26db",
-   "problem_id": "P183",
-   "reading": {
-    "conditional": false,
-    "quote": "OpenAI’s August 1 result proves R_k(3)=k^{\\Theta(k)}, settling the superexponential-growth question (Erdős problem 183).",
-    "statement_ids": [
-     "S537"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
-  },
-  {
-   "abstract": "10. The Komlós conjecture and the Beck–Fiala conjecture\nI mentioned Komlós’ conjecture in my 2020 post on Tomaszewski’s problem and discussed the related Beck–Fiala conjecture in this 2011 post. In their September paper, Shengtao Guo, Ethan X. Fang, and Junwei Lu, crediting the Odin AI agent with discovering the proof, show that vectors of Euclidean norm at most one admit signs for which the sum has every coordinate smaller than 3\\sqrt{2\\pi} in absolute value; this also proves the O(\\sqrt t) discrepancy bound conjectured by Beck and Fiala. A simplified proof (with a larger constant) was subsequently presented by Sankeerth Rao Karingula and Shachar Lovett in An elementary proof of the Komlós conjecture.\n11. Neighboring sets of simplices",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "gil-kalai:de00aac56e0c26db",
-   "problem_id": "P2248",
-   "reading": {
-    "conditional": false,
-    "quote": "show that vectors of Euclidean norm at most one admit signs for which the sum has every coordinate smaller than 3\\sqrt{2\\pi} in absolute value",
-    "statement_ids": [
-     "S6087"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things"
-  },
-  {
-   "abstract": "Lean verification of the Riemann Hypothesis\nJoint statement by the Lean FRO and the Mathlib Initiative.\nOn November 20, 2026, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code.\nWe have full confidence that Alpöge's proof of the Riemann Hypothesis is correct, and we congratulate him on this achievement.\nOur rationale is outlined below.\nThe codebase depends directly only on Mathlib. Over the past day, the Lean and Mathlib communities have rallied to verify the proof's correctness. We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct. The four criteria in https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/ are all satisfied.\nThe statement of the Riemann Hypothesis is correct. This statement is part of Mathlib: RiemannHypothesis and has been carefully vetted by experts in Lean and number theory.\nThe code proves the correct statement. Crucially, the community has added a file that isolates the statement of the Riemann Hypothesis and imports only Mathlib. That statement was compared against the theorem proved by Alpöge using two independent tools (comparator and con-leche –compare), both confirming that the theorem proved in Alpöge’s library is exactly Mathlib’s statement of the Riemann Hypothesis.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "lean-community-blog:bf485886c9d7da81",
-   "problem_id": "P1584",
-   "reading": {
-    "conditional": false,
-    "quote": "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct.",
-    "statement_ids": [
-     "S4504"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Lean verification of the Riemann Hypothesis"
-  },
-  {
-   "abstract": "What AxiomProver actually did\nThe AI contribution in this project is precise and concrete. AxiomProver was not asked to rediscover all of Ramanujan’s mathematics, or to prove the abc conjecture, or to rebuild deep outside theorems from scratch. Instead, it was given a sharply defined formalization task:\nInputs. AxiomProver received natural-language statements of the main theorem and key lemmas, a version lock for Lean 4.26.0, the relevant source files from the literature, and explicit instructions that it could assume the abc conjecture and the cited result of Xiong when needed.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "axiom-research:c740c40982882bd7",
-   "problem_id": "P2130",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Infinitely Rare"
-  },
-  {
-   "abstract": "Let’s take a closer look at some concrete examples of Collatz sequences to better understand how they work. For instance, starting with 81, the sequence progresses as 3 × 81 + 1 = 244, then 122, 61, 184, 92, 46, 23, 70, 35, 106, 53, 160, 80, 40, 20, 10, 5, 16, 8, 4, 2, 1, 4, 2, 1… and the sequence goes into an infinite loop. Now start with 27: the sequence follows a thrilling journey through 111 steps, reaching values as high as 9232 before finally settling down to 1, where it loops endlessly between 1, 4, and 2.\nIf you explore different starting numbers, you’ll find that the sequence always seems to reach 1, sometimes after a long and wild ride through the positive integers. Whether this holds true for all integers is known as the Collatz conjecture, which is considered one of the simplest yet most intriguing open problems in mathematics. Young mathematicians are often advised not to tackle this problem because, although the Collatz sequences reveal many beautiful patterns, the question of whether they always reach 1—the “stopping problem”—remains incredibly challenging. Paul Erdős famously remarked that “mathematics is not yet ready for such problems,” highlighting how tough and mysterious this puzzle still is.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "axiom-research:cfa4bd8f0c90739d",
-   "problem_id": "P2170",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Learning Collatz — The Mother of All Rabbit Holes"
-  },
-  {
-   "abstract": "Let’s take a closer look at some concrete examples of Collatz sequences to better understand how they work. For instance, starting with 81, the sequence progresses as 3 × 81 + 1 = 244, then 122, 61, 184, 92, 46, 23, 70, 35, 106, 53, 160, 80, 40, 20, 10, 5, 16, 8, 4, 2, 1, 4, 2, 1… and the sequence goes into an infinite loop. Now start with 27: the sequence follows a thrilling journey through 111 steps, reaching values as high as 9232 before finally settling down to 1, where it loops endlessly between 1, 4, and 2.\nIf you explore different starting numbers, you’ll find that the sequence always seems to reach 1, sometimes after a long and wild ride through the positive integers. Whether this holds true for all integers is known as the Collatz conjecture, which is considered one of the simplest yet most intriguing open problems in mathematics. Young mathematicians are often advised not to tackle this problem because, although the Collatz sequences reveal many beautiful patterns, the question of whether they always reach 1—the “stopping problem”—remains incredibly challenging. Paul Erdős famously remarked that “mathematics is not yet ready for such problems,” highlighting how tough and mysterious this puzzle still is.",
-   "batch_id": "msgbatch_016eApMNnoW45RqSsTxFgUsW",
-   "comments": "",
-   "paper_id": "axiom-research:cfa4bd8f0c90739d",
-   "problem_id": "P1135",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Learning Collatz — The Mother of All Rabbit Holes"
   }
  ],
  "seen": {
@@ -3726,18 +3400,32 @@
    "https://openai.com/index/advancing-computer-use-with-ironclad",
    "https://openai.com/index/albertsons-reimagining-retail",
    "https://openai.com/index/amp-beyond-coding",
+   "https://openai.com/index/anima",
    "https://openai.com/index/asana-browser-agent",
    "https://openai.com/index/atlassian-partnership",
    "https://openai.com/index/att-legal",
    "https://openai.com/index/benefit-street-partners",
    "https://openai.com/index/block-ai-powered-security",
    "https://openai.com/index/broad-access-through-consistent-standards",
+   "https://openai.com/index/building-chatgpt-ad-stack",
+   "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+   "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+   "https://openai.com/index/chatgpt-expanding-world-of-work",
    "https://openai.com/index/chatham-financial",
+   "https://openai.com/index/cloudflare-cyber",
+   "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+   "https://openai.com/index/decisions-api",
    "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+   "https://openai.com/index/empowering-cyber-defenders",
    "https://openai.com/index/eu-text-provenance",
+   "https://openai.com/index/fanatics-streamline-fan-experience",
+   "https://openai.com/index/forward-deployed-engineering-means",
+   "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
    "https://openai.com/index/gpt-6-for-everyone",
+   "https://openai.com/index/greptile-code-review-codex-astra",
    "https://openai.com/index/grupo-boticario",
    "https://openai.com/index/higgsfield-longer-videos-voice",
+   "https://openai.com/index/introducing-gpt-6-1-terra",
    "https://openai.com/index/introducing-the-rosalind-academic-plan",
    "https://openai.com/index/itau-generative-ai",
    "https://openai.com/index/jump-trading",
@@ -3745,11 +3433,16 @@
    "https://openai.com/index/localiza-generative-ai",
    "https://openai.com/index/low-resource-programming-languages",
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+   "https://openai.com/index/openai-models-google-cloud",
+   "https://openai.com/index/openai-nask-ai-safety-security-partnership",
    "https://openai.com/index/openai-to-acquire-orchestra-bio",
    "https://openai.com/index/oracle",
    "https://openai.com/index/pollo-ai",
    "https://openai.com/index/practical-guide-building-gpt-6",
    "https://openai.com/index/radisson",
+   "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+   "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+   "https://openai.com/index/securing-our-frontier-model-training-environment",
    "https://openai.com/index/sentinelone",
    "https://openai.com/index/sharing-ai-progress-in-mathematics",
    "https://openai.com/index/sophos",
@@ -3762,7 +3455,8 @@
    "https://openai.com/index/the-den-family-social",
    "https://openai.com/index/the-eternal-complement",
    "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
-   "https://openai.com/index/third-moment-research"
+   "https://openai.com/index/third-moment-research",
+   "https://openai.com/index/uber-chatgpt-work-rollout"
   ],
   "terence-tao": [
    "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/",
