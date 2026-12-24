@@ -157,8 +157,19 @@
   {
    "id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
    "reserved_usd": 0.6178282,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-24T19:05:16.823Z",
+    "input_tokens": 48483,
+    "output_tokens": 1888,
+    "usd": 0.115846
+   },
    "submitted_at": "2026-12-24T18:37:19.149Z"
+  },
+  {
+   "id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
+   "reserved_usd": 0.542872,
+   "settled": null,
+   "submitted_at": "2026-12-24T19:05:25.131Z"
   }
  ],
  "cursors": {
@@ -695,7 +706,7 @@
   },
   {
    "abstract": "We establish generic local and global Langlands functoriality, namely stable base change, for the unitary groups in characteristic $p$. Main applications are the Ramanujan Conjecture and the Riemann Hypothesis for extended Langlands-Shahidi $L$-functions of the unitary groups over function fields.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "This article is a stand-alone version of the second part of arXiv:1507.03625",
    "paper_id": "arxiv:2610.23985",
    "problem_id": "P1584",
@@ -707,7 +718,7 @@
   },
   {
    "abstract": "We prove that a nonempty subset of the binary vector space $\\mathbb{F}_2^7$ is spectral if and only if it tiles $\\mathbb{F}_2^7$ by translations. This is the smallest binary dimension left open by Ferguson and Sothanaphan. For the implication from tiling to spectrality we show that every eight-point subset of $\\mathbb{F}_2^d$ admits $2^{d-3}$ frequencies whose pairwise differences avoid the zeros of its Fourier transform; consequently every tile of $\\mathbb{F}_2^d$ with at least $2^{d-3}$ elements is spectral. For the converse implication, we use the Smith normal form of the Walsh matrix to exclude every spectral subset of $\\mathbb{F}_2^7$, and of $\\mathbb{F}_2^8$, whose size is not a power of two. The sizes $16$ and $32$ are reduced, by a projection argument, to the tiling of point sets attached to binary log-Hadamard matrices of small rank. Using the published classifications of Hadamard matrices of orders $16$ and $32$, we find that exactly sixteen order-$32$ classes up to transposition have dephased binary rank at most seven, and we give explicit tilings for both orientations of each.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "17 pages; computational certificates, verification code, and Lean certificate sources included as ancillary files",
    "paper_id": "arxiv:2610.24022",
    "problem_id": "P2213",
@@ -719,7 +730,7 @@
   },
   {
    "abstract": "In this paper, we apply stabilization techniques which are economic in the number of added dimensions to a slightly tweaked version of Alpöge's counterexample to JC(3) and JC(3,7). The first idea which lead to more economic stabilization is to bypass the degree 3 reduction of Bass, Connell and Wright in the construction of a counterexample to HJC(n). We construct counterexamples to HJC(15), VC(28), and HVC(30). On the other hand, we will perform degree 3 reduction after all to obtain counterexamples of low degree. We construct counterexamples to JC(12,3), HJC(18,3), VC(34,4), and HVC(36,4). As an encore, we construct a cubic-linear counterexample to the Jacobian Conjecture in dimension 90. All presented counterexamples to the Jacobian Conjecture (Vanishing Conjecture) are over the (Gaussian) integers.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "38 pages",
    "paper_id": "arxiv:2610.24889",
    "problem_id": "P2241",
@@ -743,7 +754,7 @@
   },
   {
    "abstract": "We propose the Factorial Separation Conjecture (FSC), a strict strengthening of earlier factorial gap conjectures: \\[ |n!-m^k|>n \\] for all integers $n\\ge8$ and $m,k\\ge2$. The inequality excludes every displacement up to and including the factorial index. We prove the conjecture unconditionally for exponents divisible by three, for even exponents at least four, and for every exponent at least two when the largest prime divisor of the base is at most $n+2$. For exponents divisible by five, we prove the finite interval $8\\le n\\le1100$ and all sufficiently large indices, with an effective but uncomputed threshold. The conclusion for every $n\\ge8$ and every exponent divisible by five is proved under the Generalized Riemann Hypothesis (GRH) for a specified family of Dedekind zeta functions. Here GRH asserts that their nontrivial zeros have real part $1/2$. The arguments combine valuations, cyclotomic factorizations, cubic reciprocity, character estimates and explicit formulas. All finite comparisons are justified in the text. The general conjecture remains open.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "",
    "paper_id": "arxiv:2610.25661",
    "problem_id": "P1335",
@@ -755,7 +766,7 @@
   },
   {
    "abstract": "In the 1970s, Erdős and Szemerédi conjectured that for any $n \\ge k-1\\ge 2$, any collection of subsets of $[n]$ not containing a $k$-sunflower has size at most $c_k^n$ for some $c_k<2$. In the $k=3$ case, this follows from the work of Croot, Lev, and Pach and Ellenberg and Gijswijt on the cap-set problem, through a reduction due to Alon, Shpilka, and Umans. We prove the conjecture for every $k \\ge 3$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "",
    "paper_id": "arxiv:2610.26686",
    "problem_id": "P20",
@@ -779,7 +790,7 @@
   },
   {
    "abstract": "In 2001 Baker, Harman, and Pintz proved, for $x$ sufficiently large, the existence of at least one prime in the sub-linear interval $[x,x+x^{\\frac{1}{2} +\\frac{1}{40}}]$. But just how large is sufficiently large? In the current note I shall make the Baker--Harman--Pintz theorem effective, but at an extremely high price. Contingent upon assuming validity of the Riemann hypothesis (RH), I shall show that the Baker--Harman--Pintz theorem holds for $x \\geq 3.5\\times 10^{90}$. Furthermore, again assuming RH, I shall also show that for any $0< m\\leq15.831$ and $x \\geq 1$ there is at least one prime in the interval $[x,x+x^{\\frac{1}{2} +\\frac{1}{m}}]$, and that for $M\\geq 2.29$ and $y \\geq 1$ there is at least one prime in the interval $[y^M, (y+1)^M]$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "Brief note; 6 pages",
    "paper_id": "arxiv:2610.27830",
    "problem_id": "P1584",
@@ -791,7 +802,7 @@
   },
   {
    "abstract": "Fuglede's conjecture in $\\mathbb{F}_p^d$ says that a nonempty set tiles by translation if and only if it is spectral. We prove the conjecture in $\\mathbb{F}_2^8$ and $\\mathbb{F}_{11}^3$. Over $\\mathbb{F}_2$ we show more generally that the Fourier support of a nonconstant indicator of density different from one half contains a plane. Consequently every spectral set of density one quarter has a subspace tiling complement. This supplies one of the dimension-eight reductions left by Kadowaki; the others are completed using classified Hadamard matrices and perfect binary codes. In $\\mathbb{F}_2^9$ we prove that every tile is spectral and that every spectral set has power-of-two cardinality. All spectral cardinalities except $64$ are shown to tile, and we give further reductions of the remaining case. We also construct a spectral set of density one eighth whose Fourier support contains no three-dimensional subspace. For $\\mathbb{F}_{11}^3$ we extend the geometric method of Fallon, Mayeli, and Villano by using moment identities, polynomial plane profiles, weighted incidence counts, and exact finite computations. The computations and their verification programs are described in the appendices.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "81 pages",
    "paper_id": "arxiv:2610.30712",
    "problem_id": "P2213",
@@ -803,7 +814,7 @@
   },
   {
    "abstract": "In 1948, Erdös and Straus formulated a conjecture on Egyptian fractions. One only needs to prove the conjecture for any prime number $n$ such that $n\\equiv 1\\;(\\mbox{mod}\\;24)$. In this article, we give a necessary and sufficient polynomial condition for a number of the form $24m+1$ to be a prime number. Then we present 56 solvability polynomials consisting of our earlier tame solutions, wild solutions and the polynomials for composite numbers of the form $24m+1$. Numeric test shows that they imply the conjecture. Moreover, we give a list of 36 exponential-polynomial functions consisting of our earlier 28 tame solutions and the polynomials for composite numbers, whose numeric test shows that Howerton's conjecture on fourteen wild primes holds. Furthermore, we find a version of Goldbach conjecture modulo 24.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "13pages",
    "paper_id": "arxiv:2610.32302",
    "problem_id": "P242",
@@ -812,18 +823,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Prime Numbers of the Form $24m+1$ and Erdös-Straus Conjecture"
-  },
-  {
-   "abstract": "In this paper, we study the global injectivity of local diffeomorphisms in $\\mathbb{R}^n$, extending the criterions of Braun and Llibre in [{\\it Pacific J. Math.} {\\bf 333} (2024) 1--15] from the planar radial case to arbitrary dimension. Then we extend the results of Llibre and Mello in [{\\it Bull. Sci. Math.} {\\bf 213} (2026) 103889] to arbitrary dimension, obtaining two necessary and sufficient conditions for the real Jacobian conjecture in $\\mathbb{R}^n$ by qualitative theory of differential equations. Finally, using weighted Poincaré compactification in $\\mathbb{R}^n$, we provide a sufficient condition for the real Jacobian conjecture.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "19 pages, 0 figures",
-   "paper_id": "arxiv:2610.32391",
-   "problem_id": "P2241",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Global injectivity and real Jacobian conjecture in $\\mathbb{R}^n$"
   },
   {
    "abstract": "We prove that any counter-example to the two dimensional Jacobian Conjecture with integral coefficients and determinant of its Jacobian matrix equals one, has only paths of asymptotic values that can contain only finitely many points of the planar integral lattice. The second part of our paper gives some nontrivial applications of the theory of certain Theta functions to the two dimensional Jacobian Conjecture over the real field, and over the complex field.",
@@ -838,40 +837,23 @@
    "title": "Some arithmetical aspects of the two dimensional Jacobian Conjecture"
   },
   {
-   "abstract": "In 1965, Chowla conjectured that the mean value of the Liouville function at non-square one-variable polynomials is zero. This conjecture is a generalization of the prime number theorem (PNT). In 2022, Bergelson and Richter established a dynamical generalization of this form of the PNT. For non-square multivariate polynomials, one also expects that Chowla's conjecture is true. In this article, we extend Bergelson and Richter's result to multivariate polynomials whose Birch rank is sufficiently large in terms of their degree. We also establish analogous results for averages over integer points on algebraic varieties.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "31 pages",
-   "paper_id": "arxiv:2610.34912",
-   "problem_id": "P2167",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Dynamical Chowla conjecture for polynomials of several variables"
-  },
-  {
    "abstract": "This paper provides a human digestion of the recent counterexample to Smale's mean value problem found by GPT-6 Astra. We give a geometric mechanism for constructing counterexamples. An outward normal that re-enters an analytic Jordan domain, subject to a curvature condition, yields a holomorphic model whose normalized divided differences exceed one in modulus on the boundary. Polynomial perturbations then concentrate every critical point near the boundary whilst preserving the strict inequality. This turns boundary geometry into counterexamples in every sufficiently large degree. We also locate these critical points to first order and show that their limiting distribution is the logarithmic equilibrium measure on the boundary. We end with an explicit example of degree $29\\,984$, verified by interval arithmetic.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "",
    "paper_id": "arxiv:2610.36158",
    "problem_id": "P2273",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "This turns boundary geometry into counterexamples in every sufficiently large degree.",
+    "statement_ids": [
+     "S6157"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "From boundary geometry to counterexamples in Smale's mean value problem"
-  },
-  {
-   "abstract": "We study the Keller problem for the Dirac operator $\\mathcal{D}_m - Vβ$ in $\\mathbb{R}^d$, and minimize its lowest positive eigenvalue over all potentials $V$ with prescribed $L^p$ norm. We prove that optimal potentials always exist and that the corresponding eigenspinors solve the nonlinear Soler equation. This provides a variational proof of existence of solitary waves for this equation. We prove that there are no zero modes for such operators in dimensions $1$ and $2$, and conjecture that zero mode may exist in dimension $3$. In dimension $d = 2$, we provide numerical evidence that the optimal potentials concentrate on flower-shape regions, which are not necessarily radial, showing that Faber--Krahn type results may fail for such Dirac operators. In dimension $1$, all quantities are explicit.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "23 pages, 4 figures",
-   "paper_id": "arxiv:2610.36240",
-   "problem_id": "P2241",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Keller problem for the lowest positive eigenvalue of Dirac operators with Lorentz scalar potentials"
   },
   {
    "abstract": "We obtain improved Fourier restriction and Kakeya maximal estimates in $\\mathbb R^4$. More precisely, by proving the two-ends incidence estimates $\\mathbf{TE}\\left(\\frac{269}{89},\\frac{179}{89},\\frac{493}{534}\\right)$ and $\\mathbf{TE}(3.06\\ldots,3.06\\ldots,0.94\\ldots)$, we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$. The implications to the known lower-bounds for the Hausdorff dimension of Kakeya sets in $\\mathbb{R}^4$ and the Bochner--Riesz conjecture are also studied.",
@@ -898,69 +880,6 @@
    "title": "Finiteness of planar central configurations of five bodies for all positive masses: On Smale's sixth problem"
   },
   {
-   "abstract": "We prove the Borodin--Kostochka conjecture for $(\\mathrm{diamond},L_4)$-free graphs and $(\\mathrm{diamond},K_5^+)$-free graphs, where $L_4$ is obtained from $K_4$ by attaching a path of length two to one clique vertex, and $K_5^+$ is obtained from $K_5$ by adding a vertex adjacent to exactly one clique vertex. The proof uses structural properties of maximum cliques in diamond-free vertex-critical graphs with $χ=Δ$.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "",
-   "paper_id": "arxiv:2610.40279",
-   "problem_id": "P2018",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the Borodin--Kostochka conjecture for $(\\mathrm{diamond},L_4)$-free graphs and $(\\mathrm{diamond},K_5^+)$-free graphs",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The Borodin--Kostochka Conjecture for Two Classes of Diamond-Free Graphs"
-  },
-  {
-   "abstract": "Let $p$ be an odd prime and $G$ a finite $p$-group whose Jennings series has length at most $p$, that is, $D_{p+1}(G)=1$; when $D_p(G)\\ne1$ assume also that $G/D_p(G)$ has nilpotency class at most $p-2$. We prove that $G$ is determined up to isomorphism by its modular group algebra $\\mathbb{F}_p G$, and indeed by the quotient $\\mathbb{F}_p G/\\mathrm{I}^{\\,ν+1}$, where $\\mathrm{I}$ is the augmentation ideal and $ν$ the length of the Jennings series; for an arbitrary finite $p$-group $G$, the quotient $\\mathbb{F}_p G/\\mathrm{I}^{\\,p}$ determines $G/D_p(G)$; and that every automorphism of $\\mathbb{F}_p G$ is the product of an automorphism of $G$ and an automorphism inducing the identity on $\\mathrm{I}/\\mathrm{I}^2$. In particular the modular isomorphism problem has a positive answer for all $p$-groups of exponent $p$ and class less than $p$, and for all $p$-groups of class at most $p-2$ and exponent dividing $p^2$ whose derived subgroup has exponent $p$. Consequently every counterexample in odd characteristic has class at least $p-1$, or a derived subgroup of exponent at least $p^2$, or an element of order $p^3$. The proof combines a descent theorem in the truncated group algebra of a free group, valid for every prime, with a relative rigidity theorem for the unipotent automorphisms of truncated group algebras of groups of exponent $p$, proved through the Lazard correspondence. The bound $p$ is the range in which the logarithm of the group algebra exists.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "",
-   "paper_id": "arxiv:2610.40868",
-   "problem_id": "P2096",
-   "reading": {
-    "conditional": false,
-    "quote": "In particular the modular isomorphism problem has a positive answer for all $p$-groups of exponent $p$ and class less than $p$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Short Jennings series and the modular isomorphism problem"
-  },
-  {
-   "abstract": "A holomorphic function bounded in modulus by one in the unit disk has Taylor coefficients of modulus at most one. If the function has no zeros, Krzyż's conjecture predicts the stronger bound $2/e$ for every coefficient of positive order. We establish this bound for the seventh coefficient: $|a_7|\\leq2/e$, with equality precisely for the functions $η\\exp[-(1-ξz^7)/(1+ξz^7)]$, where $|η|=|ξ|=1$. Thus the largest possible value of $|f^{(7)}(0)|$ in this class is $7!\\,2/e$, and the extremal functions are uniquely determined up to rotations of the variable and multiplication by a constant of modulus one.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "",
-   "paper_id": "arxiv:2611.00397",
-   "problem_id": "P1340",
-   "reading": {
-    "conditional": false,
-    "quote": "We establish this bound for the seventh coefficient: $|a_7|\\leq2/e$, with equality precisely for the functions $η\\exp[-(1-ξz^7)/(1+ξz^7)]$, where $|η|=|ξ|=1$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Krzyż's conjecture for the seventh coefficient"
-  },
-  {
-   "abstract": "Let $\\mathcal O_K$ be the ring of integers of a number field $K$. A finite subset $\\mathcal H=\\{η_1,\\ldots,η_k\\}\\subset\\mathcal O_K$ is said to be \\emph{admissible} if for every prime ideal $\\mathfrak p$ in $\\mathcal O_K$, the reductions of the $η_i$ modulo $\\mathfrak p$ do not represent every residue class. The diameter of a finite subset $S$ of $\\mathcal O_K$ is defined to be \\[\\mathrm{diam}(S):= \\max_{η_i,η_j\\in S:η_i\\neqη_j}|\\mathcal N(η_i-η_j)|\\] where $\\mathcal N$ denotes the norm down to the rational field. This paper computationally investigates admissible subsets of rings of integers in imaginary quadratic fields of class number 1 (such as the Gaussian integers or the Eisenstein integers) that are large relative to their diameter. The motivation is twofold. Firstly, there is the improvement of results analogous to the question of an upper bound for the least gap between large rational primes, which has been one of the great number theoretic successes of the twenty-first century. A second motivation is that there is the opportunity to disprove a variation of the second Hardy-Littlewood conjecture. The calculations in the paper provide new records on the smallest distance between primes in the fields in question, and explicit counter-examples to a generalisation of the second Hardy-Littlewood conjecture in all bar one of the fields.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "25 pages, 8 figures",
-   "paper_id": "arxiv:2610.34556",
-   "problem_id": "P855",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Admissible sets of integers in imaginary quadratic fields of class number 1"
-  },
-  {
    "abstract": "We develop a computer-assisted approach to Krzyż's conjecture based on validated elimination of the masses in an extremal Herglotz representation. The entropy theorem of Lei and Zhang, together with the Agler--McCarthy reduction, leaves only extremals with fewer than $n$ atoms to exclude. In the critical stratum with $n-1$ atoms, the first-order conditions are linear in the masses. Validated local inversion reduces the regular search to $n$ outer parameters, with a rank-free fallback at singular configurations. This gives a proof of the sixth-coefficient conjecture, including its equality statement; the critical-stratum computation takes 8.2 minutes on an M4 Pro. We also obtain an independent proof for the seventh coefficient, recently established by Xie. The computational exclusions use explicit rounding-error bounds, and the equality cases follow analytically.",
    "batch_id": null,
    "comments": "18 pages",
@@ -971,49 +890,6 @@
    "rule": "name",
    "stage": "read",
    "title": "A computer-assisted proof of Krzyż's conjecture for the sixth coefficient"
-  },
-  {
-   "abstract": "We establish a general principle for bounding the matrix-valued analytic functional calculus $F\\mapsto F(T)$ of a Hilbert space operator $T$, independently of the matrix size. It rests on two properties of an auxiliary Hilbert space of holomorphic functions: the accretivity of its moment map at $T$ and a uniform bound for its multipliers. The mechanism of OpenAI's direct proof of the complete Crouzeix conjecture is the instance in which these properties come from the positivity of the double-layer potential and from norm estimates for Faber series of a convex domain. The main advantage of our method is that the auxiliary space can be chosen freely, to fit the class of operators, and a well-chosen space can give sharp constants, also on domains that are not convex, simply connected or bounded. On every intersection of two disks of the Riemann sphere, for operators with both closed disks as spectral sets, we obtain the complete bound $2$, which is sharp for the quantum annulus and the strip. For operators, bounded or m-sectorial, with numerical range in a sector, our bounds improve on the complete Crouzeix inequality for every opening; they are optimal for the right angle, answering a question of Crouzeix, and nearly optimal for acute angles. On Jordan domains with regular real-analytic boundary, a space built from the exterior conformal map and the Faber polynomials of the domain gives complete bounds for operators whose double-layer potential is bounded below. They are optimal for the disk, recover the complete Crouzeix inequality on convex domains, and improve on earlier bounds, including bounds of Crouzeix and Greenbaum, also on nonconvex domains.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "",
-   "paper_id": "arxiv:2611.01503",
-   "problem_id": "P2177",
-   "reading": {
-    "conditional": false,
-    "quote": "They are optimal for the disk, recover the complete Crouzeix inequality on convex domains, and improve on earlier bounds, including bounds of Crouzeix and Greenbaum, also on nonconvex domains.",
-    "statement_ids": [
-     "S5870"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A general framework for universal bounds on the analytic functional calculus"
-  },
-  {
-   "abstract": "We prove that the two-dimensional Jacobian conjecture $\\mathrm{JC}_2$ implies the generalized Dixmier conjecture $\\mathrm{DC}'_1$ for the first Weyl algebra $A_1$, which states, in one of several equivalent formulations, that every endomorphism of the two-by-two matrix ring $\\operatorname{Mat}_2(A_1)$ is invertible. To study the converse, we associate to each endomorphism of $\\mathbb A^2_{\\mathbb C}$ with Jacobian one a family of holonomic $A_2(k)$-modules over finite fields $k$. Kontsevich's conjecture predicts the existence of a $\\mathcal D$-module in characteristic zero, unique up to isomorphism, whose reductions to positive characteristic are isomorphic to the prescribed modules. We prove uniqueness whenever such a lift exists. If these lifts exist for every such endomorphism, then $\\mathrm{DC}'_1$ implies $\\mathrm{JC}_2$. For every $n\\ge2$, we construct a Lagrangian subvariety of $T^*\\mathbb A^n$ that provides a counterexample to Kontsevich's conjecture. We also study an ultraproduct version of the lifting problem: whether these finite-field modules can be recovered as reductions of a single module in characteristic zero along a chosen ultrafilter. We prove that this is possible precisely when the Berest--Wilson invariants of these modules, regarded as left $A_1(k)$-modules, are bounded along that ultrafilter. Finally, we study two other conjectures of Kontsevich on arithmetic support, giving a counterexample to one and partial results on the other.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "Added a counterexample to Kontsevich's lifting conjecture in dimension two",
-   "paper_id": "arxiv:2610.33919",
-   "problem_id": "P1360",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The generalized Dixmier conjecture and the two-dimensional Jacobian conjecture"
-  },
-  {
-   "abstract": "We prove that the two-dimensional Jacobian conjecture $\\mathrm{JC}_2$ implies the generalized Dixmier conjecture $\\mathrm{DC}'_1$ for the first Weyl algebra $A_1$, which states, in one of several equivalent formulations, that every endomorphism of the two-by-two matrix ring $\\operatorname{Mat}_2(A_1)$ is invertible. To study the converse, we associate to each endomorphism of $\\mathbb A^2_{\\mathbb C}$ with Jacobian one a family of holonomic $A_2(k)$-modules over finite fields $k$. Kontsevich's conjecture predicts the existence of a $\\mathcal D$-module in characteristic zero, unique up to isomorphism, whose reductions to positive characteristic are isomorphic to the prescribed modules. We prove uniqueness whenever such a lift exists. If these lifts exist for every such endomorphism, then $\\mathrm{DC}'_1$ implies $\\mathrm{JC}_2$. For every $n\\ge2$, we construct a Lagrangian subvariety of $T^*\\mathbb A^n$ that provides a counterexample to Kontsevich's conjecture. We also study an ultraproduct version of the lifting problem: whether these finite-field modules can be recovered as reductions of a single module in characteristic zero along a chosen ultrafilter. We prove that this is possible precisely when the Berest--Wilson invariants of these modules, regarded as left $A_1(k)$-modules, are bounded along that ultrafilter. Finally, we study two other conjectures of Kontsevich on arithmetic support, giving a counterexample to one and partial results on the other.",
-   "batch_id": "msgbatch_014DrbheAoj43Qe352wBv3ZG",
-   "comments": "Added a counterexample to Kontsevich's lifting conjecture in dimension two",
-   "paper_id": "arxiv:2610.33919",
-   "problem_id": "P2241",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The generalized Dixmier conjecture and the two-dimensional Jacobian conjecture"
   },
   {
    "abstract": "We study the extent to which the invariants appearing in the Birch and Swinnerton-Dyer conjecture remember the elliptic curve, and we give several affirmative answers to this question. For example, the real period $Ω_E =\\frac{Γ(1/4)^2}{2\\sqrtπ\\,17^{1/4}}$ and the Tate--Shafarevich group $ \\Sha(E/\\mathbb{Q})\\cong \\mathbb{Z}/2\\mathbb{Z}\\times \\mathbb{Z}/2\\mathbb{Z}$ remember the elliptic curve $E: y^2=x^3+17x$. We also prove that the number of isomorphism classes of elliptic curves over $\\mathbb{Q}$ having the same BSD real period is at most $6$. Our result can be viewed as an analogue of Kenku's theorem for real periods: while Kenku's theorem states that a $\\mathbb{Q}$-isogeny class contains at most eight elliptic curves up to isomorphism, at most six elliptic curves over $\\mathbb{Q}$, up to isomorphism, can have the same BSD real period. In this sense, the BSD real period has greater reconstruction power than the $L$-function. We then prove that an elliptic curve $E$ over $\\mathbb{Q}$ is determined up to isomorphism over $\\mathbb{Q}$ by its real period, the number of connected components of $E(\\mathbb{R})$, and the real period of the quadratic twist $E^{D}$ by a negative square-free integer $D\\equiv 1 \\bmod 4$ coprime to the minimal discriminant of $E$. Moreover, over $\\mathbb{Q}$, both statements already hold when the real periods are known only to sufficiently many decimal places, where the required precision depends on $E$ (and $D$).",
@@ -1053,7 +929,7 @@
   },
   {
    "abstract": "It is a famous result of Narkiewicz that there are at most two real quadratic and at most one totally real cubic Galois extensions $K/\\mathbb Q$, whose ring of integers $\\mathcal O_K$ is a unique factorization domain (UFD), but not Euclidean. As predicted by another famous result due to Weinberger, these exceptions should in fact not exist, as their existence would contradict a version of the Extended Riemann hypothesis. Building on recent spectacular progress on the (Quasi-)Riemann hypothesis for Hecke characters, in this short note we close the above final gap provided by Narkiewicz's result, and show, more generally, that the ring of integers $\\mathcal O_K$ of any totally real abelian number field $K$ is a UFD, if and only if it is Euclidean. By referring to an additional announced uniform zero-free half-plane for general Dedekind zeta functions, we also establish the corresponding result for certain explicit new families of non-Galois cubic, quartic and quintic fields of unit rank one or two.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "comments": "We added a paragraph in the introduction of why even the ERH claims for totally real and CM fields, which have recently been unfolding at an incredibly rapid pace, do not yet make Weinberger's proof unconditional - if only for the historical record, as it were",
    "paper_id": "arxiv:2610.24900",
    "problem_id": "P1584",
@@ -1585,6 +1461,7 @@
    "https://openai.com/index/albertsons-reimagining-retail",
    "https://openai.com/index/amp-beyond-coding",
    "https://openai.com/index/anima",
+   "https://openai.com/index/animating-worlds",
    "https://openai.com/index/asana-browser-agent",
    "https://openai.com/index/astra-law-6-2",
    "https://openai.com/index/atlassian-partnership",
@@ -1698,9 +1575,11 @@
    "https://openai.com/index/openai-cut-incident-investigation",
    "https://openai.com/index/openai-models-google-cloud",
    "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+   "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/openai-servicenow-partnership-expansion",
    "https://openai.com/index/openai-to-acquire-orchestra-bio",
    "https://openai.com/index/openai-to-acquire-pierre",
+   "https://openai.com/index/opening-an-openai-office-in-canada",
    "https://openai.com/index/oracle",
    "https://openai.com/index/oracle-apps-in-chatgpt",
    "https://openai.com/index/our-first-phase-of-embedded-assessments",
@@ -1735,6 +1614,7 @@
    "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
    "https://openai.com/index/strengthening-online-child-safety",
    "https://openai.com/index/sullivan-cromwell",
+   "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
    "https://openai.com/index/ted-taylor-restaurant",
    "https://openai.com/index/teens-learn-and-plan",

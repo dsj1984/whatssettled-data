@@ -262,6 +262,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license stated. Names, finding numbers, severities, dates and links only. No text of a finding. Checked 2026-12-24
 - **Kept here:** title, candidate, primitive, family, findings
 
+## Nobel Prize in Chemistry
+
+- **Credit:** Nobel Prize Outreach, nobelprize.org
+- **Home:** <https://www.nobelprize.org/prizes/chemistry/>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/>
+- **Kept here:** title, laureates, motivation, on, year
+
+## Nobel Prize in Physiology or Medicine
+
+- **Credit:** Nobel Prize Outreach, nobelprize.org
+- **Home:** <https://www.nobelprize.org/prizes/medicine/>
+- **License:** CC0-1.0. Checked 2026-12-24
+- **Terms:** <https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/>
+- **Kept here:** title, laureates, motivation, on, year
+
 ## Nobel Prize in Physics
 
 - **Credit:** Nobel Prize Outreach, nobelprize.org
