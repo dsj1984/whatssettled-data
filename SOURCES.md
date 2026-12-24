@@ -294,6 +294,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://openquantumproblems.com/about>
 - **Kept here:** title, status, scope, area, statement, why, lean, edited
 
+## Wikipedia’s lists of unsolved problems
+
+- **Credit:** Wikipedia contributors, the lists of unsolved problems by field
+- **Home:** <https://en.wikipedia.org/wiki/Lists_of_problems>
+- **License:** CC-BY-SA-4.0. Facts only: which questions are listed, and links. No text is copied. Checked 2026-12-24
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list
+
 ## OpenAI mathematics manuscripts
 
 - **Credit:** OpenAI, openai/math

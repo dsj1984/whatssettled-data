@@ -168,8 +168,19 @@
   {
    "id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
    "reserved_usd": 0.542872,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-24T21:37:53.259Z",
+    "input_tokens": 34585,
+    "output_tokens": 1575,
+    "usd": 0.08492
+   },
    "submitted_at": "2026-12-24T19:05:25.131Z"
+  },
+  {
+   "id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
+   "reserved_usd": 0.44636240000000005,
+   "settled": null,
+   "submitted_at": "2026-12-24T21:38:04.728Z"
   }
  ],
  "cursors": {
@@ -646,7 +657,7 @@
   },
   {
    "abstract": "We construct a bounded Lipschitz domain in $\\mathbb{R}^3$ that is starlike about the origin and whose first positive Neumann eigenvalue is simple. A corresponding eigenfunction, after a choice of sign, has its unique global maximum at the origin. The construction uses domains with increasingly fine angular structure and convergence to a weighted eigenvalue problem whose first positive eigenfunction is radial.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "",
    "paper_id": "arxiv:2610.19908",
    "problem_id": "P2080",
@@ -658,7 +669,7 @@
   },
   {
    "abstract": "Let $E(X)=\\#\\{(a,b)\\in\\Z^2:a^2+b^2\\le X\\}-πX$. We prove that $E(X)=O_\\varepsilon(X^{209/670+\\varepsilon})$ for every $\\varepsilon>0$, uniformly for real $X\\ge4$. This breaks the $5/16$ threshold suggested by Huxley as a possible limit of the Bombieri--Iwaniec method at the time. The proof introduces two refinements: a cone distribution estimate that preserves separate fourth- and sixth-power contributions in the double large sieve, and an explicit inversion of Taylor-coefficient constraints that cancels the linear error in a pair-counting argument. These refinements, together with the Robert--Sargos and Watt spacing estimates and the Vinogradov mean value theorem, yield the improvement.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "Comments are welcome. 34 pages!",
    "paper_id": "arxiv:2610.21730",
    "problem_id": "P2215",
@@ -682,7 +693,7 @@
   },
   {
    "abstract": "For $T > 0$ large, let $τ$ be uniformly distributed on $[T,2T]$ and let $σ= σ(T)$ be a deterministic real part approaching $1/2$ from the right. For the Riemann zeta function $ζ$, we study the Gibbs measure with density proportional to $|ζ(σ+ \\mathrm{i}τ+ \\mathrm{i} h)|^β$ on $I_θ := [ - (\\log{T})^θ,(\\log{T})^θ]$, for every $θ> 0$ and $β> 0$. As $β$ increases, the Gibbs measure increasingly favors positions where $|ζ|$ is large, providing a way to study the spatial organization of extreme values. Under explicit conditions on the rate at which $σ$ approaches the critical line, a phase transition is established at the critical inverse temperature $β_{c}(θ) := 2\\sqrt{1 + θ}$. The limiting distribution of the correlation (or overlap) between the field values at two positions sampled from the Gibbs measure is concentrated at $0$ when $β\\leq β_{c}(θ)$, and assigns masses $β_{c}(θ)/β$ and $1 - β_{c}(θ)/β$ to $0$ and $1$, respectively, when $β> β_{c}(θ)$. Joint convergence of the overlaps is also established, with the limiting arrays described by Poisson-Dirichlet weights in the low-temperature regime. The Ghirlanda-Guerra identities, which provide recursive relations for the joint overlap distributions, are established in the limit, uniformly for bounded deterministic observables of the sampled positions. All our results are established independently of the Riemann hypothesis.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "128 pages, 10 figures",
    "paper_id": "arxiv:2610.22821",
    "problem_id": "P1584",
@@ -694,7 +705,7 @@
   },
   {
    "abstract": "For a set $V$ of $n$ distinct positive integers, let $\\mathrm{ML}(V)=\\max_{t\\in\\mathbb{R}/\\mathbb{Z}}\\min_{v\\in V}\\|vt\\|$, where $\\|x\\|$ is the distance from $x$ to the nearest integer. We prove that there is an absolute constant $c>0$ such that for every $n\\ge2$ and every $V$, \\[ \\mathrm{ML}(V)>\\frac{1+c}{2n}. \\] The proof combines a refinement of the large GCD argument of Green and Walker with a new physical spillover inequality for interval multiplicities.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "25 pages, 2 figures. Comments are welcome",
    "paper_id": "arxiv:2610.23790",
    "problem_id": "P2264",
@@ -705,44 +716,27 @@
    "title": "Near optimal gap in the Lonely Runner Conjecture"
   },
   {
-   "abstract": "We establish generic local and global Langlands functoriality, namely stable base change, for the unitary groups in characteristic $p$. Main applications are the Ramanujan Conjecture and the Riemann Hypothesis for extended Langlands-Shahidi $L$-functions of the unitary groups over function fields.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "This article is a stand-alone version of the second part of arXiv:1507.03625",
-   "paper_id": "arxiv:2610.23985",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Ramanujan Conjecture and Riemann Hypothesis for the unitary groups over function fields"
-  },
-  {
-   "abstract": "We prove that a nonempty subset of the binary vector space $\\mathbb{F}_2^7$ is spectral if and only if it tiles $\\mathbb{F}_2^7$ by translations. This is the smallest binary dimension left open by Ferguson and Sothanaphan. For the implication from tiling to spectrality we show that every eight-point subset of $\\mathbb{F}_2^d$ admits $2^{d-3}$ frequencies whose pairwise differences avoid the zeros of its Fourier transform; consequently every tile of $\\mathbb{F}_2^d$ with at least $2^{d-3}$ elements is spectral. For the converse implication, we use the Smith normal form of the Walsh matrix to exclude every spectral subset of $\\mathbb{F}_2^7$, and of $\\mathbb{F}_2^8$, whose size is not a power of two. The sizes $16$ and $32$ are reduced, by a projection argument, to the tiling of point sets attached to binary log-Hadamard matrices of small rank. Using the published classifications of Hadamard matrices of orders $16$ and $32$, we find that exactly sixteen order-$32$ classes up to transposition have dephased binary rank at most seven, and we give explicit tilings for both orientations of each.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "17 pages; computational certificates, verification code, and Lean certificate sources included as ancillary files",
-   "paper_id": "arxiv:2610.24022",
-   "problem_id": "P2213",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Fuglede's conjecture holds in $\\mathbb{F}_2^7$"
-  },
-  {
    "abstract": "In this paper, we apply stabilization techniques which are economic in the number of added dimensions to a slightly tweaked version of Alpöge's counterexample to JC(3) and JC(3,7). The first idea which lead to more economic stabilization is to bypass the degree 3 reduction of Bass, Connell and Wright in the construction of a counterexample to HJC(n). We construct counterexamples to HJC(15), VC(28), and HVC(30). On the other hand, we will perform degree 3 reduction after all to obtain counterexamples of low degree. We construct counterexamples to JC(12,3), HJC(18,3), VC(34,4), and HVC(36,4). As an encore, we construct a cubic-linear counterexample to the Jacobian Conjecture in dimension 90. All presented counterexamples to the Jacobian Conjecture (Vanishing Conjecture) are over the (Gaussian) integers.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "38 pages",
    "paper_id": "arxiv:2610.24889",
    "problem_id": "P2241",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "As an encore, we construct a cubic-linear counterexample to the Jacobian Conjecture in dimension 90.",
+    "statement_ids": [
+     "S6052"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Alpöge's counterexample to the JC, Economic Stabilization, and Zhao's Vanishing Conjecture"
   },
   {
    "abstract": "We study general extremal problems similar or closely related to the Krzyż conjecture and establish the structural properties of extremal functions, pointing out some differences with the original Krzyż case. We also introduce a family of more specific problems of this kind, interpolating between the Krzyż problem and the problem of maximizing the constant term, and show that they are closely related to the Krzyż conjecture: the conjecture implies the analogous statement for all of them and, conversely, if one of them has the same extremal value as the Krzyż problem, then this value is $2/e$. This may represent a new approach to attacking the original problem. Finally, we show that for these problems an extremal function whose Taylor coefficients $a_1,\\ldots,a_{\\lfloor n/3\\rfloor}$ vanish must be the conjectured one; as a special case, we obtain a new proof of a recent result of MacDonald.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "Some new references have been included (with appropriate comments), some unfinished sentences have been completed, and several misprints have been corrected",
    "paper_id": "arxiv:2610.23817",
    "problem_id": "P1340",
@@ -754,27 +748,20 @@
   },
   {
    "abstract": "We propose the Factorial Separation Conjecture (FSC), a strict strengthening of earlier factorial gap conjectures: \\[ |n!-m^k|>n \\] for all integers $n\\ge8$ and $m,k\\ge2$. The inequality excludes every displacement up to and including the factorial index. We prove the conjecture unconditionally for exponents divisible by three, for even exponents at least four, and for every exponent at least two when the largest prime divisor of the base is at most $n+2$. For exponents divisible by five, we prove the finite interval $8\\le n\\le1100$ and all sufficiently large indices, with an effective but uncomputed threshold. The conclusion for every $n\\ge8$ and every exponent divisible by five is proved under the Generalized Riemann Hypothesis (GRH) for a specified family of Dedekind zeta functions. Here GRH asserts that their nontrivial zeros have real part $1/2$. The arguments combine valuations, cyclotomic factorizations, cubic reciprocity, character estimates and explicit formulas. All finite comparisons are justified in the text. The general conjecture remains open.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "",
    "paper_id": "arxiv:2610.25661",
    "problem_id": "P1335",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the conjecture unconditionally for exponents divisible by three, for even exponents at least four, and for every exponent at least two when the largest prime divisor of the base is at most $n+2$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The factorial separation conjecture"
-  },
-  {
-   "abstract": "In the 1970s, Erdős and Szemerédi conjectured that for any $n \\ge k-1\\ge 2$, any collection of subsets of $[n]$ not containing a $k$-sunflower has size at most $c_k^n$ for some $c_k<2$. In the $k=3$ case, this follows from the work of Croot, Lev, and Pach and Ellenberg and Gijswijt on the cap-set problem, through a reduction due to Alon, Shpilka, and Umans. We prove the conjecture for every $k \\ge 3$.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "",
-   "paper_id": "arxiv:2610.26686",
-   "problem_id": "P20",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Proof of the Erdős-Szemerédi sunflower conjecture"
   },
   {
    "abstract": "This article analyzes the idempotence of Giuga numbers and Carmichael numbers. The first sections will lead us to define an arithmetic function through which we will find a new characterization of Giuga numbers. The following sections will lead us to generalize Carmichael numbers, finding numbers that are Fermat pseudoprimes in certain specific cases, and to formulate various statements and open questions regarding their properties. Finally, we will find a new alternative condition, based on idempotence, that a number must satisfy to be a counterexample to the Agoh-Giuga conjecture and which, therefore, presumably, no number will ever satisfy. We will almost always work under the premise that n is square-free, since both numbers always have that property, but in certain situations we will extend some of the results to the general case.",
@@ -789,42 +776,6 @@
    "title": "Idempotence in Carmichael and Giuga numbers and its application to the Agoh-Giuga conjecture"
   },
   {
-   "abstract": "In 2001 Baker, Harman, and Pintz proved, for $x$ sufficiently large, the existence of at least one prime in the sub-linear interval $[x,x+x^{\\frac{1}{2} +\\frac{1}{40}}]$. But just how large is sufficiently large? In the current note I shall make the Baker--Harman--Pintz theorem effective, but at an extremely high price. Contingent upon assuming validity of the Riemann hypothesis (RH), I shall show that the Baker--Harman--Pintz theorem holds for $x \\geq 3.5\\times 10^{90}$. Furthermore, again assuming RH, I shall also show that for any $0< m\\leq15.831$ and $x \\geq 1$ there is at least one prime in the interval $[x,x+x^{\\frac{1}{2} +\\frac{1}{m}}]$, and that for $M\\geq 2.29$ and $y \\geq 1$ there is at least one prime in the interval $[y^M, (y+1)^M]$.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "Brief note; 6 pages",
-   "paper_id": "arxiv:2610.27830",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Primes in short intervals assuming the Riemann hypothesis"
-  },
-  {
-   "abstract": "Fuglede's conjecture in $\\mathbb{F}_p^d$ says that a nonempty set tiles by translation if and only if it is spectral. We prove the conjecture in $\\mathbb{F}_2^8$ and $\\mathbb{F}_{11}^3$. Over $\\mathbb{F}_2$ we show more generally that the Fourier support of a nonconstant indicator of density different from one half contains a plane. Consequently every spectral set of density one quarter has a subspace tiling complement. This supplies one of the dimension-eight reductions left by Kadowaki; the others are completed using classified Hadamard matrices and perfect binary codes. In $\\mathbb{F}_2^9$ we prove that every tile is spectral and that every spectral set has power-of-two cardinality. All spectral cardinalities except $64$ are shown to tile, and we give further reductions of the remaining case. We also construct a spectral set of density one eighth whose Fourier support contains no three-dimensional subspace. For $\\mathbb{F}_{11}^3$ we extend the geometric method of Fallon, Mayeli, and Villano by using moment identities, polynomial plane profiles, weighted incidence counts, and exact finite computations. The computations and their verification programs are described in the appendices.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "81 pages",
-   "paper_id": "arxiv:2610.30712",
-   "problem_id": "P2213",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Fuglede's conjecture holds in $\\mathbb{F}_{p}^{d}$ for $p=2,\\,d=8$ and $p=11,\\,d=3$"
-  },
-  {
-   "abstract": "In 1948, Erdös and Straus formulated a conjecture on Egyptian fractions. One only needs to prove the conjecture for any prime number $n$ such that $n\\equiv 1\\;(\\mbox{mod}\\;24)$. In this article, we give a necessary and sufficient polynomial condition for a number of the form $24m+1$ to be a prime number. Then we present 56 solvability polynomials consisting of our earlier tame solutions, wild solutions and the polynomials for composite numbers of the form $24m+1$. Numeric test shows that they imply the conjecture. Moreover, we give a list of 36 exponential-polynomial functions consisting of our earlier 28 tame solutions and the polynomials for composite numbers, whose numeric test shows that Howerton's conjecture on fourteen wild primes holds. Furthermore, we find a version of Goldbach conjecture modulo 24.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "13pages",
-   "paper_id": "arxiv:2610.32302",
-   "problem_id": "P242",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Prime Numbers of the Form $24m+1$ and Erdös-Straus Conjecture"
-  },
-  {
    "abstract": "We prove that any counter-example to the two dimensional Jacobian Conjecture with integral coefficients and determinant of its Jacobian matrix equals one, has only paths of asymptotic values that can contain only finitely many points of the planar integral lattice. The second part of our paper gives some nontrivial applications of the theory of certain Theta functions to the two dimensional Jacobian Conjecture over the real field, and over the complex field.",
    "batch_id": null,
    "comments": "",
@@ -835,25 +786,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Some arithmetical aspects of the two dimensional Jacobian Conjecture"
-  },
-  {
-   "abstract": "This paper provides a human digestion of the recent counterexample to Smale's mean value problem found by GPT-6 Astra. We give a geometric mechanism for constructing counterexamples. An outward normal that re-enters an analytic Jordan domain, subject to a curvature condition, yields a holomorphic model whose normalized divided differences exceed one in modulus on the boundary. Polynomial perturbations then concentrate every critical point near the boundary whilst preserving the strict inequality. This turns boundary geometry into counterexamples in every sufficiently large degree. We also locate these critical points to first order and show that their limiting distribution is the logarithmic equilibrium measure on the boundary. We end with an explicit example of degree $29\\,984$, verified by interval arithmetic.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "",
-   "paper_id": "arxiv:2610.36158",
-   "problem_id": "P2273",
-   "reading": {
-    "conditional": false,
-    "quote": "This turns boundary geometry into counterexamples in every sufficiently large degree.",
-    "statement_ids": [
-     "S6157"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "From boundary geometry to counterexamples in Smale's mean value problem"
   },
   {
    "abstract": "We obtain improved Fourier restriction and Kakeya maximal estimates in $\\mathbb R^4$. More precisely, by proving the two-ends incidence estimates $\\mathbf{TE}\\left(\\frac{269}{89},\\frac{179}{89},\\frac{493}{534}\\right)$ and $\\mathbf{TE}(3.06\\ldots,3.06\\ldots,0.94\\ldots)$, we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$. The implications to the known lower-bounds for the Hausdorff dimension of Kakeya sets in $\\mathbb{R}^4$ and the Bochner--Riesz conjecture are also studied.",
@@ -928,20 +860,8 @@
    "title": "A Half-Constant Upper Bound for Chowla's Cosine Problem"
   },
   {
-   "abstract": "It is a famous result of Narkiewicz that there are at most two real quadratic and at most one totally real cubic Galois extensions $K/\\mathbb Q$, whose ring of integers $\\mathcal O_K$ is a unique factorization domain (UFD), but not Euclidean. As predicted by another famous result due to Weinberger, these exceptions should in fact not exist, as their existence would contradict a version of the Extended Riemann hypothesis. Building on recent spectacular progress on the (Quasi-)Riemann hypothesis for Hecke characters, in this short note we close the above final gap provided by Narkiewicz's result, and show, more generally, that the ring of integers $\\mathcal O_K$ of any totally real abelian number field $K$ is a UFD, if and only if it is Euclidean. By referring to an additional announced uniform zero-free half-plane for general Dedekind zeta functions, we also establish the corresponding result for certain explicit new families of non-Galois cubic, quartic and quintic fields of unit rank one or two.",
-   "batch_id": "msgbatch_01DxoGPuH5GjZwoFXjoVPmHn",
-   "comments": "We added a paragraph in the introduction of why even the ERH claims for totally real and CM fields, which have recently been unfolding at an incredibly rapid pace, do not yet make Weinberger's proof unconditional - if only for the historical record, as it were",
-   "paper_id": "arxiv:2610.24900",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "All totally real abelian number fields of class number one are Euclidean"
-  },
-  {
    "abstract": "In October 2026, OpenAI released two preprints \\cite{openai-brennan,openai-kraetzer}, establishing Brennan's celebrated conjecture~\\cite{brennan,brennan2} and disproving Kraetzer's more general $t^2/4$ conjecture at $t=-1$ \\cite{kraetzer, kraetzer-thesis}. While checking these results, we observed that much of the original argument was redundant and arrived at a drastically shorter proof of a significantly stronger statement. The purpose of this note is to give a concise presentation of the argument. In this particular case, the human-AI interaction was fruitful and quite satisfactory. Hoping that similar interactions will prove equally fruitful in other areas of mathematics, we paraphrase Rick Blaine: {\\em ``AI, we hope this is the beginning of a beautiful friendship.''}",
-   "batch_id": null,
+   "batch_id": "msgbatch_01VCqkBAZS6jU7hiibG4MTwj",
    "comments": "v2: expanded the proof. Added complete proof of strict inequality",
    "paper_id": "arxiv:2610.23853",
    "problem_id": "P2157",
