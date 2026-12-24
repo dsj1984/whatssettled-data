@@ -70,11 +70,14 @@ jobs:
                 "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/whatssettled-data/objects/$key"
             echo "Kept $key"
           done
-      # Both work from the saved records. If one fails, nothing of this run is
+      # These work from the saved records. If one fails, nothing of this run is
       # committed, and the next run reads the sources again.
       - name: Match entries across sources
         working-directory: code
         run: pnpm resolve --data ../data
+      - name: Attach claims and checks
+        working-directory: code
+        run: pnpm claims --data ../data
       - name: Compute disagreements and headlines
         working-directory: code
         run: pnpm derive --data ../data
