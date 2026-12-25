@@ -256,8 +256,19 @@
   {
    "id": "msgbatch_011Y8r4MZ4BP68AvpbcGUD5j",
    "reserved_usd": 0.10615440000000001,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-25T05:23:03.461Z",
+    "input_tokens": 6006,
+    "output_tokens": 260,
+    "usd": 0.014612
+   },
    "submitted_at": "2026-12-25T01:53:21.666Z"
+  },
+  {
+   "id": "msgbatch_01WzdqfTV6PMZZSsrgA84cXs",
+   "reserved_usd": 0.11155540000000001,
+   "settled": null,
+   "submitted_at": "2026-12-25T05:23:14.316Z"
   }
  ],
  "cursors": {
@@ -565,35 +576,6 @@
    "title": "Reconstruction and Symmetry of Two-Token Graphs"
   },
   {
-   "abstract": "We construct a sentence of $L_{ω_1,ω}$ having exactly $\\aleph_1$ many countable models up to isomorphism, but no perfect set of non-isomorphic models. This disproves Vaught's conjecture for infinitary logic. The construction follows a framework devised by Robin Knight, and the proof has been formally verified in Lean.",
-   "batch_id": "msgbatch_011Y8r4MZ4BP68AvpbcGUD5j",
-   "comments": "26 pages",
-   "paper_id": "arxiv:2610.15217",
-   "problem_id": "P2371",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A counterexample to Vaught's Conjecture for $L_{ω_1,ω}$"
-  },
-  {
-   "abstract": "For a finite simple graph $G$, let $ν(G)$ be the maximum number of pairwise edge disjoint triangles and $τ(G)$ the minimum number of edges meeting every triangle. Tuza conjectured in 1981 that every such $G$ satisfies $τ(G) \\le 2 ν(G).$ We prove the conjecture for the class of graphs with $Δ\\le10.$",
-   "batch_id": "msgbatch_011Y8r4MZ4BP68AvpbcGUD5j",
-   "comments": "18 pages. Code and computational verification: https://github.com/Amkan2026/tuza-degree-ten",
-   "paper_id": "arxiv:2610.15269",
-   "problem_id": "P2367",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the conjecture for the class of graphs with $Δ\\le10.$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Tuza's Conjecture for Graphs of Maximum Degree at Most 10"
-  },
-  {
    "abstract": "Jin, Milojević, Tomon and Zhang established a powerful recursive estimate relating the positive eigenvalues of a graph whose least eigenvalue is small in absolute value. We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem. Recent results of Janzer, Tomon and Yip allow us to directly transfer least eigenvalue estimates to the corresponding surplus estimates. Using these tools, we fully resolve a conjecture of Räty, Sudakov and Tomon. We show that, for an $n$-vertex graph $G$ with least eigenvalue $λ_n$ and surplus $\\operatorname{sp}(G)$, if $G$ is $ε$-far from all disjoint unions of cliques, then $|λ_n|\\geq Ω_ε(n^{1/4})$ and $\\operatorname{sp}(G)\\geq Ω_ε(n^{5/4})$. Furthermore, we show that when $G$ is $n^{-o(1)}$-far from all disjoint unions of cliques, we have $|λ_n|\\geq n^{1/4 - o(1)}$ and $\\operatorname{sp}(G)\\geq n^{5/4 - o(1)}$. Finally, we show that the surplus of a $K_t$-free graph with $m$ edges is at least $m^{0.614 - o(1)}$ as $m$ tends to infinity.",
    "batch_id": null,
    "comments": "42 pages; v2: Correction to the proof of Proposition 1.11 and other minor corrections",
@@ -676,6 +658,102 @@
    "rule": "name",
    "stage": "read",
    "title": "When the BSD Real Period Remembers Elliptic Curves over $\\mathbb{Q}$"
+  },
+  {
+   "abstract": "We completely solved the ionization conjecture for molecular Thomas--Fermi--Dirac--von Weizsäcker (TFDW) model. More precisely, if a minimizer of mass $N$ exists for a system of $K$ nuclei with arbitrary positive charges $Z_i$ and distinct positions $R_i\\in\\mathbb R^3$, then \\[ N<Z+CK,\\qquad Z=\\sum_{i=1}^K Z_i, \\] where $C$ depends only on the coefficients of the functional and is independent of $K$, the nuclear charges $Z_i$, and the nuclear positions $R_i$. We introduce a geometric length scale $s(x)=(\\sum_{i=1}^K|x-R_i|^{-1})^{-1}$, which incorporates the contributions of all nuclear positions. Based on this scale, we establish a lower bound and a upper bound for a weighted interaction functional. Combining the two estimates with a localization argument yields the claimed linear ionization bound.",
+   "batch_id": null,
+   "comments": "31 pages",
+   "paper_id": "arxiv:2610.09997",
+   "problem_id": "P7528",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A Complete Resolution of the Ionization Conjecture in Molecular Thomas--Fermi--Dirac--von Weizsäcker Theory"
+  },
+  {
+   "abstract": "We prove the strong and inverse Littlewood conjectures as stated by Green. The former is: for $A\\subset\\mathbb{Z}$ of size $N$, $\\lVert \\widehat{1_A} \\rVert_1\\geq \\Bigl( \\frac{4}{π^2}-o(1)\\Bigr) \\log N$, which improves the asymptotic $c$ in $\\lVert \\widehat{1_A} \\rVert_1\\geq c\\log N$ from its current literature bound of $0.1709\\dots$ to $4/π^2\\approx0.405$. The latter is: if $\\lVert \\widehat{1_A} \\rVert_1\\leq K\\log N$, then $1_A$ is a signed combination of $O_{K}(1)$ indicators of progressions outside $o_K(N)$ points. In fact we prove stronger forms of both statements; in particular, for the former, we show that $\\lVert \\widehat{1_A} \\rVert_1\\geq \\lVert \\widehat{1_{[N]}} \\rVert_1$ for large $N$. We show that our inverse theorem is qualitatively best possible, with Petridis's stronger form of the conjecture proved false, and address a question of Wooley on exponential sums over Beatty sequences. The paper is fully formalised in Lean.`",
+   "batch_id": null,
+   "comments": "45 pages. Added Lean formalisation and made notation more consistent. Comments welcome",
+   "paper_id": "arxiv:2612.03970",
+   "problem_id": "P2261",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A Proof of the Inverse and Strong Littlewood Conjectures"
+  },
+  {
+   "abstract": "We prove the strong and inverse Littlewood conjectures as stated by Green. The former is: for $A\\subset\\mathbb{Z}$ of size $N$, $\\lVert \\widehat{1_A} \\rVert_1\\geq \\Bigl( \\frac{4}{π^2}-o(1)\\Bigr) \\log N$, which improves the asymptotic $c$ in $\\lVert \\widehat{1_A} \\rVert_1\\geq c\\log N$ from its current literature bound of $0.1709\\dots$ to $4/π^2\\approx0.405$. The latter is: if $\\lVert \\widehat{1_A} \\rVert_1\\leq K\\log N$, then $1_A$ is a signed combination of $O_{K}(1)$ indicators of progressions outside $o_K(N)$ points. In fact we prove stronger forms of both statements; in particular, for the former, we show that $\\lVert \\widehat{1_A} \\rVert_1\\geq \\lVert \\widehat{1_{[N]}} \\rVert_1$ for large $N$. We show that our inverse theorem is qualitatively best possible, with Petridis's stronger form of the conjecture proved false, and address a question of Wooley on exponential sums over Beatty sequences. The paper is fully formalised in Lean.`",
+   "batch_id": null,
+   "comments": "45 pages. Added Lean formalisation and made notation more consistent. Comments welcome",
+   "paper_id": "arxiv:2612.03970",
+   "problem_id": "P495",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A Proof of the Inverse and Strong Littlewood Conjectures"
+  },
+  {
+   "abstract": "We prove the strong and inverse Littlewood conjectures as stated by Green. The former is: for $A\\subset\\mathbb{Z}$ of size $N$, $\\lVert \\widehat{1_A} \\rVert_1\\geq \\Bigl( \\frac{4}{π^2}-o(1)\\Bigr) \\log N$, which improves the asymptotic $c$ in $\\lVert \\widehat{1_A} \\rVert_1\\geq c\\log N$ from its current literature bound of $0.1709\\dots$ to $4/π^2\\approx0.405$. The latter is: if $\\lVert \\widehat{1_A} \\rVert_1\\leq K\\log N$, then $1_A$ is a signed combination of $O_{K}(1)$ indicators of progressions outside $o_K(N)$ points. In fact we prove stronger forms of both statements; in particular, for the former, we show that $\\lVert \\widehat{1_A} \\rVert_1\\geq \\lVert \\widehat{1_{[N]}} \\rVert_1$ for large $N$. We show that our inverse theorem is qualitatively best possible, with Petridis's stronger form of the conjecture proved false, and address a question of Wooley on exponential sums over Beatty sequences. The paper is fully formalised in Lean.`",
+   "batch_id": null,
+   "comments": "45 pages. Added Lean formalisation and made notation more consistent. Comments welcome",
+   "paper_id": "arxiv:2612.03970",
+   "problem_id": "P512",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A Proof of the Inverse and Strong Littlewood Conjectures"
+  },
+  {
+   "abstract": "For nodes $-1\\le x_1<\\dots<x_n\\le 1$ let $\\ell_1,\\dots,\\ell_n$ be the fundamental polynomials of Lagrange interpolation and $I=\\int_{-1}^1\\sum_k\\ell_k^2\\,dx$. Erdős, Szabados, Varma and Vértesi proved $2-O((\\log n)^2/n)\\le\\min I\\le 2-2/(2n-1)$ and asked whether $\\min I=2-(1+o(1))/n$ (Erdős Problem #1131). We show that the answer is negative and determine the second term: $\\min I=2-(c_*+o(1))/n$ with $c_*=Γ(1/4)^4/(16π^2)=1.0942\\ldots$, the constant that Brutman and Toledano obtained by numerical extrapolation. Moreover $\\min I>2-5/n$ for every $n\\ge3$. The upper bound comes from the Gauss-Lobatto nodes of the weight $(1-x^2)^{1/4}$. More generally, the Gauss and Gauss-Lobatto nodes of every generalized Jacobi weight $w$ with a $C^2$ factor satisfy $I=2-Λ[w]/n+o(1/n)$ for an explicit functional $Λ$ whose maximum $c_*$ is attained only at $w=(1-x^2)^{1/4}$. For the lower bound we express the deficit of an arbitrary node system through its Prüfer phases and a comparison with Gauss-Jacobi nodes, and pass to the limit in exact identities for the Legendre coefficients of the polynomials whose squared norms make up the deficit. The reversed node polynomials converge to an outer function, which selects a lift of the limit phase, and an exact formula for the resulting quadratic functional gives $\\limsup n(2-I)\\le c_*-D\\le c_*$, where $D\\ge0$ is an explicit double integral that vanishes only for the extremal phase. Hence the phases of all asymptotic minimizers converge to those of the nodes of $(1-x^2)^{1/4}$.",
+   "batch_id": "msgbatch_01WzdqfTV6PMZZSsrgA84cXs",
+   "comments": "187 pages. Ancillary files contain the programs that reproduce the numerical claims. v3: restores proofs and definitions that were omitted from v1 and v2 (proofs of Proposition 8.2, Theorems 9.23 and 11.21, Proposition 9.29 and Theorem 1.6). The statements of the results are unchanged. Theorem numbers in Sections 4, 9 and 11 have shifted",
+   "paper_id": "arxiv:2612.04889",
+   "problem_id": "P1131",
+   "reading": null,
+   "retried": false,
+   "rule": "number",
+   "stage": "read",
+   "title": "Sharp Asymptotics for an Extremal Problem of Erdős on Lagrange Interpolation"
+  },
+  {
+   "abstract": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.",
+   "batch_id": null,
+   "comments": "Revised introduction and updated references. Added a reference to the author's Lean 4 formalization of the main theorem. The proof is unchanged from v1",
+   "paper_id": "arxiv:2612.33470",
+   "problem_id": "P2018",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A proof of the Borodin--Kostochka conjecture"
+  },
+  {
+   "abstract": "An antichain in $[t]^n=\\{0,\\dots,t-1\\}^n$ is a set of pairwise incomparable vectors. For $t=2$, counting antichains is Dedekind's problem, solved asymptotically by Korshunov; for $t=3$ the asymptotics are due to Jenssen, Park and Sarantis. We determine their number $α([t]^n)$ up to a factor $1+\\varepsilon$ with $|\\varepsilon|\\le e^{-n/3}$, uniformly for $3\\le t\\le n/(C_0\\log^4 n)$ with an absolute constant $C_0$: it is $2^{\\ell}$ (or $2^{\\ell+1}$ when $(t-1)n$ is odd) times the exponential of a truncated cluster expansion, where $\\ell$ is the size of a middle layer. Hence $\\log_2α([t]^n)=(1+2^{-Θ(n)})\\ell$ in this range, as suggested by Falgas-Ravry, Räty and Tomon. We also show that the explicit first term of the expansion dominates the others, which gives the asymptotics of $\\log_2α([t]^n)-\\ell$. The proof combines graph containers, the cluster expansion and normalized matching flows.",
+   "batch_id": null,
+   "comments": "47 pages, 1 figure. Ancillary scripts included. v2: new Corollary 1.5 (the first cluster term dominates), fuller declaration on the use of AI, credit to Alekseev (1973) added, two references corrected; the other theorems are unchanged",
+   "paper_id": "arxiv:2612.37176",
+   "problem_id": "P497",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The number of antichains in $[t]^n$"
+  },
+  {
+   "abstract": "A linear forest is a graph in which every component is a path, and the linear arboricity of a graph \\(G\\) is the minimum number of linear forests that partition its edge set. The Linear Arboricity Conjecture of Akiyama, Exoo and Harary states that the linear arboricity of \\(G\\) is at most \\(\\lceil(Δ(G)+1)/2\\rceil\\), where \\(Δ(G)\\) is the maximum degree of \\(G\\). We prove the conjecture when \\(Δ(G)\\) is at least a large constant.",
+   "batch_id": "msgbatch_01WzdqfTV6PMZZSsrgA84cXs",
+   "comments": "116",
+   "paper_id": "arxiv:2612.40224",
+   "problem_id": "P2259",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A Proof of the Linear Arboricity Conjecture for Graphs with Large Constant Maximum Degree"
   }
  ],
  "seen": {
@@ -737,6 +815,7 @@
   "arxiv:2610.08329": "450558ecf38be3cb",
   "arxiv:2610.09129": "e19b66e116d54cd7",
   "arxiv:2610.09314": "3a1b2d13c544d8ba",
+  "arxiv:2610.09997": "c5a156becdfd3d94",
   "arxiv:2610.10545": "f715e0c723997f47",
   "arxiv:2610.10582": "fbf60d207dc8a28f",
   "arxiv:2610.10584": "cbedd72107278242",
@@ -888,13 +967,13 @@
   "arxiv:2612.02495": "598dd34a3f3dae55",
   "arxiv:2612.02559": "1157be6efb598e6b",
   "arxiv:2612.03144": "e07070e7f680bfa8",
-  "arxiv:2612.03970": "3ec4221d5efdf7c3",
+  "arxiv:2612.03970": "c3558d94235159b5",
   "arxiv:2612.04136": "68f9eda651c02bd9",
   "arxiv:2612.04205": "76f4c23e29dcd07d",
   "arxiv:2612.04283": "ed2968a0f03f8893",
   "arxiv:2612.04287": "272a8b0b1bf0d77f",
   "arxiv:2612.04719": "4325e4be8313d903",
-  "arxiv:2612.04889": "f868bb333333691a",
+  "arxiv:2612.04889": "f89cd2b99a9f1cee",
   "arxiv:2612.04921": "22434560389feda2",
   "arxiv:2612.05104": "892119657deede40",
   "arxiv:2612.05453": "81b20a51240a8141",
@@ -972,14 +1051,14 @@
   "arxiv:2612.32632": "ba4d41b68dcab29d",
   "arxiv:2612.33218": "7b4adcf79dfc0850",
   "arxiv:2612.33466": "baf5166bc1937e42",
-  "arxiv:2612.33470": "18b1b83bb84b01d7",
+  "arxiv:2612.33470": "a9086c108e565241",
   "arxiv:2612.33602": "0ac1afefa55643f0",
   "arxiv:2612.34058": "7e9eaf63b6a538f4",
   "arxiv:2612.34365": "58611b3fc4487f3f",
   "arxiv:2612.35780": "6a2c7fe0b5a7796d",
   "arxiv:2612.35922": "f37f928dc1b8f89c",
   "arxiv:2612.36044": "273e1612fdbd0ea1",
-  "arxiv:2612.37176": "ca3f3a0f173c5664",
+  "arxiv:2612.37176": "7210bba8b4d24006",
   "arxiv:2612.37189": "e12ac8c1dcaea4a0",
   "arxiv:2612.37578": "2da1a69d93c9f27f",
   "arxiv:2612.37624": "9f2ca091daafd386",
@@ -990,7 +1069,8 @@
   "arxiv:2612.39501": "477a7e0e09415c37",
   "arxiv:2612.39525": "08997fc98b57b8c1",
   "arxiv:2612.39535": "e3a9e4f9fea939e2",
-  "arxiv:2612.39753": "e48901f2068dd8ca"
+  "arxiv:2612.39753": "e48901f2068dd8ca",
+  "arxiv:2612.40224": "aad568bbf8c17529"
  },
  "visited": {
   "axiom-research": [
