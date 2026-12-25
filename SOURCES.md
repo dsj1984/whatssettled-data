@@ -198,6 +198,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://thegencc.org/robots.txt>
 - **Kept here:** title, date, disease, disease_id, gene, gene_id, group, inheritance, inheritance_id, opens, verdict
 
+## Glottolog
+
+- **Credit:** Glottolog, Max Planck Institute for Evolutionary Anthropology, glottolog.org
+- **Home:** <https://glottolog.org/>
+- **License:** CC-BY-4.0. Checked 2026-12-25
+- **Terms:** <https://glottolog.org/legal>
+- **Kept here:** title, kind, languages, where
+
+## Verkerk et al., a test of proposed rules of grammar
+
+- **Credit:** Verkerk et al., “Enduring constraints on grammar revealed by Bayesian spatiophylogenetic analyses”, Nature Human Behaviour, 2025
+- **Home:** <https://doi.org/10.1038/s41562-025-02325-z>
+- **License:** CC-BY-4.0. Checked 2026-12-25
+- **Terms:** <https://doi.org/10.1038/s41562-025-02325-z>
+- **Kept here:** title, by, changedTogether, claim, correlated, doi, languages, published
+
 ## LIGO, Virgo and KAGRA
 
 - **Credit:** Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration and KAGRA
@@ -421,6 +437,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. Checked 2026-12-24
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
+
+## Wikipedia’s list of proposed language families
+
+- **Credit:** Wikipedia contributors, “List of proposed language families”
+- **Home:** <https://en.wikipedia.org/wiki/List_of_proposed_language_families>
+- **License:** CC-BY-SA-4.0. Facts only: names, and whether each is listed as rejected. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, rejected
 
 ## QIQCOP Zoo
 
