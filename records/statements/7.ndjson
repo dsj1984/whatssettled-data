@@ -481,9 +481,9 @@
 {"id":"S16853","problem_id":"P12688","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16860","problem_id":"P12695","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16879","problem_id":"P12714","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1691","problem_id":"P589","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S1691","problem_id":"P589","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S16920","problem_id":"P12755","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1694","problem_id":"P589","role":"variant","label":"Variant: balogh solymosi","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1694","problem_id":"P589","role":"variant","label":"Variant: balogh solymosi","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S16984","problem_id":"P12819","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S17026","problem_id":"P12861","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S17033","problem_id":"P12868","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -3380,7 +3380,7 @@
 {"id":"S577","problem_id":"P198","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S57704","problem_id":"P53539","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57711","problem_id":"P53546","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S5772","problem_id":"P2148","role":"variant","label":"Variant: petersen","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S5772","problem_id":"P2148","role":"variant","label":"Variant: petersen","sort":5,"lifecycle":"active","successor_id":null}
 {"id":"S57732","problem_id":"P53567","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57737","problem_id":"P53572","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57739","problem_id":"P53574","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
@@ -5965,6 +5965,9 @@
 {"id":"S95490","problem_id":"P91274","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S95533","problem_id":"P91317","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S95535","problem_id":"P91319","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S95550","problem_id":"P631","role":"part","label":"Part i","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S95560","problem_id":"P91331","role":"main","label":"Infinite carmichael card prime Factors","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S95561","problem_id":"P91331","role":"main","label":"Infinite carmichael three prime factors","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S9564","problem_id":"P5399","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S9583","problem_id":"P5418","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S960","problem_id":"P335","role":"variant","label":"Ackelsberg Richter Theorem14","sort":2,"lifecycle":"active","successor_id":null}

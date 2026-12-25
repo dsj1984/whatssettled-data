@@ -460,10 +460,10 @@
 {"id":"S16902","problem_id":"P12737","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16905","problem_id":"P12740","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16922","problem_id":"P12757","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1693","problem_id":"P589","role":"part","label":"Upper bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S1693","problem_id":"P589","role":"variant","label":"Upper bound","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S16930","problem_id":"P12765","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16939","problem_id":"P12774","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1695","problem_id":"P589","role":"variant","label":"Variant: furedi lower bound","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1695","problem_id":"P589","role":"variant","label":"Variant: furedi lower bound","sort":5,"lifecycle":"active","successor_id":null}
 {"id":"S16952","problem_id":"P12787","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16980","problem_id":"P12815","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16997","problem_id":"P12832","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -5810,6 +5810,9 @@
 {"id":"S95497","problem_id":"P91281","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S95513","problem_id":"P91297","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S95517","problem_id":"P91301","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S95555","problem_id":"P91329","role":"main","label":"Conjecture finite","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S95562","problem_id":"P91331","role":"variant","label":"Variant: exists","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S95567","problem_id":"P91334","role":"main","label":"Infinite safe primes two primitive root","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S956","problem_id":"P332","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S9584","problem_id":"P5419","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S9587","problem_id":"P5422","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}

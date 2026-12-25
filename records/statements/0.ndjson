@@ -421,7 +421,7 @@
 {"id":"S15919","problem_id":"P11754","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S15940","problem_id":"P11775","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S15942","problem_id":"P11777","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1598","problem_id":"P552","role":"variant","label":"Variant: succ le add two","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S1598","problem_id":"P552","role":"variant","label":"Variant: succ le add two","sort":6,"lifecycle":"active","successor_id":null}
 {"id":"S15983","problem_id":"P11818","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16008","problem_id":"P11843","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S1601","problem_id":"P554","role":"variant","label":"Variant: acjmr","sort":2,"lifecycle":"active","successor_id":null}
@@ -6009,6 +6009,8 @@
 {"id":"S95484","problem_id":"P91268","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S955","problem_id":"P331","role":"variant","label":"Variant: ruzsa","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S95502","problem_id":"P91286","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S95546","problem_id":"P540","role":"variant","label":"Variant: balandraud","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S95551","problem_id":"P631","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S9557","problem_id":"P5392","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S959","problem_id":"P335","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S9592","problem_id":"P5427","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}

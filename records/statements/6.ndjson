@@ -490,9 +490,9 @@
 {"id":"S16865","problem_id":"P12700","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16907","problem_id":"P12742","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S16910","problem_id":"P12745","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1692","problem_id":"P589","role":"part","label":"Lower bound","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S1692","problem_id":"P589","role":"variant","label":"Lower bound","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S16931","problem_id":"P12766","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1696","problem_id":"P589","role":"variant","label":"Variant: sublinear","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S1696","problem_id":"P589","role":"variant","label":"Variant: sublinear","sort":6,"lifecycle":"active","successor_id":null}
 {"id":"S1699","problem_id":"P590","role":"variant","label":"Variant: ge three false","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S16993","problem_id":"P12828","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S17008","problem_id":"P12843","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -5996,6 +5996,9 @@
 {"id":"S95503","problem_id":"P91287","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S9551","problem_id":"P5386","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S95529","problem_id":"P91313","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S95553","problem_id":"P850","role":"variant","label":"Variant: two consecutive","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S95556","problem_id":"P91329","role":"main","label":"Redmond sun","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S95558","problem_id":"P2148","role":"variant","label":"Variant: macajova skoviera","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S9558","problem_id":"P5393","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S9567","problem_id":"P5402","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S958","problem_id":"P334","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
