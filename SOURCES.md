@@ -31,6 +31,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://support.datacite.org/docs/datacite-data-file-use-policy>
 - **Kept here:** title, authors, posted, area, says
 
+## bbchallenge
+
+- **Credit:** bbchallenge and the contributors to BusyBeaverWiki
+- **Home:** <https://bbchallenge.org/>
+- **License:** CC-BY-4.0. The wiki is under Creative Commons Attribution. Checked 2026-12-25
+- **Terms:** <https://wiki.bbchallenge.org/wiki/Main_Page>
+- **Kept here:** title, states, symbols, holdouts
+
 ## ChronOntology
 
 - **Credit:** ChronOntology, German Archaeological Institute (DAI)
@@ -198,6 +206,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://gwosc.org/acknowledgement/>
 - **Kept here:** title, list, lists, probability
 
+## International Commission on Stratigraphy
+
+- **Credit:** ICS International Chronostratigraphic Chart, International Commission on Stratigraphy
+- **Home:** <https://stratigraphy.org/chart>
+- **License:** CC-BY-4.0. The chart says so itself. Checked 2026-12-25
+- **Terms:** <https://stratigraphy.org/chart>
+- **Kept here:** title, rank, starts, is_ratified, status, place
+
 ## IPCC risk diagrams ("burning embers")
 
 - **Credit:** Marbaix, P. and others: Climate change risks illustrated by the IPCC "burning embers", doi.org/10.5281/zenodo.12626977. Not an IPCC product
@@ -358,6 +374,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://perio.do/en/>
 - **Kept here:** title, places, area, by, year, work, span
 
+## Pleiades
+
+- **Credit:** Pleiades, a gazetteer of ancient places, and its contributors
+- **Home:** <https://pleiades.stoa.org/>
+- **License:** CC-BY-3.0. Creative Commons Attribution 3.0, as every place says. Checked 2026-12-25
+- **Terms:** <https://pleiades.stoa.org/credits>
+- **Kept here:** title, description
+
 ## PQShield Signatures Zoo
 
 - **Credit:** PQShield and Thom Wiggers, NIST PQC Signatures Zoo
@@ -389,6 +413,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Names of authors come from DBLP, which is CC0. Checked 2026-12-24
 - **Terms:** <https://reprodb.github.io/robots.txt>
 - **Kept here:** authors, badges, category, conference, doi, link, title, year
+
+## Smithsonian Global Volcanism Program
+
+- **Credit:** Volcanoes of the World, Global Volcanism Program, Smithsonian Institution
+- **Home:** <https://volcano.si.edu/>
+- **License:** CC0-1.0. CC0 except where it says otherwise. Its descriptions and photos are not read. Checked 2026-12-25
+- **Terms:** <https://volcano.si.edu/gvp_termsofuse.cfm>
+- **Kept here:** title, evidence, country, type, last_eruption
 
 ## Wikipedia’s list of conjectures
 
