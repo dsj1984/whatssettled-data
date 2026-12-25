@@ -1264,6 +1264,78 @@
     "usd": 0.009018
    },
    "submitted_at": "2026-12-25T07:58:41.527Z"
+  },
+  {
+   "id": "msgbatch_01C1tN4aoFdZkCASkmzxPaHK",
+   "reserved_usd": 7.387791399999999,
+   "round": "arxiv",
+   "settled": {
+    "at": "2026-12-25T16:31:48.868Z",
+    "input_tokens": 186741,
+    "output_tokens": 12120,
+    "usd": 0.49468199999999996
+   },
+   "submitted_at": "2026-12-25T16:29:46.948Z"
+  },
+  {
+   "id": "msgbatch_017yA6BKcyFuN9KnTWNkpkbq",
+   "reserved_usd": 7.1033050000000015,
+   "round": "arxiv",
+   "settled": {
+    "at": "2026-12-25T16:33:51.272Z",
+    "input_tokens": 157506,
+    "output_tokens": 24532,
+    "usd": 0.560332
+   },
+   "submitted_at": "2026-12-25T16:31:49.233Z"
+  },
+  {
+   "id": "msgbatch_01KpXw4LzxQVRUWzDvHUUfhG",
+   "reserved_usd": 2.239452600000001,
+   "round": "arxiv",
+   "settled": {
+    "at": "2026-12-25T16:35:53.505Z",
+    "input_tokens": 63192,
+    "output_tokens": 5810,
+    "usd": 0.18448399999999995
+   },
+   "submitted_at": "2026-12-25T16:33:51.629Z"
+  },
+  {
+   "id": "msgbatch_014HUuu3z34GhcfqUYQZUmpn",
+   "reserved_usd": 2.0332444,
+   "round": "arxiv",
+   "settled": {
+    "at": "2026-12-25T16:36:55.041Z",
+    "input_tokens": 46382,
+    "output_tokens": 11779,
+    "usd": 0.21055400000000005
+   },
+   "submitted_at": "2026-12-25T16:35:53.756Z"
+  },
+  {
+   "id": "msgbatch_01Hof5KuHeuqwVpzWwk7GR9o",
+   "reserved_usd": 1.343199,
+   "round": "arxiv",
+   "settled": {
+    "at": "2026-12-25T16:38:57.176Z",
+    "input_tokens": 38038,
+    "output_tokens": 3892,
+    "usd": 0.114996
+   },
+   "submitted_at": "2026-12-25T16:36:55.325Z"
+  },
+  {
+   "id": "msgbatch_01VEwneLbmmumUz6rGDeQAeU",
+   "reserved_usd": 1.0887250000000002,
+   "round": "arxiv",
+   "settled": {
+    "at": "2026-12-25T16:40:59.222Z",
+    "input_tokens": 24939,
+    "output_tokens": 6861,
+    "usd": 0.11848799999999998
+   },
+   "submitted_at": "2026-12-25T16:38:57.400Z"
   }
  ],
  "dropped": [
@@ -8925,7 +8997,414 @@
    "reasons": [
     "question has more than one sentence."
    ]
+  },
+  {
+   "at": "2026-12-25T16:31:48.871Z",
+   "based_on": [
+    "S32173.v1"
+   ],
+   "problem_id": "P28008",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-25T16:31:48.875Z",
+   "based_on": [
+    "S30760.v1"
+   ],
+   "problem_id": "P26595",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "the wording does not say enough"
+   ]
+  },
+  {
+   "at": "2026-12-25T16:38:57.177Z",
+   "based_on": [
+    "S30999.v1"
+   ],
+   "problem_id": "P26834",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:38:57.177Z",
+   "based_on": [
+    "S32310.v1"
+   ],
+   "problem_id": "P28145",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Every pair or trio of people shares exactly one team\" reads as if pairs and trios must both lie in exactly one team at once, which is impossible except in trivial cases, so the answer looks like a plain no. The conjecture fixes one group size, which can be any number and not just two or three; say, for example, \"every group of a chosen smaller size (such as every pair, or instead every trio) is together in exactly one team\"."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.223Z",
+   "based_on": [
+    "S32921.v1"
+   ],
+   "problem_id": "P28756",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The contiguity conjecture concerns only the satisfiable regime, where truly random constraints still typically have a solution. Without that limit the answer is plainly no, because with too many constraints the random version has no solution while the planted one does; adding something like \"when there are few enough constraints that random ones can usually be satisfied too\" would fix it."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.223Z",
+   "based_on": [
+    "S31768.v1"
+   ],
+   "problem_id": "P27603",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Algebraic world of combinable, moderately growing objects\" is a vague metaphor: a lay reader cannot tell what the objects are, how they combine, or what grows, and so cannot say what is being mapped into what. Say plainly that these are systems of objects that can be added and multiplied, that the size of repeated products grows at most exponentially, and that the target is one specific system built from symmetries of 2-by-2 matrices."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.223Z",
+   "based_on": [
+    "S32314.v1"
+   ],
+   "problem_id": "P28149",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question drops the requirement that the copies form a frame, meaning that every signal in the space can be stably rebuilt from them. Without it, repeating a simple shift forward and backward already gives a set of shifted copies of a wave, so the answer looks like a plain no; say that the copies must suffice to build every signal, with more copies than needed.",
+    "unclear_question: A lay reader cannot tell what \"redundant sets\" are redundant for, what a \"stable linear rule\" is, or what it is applied to. Say that one starting wave is repeatedly transformed by a single linear operation and its reverse, and that the resulting waves are building blocks for all signals."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.223Z",
+   "based_on": [
+    "S31631.v1"
+   ],
+   "problem_id": "P27466",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The ending \"exactly in families no logical rule can redraw into every network\" is too compressed: a lay reader cannot tell what the families are families of, or what it means for a logical rule to redraw them into every network, and \"switch links easily catch\" can also be misread. Say plainly that these are collections of networks, that the cops win by switching connections on and off, and that the comparison is with collections from which fixed logical rules cannot produce all possible networks."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.224Z",
+   "based_on": [
+    "S30576.v1"
+   ],
+   "problem_id": "P26411",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The reader is asked whether frequencies \"match\" equations, which are different kinds of things, and \"a partner symmetry\" and \"built from a curved surface and a symmetry\" are never given a meaning, so they could not say what is being compared. Say that each possible set of frequencies should correspond to one equation from a special family on the same surface, and briefly say that symmetries come in linked pairs."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.224Z",
+   "based_on": [
+    "S32529.v1"
+   ],
+   "problem_id": "P28364",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Shared pure tones\" of \"averaging operations\" is an unexplained metaphor for joint eigenvalues, and \"twisted structures (bundles)\" adds an unfamiliar term, so a lay reader could not say what is being matched with what. Say plainly that the operations can be applied in any order, that some functions are only rescaled by all of them, and ask whether the lists of scaling factors correspond exactly to a special family of differential equations on the surface."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.224Z",
+   "based_on": [
+    "S33049.v1"
+   ],
+   "problem_id": "P28884",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The best solution's shift\" never says what the solution shifts from, so a reader cannot tell that the problem compares the best solution with the whole-number requirement to the best one without it. Say this directly, e.g. ask whether the distance between the best solutions with and without the whole-number rule can be bounded by a measure of the constraints' coefficients, however many unknowns there are."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.224Z",
+   "based_on": [
+    "S32729.v1"
+   ],
+   "problem_id": "P28564",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Repeatedly replace it... do the zeros settle\" suggests taking one polynomial and differentiating it until its zeros stabilise, but a fixed polynomial eventually becomes a constant with no zeros. The problem lets the degree grow and asks whether the zeros follow a limiting distribution after a fixed fraction of the degree's worth of derivatives; say this, e.g. \"after differentiating a set fraction of the degree's number of times, do the zeros follow a definite pattern as the degree grows?\"",
+    "unclear_question: \"Slope formula\" normally means rise over run at school, and \"a long formula in powers of x\" is a vague stand-in for a polynomial, so a reader could not tell what operation is being repeated. Say \"polynomial of high degree with randomly chosen roots\" and \"take the derivative (the formula for its slope at each point)\"."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.224Z",
+   "based_on": [
+    "S31163.v1"
+   ],
+   "problem_id": "P26998",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question asks only whether infinite-dimensional (Kac-Moody) symmetry and quantum-group symmetry match, which is essentially what the Kazhdan-Lusztig theorem in the abstract already establishes. The conjecture is about extending that match to a larger class of representations (the Iwahori-integrable ones), using a mixed version of the quantum group. The question should say that a known match between the ways these two symmetries can act is to be extended to a wider family of such actions."
+   ]
+  },
+  {
+   "at": "2026-12-25T16:40:59.224Z",
+   "based_on": [
+    "S31427.v1"
+   ],
+   "problem_id": "P27262",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Do certain ones inside a ball give the highest lowest note for their type?\" does not say which membranes are meant or what \"type\" they compete within, and \"highest lowest note\" is hard to parse, so a reader cannot tell what is being compared. Say that a specific family of ring-shaped surfaces in a ball is proposed, and that each is compared with rings of the same total edge weight that have the same shape up to angle-preserving stretching, asking whether it has the highest possible base tone."
+   ]
   }
  ],
- "items": []
+ "items": [
+  {
+   "attempt": 1,
+   "based_on": [
+    "S1833.v2"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P638",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S3366.v2"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P1153",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S67887.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P63717",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S67888.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P63718",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S67889.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P63719",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S67890.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P63720",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S67891.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P63721",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S69194.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P65024",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S85699.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P81526",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86280.v1",
+    "S86281.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82105",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86284.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82106",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86288.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82107",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86290.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82108",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86293.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82109",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86296.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82110",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86297.v1",
+    "S86298.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82111",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86299.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82112",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86304.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82113",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  },
+  {
+   "attempt": 1,
+   "based_on": [
+    "S86307.v1",
+    "S86308.v1"
+   ],
+   "batch_id": null,
+   "draft": null,
+   "issues": [],
+   "problem_id": "P82114",
+   "prompt_version": "question-498a0ae9",
+   "retried": false,
+   "stage": "question"
+  }
+ ]
 }
