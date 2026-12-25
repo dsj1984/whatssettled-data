@@ -31,6 +31,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://support.datacite.org/docs/datacite-data-file-use-policy>
 - **Kept here:** title, authors, posted, area, says
 
+## The Millennium Problems for Biology
+
+- **Credit:** The Millennium Problems for Biology, by Sam Rodriques and Michaela Hinks
+- **Home:** <https://millenniumproblems.bio/>
+- **License:** None stated. All rights reserved. Facts only: which problems are listed, and a link. No text is copied. Checked 2026-12-25
+- **Terms:** <https://millenniumproblems.bio/robots.txt>
+- **Kept here:** title
+
 ## bbchallenge
 
 - **Credit:** bbchallenge and the contributors to BusyBeaverWiki
@@ -108,6 +116,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-SA-4.0. Facts only: names, who deciphered it, the year and links. No text is copied. Checked 2026-12-24
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, by, year
+
+## Overath et al., tests of proteins designed by computer
+
+- **Credit:** Overath et al., “Predicting Experimental Success in De Novo Binder Design: A Meta-Analysis of 3,766 Experimentally Characterised Binders”, 2025
+- **Home:** <https://doi.org/10.5281/zenodo.15722219>
+- **License:** CC-BY-4.0. Checked 2026-12-25
+- **Terms:** <https://doi.org/10.5281/zenodo.15722219>
+- **Kept here:** title, about, bound, designers
 
 ## Wikipedia’s list of superseded theories
 
@@ -213,6 +229,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. It asks for credit to GenCC and the groups. Checked 2026-12-24
 - **Terms:** <https://thegencc.org/robots.txt>
 - **Kept here:** title, date, disease, disease_id, gene, gene_id, group, inheritance, inheritance_id, opens, verdict
+
+## Codebook, a census of human transcription factors
+
+- **Credit:** “An expanded codebook of human transcription factor DNA-binding specificity”, Nature, 2026
+- **Home:** <https://doi.org/10.1038/s41586-026-10798-9>
+- **License:** CC-BY-4.0. The column `dna` is ours. It sums up the motifs of Supplementary Data 1. Checked 2026-12-25
+- **Terms:** <https://doi.org/10.1038/s41586-026-10798-9>
+- **Kept here:** title, assessment, dna, domain, motif
 
 ## Glottolog
 
@@ -370,6 +394,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-SA-4.0. Older questions are under version 2.5 or 3.0. Titles, names and links only, with credit, and never the text of a question. Checked 2026-12-24
 - **Terms:** <https://stackoverflow.com/legal/api-terms-of-use>
 - **Kept here:** title, asker, asker_url, asked, votes, areas
+
+## Breuer et al., the genes of a minimal cell
+
+- **Credit:** Breuer et al., “Essential metabolism for a minimal cell”, eLife, 2019
+- **Home:** <https://doi.org/10.7554/eLife.36842>
+- **License:** CC-BY-4.0. Checked 2026-12-25
+- **Terms:** <https://doi.org/10.7554/eLife.36842>
+- **Kept here:** title, letters, needed
 
 ## NASA Exoplanet Archive
 
@@ -638,6 +670,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. What proteins do is not read, because much of it is about illness. Checked 2026-12-25
 - **Terms:** <https://www.uniprot.org/help/license>
 - **Kept here:** title, gene, existence, caution
+
+## VISTA Enhancer Browser
+
+- **Credit:** VISTA Enhancer Browser, Lawrence Berkeley National Laboratory, read through the UCSC Genome Browser
+- **Home:** <https://enhancer.lbl.gov/vista/>
+- **License:** None stated. UCSC gives out the table for public and commercial use, and asks for no license. Facts only: names, places and results. No pictures or sequences are read. Checked 2026-12-25
+- **Terms:** <https://genome.ucsc.edu/license/>
+- **Kept here:** title, chromosome, end, seen, start
 
 ## WeatherBench, a test of weather forecasts
 

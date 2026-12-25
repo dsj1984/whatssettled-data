@@ -355,7 +355,12 @@
   {
    "id": "msgbatch_01WYduzWiqLn8AJPQgXA4yoo",
    "reserved_usd": 0.0514316,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-25T15:57:53.192Z",
+    "input_tokens": 2129,
+    "output_tokens": 57,
+    "usd": 0.004828
+   },
    "submitted_at": "2026-12-25T15:45:20.186Z"
   }
  ],
@@ -817,25 +822,6 @@
    "retried": false,
    "rule": "name",
    "stage": "read",
-   "title": "Updates: December 9–23, 2026."
-  },
-  {
-   "abstract": "Logic and Set Theory\nVaught’s conjecture in Model theory was disproved. Vaught’s conjecture has a very appealing nature: it asserts that the number of models of certain first order theories satisfy the continuum hypothesis. In another development (h/t Shtetl Optimized) Roger Hu gave a natural example of a plausible arithmetical statement that is unprovable in ZFC set theory. Let me also mention that Woodin’s Ultimate-L conjecture was refuted by Alejandro Poveda, without AI. For some background see this MO question and this answer.\nCryptography",
-   "batch_id": "msgbatch_01WYduzWiqLn8AJPQgXA4yoo",
-   "comments": "",
-   "paper_id": "gil-kalai:860855007cf8ec38",
-   "problem_id": "P2371",
-   "reading": {
-    "conditional": false,
-    "quote": "Vaught’s conjecture in Model theory was disproved.",
-    "statement_ids": [
-     "S6492"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
    "title": "Updates: December 9–23, 2026."
   }
  ],

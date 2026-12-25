@@ -7881,68 +7881,399 @@
 {"problem_id":"P820","alias":"Erdos820.erdos_820","norm":"erdos820 erdos 820","kind":"lean_name"}
 {"problem_id":"P8200","alias":"Španiel et al. (2011)","norm":"spaniel et al 2011","kind":"name"}
 {"problem_id":"P821","alias":"Erdos821.erdos_821","norm":"erdos821 erdos 821","kind":"lean_name"}
+{"problem_id":"P82105","alias":"Green11.green_11_ii.variants.tao_teravainen","norm":"green11 green 11 ii variants tao teravainen","kind":"lean_name"}
+{"problem_id":"P82108","alias":"Green89.green_89.variants.majority_lower_bound","norm":"green89 green 89 variants majority lower bound","kind":"lean_name"}
+{"problem_id":"P82114","alias":"OneFactorization.one_factorization_conjecture","norm":"onefactorization one factorization conjecture","kind":"lean_name"}
+{"problem_id":"P82119","alias":"The quadruplet cell","norm":"the quadruplet cell","kind":"name"}
 {"problem_id":"P8213","alias":"Ma et al. (2018)","norm":"ma et al 2018","kind":"name"}
+{"problem_id":"P82143","alias":"PHF20","norm":"phf20","kind":"name"}
+{"problem_id":"P82145","alias":"RFX3","norm":"rfx3","kind":"name"}
+{"problem_id":"P82146","alias":"ZNF416","norm":"znf416","kind":"name"}
+{"problem_id":"P82160","alias":"IRX4","norm":"irx4","kind":"name"}
+{"problem_id":"P82161","alias":"ZNF142","norm":"znf142","kind":"name"}
+{"problem_id":"P82187","alias":"NR1I2","norm":"nr1i2","kind":"name"}
+{"problem_id":"P82192","alias":"ZNF66","norm":"znf66","kind":"name"}
+{"problem_id":"P82205","alias":"ZNF354A","norm":"znf354a","kind":"name"}
 {"problem_id":"P8223","alias":"Polimanti et al. (2017)","norm":"polimanti et al 2017","kind":"name"}
+{"problem_id":"P82243","alias":"SCX","norm":"scx","kind":"name"}
+{"problem_id":"P82246","alias":"ARX","norm":"arx","kind":"name"}
+{"problem_id":"P82249","alias":"ARNTL2","norm":"arntl2","kind":"name"}
+{"problem_id":"P82257","alias":"MECOM","norm":"mecom","kind":"name"}
+{"problem_id":"P82264","alias":"LHX6","norm":"lhx6","kind":"name"}
+{"problem_id":"P82265","alias":"FOXN1","norm":"foxn1","kind":"name"}
 {"problem_id":"P8227","alias":"Poliseno et al. (2010)","norm":"poliseno et al 2010","kind":"name"}
+{"problem_id":"P82275","alias":"TTF1","norm":"ttf1","kind":"name"}
+{"problem_id":"P82303","alias":"ZNF598","norm":"znf598","kind":"name"}
+{"problem_id":"P82316","alias":"HIC1","norm":"hic1","kind":"name"}
+{"problem_id":"P82321","alias":"ALX1","norm":"alx1","kind":"name"}
+{"problem_id":"P82341","alias":"CHAMP1","norm":"champ1","kind":"name"}
+{"problem_id":"P82342","alias":"ZNF277","norm":"znf277","kind":"name"}
 {"problem_id":"P8235","alias":"Vermeulen et al. (2010)","norm":"vermeulen et al 2010","kind":"name"}
+{"problem_id":"P82354","alias":"ZNF625","norm":"znf625","kind":"name"}
 {"problem_id":"P8236","alias":"10.1038/ng.1040","norm":"10 1038 ng 1040","kind":"external_id"}
+{"problem_id":"P82369","alias":"XBP1","norm":"xbp1","kind":"name"}
 {"problem_id":"P8237","alias":"10.1038/ng.1081","norm":"10 1038 ng 1081","kind":"external_id"}
+{"problem_id":"P82389","alias":"ZNF384","norm":"znf384","kind":"name"}
+{"problem_id":"P82390","alias":"SIX1","norm":"six1","kind":"name"}
 {"problem_id":"P824","alias":"Erdos824.erdos_824","norm":"erdos824 erdos 824","kind":"lean_name"}
+{"problem_id":"P82405","alias":"SCML4","norm":"scml4","kind":"name"}
+{"problem_id":"P82406","alias":"PURB","norm":"purb","kind":"name"}
+{"problem_id":"P82430","alias":"HSFY1","norm":"hsfy1","kind":"name"}
+{"problem_id":"P82441","alias":"ZFTA","norm":"zfta","kind":"name"}
+{"problem_id":"P82449","alias":"ZNF830","norm":"znf830","kind":"name"}
+{"problem_id":"P82463","alias":"PCGF2","norm":"pcgf2","kind":"name"}
 {"problem_id":"P825","alias":"Erdős 825","norm":"erdos 825","kind":"external_id"}
+{"problem_id":"P82518","alias":"TGIF2LY","norm":"tgif2ly","kind":"name"}
 {"problem_id":"P8253","alias":"Solouki et al. (2010)","norm":"solouki et al 2010","kind":"name"}
+{"problem_id":"P82534","alias":"ZNF665","norm":"znf665","kind":"name"}
+{"problem_id":"P82541","alias":"ZBTB9","norm":"zbtb9","kind":"name"}
+{"problem_id":"P82542","alias":"GLI4","norm":"gli4","kind":"name"}
+{"problem_id":"P82583","alias":"ZNF773","norm":"znf773","kind":"name"}
+{"problem_id":"P82619","alias":"ZNF699","norm":"znf699","kind":"name"}
+{"problem_id":"P82637","alias":"ZNF705D","norm":"znf705d","kind":"name"}
+{"problem_id":"P82644","alias":"GTF2I","norm":"gtf2i","kind":"name"}
 {"problem_id":"P8266","alias":"Wansink et al. (2005)","norm":"wansink et al 2005","kind":"name"}
+{"problem_id":"P82676","alias":"NFIC","norm":"nfic","kind":"name"}
+{"problem_id":"P82699","alias":"OTP","norm":"otp","kind":"name"}
+{"problem_id":"P82712","alias":"ZNF594","norm":"znf594","kind":"name"}
+{"problem_id":"P82736","alias":"ZNF865","norm":"znf865","kind":"name"}
+{"problem_id":"P82739","alias":"FOXN3","norm":"foxn3","kind":"name"}
+{"problem_id":"P82743","alias":"TCFL5","norm":"tcfl5","kind":"name"}
+{"problem_id":"P82777","alias":"ZNF18","norm":"znf18","kind":"name"}
+{"problem_id":"P82778","alias":"ZNF221","norm":"znf221","kind":"name"}
+{"problem_id":"P82789","alias":"CXXC4","norm":"cxxc4","kind":"name"}
+{"problem_id":"P82808","alias":"NEUROG2","norm":"neurog2","kind":"name"}
+{"problem_id":"P82818","alias":"ZNF669","norm":"znf669","kind":"name"}
 {"problem_id":"P8284","alias":"10.1073/pnas.1717092115","norm":"10 1073 pnas 1717092115","kind":"external_id"}
+{"problem_id":"P82853","alias":"ZNF671","norm":"znf671","kind":"name"}
+{"problem_id":"P82882","alias":"SOX5","norm":"sox5","kind":"name"}
+{"problem_id":"P82903","alias":"CEBPB","norm":"cebpb","kind":"name"}
 {"problem_id":"P8292","alias":"Koukounas et al. (2019)","norm":"koukounas et al 2019","kind":"name"}
+{"problem_id":"P82936","alias":"ZNF234","norm":"znf234","kind":"name"}
+{"problem_id":"P82946","alias":"HIVEP1","norm":"hivep1","kind":"name"}
+{"problem_id":"P82971","alias":"ZNF132","norm":"znf132","kind":"name"}
+{"problem_id":"P82977","alias":"HMGA1","norm":"hmga1","kind":"name"}
+{"problem_id":"P82979","alias":"LBX1","norm":"lbx1","kind":"name"}
+{"problem_id":"P82983","alias":"POGK","norm":"pogk","kind":"name"}
+{"problem_id":"P82985","alias":"FERD3L","norm":"ferd3l","kind":"name"}
 {"problem_id":"P8300","alias":"10.1093/ageing/afx128","norm":"10 1093 ageing afx128","kind":"external_id"}
+{"problem_id":"P83007","alias":"ZNF804A","norm":"znf804a","kind":"name"}
+{"problem_id":"P83047","alias":"ZNF783","norm":"znf783","kind":"name"}
+{"problem_id":"P83073","alias":"HNF4A","norm":"hnf4a","kind":"name"}
 {"problem_id":"P831","alias":"Erdos831.erdos_831","norm":"erdos831 erdos 831","kind":"lean_name"}
+{"problem_id":"P83106","alias":"ZNF235","norm":"znf235","kind":"name"}
 {"problem_id":"P8314","alias":"10.1093/oxfordjournals.schbul.a033315","norm":"10 1093 oxfordjournals schbul a033315","kind":"external_id"}
+{"problem_id":"P83142","alias":"ZNF624","norm":"znf624","kind":"name"}
+{"problem_id":"P83149","alias":"ZNF727","norm":"znf727","kind":"name"}
+{"problem_id":"P83152","alias":"YY2","norm":"yy2","kind":"name"}
+{"problem_id":"P83166","alias":"RORA","norm":"rora","kind":"name"}
+{"problem_id":"P83219","alias":"RAG1","norm":"rag1","kind":"name"}
+{"problem_id":"P83246","alias":"ZNF467","norm":"znf467","kind":"name"}
+{"problem_id":"P83250","alias":"SP140L","norm":"sp140l","kind":"name"}
+{"problem_id":"P83260","alias":"ZNF583","norm":"znf583","kind":"name"}
+{"problem_id":"P83268","alias":"ZIM2","norm":"zim2","kind":"name"}
 {"problem_id":"P8327","alias":"10.1097/01.naq.0000305943.46440.77","norm":"10 1097 01 naq 0000305943 46440 77","kind":"external_id"}
 {"problem_id":"P8328","alias":"10.1097/brs.0b013e3181ed2de1","norm":"10 1097 brs 0b013e3181ed2de1","kind":"external_id"}
+{"problem_id":"P83282","alias":"ELF2","norm":"elf2","kind":"name"}
 {"problem_id":"P8329","alias":"10.1097/fpc.0b013e32800ffbb4","norm":"10 1097 fpc 0b013e32800ffbb4","kind":"external_id"}
 {"problem_id":"P833","alias":"Erdos833.erdos_833","norm":"erdos833 erdos 833","kind":"lean_name"}
+{"problem_id":"P83300","alias":"MEIS2","norm":"meis2","kind":"name"}
+{"problem_id":"P83309","alias":"ZNF92","norm":"znf92","kind":"name"}
+{"problem_id":"P83317","alias":"CREB3L1","norm":"creb3l1","kind":"name"}
+{"problem_id":"P83343","alias":"ZNF721","norm":"znf721","kind":"name"}
+{"problem_id":"P83366","alias":"FOXD1","norm":"foxd1","kind":"name"}
+{"problem_id":"P83376","alias":"ZNF419","norm":"znf419","kind":"name"}
 {"problem_id":"P8339","alias":"Rainero et al. (2010)","norm":"rainero et al 2010","kind":"name"}
+{"problem_id":"P83394","alias":"NR1D1","norm":"nr1d1","kind":"name"}
+{"problem_id":"P83397","alias":"E2F8","norm":"e2f8","kind":"name"}
+{"problem_id":"P83403","alias":"SETDB2","norm":"setdb2","kind":"name"}
 {"problem_id":"P8341","alias":"Waddington (1953)","norm":"waddington 1953","kind":"name"}
+{"problem_id":"P83412","alias":"TBX6","norm":"tbx6","kind":"name"}
+{"problem_id":"P83417","alias":"ZNF230","norm":"znf230","kind":"name"}
+{"problem_id":"P83438","alias":"STAT5B","norm":"stat5b","kind":"name"}
+{"problem_id":"P83439","alias":"ZNF654","norm":"znf654","kind":"name"}
+{"problem_id":"P83442","alias":"ZSCAN4","norm":"zscan4","kind":"name"}
+{"problem_id":"P83445","alias":"ZNF703","norm":"znf703","kind":"name"}
+{"problem_id":"P83469","alias":"ZNF736","norm":"znf736","kind":"name"}
 {"problem_id":"P835","alias":"Erdos835.erdos_835","norm":"erdos835 erdos 835","kind":"lean_name"}
 {"problem_id":"P8352","alias":"10.1126/science.1217697","norm":"10 1126 science 1217697","kind":"external_id"}
+{"problem_id":"P83565","alias":"SP9","norm":"sp9","kind":"name"}
+{"problem_id":"P83590","alias":"STAT1","norm":"stat1","kind":"name"}
+{"problem_id":"P83594","alias":"EGR1","norm":"egr1","kind":"name"}
+{"problem_id":"P83647","alias":"FOXD4L4","norm":"foxd4l4","kind":"name"}
+{"problem_id":"P83651","alias":"TET3","norm":"tet3","kind":"name"}
+{"problem_id":"P83661","alias":"RHOXF2B","norm":"rhoxf2b","kind":"name"}
+{"problem_id":"P83698","alias":"ZNF639","norm":"znf639","kind":"name"}
+{"problem_id":"P83706","alias":"ZBED3","norm":"zbed3","kind":"name"}
+{"problem_id":"P83748","alias":"ZNF730","norm":"znf730","kind":"name"}
+{"problem_id":"P83764","alias":"ZNF43","norm":"znf43","kind":"name"}
 {"problem_id":"P8377","alias":"10.1186/s12913-017-2744-8","norm":"10 1186 s12913 017 2744 8","kind":"external_id"}
+{"problem_id":"P83784","alias":"JCVISYN3A_0520","norm":"jcvisyn3a 0520","kind":"name"}
+{"problem_id":"P83788","alias":"JCVISYN3A_0249","norm":"jcvisyn3a 0249","kind":"name"}
+{"problem_id":"P83861","alias":"JCVISYN3A_0317","norm":"jcvisyn3a 0317","kind":"name"}
+{"problem_id":"P83865","alias":"JCVISYN3A_0326","norm":"jcvisyn3a 0326","kind":"name"}
+{"problem_id":"P83898","alias":"hs132","norm":"hs132","kind":"name"}
 {"problem_id":"P8390","alias":"Cohen et al. (2015)","norm":"cohen et al 2015","kind":"name"}
+{"problem_id":"P83923","alias":"hs1793","norm":"hs1793","kind":"name"}
+{"problem_id":"P83931","alias":"hs2048","norm":"hs2048","kind":"name"}
 {"problem_id":"P8394","alias":"10.1371/journal.pgen.1002656","norm":"10 1371 journal pgen 1002656","kind":"external_id"}
+{"problem_id":"P83940","alias":"hs2160","norm":"hs2160","kind":"name"}
+{"problem_id":"P83985","alias":"hs2825","norm":"hs2825","kind":"name"}
+{"problem_id":"P83990","alias":"hs2930","norm":"hs2930","kind":"name"}
+{"problem_id":"P84000","alias":"hs3171","norm":"hs3171","kind":"name"}
+{"problem_id":"P84006","alias":"hs353","norm":"hs353","kind":"name"}
+{"problem_id":"P84029","alias":"hs692","norm":"hs692","kind":"name"}
+{"problem_id":"P84046","alias":"hs939","norm":"hs939","kind":"name"}
+{"problem_id":"P84052","alias":"mm1063","norm":"mm1063","kind":"name"}
 {"problem_id":"P8406","alias":"Charlton et al. (2017)","norm":"charlton et al 2017","kind":"name"}
 {"problem_id":"P8412","alias":"10.1534/g3.114.015669","norm":"10 1534 g3 114 015669","kind":"external_id"}
 {"problem_id":"P8413","alias":"Cooper et al. (2014)","norm":"cooper et al 2014","kind":"name"}
+{"problem_id":"P84132","alias":"mm2283","norm":"mm2283","kind":"name"}
+{"problem_id":"P84138","alias":"mm255","norm":"mm255","kind":"name"}
 {"problem_id":"P8414","alias":"10.2337/diabetes.53.9.2467","norm":"10 2337 diabetes 53 9 2467","kind":"external_id"}
+{"problem_id":"P84156","alias":"mm725","norm":"mm725","kind":"name"}
+{"problem_id":"P84192","alias":"hs1501","norm":"hs1501","kind":"name"}
 {"problem_id":"P842","alias":"Erdos842.erdos_842","norm":"erdos842 erdos 842","kind":"lean_name"}
+{"problem_id":"P84217","alias":"hs1855","norm":"hs1855","kind":"name"}
+{"problem_id":"P84226","alias":"hs2034","norm":"hs2034","kind":"name"}
+{"problem_id":"P84247","alias":"hs2588","norm":"hs2588","kind":"name"}
+{"problem_id":"P84249","alias":"hs2623","norm":"hs2623","kind":"name"}
+{"problem_id":"P84251","alias":"hs2656","norm":"hs2656","kind":"name"}
+{"problem_id":"P84265","alias":"hs2859","norm":"hs2859","kind":"name"}
+{"problem_id":"P84266","alias":"hs2864","norm":"hs2864","kind":"name"}
+{"problem_id":"P84284","alias":"hs3169","norm":"hs3169","kind":"name"}
+{"problem_id":"P84289","alias":"hs381","norm":"hs381","kind":"name"}
+{"problem_id":"P84297","alias":"hs513","norm":"hs513","kind":"name"}
+{"problem_id":"P84298","alias":"hs522","norm":"hs522","kind":"name"}
+{"problem_id":"P84319","alias":"hs850","norm":"hs850","kind":"name"}
+{"problem_id":"P84338","alias":"mm1244","norm":"mm1244","kind":"name"}
+{"problem_id":"P84358","alias":"mm1466","norm":"mm1466","kind":"name"}
 {"problem_id":"P8436","alias":"secp384r1","norm":"secp384r1","kind":"name"}
 {"problem_id":"P8437","alias":"Ed25519","norm":"ed25519","kind":"name"}
+{"problem_id":"P84370","alias":"mm1695","norm":"mm1695","kind":"name"}
+{"problem_id":"P84392","alias":"mm2091","norm":"mm2091","kind":"name"}
+{"problem_id":"P84434","alias":"hs1204","norm":"hs1204","kind":"name"}
+{"problem_id":"P84440","alias":"hs1233","norm":"hs1233","kind":"name"}
+{"problem_id":"P84442","alias":"hs1254","norm":"hs1254","kind":"name"}
+{"problem_id":"P84479","alias":"hs1944","norm":"hs1944","kind":"name"}
+{"problem_id":"P84482","alias":"hs1975","norm":"hs1975","kind":"name"}
+{"problem_id":"P84501","alias":"hs2403","norm":"hs2403","kind":"name"}
+{"problem_id":"P84531","alias":"hs2967","norm":"hs2967","kind":"name"}
+{"problem_id":"P84554","alias":"hs597","norm":"hs597","kind":"name"}
+{"problem_id":"P84557","alias":"hs65","norm":"hs65","kind":"name"}
 {"problem_id":"P8459","alias":"ecdsa-sha2-nistp521","norm":"ecdsa sha2 nistp521","kind":"name"}
+{"problem_id":"P84650","alias":"mm413","norm":"mm413","kind":"name"}
+{"problem_id":"P84668","alias":"mm817","norm":"mm817","kind":"name"}
+{"problem_id":"P84706","alias":"hs168","norm":"hs168","kind":"name"}
+{"problem_id":"P84709","alias":"hs1718","norm":"hs1718","kind":"name"}
 {"problem_id":"P8472","alias":"Camptosar (irinotecan hcl trihydrote)","norm":"camptosar irinotecan hcl trihydrote","kind":"name"}
+{"problem_id":"P84727","alias":"hs234","norm":"hs234","kind":"name"}
+{"problem_id":"P84755","alias":"hs2867","norm":"hs2867","kind":"name"}
+{"problem_id":"P84770","alias":"hs3051","norm":"hs3051","kind":"name"}
+{"problem_id":"P84801","alias":"hs600","norm":"hs600","kind":"name"}
+{"problem_id":"P84806","alias":"hs646","norm":"hs646","kind":"name"}
+{"problem_id":"P84818","alias":"hs775","norm":"hs775","kind":"name"}
 {"problem_id":"P8485","alias":"VIMKUNYA (Chikungunya Vaccine, Recombinant)","norm":"vimkunya chikungunya vaccine recombinant","kind":"name"}
+{"problem_id":"P84856","alias":"mm1327","norm":"mm1327","kind":"name"}
 {"problem_id":"P8486","alias":"Wegovy (semaglutide)","norm":"wegovy semaglutide","kind":"name"}
+{"problem_id":"P84877","alias":"mm1746","norm":"mm1746","kind":"name"}
+{"problem_id":"P84879","alias":"mm1762","norm":"mm1762","kind":"name"}
+{"problem_id":"P84889","alias":"mm2068","norm":"mm2068","kind":"name"}
+{"problem_id":"P84913","alias":"mm761","norm":"mm761","kind":"name"}
+{"problem_id":"P84919","alias":"mm939","norm":"mm939","kind":"name"}
+{"problem_id":"P84937","alias":"hs1100","norm":"hs1100","kind":"name"}
+{"problem_id":"P84942","alias":"hs1185","norm":"hs1185","kind":"name"}
 {"problem_id":"P8496","alias":"Mflusiva (influenza vaccine, mRNA)","norm":"mflusiva influenza vaccine mrna","kind":"name"}
+{"problem_id":"P84961","alias":"hs1495","norm":"hs1495","kind":"name"}
+{"problem_id":"P84970","alias":"hs161","norm":"hs161","kind":"name"}
+{"problem_id":"P84988","alias":"hs1860","norm":"hs1860","kind":"name"}
+{"problem_id":"P85020","alias":"hs2547","norm":"hs2547","kind":"name"}
+{"problem_id":"P85022","alias":"hs2590","norm":"hs2590","kind":"name"}
+{"problem_id":"P85030","alias":"hs2747","norm":"hs2747","kind":"name"}
+{"problem_id":"P85033","alias":"hs2762","norm":"hs2762","kind":"name"}
+{"problem_id":"P85056","alias":"hs3083","norm":"hs3083","kind":"name"}
+{"problem_id":"P85070","alias":"hs557","norm":"hs557","kind":"name"}
+{"problem_id":"P85088","alias":"hs722","norm":"hs722","kind":"name"}
+{"problem_id":"P85092","alias":"hs810","norm":"hs810","kind":"name"}
+{"problem_id":"P85112","alias":"mm1317","norm":"mm1317","kind":"name"}
+{"problem_id":"P85168","alias":"mm23","norm":"mm23","kind":"name"}
 {"problem_id":"P8517","alias":"Iclusig (ponatinib)","norm":"iclusig ponatinib","kind":"name"}
+{"problem_id":"P85184","alias":"mm760","norm":"mm760","kind":"name"}
+{"problem_id":"P85197","alias":"hs1050","norm":"hs1050","kind":"name"}
 {"problem_id":"P8521","alias":"Lynozyfic (linvoseltamab-gcpt)","norm":"lynozyfic linvoseltamab gcpt","kind":"name"}
+{"problem_id":"P85213","alias":"hs137","norm":"hs137","kind":"name"}
+{"problem_id":"P85219","alias":"hs1461","norm":"hs1461","kind":"name"}
+{"problem_id":"P85230","alias":"hs1694","norm":"hs1694","kind":"name"}
+{"problem_id":"P85263","alias":"hs2418","norm":"hs2418","kind":"name"}
+{"problem_id":"P85269","alias":"hs2608","norm":"hs2608","kind":"name"}
 {"problem_id":"P8532","alias":"Xalkori (crizotinib)","norm":"xalkori crizotinib","kind":"name"}
+{"problem_id":"P85327","alias":"hs904","norm":"hs904","kind":"name"}
 {"problem_id":"P8533","alias":"Xeloda (capecitabine)","norm":"xeloda capecitabine","kind":"name"}
+{"problem_id":"P85344","alias":"mm1219","norm":"mm1219","kind":"name"}
+{"problem_id":"P85358","alias":"mm15","norm":"mm15","kind":"name"}
+{"problem_id":"P85369","alias":"mm1787","norm":"mm1787","kind":"name"}
+{"problem_id":"P85377","alias":"mm19","norm":"mm19","kind":"name"}
+{"problem_id":"P85385","alias":"mm2097","norm":"mm2097","kind":"name"}
+{"problem_id":"P85396","alias":"mm399","norm":"mm399","kind":"name"}
+{"problem_id":"P85417","alias":"mm764","norm":"mm764","kind":"name"}
+{"problem_id":"P85427","alias":"mm964","norm":"mm964","kind":"name"}
 {"problem_id":"P8543","alias":"Farydak (panobinostat)","norm":"farydak panobinostat","kind":"name"}
+{"problem_id":"P85446","alias":"hs1368","norm":"hs1368","kind":"name"}
 {"problem_id":"P8545","alias":"Folotyn (pralatrexate)","norm":"folotyn pralatrexate","kind":"name"}
+{"problem_id":"P85455","alias":"hs143","norm":"hs143","kind":"name"}
+{"problem_id":"P85499","alias":"hs2180","norm":"hs2180","kind":"name"}
 {"problem_id":"P855","alias":"Erdős 855","norm":"erdos 855","kind":"external_id"}
+{"problem_id":"P85502","alias":"hs2268","norm":"hs2268","kind":"name"}
+{"problem_id":"P85542","alias":"hs3113","norm":"hs3113","kind":"name"}
+{"problem_id":"P85547","alias":"hs347","norm":"hs347","kind":"name"}
+{"problem_id":"P85554","alias":"hs480","norm":"hs480","kind":"name"}
+{"problem_id":"P85558","alias":"hs617","norm":"hs617","kind":"name"}
 {"problem_id":"P8560","alias":"Tykerb (lapatinib)","norm":"tykerb lapatinib","kind":"name"}
+{"problem_id":"P85600","alias":"mm1437","norm":"mm1437","kind":"name"}
 {"problem_id":"P8561","alias":"Viramune (nevirapine)","norm":"viramune nevirapine","kind":"name"}
+{"problem_id":"P85624","alias":"mm1717","norm":"mm1717","kind":"name"}
 {"problem_id":"P8563","alias":"Blincyto (blinatumomab)","norm":"blincyto blinatumomab","kind":"name"}
+{"problem_id":"P85642","alias":"mm2005","norm":"mm2005","kind":"name"}
+{"problem_id":"P85665","alias":"mm56","norm":"mm56","kind":"name"}
+{"problem_id":"P85667","alias":"mm595","norm":"mm595","kind":"name"}
+{"problem_id":"P85686","alias":"hs1105","norm":"hs1105","kind":"name"}
 {"problem_id":"P8570","alias":"Isentress (raltegravir)","norm":"isentress raltegravir","kind":"name"}
 {"problem_id":"P8578","alias":"Tazverik (tazemetostat)","norm":"tazverik tazemetostat","kind":"name"}
+{"problem_id":"P85780","alias":"hs3043","norm":"hs3043","kind":"name"}
+{"problem_id":"P85797","alias":"hs527","norm":"hs527","kind":"name"}
+{"problem_id":"P85802","alias":"hs574","norm":"hs574","kind":"name"}
+{"problem_id":"P85811","alias":"hs698","norm":"hs698","kind":"name"}
+{"problem_id":"P85818","alias":"hs785","norm":"hs785","kind":"name"}
+{"problem_id":"P85827","alias":"hs919","norm":"hs919","kind":"name"}
+{"problem_id":"P85834","alias":"mm1090","norm":"mm1090","kind":"name"}
+{"problem_id":"P85839","alias":"mm1294","norm":"mm1294","kind":"name"}
+{"problem_id":"P85901","alias":"mm427","norm":"mm427","kind":"name"}
+{"problem_id":"P85909","alias":"mm668","norm":"mm668","kind":"name"}
+{"problem_id":"P85918","alias":"mm988","norm":"mm988","kind":"name"}
+{"problem_id":"P85921","alias":"hs1019","norm":"hs1019","kind":"name"}
+{"problem_id":"P85942","alias":"hs1494","norm":"hs1494","kind":"name"}
+{"problem_id":"P85950","alias":"hs1554","norm":"hs1554","kind":"name"}
+{"problem_id":"P85952","alias":"hs1574","norm":"hs1574","kind":"name"}
+{"problem_id":"P85957","alias":"hs1657","norm":"hs1657","kind":"name"}
+{"problem_id":"P85965","alias":"hs1781","norm":"hs1781","kind":"name"}
 {"problem_id":"P8599","alias":"Talvey (talquetamab-tgvs)","norm":"talvey talquetamab tgvs","kind":"name"}
+{"problem_id":"P86001","alias":"hs2659","norm":"hs2659","kind":"name"}
+{"problem_id":"P86010","alias":"hs2743","norm":"hs2743","kind":"name"}
+{"problem_id":"P86011","alias":"hs2773","norm":"hs2773","kind":"name"}
+{"problem_id":"P86023","alias":"hs2962","norm":"hs2962","kind":"name"}
+{"problem_id":"P86040","alias":"hs352","norm":"hs352","kind":"name"}
+{"problem_id":"P86054","alias":"hs626","norm":"hs626","kind":"name"}
+{"problem_id":"P86085","alias":"mm1162","norm":"mm1162","kind":"name"}
+{"problem_id":"P86100","alias":"mm1457","norm":"mm1457","kind":"name"}
+{"problem_id":"P86109","alias":"mm1629","norm":"mm1629","kind":"name"}
+{"problem_id":"P86137","alias":"mm2139","norm":"mm2139","kind":"name"}
+{"problem_id":"P86143","alias":"mm2211","norm":"mm2211","kind":"name"}
+{"problem_id":"P86145","alias":"mm2286","norm":"mm2286","kind":"name"}
+{"problem_id":"P86188","alias":"hs1147","norm":"hs1147","kind":"name"}
 {"problem_id":"P862","alias":"Erdos862.erdos_862.parts.ii","norm":"erdos862 erdos 862 parts ii","kind":"lean_name"}
+{"problem_id":"P86215","alias":"hs1629","norm":"hs1629","kind":"name"}
+{"problem_id":"P86223","alias":"hs1724","norm":"hs1724","kind":"name"}
+{"problem_id":"P86240","alias":"hs208","norm":"hs208","kind":"name"}
+{"problem_id":"P86243","alias":"hs2142","norm":"hs2142","kind":"name"}
+{"problem_id":"P86259","alias":"hs248","norm":"hs248","kind":"name"}
+{"problem_id":"P86266","alias":"hs2599","norm":"hs2599","kind":"name"}
 {"problem_id":"P8629","alias":"Femara (letrozole)","norm":"femara letrozole","kind":"name"}
+{"problem_id":"P86301","alias":"hs464","norm":"hs464","kind":"name"}
+{"problem_id":"P86319","alias":"hs952","norm":"hs952","kind":"name"}
+{"problem_id":"P86404","alias":"mm257","norm":"mm257","kind":"name"}
+{"problem_id":"P86410","alias":"mm405","norm":"mm405","kind":"name"}
+{"problem_id":"P86421","alias":"mm9","norm":"mm9","kind":"name"}
+{"problem_id":"P86431","alias":"hs1128","norm":"hs1128","kind":"name"}
+{"problem_id":"P86453","alias":"hs1643","norm":"hs1643","kind":"name"}
+{"problem_id":"P86502","alias":"hs349","norm":"hs349","kind":"name"}
+{"problem_id":"P86516","alias":"hs599","norm":"hs599","kind":"name"}
+{"problem_id":"P86544","alias":"mm1168","norm":"mm1168","kind":"name"}
+{"problem_id":"P86555","alias":"mm1338","norm":"mm1338","kind":"name"}
+{"problem_id":"P86602","alias":"mm2171","norm":"mm2171","kind":"name"}
+{"problem_id":"P86607","alias":"mm2302","norm":"mm2302","kind":"name"}
+{"problem_id":"P86642","alias":"hs1162","norm":"hs1162","kind":"name"}
+{"problem_id":"P86650","alias":"hs1463","norm":"hs1463","kind":"name"}
+{"problem_id":"P86655","alias":"hs151","norm":"hs151","kind":"name"}
+{"problem_id":"P86688","alias":"hs2344","norm":"hs2344","kind":"name"}
+{"problem_id":"P86689","alias":"hs2382","norm":"hs2382","kind":"name"}
 {"problem_id":"P8671","alias":"Scemblix (asciminib)","norm":"scemblix asciminib","kind":"name"}
+{"problem_id":"P86717","alias":"hs2895","norm":"hs2895","kind":"name"}
+{"problem_id":"P86731","alias":"hs3037","norm":"hs3037","kind":"name"}
+{"problem_id":"P86737","alias":"hs3111","norm":"hs3111","kind":"name"}
+{"problem_id":"P86742","alias":"hs343","norm":"hs343","kind":"name"}
+{"problem_id":"P86795","alias":"mm1266","norm":"mm1266","kind":"name"}
+{"problem_id":"P86810","alias":"mm1460","norm":"mm1460","kind":"name"}
+{"problem_id":"P86833","alias":"mm1907","norm":"mm1907","kind":"name"}
+{"problem_id":"P86834","alias":"mm1912","norm":"mm1912","kind":"name"}
+{"problem_id":"P86847","alias":"mm2221","norm":"mm2221","kind":"name"}
+{"problem_id":"P86879","alias":"hs1159","norm":"hs1159","kind":"name"}
 {"problem_id":"P8690","alias":"Vectibix (panitumumab)","norm":"vectibix panitumumab","kind":"name"}
+{"problem_id":"P86929","alias":"hs2312","norm":"hs2312","kind":"name"}
+{"problem_id":"P86942","alias":"hs2619","norm":"hs2619","kind":"name"}
+{"problem_id":"P86958","alias":"hs2748","norm":"hs2748","kind":"name"}
+{"problem_id":"P86962","alias":"hs2914","norm":"hs2914","kind":"name"}
+{"problem_id":"P86969","alias":"hs304","norm":"hs304","kind":"name"}
+{"problem_id":"P86981","alias":"hs373","norm":"hs373","kind":"name"}
+{"problem_id":"P87002","alias":"hs796","norm":"hs796","kind":"name"}
+{"problem_id":"P87032","alias":"mm1297","norm":"mm1297","kind":"name"}
+{"problem_id":"P87053","alias":"mm1658","norm":"mm1658","kind":"name"}
+{"problem_id":"P87062","alias":"mm1767","norm":"mm1767","kind":"name"}
+{"problem_id":"P87072","alias":"mm1929","norm":"mm1929","kind":"name"}
+{"problem_id":"P87107","alias":"mm720","norm":"mm720","kind":"name"}
+{"problem_id":"P87114","alias":"hs1014","norm":"hs1014","kind":"name"}
+{"problem_id":"P87119","alias":"hs1062","norm":"hs1062","kind":"name"}
+{"problem_id":"P87126","alias":"hs1179","norm":"hs1179","kind":"name"}
+{"problem_id":"P87132","alias":"hs1278","norm":"hs1278","kind":"name"}
+{"problem_id":"P87138","alias":"hs1409","norm":"hs1409","kind":"name"}
+{"problem_id":"P87237","alias":"hs444","norm":"hs444","kind":"name"}
+{"problem_id":"P87249","alias":"hs681","norm":"hs681","kind":"name"}
+{"problem_id":"P87259","alias":"hs859","norm":"hs859","kind":"name"}
+{"problem_id":"P87262","alias":"hs922","norm":"hs922","kind":"name"}
+{"problem_id":"P87268","alias":"mm1049","norm":"mm1049","kind":"name"}
+{"problem_id":"P87274","alias":"mm1123","norm":"mm1123","kind":"name"}
+{"problem_id":"P87278","alias":"mm1239","norm":"mm1239","kind":"name"}
+{"problem_id":"P87312","alias":"mm1731","norm":"mm1731","kind":"name"}
+{"problem_id":"P87340","alias":"mm414","norm":"mm414","kind":"name"}
+{"problem_id":"P87343","alias":"mm450","norm":"mm450","kind":"name"}
+{"problem_id":"P87351","alias":"mm637","norm":"mm637","kind":"name"}
+{"problem_id":"P87359","alias":"mm766","norm":"mm766","kind":"name"}
+{"problem_id":"P87363","alias":"hs1007","norm":"hs1007","kind":"name"}
+{"problem_id":"P87364","alias":"hs1013","norm":"hs1013","kind":"name"}
+{"problem_id":"P87378","alias":"hs1229","norm":"hs1229","kind":"name"}
+{"problem_id":"P87393","alias":"hs1505","norm":"hs1505","kind":"name"}
+{"problem_id":"P87413","alias":"hs217","norm":"hs217","kind":"name"}
+{"problem_id":"P87415","alias":"hs218","norm":"hs218","kind":"name"}
+{"problem_id":"P87426","alias":"hs2387","norm":"hs2387","kind":"name"}
+{"problem_id":"P87427","alias":"hs2511","norm":"hs2511","kind":"name"}
+{"problem_id":"P87434","alias":"hs2569","norm":"hs2569","kind":"name"}
+{"problem_id":"P87438","alias":"hs2615","norm":"hs2615","kind":"name"}
+{"problem_id":"P87440","alias":"hs2620","norm":"hs2620","kind":"name"}
 {"problem_id":"P8745","alias":"Etcamah (camizestrant)","norm":"etcamah camizestrant","kind":"name"}
 {"problem_id":"P875","alias":"Erdos875.erdos_875.variants.erdos_nicolas_sarkozy","norm":"erdos875 erdos 875 variants erdos nicolas sarkozy","kind":"lean_name"}
 {"problem_id":"P8750","alias":"Pemazyre (pemigatinib)","norm":"pemazyre pemigatinib","kind":"name"}
+{"problem_id":"P87521","alias":"mm1205","norm":"mm1205","kind":"name"}
+{"problem_id":"P87523","alias":"mm1224","norm":"mm1224","kind":"name"}
+{"problem_id":"P87565","alias":"mm186","norm":"mm186","kind":"name"}
+{"problem_id":"P87575","alias":"mm2123","norm":"mm2123","kind":"name"}
 {"problem_id":"P876","alias":"Erdos876.erdos_876.variants.recip_sum_lt","norm":"erdos876 erdos 876 variants recip sum lt","kind":"lean_name"}
 {"problem_id":"P8760","alias":"Elevidys (delandistrogene moxeparvovec-rokl)","norm":"elevidys delandistrogene moxeparvovec rokl","kind":"name"}
+{"problem_id":"P87626","alias":"hs140","norm":"hs140","kind":"name"}
+{"problem_id":"P87637","alias":"hs166","norm":"hs166","kind":"name"}
+{"problem_id":"P87643","alias":"hs1734","norm":"hs1734","kind":"name"}
+{"problem_id":"P87648","alias":"hs1873","norm":"hs1873","kind":"name"}
+{"problem_id":"P87667","alias":"hs2176","norm":"hs2176","kind":"name"}
+{"problem_id":"P87674","alias":"hs2328","norm":"hs2328","kind":"name"}
+{"problem_id":"P87713","alias":"hs3067","norm":"hs3067","kind":"name"}
+{"problem_id":"P87720","alias":"hs388","norm":"hs388","kind":"name"}
+{"problem_id":"P87729","alias":"hs701","norm":"hs701","kind":"name"}
+{"problem_id":"P87736","alias":"hs808","norm":"hs808","kind":"name"}
 {"problem_id":"P8774","alias":"Erbitux (cetuximab)","norm":"erbitux cetuximab","kind":"name"}
 {"problem_id":"P8776","alias":"Gleevec (imatinib mesylate)","norm":"gleevec imatinib mesylate","kind":"name"}
+{"problem_id":"P87771","alias":"mm1448","norm":"mm1448","kind":"name"}
+{"problem_id":"P87784","alias":"mm1586","norm":"mm1586","kind":"name"}
+{"problem_id":"P87824","alias":"mm260","norm":"mm260","kind":"name"}
+{"problem_id":"P87854","alias":"mm946","norm":"mm946","kind":"name"}
+{"problem_id":"P87856","alias":"mm984","norm":"mm984","kind":"name"}
 {"problem_id":"P8797","alias":"Enhertu (fam-trastuzumab deruxtecan-nxki)","norm":"enhertu fam trastuzumab deruxtecan nxki","kind":"name"}
 {"problem_id":"P8817","alias":"hematuria, benign familial, 1","norm":"hematuria benign familial 1","kind":"name"}
 {"problem_id":"P882","alias":"Erdos882.erdos_882.variants.lower_bound_explicit","norm":"erdos882 erdos 882 variants lower bound explicit","kind":"lean_name"}
