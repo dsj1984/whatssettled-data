@@ -39,6 +39,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://millenniumproblems.bio/robots.txt>
 - **Kept here:** title
 
+## Open questions of biology in review articles
+
+- **Credit:** The authors of each article, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
+
 ## bbchallenge
 
 - **Credit:** bbchallenge and the contributors to BusyBeaverWiki
@@ -55,7 +63,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, list, year, claimed_by, really, formula
 
-## Open questions in papers on chemistry
+## Open questions in papers on chemistry and materials
 
 - **Credit:** The authors of each paper, who are named on its pages
 - **Home:** <https://europepmc.org>
@@ -601,6 +609,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://qiqc-op.com/about/>
 - **Kept here:** title, status, statement, fields, created, updated
 
+## The World’s Rediscovered Species
+
+- **Credit:** Brett Scheffers and others, “The World’s Rediscovered Species: Back from the Brink?”
+- **Home:** <https://doi.org/10.1371/journal.pone.0022531>
+- **License:** CC-BY-4.0. The license of the paper and its tables. Checked 2026-12-25
+- **Terms:** <https://journals.plos.org/plosone/s/licenses-and-copyright>
+- **Kept here:** title, name, kind, last_seen, found, lost, doi, paper, authors, published, year
+
 ## ReproDB
 
 - **Credit:** ReproDB, reprodb.github.io
@@ -616,6 +632,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-25
 - **Terms:** <https://doi.org/10.1002/14651858.MR000013.pub7>
 - **Kept here:** title, authors, certainty, doi, effect, finding, participants, published, result, review, spread, topic, trials, word
+
+## Re:wild’s Most Wanted Lost Species
+
+- **Credit:** Re:wild, the Search for Lost Species
+- **Home:** <https://www.rewild.org/lost-species>
+- **License:** None stated. Facts only: names, when each was last seen and how long it was lost. No text is copied. Checked 2026-12-25
+- **Terms:** <https://www.rewild.org/robots.txt>
+- **Kept here:** title, species, last_seen, years_lost, status
 
 ## Itiner-e
 

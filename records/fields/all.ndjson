@@ -103,6 +103,7 @@
 {"id":"ecology/animals","parent_id":"ecology","name":"Animals","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
 {"id":"ecology/ecosystems","parent_id":"ecology","name":"Ecosystems","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
 {"id":"ecology/evolution","parent_id":"ecology","name":"Evolution and behavior","scheme_code":null,"openalex_id":"subfields/1105","tier":"empirical"}
+{"id":"ecology/lost-species","parent_id":"ecology","name":"Lost and rediscovered species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology/species","parent_id":"ecology","name":"Mammal species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"economics","parent_id":null,"name":"Economics and finance","scheme_code":null,"openalex_id":"fields/20","tier":"empirical"}
 {"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
@@ -140,6 +141,7 @@
 {"id":"history/doubtful-finds","parent_id":"history","name":"Doubtful finds","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"history/lost-things","parent_id":"history","name":"Lost ships and treasures","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"immunology-and-microbiology","parent_id":null,"name":"Immunology and microbiology","scheme_code":null,"openalex_id":"fields/24","tier":"empirical"}
+{"id":"immunology-and-microbiology/applied-microbiology-and-biotechnology","parent_id":"immunology-and-microbiology","name":"Applied Microbiology and Biotechnology","scheme_code":null,"openalex_id":"subfields/2402","tier":"empirical"}
 {"id":"immunology-and-microbiology/immunology","parent_id":"immunology-and-microbiology","name":"Immunology","scheme_code":null,"openalex_id":"subfields/2403","tier":"empirical"}
 {"id":"immunology-and-microbiology/microbiology","parent_id":"immunology-and-microbiology","name":"Microbiology","scheme_code":null,"openalex_id":"subfields/2404","tier":"empirical"}
 {"id":"immunology-and-microbiology/parasitology","parent_id":"immunology-and-microbiology","name":"Parasitology","scheme_code":null,"openalex_id":"subfields/2405","tier":"empirical"}
@@ -268,6 +270,7 @@
 {"id":"neuroscience/biological-psychiatry","parent_id":"neuroscience","name":"Biological Psychiatry","scheme_code":null,"openalex_id":"subfields/2803","tier":"empirical"}
 {"id":"neuroscience/cellular-and-molecular-neuroscience","parent_id":"neuroscience","name":"Cellular and Molecular Neuroscience","scheme_code":null,"openalex_id":"subfields/2804","tier":"empirical"}
 {"id":"neuroscience/cognitive-neuroscience","parent_id":"neuroscience","name":"Cognitive Neuroscience","scheme_code":null,"openalex_id":"subfields/2805","tier":"empirical"}
+{"id":"neuroscience/developmental-neuroscience","parent_id":"neuroscience","name":"Developmental Neuroscience","scheme_code":null,"openalex_id":"subfields/2806","tier":"empirical"}
 {"id":"neuroscience/endocrine-and-autonomic-systems","parent_id":"neuroscience","name":"Endocrine and Autonomic Systems","scheme_code":null,"openalex_id":"subfields/2807","tier":"empirical"}
 {"id":"neuroscience/neurology","parent_id":"neuroscience","name":"Neurology","scheme_code":null,"openalex_id":"subfields/2808","tier":"empirical"}
 {"id":"neuroscience/sensory-systems","parent_id":"neuroscience","name":"Sensory Systems","scheme_code":null,"openalex_id":"subfields/2809","tier":"empirical"}
@@ -283,10 +286,13 @@
 {"id":"physics/astronomy-and-astrophysics","parent_id":"physics","name":"Astronomy and Astrophysics","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
 {"id":"physics/atomic-and-molecular-physics-and-optics","parent_id":"physics","name":"Atomic and Molecular Physics, and Optics","scheme_code":null,"openalex_id":"subfields/3107","tier":"empirical"}
 {"id":"physics/condensed-matter-physics","parent_id":"physics","name":"Condensed Matter Physics","scheme_code":null,"openalex_id":"subfields/3104","tier":"empirical"}
+{"id":"physics/fluids","parent_id":"physics","name":"Fluids and turbulence","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"physics/general-physics","parent_id":"physics","name":"General physics","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"physics/instrumentation","parent_id":"physics","name":"Instrumentation","scheme_code":null,"openalex_id":"subfields/3105","tier":"empirical"}
 {"id":"physics/nuclear-and-high-energy-physics","parent_id":"physics","name":"Nuclear and High Energy Physics","scheme_code":null,"openalex_id":"subfields/3106","tier":"empirical"}
 {"id":"physics/plasma","parent_id":"physics","name":"Plasma and fusion","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"physics/radiation","parent_id":"physics","name":"Radiation","scheme_code":null,"openalex_id":"subfields/3108","tier":"empirical"}
+{"id":"physics/soft-matter","parent_id":"physics","name":"Soft matter and glasses","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"physics/statistical-and-nonlinear-physics","parent_id":"physics","name":"Statistical and Nonlinear Physics","scheme_code":null,"openalex_id":"subfields/3109","tier":"empirical"}
 {"id":"psychology","parent_id":null,"name":"Psychology","scheme_code":null,"openalex_id":"fields/32","tier":"empirical"}
 {"id":"psychology/applied-psychology","parent_id":"psychology","name":"Applied Psychology","scheme_code":null,"openalex_id":"subfields/3202","tier":"empirical"}
