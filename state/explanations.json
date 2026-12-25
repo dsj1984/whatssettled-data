@@ -842,6 +842,54 @@
     "usd": 0.025156
    },
    "submitted_at": "2026-12-25T21:46:48.995Z"
+  },
+  {
+   "id": "msgbatch_01PcevaT6gHDZ68tN3YawJ3N",
+   "reserved_usd": 1.0035982,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T22:43:46.592Z",
+    "input_tokens": 38639,
+    "output_tokens": 6446,
+    "usd": 0.141738
+   },
+   "submitted_at": "2026-12-25T22:41:44.691Z"
+  },
+  {
+   "id": "msgbatch_011zc3tfT8uBS3CVoJVQFooj",
+   "reserved_usd": 1.0112256,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T22:45:48.587Z",
+    "input_tokens": 37334,
+    "output_tokens": 5196,
+    "usd": 0.126628
+   },
+   "submitted_at": "2026-12-25T22:43:46.875Z"
+  },
+  {
+   "id": "msgbatch_01PHRd4fBBKmRvsjsvFHcxn7",
+   "reserved_usd": 0.6262234,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T22:47:50.406Z",
+    "input_tokens": 30174,
+    "output_tokens": 4344,
+    "usd": 0.10378799999999999
+   },
+   "submitted_at": "2026-12-25T22:45:48.846Z"
+  },
+  {
+   "id": "msgbatch_012Wv1yFv7sh8eSAy1U9YMh8",
+   "reserved_usd": 0.61622,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T22:48:51.825Z",
+    "input_tokens": 24979,
+    "output_tokens": 2240,
+    "usd": 0.072358
+   },
+   "submitted_at": "2026-12-25T22:47:50.702Z"
   }
  ],
  "dropped": [
@@ -9383,6 +9431,147 @@
    "notes": [],
    "pack_sha256": "ac89065a2034a76302825b07acea938250f5438e27ce8fe7bba3c0eb67669940",
    "usd": 0.17788400000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e35a06865521c5cdc2e13919aee92a106c9b367196d0cc331600b3f67615eedf",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Hubble's_law#Precision_cosmology_and_the_Hubble_tension"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388383445",
+     "sha256": "ca5410f1734abf4238924d295c3b927521a29e6888c980c512ebd3049b893761",
+     "title": "Wikipedia: Hubble's law",
+     "url": "https://en.wikipedia.org/wiki/Hubble's_law"
+    }
+   ],
+   "explanation_id": "P25825.en.v2",
+   "notes": [],
+   "pack_sha256": "61f640160720906af4d0bb9337187ad0d9c48ee8051cd323db8dcdaef6acb8e5",
+   "usd": 0.044832
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "8453a5fce2207e36c483f8f6085699afcbee1069986de65158a96a4c92f53e98",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Vin%C4%8Da_symbols"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1375490932",
+     "sha256": "af8c3e733657f6783658b85d410db6cc4bf30b6d96deaf9affc697b64a642296",
+     "title": "Wikipedia: Vinča symbols",
+     "url": "https://en.wikipedia.org/wiki/Vin%C4%8Da_symbols"
+    }
+   ],
+   "explanation_id": "P25648.en.v2",
+   "notes": [],
+   "pack_sha256": "3e7a3d81c71fc520a4e18b04b59c1ec13445ad737e2bc8cc2eb1aa7d4fa98315",
+   "usd": 0.049212
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a97aa97044ce5bf68a81aa4cd8d113cf358c30d1f361d3214885de0d1322b763",
+     "title": "Wikipedia’s list of proposed language families",
+     "url": "https://en.wikipedia.org/wiki/List_of_proposed_language_families"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392721640",
+     "sha256": "2c183b091b8e3f4f2c5ae8a52ac7e566dec4a7248598765ed108f687ee05bc5f",
+     "title": "Wikipedia: Nostratic languages",
+     "url": "https://en.wikipedia.org/wiki/Nostratic_languages"
+    }
+   ],
+   "explanation_id": "P64288.en.v2",
+   "notes": [],
+   "pack_sha256": "d70b42df9194f07417869ef949257c0c1b385f99033ecf12bb6f0387ef9f5939",
+   "usd": 0.112124
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "8f5ebaa6be02edda2ed3cba1feb643dbfb0ff6361e53c38324c622900d4c8463",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Butterfly_migration"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1369618283",
+     "sha256": "d76d268e333053045e009b7a456c7e010964f75727a6c372e40f3e843ed0f174",
+     "title": "Wikipedia: Monarch butterfly migration",
+     "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
+    }
+   ],
+   "explanation_id": "P25725.en.v2",
+   "notes": [],
+   "pack_sha256": "24201da13ef07ae6ef4829cfc6ab695dd3706874a14dc06d9a8e73f05d25af78",
+   "usd": 0.10894599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "3fb67012f4c3eaf3e096fa71e8192836661ec4d0ab345ba5d0e364c358b864a3",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Flocking_(behavior)"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388291659",
+     "sha256": "78dc7b73cf0b8f5adb287fedd4bc9b88f32316fd429a3d127c8e9f1fcc7f542e",
+     "title": "Wikipedia: Flocking",
+     "url": "https://en.wikipedia.org/wiki/Flocking"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1384610043",
+     "sha256": "c6ca3a30349d40cf3641d23097ed228019a083e030ab03a8ef4ad610540cb439",
+     "title": "Wikipedia: Flock (birds)",
+     "url": "https://en.wikipedia.org/wiki/Flock_(birds)"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1377597941",
+     "sha256": "680517e58f04c7def043b5e1724099f0b82ccb2c0f460c86e244b767a3547d03",
+     "title": "Wikipedia: Collective animal behavior",
+     "url": "https://en.wikipedia.org/wiki/Collective_animal_behavior"
+    }
+   ],
+   "explanation_id": "P25721.en.v2",
+   "notes": [],
+   "pack_sha256": "ba3b41933a4af98b6152d66e16dae44ef293b478995cfea06d9ae0cca0ba092a",
+   "usd": 0.129398
   }
  ]
 }
