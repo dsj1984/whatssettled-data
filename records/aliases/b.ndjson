@@ -6604,140 +6604,1387 @@
 {"problem_id":"P68298","alias":"Roman road from Aila to Seratib el Khadim","norm":"roman road from aila to seratib el khadim","kind":"name"}
 {"problem_id":"P683","alias":"Erdős 683","norm":"erdos 683","kind":"external_id"}
 {"problem_id":"P68318","alias":"Roman road from Urbate to Servitium","norm":"roman road from urbate to servitium","kind":"name"}
+{"problem_id":"P68350","alias":"4FGL J0002.7+7220","norm":"4fgl j0002 7 7220","kind":"name"}
+{"problem_id":"P68354","alias":"4FGL J0009.2+1745","norm":"4fgl j0009 2 1745","kind":"name"}
+{"problem_id":"P68370","alias":"FL16Y J0148.6+0127","norm":"fl16y j0148 6 0127","kind":"name"}
+{"problem_id":"P68379","alias":"FL16Y J0245.4-4500","norm":"fl16y j0245 4 4500","kind":"name"}
+{"problem_id":"P68381","alias":"4FGL J0312.7+2012","norm":"4fgl j0312 7 2012","kind":"name"}
+{"problem_id":"P68381","alias":"FL16Y J0312.7+2012","norm":"fl16y j0312 7 2012","kind":"name"}
+{"problem_id":"P68388","alias":"FL16Y J0332.3+8227","norm":"fl16y j0332 3 8227","kind":"name"}
+{"problem_id":"P68422","alias":"4FGL J0610.8-4911","norm":"4fgl j0610 8 4911","kind":"name"}
+{"problem_id":"P68439","alias":"FL16Y J0654.4+0925","norm":"fl16y j0654 4 0925","kind":"name"}
+{"problem_id":"P68448","alias":"4FGL J0723.5+2900","norm":"4fgl j0723 5 2900","kind":"name"}
+{"problem_id":"P68455","alias":"FL16Y J0746.6+2732","norm":"fl16y j0746 6 2732","kind":"name"}
+{"problem_id":"P68456","alias":"FL16Y J0746.7-4754","norm":"fl16y j0746 7 4754","kind":"name"}
+{"problem_id":"P68458","alias":"FL16Y J0753.0-2624","norm":"fl16y j0753 0 2624","kind":"name"}
+{"problem_id":"P68460","alias":"4FGL J0804.0-3629","norm":"4fgl j0804 0 3629","kind":"name"}
+{"problem_id":"P68461","alias":"4FGL J0805.3-7425","norm":"4fgl j0805 3 7425","kind":"name"}
+{"problem_id":"P68476","alias":"4FGL J0859.8-4530c","norm":"4fgl j0859 8 4530c","kind":"name"}
+{"problem_id":"P68481","alias":"4FGL J0922.4-0528","norm":"4fgl j0922 4 0528","kind":"name"}
+{"problem_id":"P68486","alias":"FL16Y J0958.1-6754","norm":"fl16y j0958 1 6754","kind":"name"}
+{"problem_id":"P68490","alias":"FL16Y J1003.4+0204","norm":"fl16y j1003 4 0204","kind":"name"}
+{"problem_id":"P68504","alias":"FL16Y J1106.7-1742","norm":"fl16y j1106 7 1742","kind":"name"}
+{"problem_id":"P68514","alias":"FL16Y J1153.3-1104","norm":"fl16y j1153 3 1104","kind":"name"}
+{"problem_id":"P68517","alias":"4FGL J1202.4+4442","norm":"4fgl j1202 4 4442","kind":"name"}
+{"problem_id":"P68518","alias":"FL16Y J1207.3-0525","norm":"fl16y j1207 3 0525","kind":"name"}
+{"problem_id":"P68527","alias":"4FGL J1227.1-4437","norm":"4fgl j1227 1 4437","kind":"name"}
+{"problem_id":"P68530","alias":"4FGL J1239.5+4134","norm":"4fgl j1239 5 4134","kind":"name"}
+{"problem_id":"P68531","alias":"FL16Y J1248.8+4841","norm":"fl16y j1248 8 4841","kind":"name"}
+{"problem_id":"P68532","alias":"4FGL J1250.8-5424","norm":"4fgl j1250 8 5424","kind":"name"}
+{"problem_id":"P68534","alias":"FL16Y J1302.4-3258","norm":"fl16y j1302 4 3258","kind":"name"}
+{"problem_id":"P68535","alias":"4FGL J1308.5+3547","norm":"4fgl j1308 5 3547","kind":"name"}
+{"problem_id":"P68541","alias":"FL16Y J1325.5-4301A","norm":"fl16y j1325 5 4301a","kind":"name"}
+{"problem_id":"P68550","alias":"FL16Y J1351.7-2913","norm":"fl16y j1351 7 2913","kind":"name"}
+{"problem_id":"P68558","alias":"FL16Y J1416.4-6122","norm":"fl16y j1416 4 6122","kind":"name"}
+{"problem_id":"P68580","alias":"4FGL J1529.2+3812","norm":"4fgl j1529 2 3812","kind":"name"}
+{"problem_id":"P68587","alias":"4FGL J1541.7+1413","norm":"4fgl j1541 7 1413","kind":"name"}
+{"problem_id":"P68590","alias":"FL16Y J1548.8-2250","norm":"fl16y j1548 8 2250","kind":"name"}
+{"problem_id":"P68593","alias":"FL16Y J1557.4-7040","norm":"fl16y j1557 4 7040","kind":"name"}
+{"problem_id":"P68597","alias":"FL16Y J1614.5-2230","norm":"fl16y j1614 5 2230","kind":"name"}
+{"problem_id":"P68613","alias":"FL16Y J1649.6+0413","norm":"fl16y j1649 6 0413","kind":"name"}
+{"problem_id":"P68628","alias":"4FGL J1737.6-2350","norm":"4fgl j1737 6 2350","kind":"name"}
+{"problem_id":"P68641","alias":"4FGL J1800.1+2812","norm":"4fgl j1800 1 2812","kind":"name"}
+{"problem_id":"P68643","alias":"4FGL J1808.2+3500","norm":"4fgl j1808 2 3500","kind":"name"}
+{"problem_id":"P68651","alias":"4FGL J1818.8-0828","norm":"4fgl j1818 8 0828","kind":"name"}
+{"problem_id":"P68656","alias":"FL16Y J1831.7-0218","norm":"fl16y j1831 7 0218","kind":"name"}
+{"problem_id":"P68672","alias":"FL16Y J1852.7-1241","norm":"fl16y j1852 7 1241","kind":"name"}
+{"problem_id":"P68675","alias":"FL16Y J1858.2+4325","norm":"fl16y j1858 2 4325","kind":"name"}
+{"problem_id":"P68701","alias":"FL16Y J2009.9+7229","norm":"fl16y j2009 9 7229","kind":"name"}
+{"problem_id":"P68704","alias":"FL16Y J2022.4+0412","norm":"fl16y j2022 4 0412","kind":"name"}
+{"problem_id":"P68705","alias":"4FGL J2022.3+0807","norm":"4fgl j2022 3 0807","kind":"name"}
+{"problem_id":"P68712","alias":"4FGL J2048.6-6804","norm":"4fgl j2048 6 6804","kind":"name"}
+{"problem_id":"P68713","alias":"FL16Y J2055.3-0504","norm":"fl16y j2055 3 0504","kind":"name"}
+{"problem_id":"P68717","alias":"FL16Y J2122.4+0345","norm":"fl16y j2122 4 0345","kind":"name"}
+{"problem_id":"P68722","alias":"4FGL J2142.5-2029","norm":"4fgl j2142 5 2029","kind":"name"}
+{"problem_id":"P68729","alias":"FL16Y J2209.7-0451","norm":"fl16y j2209 7 0451","kind":"name"}
+{"problem_id":"P68744","alias":"4FGL J2347.0+5141","norm":"4fgl j2347 0 5141","kind":"name"}
 {"problem_id":"P6876","alias":"Authors at NDSS 2026","norm":"authors at ndss 2026","kind":"name"}
 {"problem_id":"P6878","alias":"Authors at NDSS 2026","norm":"authors at ndss 2026","kind":"name"}
+{"problem_id":"P68790","alias":"FL16Y J2019.0+2823","norm":"fl16y j2019 0 2823","kind":"name"}
+{"problem_id":"P68805","alias":"FL16Y J0017.7+1451","norm":"fl16y j0017 7 1451","kind":"name"}
+{"problem_id":"P68809","alias":"4FGL J0024.1+7909","norm":"4fgl j0024 1 7909","kind":"name"}
+{"problem_id":"P68810","alias":"4FGL J0033.3-2040","norm":"4fgl j0033 3 2040","kind":"name"}
+{"problem_id":"P68814","alias":"FL16Y J0044.6+4558","norm":"fl16y j0044 6 4558","kind":"name"}
+{"problem_id":"P68823","alias":"4FGL J0115.4-2917","norm":"4fgl j0115 4 2917","kind":"name"}
+{"problem_id":"P68827","alias":"4FGL J0156.9-3235","norm":"4fgl j0156 9 3235","kind":"name"}
+{"problem_id":"P68838","alias":"FL16Y J0234.2-0628","norm":"fl16y j0234 2 0628","kind":"name"}
+{"problem_id":"P68855","alias":"4FGL J0325.0-2416","norm":"4fgl j0325 0 2416","kind":"name"}
 {"problem_id":"P6886","alias":"Authors at OSDI 2022","norm":"authors at osdi 2022","kind":"name"}
+{"problem_id":"P68869","alias":"FL16Y J0402.1-2744","norm":"fl16y j0402 1 2744","kind":"name"}
+{"problem_id":"P68880","alias":"FL16Y J0439.0-4521","norm":"fl16y j0439 0 4521","kind":"name"}
+{"problem_id":"P68881","alias":"4FGL J0441.5+1505","norm":"4fgl j0441 5 1505","kind":"name"}
+{"problem_id":"P68884","alias":"4FGL J0505.8-3817","norm":"4fgl j0505 8 3817","kind":"name"}
+{"problem_id":"P68891","alias":"FL16Y J0528.4+1817","norm":"fl16y j0528 4 1817","kind":"name"}
+{"problem_id":"P68895","alias":"FL16Y J0556.0+0032","norm":"fl16y j0556 0 0032","kind":"name"}
+{"problem_id":"P68897","alias":"4FGL J0602.0+5315","norm":"4fgl j0602 0 5315","kind":"name"}
+{"problem_id":"P68898","alias":"4FGL J0608.5+1826c","norm":"4fgl j0608 5 1826c","kind":"name"}
 {"problem_id":"P6890","alias":"Authors at OSDI 2025","norm":"authors at osdi 2025","kind":"name"}
+{"problem_id":"P68904","alias":"4FGL J0623.6-3351","norm":"4fgl j0623 6 3351","kind":"name"}
+{"problem_id":"P68917","alias":"4FGL J0729.1+5703","norm":"4fgl j0729 1 5703","kind":"name"}
+{"problem_id":"P68919","alias":"FL16Y J0731.2+6604","norm":"fl16y j0731 2 6604","kind":"name"}
+{"problem_id":"P68921","alias":"FL16Y J0733.5+3516","norm":"fl16y j0733 5 3516","kind":"name"}
+{"problem_id":"P68922","alias":"FL16Y J0737.1-8247","norm":"fl16y j0737 1 8247","kind":"name"}
+{"problem_id":"P68924","alias":"4FGL J0744.2-6918","norm":"4fgl j0744 2 6918","kind":"name"}
+{"problem_id":"P68941","alias":"FL16Y J0845.1+0440","norm":"fl16y j0845 1 0440","kind":"name"}
+{"problem_id":"P68944","alias":"4FGL J0852.5-5755","norm":"4fgl j0852 5 5755","kind":"name"}
+{"problem_id":"P68948","alias":"4FGL J0916.2-5823","norm":"4fgl j0916 2 5823","kind":"name"}
+{"problem_id":"P68951","alias":"4FGL J0929.2+7302","norm":"4fgl j0929 2 7302","kind":"name"}
+{"problem_id":"P68991","alias":"4FGL J1208.4+6121","norm":"4fgl j1208 4 6121","kind":"name"}
+{"problem_id":"P69015","alias":"FL16Y J1402.5-3326","norm":"fl16y j1402 5 3326","kind":"name"}
+{"problem_id":"P69027","alias":"4FGL J1459.0-5819","norm":"4fgl j1459 0 5819","kind":"name"}
 {"problem_id":"P6903","alias":"Dauterman et al. (2021)","norm":"dauterman et al 2021","kind":"name"}
+{"problem_id":"P69033","alias":"FL16Y J1526.6-2743","norm":"fl16y j1526 6 2743","kind":"name"}
+{"problem_id":"P69034","alias":"4FGL J1535.0+5320","norm":"4fgl j1535 0 5320","kind":"name"}
+{"problem_id":"P69048","alias":"4FGL J1613.6+3411","norm":"4fgl j1613 6 3411","kind":"name"}
+{"problem_id":"P69053","alias":"FL16Y J1630.7+5221","norm":"fl16y j1630 7 5221","kind":"name"}
 {"problem_id":"P6906","alias":"10.1145/3600006.3613172","norm":"10 1145 3600006 3613172","kind":"external_id"}
 {"problem_id":"P6907","alias":"10.1145/3694715.3695965","norm":"10 1145 3694715 3695965","kind":"external_id"}
+{"problem_id":"P69071","alias":"4FGL J1714.9-3324","norm":"4fgl j1714 9 3324","kind":"name"}
+{"problem_id":"P69076","alias":"4FGL J1724.2+4005","norm":"4fgl j1724 2 4005","kind":"name"}
+{"problem_id":"P69082","alias":"4FGL J1738.6-3627","norm":"4fgl j1738 6 3627","kind":"name"}
+{"problem_id":"P69084","alias":"4FGL J1741.1-3328","norm":"4fgl j1741 1 3328","kind":"name"}
+{"problem_id":"P69089","alias":"FL16Y J1748.5-0854","norm":"fl16y j1748 5 0854","kind":"name"}
 {"problem_id":"P6911","alias":"10.1145/3694715.3695967","norm":"10 1145 3694715 3695967","kind":"external_id"}
+{"problem_id":"P69112","alias":"FL16Y J1843.7-0325","norm":"fl16y j1843 7 0325","kind":"name"}
+{"problem_id":"P69133","alias":"4FGL J1942.1+1142","norm":"4fgl j1942 1 1142","kind":"name"}
+{"problem_id":"P69140","alias":"FL16Y J2030.8-1621","norm":"fl16y j2030 8 1621","kind":"name"}
+{"problem_id":"P69141","alias":"FL16Y J2032.5-0717","norm":"fl16y j2032 5 0717","kind":"name"}
+{"problem_id":"P69148","alias":"4FGL J2049.7-0036","norm":"4fgl j2049 7 0036","kind":"name"}
+{"problem_id":"P69150","alias":"FL16Y J2052.1+1633","norm":"fl16y j2052 1 1633","kind":"name"}
+{"problem_id":"P69153","alias":"FL16Y J2116.3+3701","norm":"fl16y j2116 3 3701","kind":"name"}
+{"problem_id":"P69172","alias":"FL16Y J2250.0+3825","norm":"fl16y j2250 0 3825","kind":"name"}
+{"problem_id":"P69173","alias":"FL16Y J2258.2-5525","norm":"fl16y j2258 2 5525","kind":"name"}
+{"problem_id":"P69176","alias":"FL16Y J2316.9-3148","norm":"fl16y j2316 9 3148","kind":"name"}
+{"problem_id":"P69181","alias":"FL16Y J2347.9+5436","norm":"fl16y j2347 9 5436","kind":"name"}
+{"problem_id":"P69211","alias":"FL16Y J1620.8-4721","norm":"fl16y j1620 8 4721","kind":"name"}
+{"problem_id":"P69218","alias":"FL16Y J1818.4-0000","norm":"fl16y j1818 4 0000","kind":"name"}
+{"problem_id":"P69227","alias":"FL16Y J2106.1+0126","norm":"fl16y j2106 1 0126","kind":"name"}
+{"problem_id":"P69238","alias":"4FGL J0019.6+2022","norm":"4fgl j0019 6 2022","kind":"name"}
+{"problem_id":"P69254","alias":"4FGL J0132.8-4413","norm":"4fgl j0132 8 4413","kind":"name"}
+{"problem_id":"P69260","alias":"4FGL J0205.2+3212","norm":"4fgl j0205 2 3212","kind":"name"}
+{"problem_id":"P69261","alias":"4FGL J0212.2-0219","norm":"4fgl j0212 2 0219","kind":"name"}
+{"problem_id":"P69267","alias":"4FGL J0253.3+5132","norm":"4fgl j0253 3 5132","kind":"name"}
 {"problem_id":"P6927","alias":"Authors at USENIX Security 2023","norm":"authors at usenix security 2023","kind":"name"}
+{"problem_id":"P69284","alias":"4FGL J0412.3+0239","norm":"4fgl j0412 3 0239","kind":"name"}
+{"problem_id":"P69291","alias":"4FGL J0441.2-2953","norm":"4fgl j0441 2 2953","kind":"name"}
+{"problem_id":"P69314","alias":"FL16Y J0610.4+2044","norm":"fl16y j0610 4 2044","kind":"name"}
+{"problem_id":"P69324","alias":"FL16Y J0652.7-1854","norm":"fl16y j0652 7 1854","kind":"name"}
+{"problem_id":"P69340","alias":"FL16Y J0757.2-3729","norm":"fl16y j0757 2 3729","kind":"name"}
+{"problem_id":"P69351","alias":"4FGL J0827.8+5221","norm":"4fgl j0827 8 5221","kind":"name"}
+{"problem_id":"P69354","alias":"4FGL J0856.8+2056","norm":"4fgl j0856 8 2056","kind":"name"}
+{"problem_id":"P69360","alias":"FL16Y J0928.0+7444","norm":"fl16y j0928 0 7444","kind":"name"}
+{"problem_id":"P69361","alias":"4FGL J0933.8-6232","norm":"4fgl j0933 8 6232","kind":"name"}
+{"problem_id":"P69361","alias":"FL16Y J0933.7-6232","norm":"fl16y j0933 7 6232","kind":"name"}
+{"problem_id":"P69362","alias":"FL16Y J0937.1+5008","norm":"fl16y j0937 1 5008","kind":"name"}
+{"problem_id":"P69382","alias":"4FGL J1046.0+5448","norm":"4fgl j1046 0 5448","kind":"name"}
+{"problem_id":"P69387","alias":"4FGL J1102.0-6054","norm":"4fgl j1102 0 6054","kind":"name"}
+{"problem_id":"P69396","alias":"4FGL J1124.9+2143","norm":"4fgl j1124 9 2143","kind":"name"}
 {"problem_id":"P694","alias":"Erdos694.erdos_694.variants.inf_unique","norm":"erdos694 erdos 694 variants inf unique","kind":"lean_name"}
+{"problem_id":"P69405","alias":"FL16Y J1152.0-6108","norm":"fl16y j1152 0 6108","kind":"name"}
+{"problem_id":"P69417","alias":"4FGL J1245.1+5709","norm":"4fgl j1245 1 5709","kind":"name"}
+{"problem_id":"P69425","alias":"4FGL J1312.3-6257","norm":"4fgl j1312 3 6257","kind":"name"}
+{"problem_id":"P69427","alias":"FL16Y J1316.8+2054","norm":"fl16y j1316 8 2054","kind":"name"}
+{"problem_id":"P69429","alias":"4FGL J1321.1+2216","norm":"4fgl j1321 1 2216","kind":"name"}
+{"problem_id":"P69433","alias":"4FGL J1331.0+3032","norm":"4fgl j1331 0 3032","kind":"name"}
+{"problem_id":"P69433","alias":"FL16Y J1330.9+3030","norm":"fl16y j1330 9 3030","kind":"name"}
+{"problem_id":"P69437","alias":"4FGL J1340.4+6926","norm":"4fgl j1340 4 6926","kind":"name"}
+{"problem_id":"P69452","alias":"4FGL J1454.1+2647","norm":"4fgl j1454 1 2647","kind":"name"}
+{"problem_id":"P69453","alias":"4FGL J1454.8-2456","norm":"4fgl j1454 8 2456","kind":"name"}
+{"problem_id":"P69458","alias":"FL16Y J1508.8+2709","norm":"fl16y j1508 8 2709","kind":"name"}
 {"problem_id":"P6946","alias":"Authors at USENIX Security 2026","norm":"authors at usenix security 2026","kind":"name"}
+{"problem_id":"P69465","alias":"4FGL J1524.2+1523","norm":"4fgl j1524 2 1523","kind":"name"}
+{"problem_id":"P69485","alias":"4FGL J1630.1+1836","norm":"4fgl j1630 1 1836","kind":"name"}
+{"problem_id":"P69486","alias":"4FGL J1636.7+2627","norm":"4fgl j1636 7 2627","kind":"name"}
+{"problem_id":"P69488","alias":"4FGL J1648.4-4611","norm":"4fgl j1648 4 4611","kind":"name"}
+{"problem_id":"P69490","alias":"4FGL J1701.8-2226","norm":"4fgl j1701 8 2226","kind":"name"}
+{"problem_id":"P69491","alias":"FL16Y J1702.1+2642","norm":"fl16y j1702 1 2642","kind":"name"}
+{"problem_id":"P69492","alias":"FL16Y J1709.7+4318","norm":"fl16y j1709 7 4318","kind":"name"}
+{"problem_id":"P69506","alias":"4FGL J1741.1-5341","norm":"4fgl j1741 1 5341","kind":"name"}
+{"problem_id":"P69509","alias":"FL16Y J1745.1-3323","norm":"fl16y j1745 1 3323","kind":"name"}
+{"problem_id":"P69515","alias":"4FGL J1755.9-4009","norm":"4fgl j1755 9 4009","kind":"name"}
+{"problem_id":"P69523","alias":"FL16Y J1804.1-2902","norm":"fl16y j1804 1 2902","kind":"name"}
+{"problem_id":"P69529","alias":"4FGL J1813.7-1152","norm":"4fgl j1813 7 1152","kind":"name"}
+{"problem_id":"P69535","alias":"4FGL J1829.4-1500c","norm":"4fgl j1829 4 1500c","kind":"name"}
+{"problem_id":"P69542","alias":"FL16Y J1846.1-6100","norm":"fl16y j1846 1 6100","kind":"name"}
+{"problem_id":"P69544","alias":"4FGL J1847.0-0625","norm":"4fgl j1847 0 0625","kind":"name"}
+{"problem_id":"P69556","alias":"4FGL J1903.4-0400c","norm":"4fgl j1903 4 0400c","kind":"name"}
+{"problem_id":"P69563","alias":"4FGL J1936.9-4720","norm":"4fgl j1936 9 4720","kind":"name"}
+{"problem_id":"P69569","alias":"4FGL J2028.3+3331","norm":"4fgl j2028 3 3331","kind":"name"}
+{"problem_id":"P69571","alias":"FL16Y J2031.2-4117","norm":"fl16y j2031 2 4117","kind":"name"}
+{"problem_id":"P69577","alias":"4FGL J2044.9+5029e","norm":"4fgl j2044 9 5029e","kind":"name"}
+{"problem_id":"P69580","alias":"4FGL J2049.0+1647","norm":"4fgl j2049 0 1647","kind":"name"}
+{"problem_id":"P69595","alias":"FL16Y J2201.4+2950","norm":"fl16y j2201 4 2950","kind":"name"}
+{"problem_id":"P69597","alias":"4FGL J2212.4+0708","norm":"4fgl j2212 4 0708","kind":"name"}
+{"problem_id":"P69602","alias":"FL16Y J2228.7+2210","norm":"fl16y j2228 7 2210","kind":"name"}
+{"problem_id":"P69607","alias":"4FGL J2306.8-3036","norm":"4fgl j2306 8 3036","kind":"name"}
+{"problem_id":"P69607","alias":"FL16Y J2306.8-3035","norm":"fl16y j2306 8 3035","kind":"name"}
+{"problem_id":"P69620","alias":"FL16Y J2339.1-7403","norm":"fl16y j2339 1 7403","kind":"name"}
+{"problem_id":"P69621","alias":"4FGL J2346.7+0705","norm":"4fgl j2346 7 0705","kind":"name"}
 {"problem_id":"P6964","alias":"Authors at USENIX ATC 2026","norm":"authors at usenix atc 2026","kind":"name"}
+{"problem_id":"P69642","alias":"FL16Y J1528.0-5227","norm":"fl16y j1528 0 5227","kind":"name"}
+{"problem_id":"P69649","alias":"FL16Y J2053.4-3238","norm":"fl16y j2053 4 3238","kind":"name"}
+{"problem_id":"P69659","alias":"FL16Y J0010.5-3027","norm":"fl16y j0010 5 3027","kind":"name"}
+{"problem_id":"P69673","alias":"4FGL J0106.1+1131","norm":"4fgl j0106 1 1131","kind":"name"}
+{"problem_id":"P69699","alias":"FL16Y J0252.0-3657","norm":"fl16y j0252 0 3657","kind":"name"}
 {"problem_id":"P6971","alias":"Huang et al. (2024)","norm":"huang et al 2024","kind":"name"}
+{"problem_id":"P69719","alias":"4FGL J0451.8+5721","norm":"4fgl j0451 8 5721","kind":"name"}
+{"problem_id":"P69730","alias":"4FGL J0515.6-4556","norm":"4fgl j0515 6 4556","kind":"name"}
+{"problem_id":"P69742","alias":"4FGL J0601.0+3838","norm":"4fgl j0601 0 3838","kind":"name"}
+{"problem_id":"P69757","alias":"FL16Y J0704.9-1055","norm":"fl16y j0704 9 1055","kind":"name"}
+{"problem_id":"P69760","alias":"4FGL J0710.4+5908","norm":"4fgl j0710 4 5908","kind":"name"}
+{"problem_id":"P69760","alias":"FL16Y J0710.4+5908","norm":"fl16y j0710 4 5908","kind":"name"}
+{"problem_id":"P69767","alias":"4FGL J0747.2+4529","norm":"4fgl j0747 2 4529","kind":"name"}
+{"problem_id":"P69769","alias":"4FGL J0754.9-3953","norm":"4fgl j0754 9 3953","kind":"name"}
+{"problem_id":"P69781","alias":"4FGL J0832.2-4322c","norm":"4fgl j0832 2 4322c","kind":"name"}
+{"problem_id":"P69798","alias":"FL16Y J1035.9-3108","norm":"fl16y j1035 9 3108","kind":"name"}
+{"problem_id":"P69810","alias":"FL16Y J1120.6+0713","norm":"fl16y j1120 6 0713","kind":"name"}
+{"problem_id":"P69815","alias":"FL16Y J1145.5-0341","norm":"fl16y j1145 5 0341","kind":"name"}
+{"problem_id":"P69823","alias":"FL16Y J1217.2-2459","norm":"fl16y j1217 2 2459","kind":"name"}
+{"problem_id":"P69838","alias":"4FGL J1325.3+6621","norm":"4fgl j1325 3 6621","kind":"name"}
+{"problem_id":"P69851","alias":"FL16Y J1357.3-6116","norm":"fl16y j1357 3 6116","kind":"name"}
+{"problem_id":"P69857","alias":"4FGL J1426.1+3403","norm":"4fgl j1426 1 3403","kind":"name"}
+{"problem_id":"P69862","alias":"FL16Y J1451.8-3851","norm":"fl16y j1451 8 3851","kind":"name"}
+{"problem_id":"P69871","alias":"FL16Y J1521.6-2831","norm":"fl16y j1521 6 2831","kind":"name"}
+{"problem_id":"P69874","alias":"FL16Y J1528.3-2448","norm":"fl16y j1528 3 2448","kind":"name"}
+{"problem_id":"P69875","alias":"4FGL J1528.4-5838","norm":"4fgl j1528 4 5838","kind":"name"}
+{"problem_id":"P69879","alias":"FL16Y J1533.2+1855","norm":"fl16y j1533 2 1855","kind":"name"}
+{"problem_id":"P69881","alias":"FL16Y J1538.2-4638","norm":"fl16y j1538 2 4638","kind":"name"}
+{"problem_id":"P69898","alias":"FL16Y J1642.4-7714","norm":"fl16y j1642 4 7714","kind":"name"}
+{"problem_id":"P69926","alias":"4FGL J1733.5-2950","norm":"4fgl j1733 5 2950","kind":"name"}
+{"problem_id":"P69934","alias":"FL16Y J1743.3-3122","norm":"fl16y j1743 3 3122","kind":"name"}
+{"problem_id":"P69942","alias":"FL16Y J1801.6-3739","norm":"fl16y j1801 6 3739","kind":"name"}
+{"problem_id":"P69948","alias":"4FGL J1814.2-3000","norm":"4fgl j1814 2 3000","kind":"name"}
+{"problem_id":"P69951","alias":"4FGL J1818.6-1455c","norm":"4fgl j1818 6 1455c","kind":"name"}
+{"problem_id":"P69952","alias":"4FGL J1819.3-0935","norm":"4fgl j1819 3 0935","kind":"name"}
+{"problem_id":"P69954","alias":"FL16Y J1823.3-1340","norm":"fl16y j1823 3 1340","kind":"name"}
+{"problem_id":"P69956","alias":"FL16Y J1830.6-0945","norm":"fl16y j1830 6 0945","kind":"name"}
+{"problem_id":"P69959","alias":"4FGL J1847.7-3433","norm":"4fgl j1847 7 3433","kind":"name"}
+{"problem_id":"P69965","alias":"FL16Y J1857.8+0212","norm":"fl16y j1857 8 0212","kind":"name"}
+{"problem_id":"P69968","alias":"4FGL J1905.5-1940","norm":"4fgl j1905 5 1940","kind":"name"}
+{"problem_id":"P69975","alias":"4FGL J1922.2+2314","norm":"4fgl j1922 2 2314","kind":"name"}
+{"problem_id":"P69975","alias":"FL16Y J1922.2+2315","norm":"fl16y j1922 2 2315","kind":"name"}
+{"problem_id":"P69983","alias":"FL16Y J1946.2+2435","norm":"fl16y j1946 2 2435","kind":"name"}
+{"problem_id":"P69984","alias":"FL16Y J1955.9+1154","norm":"fl16y j1955 9 1154","kind":"name"}
+{"problem_id":"P69998","alias":"4FGL J2039.5+5218","norm":"4fgl j2039 5 5218","kind":"name"}
+{"problem_id":"P69998","alias":"FL16Y J2039.4+5219","norm":"fl16y j2039 4 5219","kind":"name"}
+{"problem_id":"P70009","alias":"FL16Y J2213.9+5948","norm":"fl16y j2213 9 5948","kind":"name"}
+{"problem_id":"P70016","alias":"4FGL J2247.8+4413","norm":"4fgl j2247 8 4413","kind":"name"}
+{"problem_id":"P70025","alias":"4FGL J2338.1+0411","norm":"4fgl j2338 1 0411","kind":"name"}
+{"problem_id":"P70028","alias":"FL16Y J2348.0-0430","norm":"fl16y j2348 0 0430","kind":"name"}
+{"problem_id":"P70029","alias":"4FGL J2355.7-3351","norm":"4fgl j2355 7 3351","kind":"name"}
+{"problem_id":"P70037","alias":"FL16Y J0741.9+4103","norm":"fl16y j0741 9 4103","kind":"name"}
 {"problem_id":"P7005","alias":"Authors at PETS 2027","norm":"authors at pets 2027","kind":"name"}
+{"problem_id":"P70058","alias":"FL16Y J1636.8-4704","norm":"fl16y j1636 8 4704","kind":"name"}
+{"problem_id":"P70064","alias":"FL16Y J1857.1+0102","norm":"fl16y j1857 1 0102","kind":"name"}
+{"problem_id":"P70067","alias":"FL16Y J2003.1-1002","norm":"fl16y j2003 1 1002","kind":"name"}
 {"problem_id":"P7008","alias":"Authors at SC 2021","norm":"authors at sc 2021","kind":"name"}
+{"problem_id":"P70090","alias":"FL16Y J0136.5+3126","norm":"fl16y j0136 5 3126","kind":"name"}
 {"problem_id":"P701","alias":"Erdős 701","norm":"erdos 701","kind":"external_id"}
+{"problem_id":"P70114","alias":"FL16Y J0258.9-4746","norm":"fl16y j0258 9 4746","kind":"name"}
 {"problem_id":"P7012","alias":"10.1145/3600006.3613161","norm":"10 1145 3600006 3613161","kind":"external_id"}
+{"problem_id":"P70127","alias":"4FGL J0402.0+2737","norm":"4fgl j0402 0 2737","kind":"name"}
+{"problem_id":"P70134","alias":"4FGL J0439.8-1859","norm":"4fgl j0439 8 1859","kind":"name"}
+{"problem_id":"P70136","alias":"4FGL J0445.1-6012","norm":"4fgl j0445 1 6012","kind":"name"}
+{"problem_id":"P70136","alias":"FL16Y J0445.0-6013","norm":"fl16y j0445 0 6013","kind":"name"}
+{"problem_id":"P70141","alias":"4FGL J0502.9+6533","norm":"4fgl j0502 9 6533","kind":"name"}
+{"problem_id":"P70143","alias":"4FGL J0528.7-5920","norm":"4fgl j0528 7 5920","kind":"name"}
+{"problem_id":"P70157","alias":"4FGL J0633.4-2222","norm":"4fgl j0633 4 2222","kind":"name"}
+{"problem_id":"P70178","alias":"4FGL J0756.6-7723","norm":"4fgl j0756 6 7723","kind":"name"}
+{"problem_id":"P70181","alias":"4FGL J0817.8+3243","norm":"4fgl j0817 8 3243","kind":"name"}
+{"problem_id":"P70183","alias":"4FGL J0838.5+4013","norm":"4fgl j0838 5 4013","kind":"name"}
+{"problem_id":"P70185","alias":"4FGL J0844.2+5312","norm":"4fgl j0844 2 5312","kind":"name"}
+{"problem_id":"P70191","alias":"4FGL J0859.4+8345","norm":"4fgl j0859 4 8345","kind":"name"}
+{"problem_id":"P70205","alias":"FL16Y J0932.5+5306","norm":"fl16y j0932 5 5306","kind":"name"}
+{"problem_id":"P70206","alias":"FL16Y J0932.7+1043","norm":"fl16y j0932 7 1043","kind":"name"}
+{"problem_id":"P70209","alias":"4FGL J0942.3+2842","norm":"4fgl j0942 3 2842","kind":"name"}
+{"problem_id":"P70244","alias":"4FGL J1147.7-6618","norm":"4fgl j1147 7 6618","kind":"name"}
+{"problem_id":"P70251","alias":"FL16Y J1216.4-0558","norm":"fl16y j1216 4 0558","kind":"name"}
+{"problem_id":"P70257","alias":"FL16Y J1251.3-0201","norm":"fl16y j1251 3 0201","kind":"name"}
+{"problem_id":"P70271","alias":"4FGL J1339.1-2620","norm":"4fgl j1339 1 2620","kind":"name"}
+{"problem_id":"P70272","alias":"FL16Y J1340.0-1501","norm":"fl16y j1340 0 1501","kind":"name"}
+{"problem_id":"P70275","alias":"4FGL J1350.8+3033","norm":"4fgl j1350 8 3033","kind":"name"}
 {"problem_id":"P7028","alias":"Kogler et al. (2022)","norm":"kogler et al 2022","kind":"name"}
+{"problem_id":"P70282","alias":"4FGL J1424.6+1447","norm":"4fgl j1424 6 1447","kind":"name"}
+{"problem_id":"P70290","alias":"FL16Y J1505.5-5141","norm":"fl16y j1505 5 5141","kind":"name"}
+{"problem_id":"P70322","alias":"FL16Y J1717.7-4405","norm":"fl16y j1717 7 4405","kind":"name"}
+{"problem_id":"P70363","alias":"4FGL J1849.4-0117","norm":"4fgl j1849 4 0117","kind":"name"}
+{"problem_id":"P70365","alias":"FL16Y J1853.0-0959","norm":"fl16y j1853 0 0959","kind":"name"}
+{"problem_id":"P70378","alias":"FL16Y J1912.5+1320","norm":"fl16y j1912 5 1320","kind":"name"}
+{"problem_id":"P70398","alias":"FL16Y J2017.5-3754","norm":"fl16y j2017 5 3754","kind":"name"}
 {"problem_id":"P704","alias":"Erdős 704","norm":"erdos 704","kind":"external_id"}
+{"problem_id":"P70404","alias":"4FGL J2040.0+1237","norm":"4fgl j2040 0 1237","kind":"name"}
+{"problem_id":"P70420","alias":"FL16Y J2139.2-2448","norm":"fl16y j2139 2 2448","kind":"name"}
+{"problem_id":"P70422","alias":"4FGL J2155.2+2249","norm":"4fgl j2155 2 2249","kind":"name"}
+{"problem_id":"P70429","alias":"FL16Y J2232.7-2023","norm":"fl16y j2232 7 2023","kind":"name"}
+{"problem_id":"P70439","alias":"FL16Y J2318.8+4150","norm":"fl16y j2318 8 4150","kind":"name"}
+{"problem_id":"P70442","alias":"4FGL J2345.2-1555","norm":"4fgl j2345 2 1555","kind":"name"}
+{"problem_id":"P70456","alias":"FL16Y J0756.8-1535","norm":"fl16y j0756 8 1535","kind":"name"}
+{"problem_id":"P70468","alias":"FL16Y J1458.5+4832","norm":"fl16y j1458 5 4832","kind":"name"}
+{"problem_id":"P70507","alias":"FL16Y J0140.6-4730","norm":"fl16y j0140 6 4730","kind":"name"}
+{"problem_id":"P70509","alias":"4FGL J0150.6-5448","norm":"4fgl j0150 6 5448","kind":"name"}
+{"problem_id":"P70514","alias":"FL16Y J0209.3-5229","norm":"fl16y j0209 3 5229","kind":"name"}
+{"problem_id":"P70517","alias":"4FGL J0215.0-5330","norm":"4fgl j0215 0 5330","kind":"name"}
+{"problem_id":"P70523","alias":"FL16Y J0240.9-0505","norm":"fl16y j0240 9 0505","kind":"name"}
+{"problem_id":"P70536","alias":"FL16Y J0317.0-0625","norm":"fl16y j0317 0 0625","kind":"name"}
+{"problem_id":"P70550","alias":"FL16Y J0431.1+4433","norm":"fl16y j0431 1 4433","kind":"name"}
+{"problem_id":"P70571","alias":"FL16Y J0537.6+0400","norm":"fl16y j0537 6 0400","kind":"name"}
+{"problem_id":"P70572","alias":"4FGL J0550.5-4356","norm":"4fgl j0550 5 4356","kind":"name"}
+{"problem_id":"P70579","alias":"4FGL J0617.6-4028","norm":"4fgl j0617 6 4028","kind":"name"}
 {"problem_id":"P7059","alias":"Wu et al. (2021)","norm":"wu et al 2021","kind":"name"}
 {"problem_id":"P706","alias":"Erdos706.erdos_706","norm":"erdos706 erdos 706","kind":"lean_name"}
+{"problem_id":"P70601","alias":"4FGL J0817.7-5258c","norm":"4fgl j0817 7 5258c","kind":"name"}
+{"problem_id":"P70605","alias":"4FGL J0828.6-0747","norm":"4fgl j0828 6 0747","kind":"name"}
+{"problem_id":"P70609","alias":"4FGL J0850.1-1212","norm":"4fgl j0850 1 1212","kind":"name"}
+{"problem_id":"P70610","alias":"FL16Y J0855.4-0720","norm":"fl16y j0855 4 0720","kind":"name"}
+{"problem_id":"P70628","alias":"FL16Y J0954.3-2519","norm":"fl16y j0954 3 2519","kind":"name"}
+{"problem_id":"P70633","alias":"4FGL J1008.7-4659","norm":"4fgl j1008 7 4659","kind":"name"}
+{"problem_id":"P70641","alias":"4FGL J1039.6+0535","norm":"4fgl j1039 6 0535","kind":"name"}
+{"problem_id":"P70645","alias":"FL16Y J1055.5-0126","norm":"fl16y j1055 5 0126","kind":"name"}
+{"problem_id":"P70662","alias":"FL16Y J1142.0+1547","norm":"fl16y j1142 0 1547","kind":"name"}
+{"problem_id":"P70669","alias":"FL16Y J1207.6-0107","norm":"fl16y j1207 6 0107","kind":"name"}
+{"problem_id":"P70699","alias":"FL16Y J1320.7-6408","norm":"fl16y j1320 7 6408","kind":"name"}
 {"problem_id":"P707","alias":"Erdos707.erdos_707.variants.counterexample_prime","norm":"erdos707 erdos 707 variants counterexample prime","kind":"lean_name"}
 {"problem_id":"P707","alias":"Erdos707.erdos_707.variants.prime_power","norm":"erdos707 erdos 707 variants prime power","kind":"lean_name"}
+{"problem_id":"P70703","alias":"FL16Y J1332.6-1256","norm":"fl16y j1332 6 1256","kind":"name"}
+{"problem_id":"P70710","alias":"FL16Y J1347.0-2958","norm":"fl16y j1347 0 2958","kind":"name"}
+{"problem_id":"P70711","alias":"FL16Y J1358.1-6209","norm":"fl16y j1358 1 6209","kind":"name"}
+{"problem_id":"P70716","alias":"FL16Y J1418.6-6057","norm":"fl16y j1418 6 6057","kind":"name"}
+{"problem_id":"P70719","alias":"4FGL J1430.5+3647","norm":"4fgl j1430 5 3647","kind":"name"}
+{"problem_id":"P70741","alias":"4FGL J1517.0+2639","norm":"4fgl j1517 0 2639","kind":"name"}
+{"problem_id":"P70744","alias":"4FGL J1542.3+1801","norm":"4fgl j1542 3 1801","kind":"name"}
+{"problem_id":"P70747","alias":"4FGL J1553.5-3118","norm":"4fgl j1553 5 3118","kind":"name"}
+{"problem_id":"P70762","alias":"4FGL J1631.2+4926","norm":"4fgl j1631 2 4926","kind":"name"}
+{"problem_id":"P70768","alias":"FL16Y J1657.7+0739","norm":"fl16y j1657 7 0739","kind":"name"}
+{"problem_id":"P70772","alias":"4FGL J1701.7-5621","norm":"4fgl j1701 7 5621","kind":"name"}
+{"problem_id":"P70788","alias":"4FGL J1729.4-2646","norm":"4fgl j1729 4 2646","kind":"name"}
 {"problem_id":"P7081","alias":"10.56553/popets-2025-0124","norm":"10 56553 popets 2025 0124","kind":"external_id"}
+{"problem_id":"P70832","alias":"FL16Y J1911.6+0903","norm":"fl16y j1911 6 0903","kind":"name"}
+{"problem_id":"P70836","alias":"FL16Y J1949.3+1248","norm":"fl16y j1949 3 1248","kind":"name"}
 {"problem_id":"P7084","alias":"10.56553/popets-2026-0076","norm":"10 56553 popets 2026 0076","kind":"external_id"}
+{"problem_id":"P70847","alias":"4FGL J2032.2-0545","norm":"4fgl j2032 2 0545","kind":"name"}
+{"problem_id":"P70863","alias":"FL16Y J2123.7+0535","norm":"fl16y j2123 7 0535","kind":"name"}
+{"problem_id":"P70874","alias":"FL16Y J2234.2-4156","norm":"fl16y j2234 2 4156","kind":"name"}
+{"problem_id":"P70876","alias":"4FGL J2240.7-4746","norm":"4fgl j2240 7 4746","kind":"name"}
+{"problem_id":"P70880","alias":"4FGL J2324.7-4041","norm":"4fgl j2324 7 4041","kind":"name"}
 {"problem_id":"P7089","alias":"10.1145/3458817.3480859","norm":"10 1145 3458817 3480859","kind":"external_id"}
 {"problem_id":"P7092","alias":"10.1145/3477132.3483574","norm":"10 1145 3477132 3483574","kind":"external_id"}
+{"problem_id":"P70924","alias":"4FGL J1618.7-4633c","norm":"4fgl j1618 7 4633c","kind":"name"}
 {"problem_id":"P7095","alias":"10.1145/3731569.3764806","norm":"10 1145 3731569 3764806","kind":"external_id"}
+{"problem_id":"P70954","alias":"FL16Y J0049.6-5402","norm":"fl16y j0049 6 5402","kind":"name"}
+{"problem_id":"P70959","alias":"4FGL J0057.3+2216","norm":"4fgl j0057 3 2216","kind":"name"}
+{"problem_id":"P70965","alias":"4FGL J0113.7+0225","norm":"4fgl j0113 7 0225","kind":"name"}
+{"problem_id":"P70970","alias":"4FGL J0127.1+3310","norm":"4fgl j0127 1 3310","kind":"name"}
+{"problem_id":"P70976","alias":"4FGL J0145.9+2319","norm":"4fgl j0145 9 2319","kind":"name"}
+{"problem_id":"P70991","alias":"4FGL J0208.6+3523","norm":"4fgl j0208 6 3523","kind":"name"}
+{"problem_id":"P71011","alias":"FL16Y J0326.2+0225","norm":"fl16y j0326 2 0225","kind":"name"}
+{"problem_id":"P71017","alias":"FL16Y J0333.4+0231","norm":"fl16y j0333 4 0231","kind":"name"}
+{"problem_id":"P71018","alias":"FL16Y J0336.5-0347","norm":"fl16y j0336 5 0347","kind":"name"}
+{"problem_id":"P71022","alias":"FL16Y J0350.7-3230","norm":"fl16y j0350 7 3230","kind":"name"}
+{"problem_id":"P71037","alias":"4FGL J0449.6-8100","norm":"4fgl j0449 6 8100","kind":"name"}
+{"problem_id":"P71050","alias":"4FGL J0554.1+3107","norm":"4fgl j0554 1 3107","kind":"name"}
+{"problem_id":"P71050","alias":"FL16Y J0554.1+3107","norm":"fl16y j0554 1 3107","kind":"name"}
+{"problem_id":"P71059","alias":"FL16Y J0652.9+4707","norm":"fl16y j0652 9 4707","kind":"name"}
+{"problem_id":"P71067","alias":"4FGL J0748.6+2400","norm":"4fgl j0748 6 2400","kind":"name"}
+{"problem_id":"P71084","alias":"FL16Y J0908.4-4915","norm":"fl16y j0908 4 4915","kind":"name"}
+{"problem_id":"P71092","alias":"FL16Y J0931.9+6736","norm":"fl16y j0931 9 6736","kind":"name"}
+{"problem_id":"P71099","alias":"4FGL J0958.0+4728","norm":"4fgl j0958 0 4728","kind":"name"}
+{"problem_id":"P71115","alias":"4FGL J1045.3+2751","norm":"4fgl j1045 3 2751","kind":"name"}
+{"problem_id":"P71129","alias":"FL16Y J1136.2-0507","norm":"fl16y j1136 2 0507","kind":"name"}
+{"problem_id":"P71135","alias":"4FGL J1200.6+1229","norm":"4fgl j1200 6 1229","kind":"name"}
+{"problem_id":"P71140","alias":"FL16Y J1209.2-6008","norm":"fl16y j1209 2 6008","kind":"name"}
+{"problem_id":"P71142","alias":"4FGL J1214.6-1926","norm":"4fgl j1214 6 1926","kind":"name"}
+{"problem_id":"P71144","alias":"4FGL J1223.9+7954","norm":"4fgl j1223 9 7954","kind":"name"}
+{"problem_id":"P71156","alias":"4FGL J1300.4+1416","norm":"4fgl j1300 4 1416","kind":"name"}
+{"problem_id":"P71163","alias":"FL16Y J1333.2+2726","norm":"fl16y j1333 2 2726","kind":"name"}
+{"problem_id":"P71171","alias":"FL16Y J1354.7+0622","norm":"fl16y j1354 7 0622","kind":"name"}
+{"problem_id":"P71184","alias":"4FGL J1453.0-1318","norm":"4fgl j1453 0 1318","kind":"name"}
+{"problem_id":"P71199","alias":"4FGL J1558.8+5625","norm":"4fgl j1558 8 5625","kind":"name"}
+{"problem_id":"P71200","alias":"FL16Y J1559.9-2526","norm":"fl16y j1559 9 2526","kind":"name"}
+{"problem_id":"P71212","alias":"FL16Y J1637.2+1313","norm":"fl16y j1637 2 1313","kind":"name"}
+{"problem_id":"P71250","alias":"FL16Y J1759.7-2141","norm":"fl16y j1759 7 2141","kind":"name"}
+{"problem_id":"P71256","alias":"FL16Y J1805.7+0615","norm":"fl16y j1805 7 0615","kind":"name"}
+{"problem_id":"P71261","alias":"4FGL J1813.1-1737e","norm":"4fgl j1813 1 1737e","kind":"name"}
+{"problem_id":"P71261","alias":"FL16Y J1813.1-1737e","norm":"fl16y j1813 1 1737e","kind":"name"}
+{"problem_id":"P71264","alias":"FL16Y J1819.8-2923","norm":"fl16y j1819 8 2923","kind":"name"}
 {"problem_id":"P7127","alias":"Bailluet et al. (2025)","norm":"bailluet et al 2025","kind":"name"}
+{"problem_id":"P71273","alias":"FL16Y J1836.8+4439","norm":"fl16y j1836 8 4439","kind":"name"}
+{"problem_id":"P71275","alias":"FL16Y J1844.9+5604","norm":"fl16y j1844 9 5604","kind":"name"}
+{"problem_id":"P71280","alias":"FL16Y J1858.4+1952","norm":"fl16y j1858 4 1952","kind":"name"}
 {"problem_id":"P7129","alias":"Xiao and Mayer (2025)","norm":"xiao and mayer 2025","kind":"name"}
+{"problem_id":"P71293","alias":"4FGL J1947.6-1121","norm":"4fgl j1947 6 1121","kind":"name"}
+{"problem_id":"P71328","alias":"4FGL J2144.8-1817","norm":"4fgl j2144 8 1817","kind":"name"}
+{"problem_id":"P71329","alias":"FL16Y J2144.9-3357","norm":"fl16y j2144 9 3357","kind":"name"}
+{"problem_id":"P71337","alias":"4FGL J2210.5+3623","norm":"4fgl j2210 5 3623","kind":"name"}
 {"problem_id":"P7134","alias":"Authors at USENIX Security 2026","norm":"authors at usenix security 2026","kind":"name"}
+{"problem_id":"P71345","alias":"FL16Y J2236.2-1706","norm":"fl16y j2236 2 1706","kind":"name"}
+{"problem_id":"P71349","alias":"4FGL J2245.9+1544","norm":"4fgl j2245 9 1544","kind":"name"}
+{"problem_id":"P71357","alias":"4FGL J2323.9+6219","norm":"4fgl j2323 9 6219","kind":"name"}
+{"problem_id":"P71360","alias":"FL16Y J2329.6+6101","norm":"fl16y j2329 6 6101","kind":"name"}
+{"problem_id":"P71362","alias":"4FGL J2335.9-5811","norm":"4fgl j2335 9 5811","kind":"name"}
+{"problem_id":"P71373","alias":"FL16Y J0827.1-3317","norm":"fl16y j0827 1 3317","kind":"name"}
+{"problem_id":"P71398","alias":"FL16Y J2011.9-5646","norm":"fl16y j2011 9 5646","kind":"name"}
+{"problem_id":"P71418","alias":"4FGL J0034.6+6438","norm":"4fgl j0034 6 6438","kind":"name"}
+{"problem_id":"P71422","alias":"4FGL J0047.9+5448","norm":"4fgl j0047 9 5448","kind":"name"}
+{"problem_id":"P71432","alias":"FL16Y J0133.7-3410","norm":"fl16y j0133 7 3410","kind":"name"}
+{"problem_id":"P71443","alias":"FL16Y J0202.3-3531","norm":"fl16y j0202 3 3531","kind":"name"}
+{"problem_id":"P71457","alias":"FL16Y J0251.3-5959","norm":"fl16y j0251 3 5959","kind":"name"}
+{"problem_id":"P71458","alias":"4FGL J0255.8+0534","norm":"4fgl j0255 8 0534","kind":"name"}
+{"problem_id":"P71459","alias":"4FGL J0302.5+3354","norm":"4fgl j0302 5 3354","kind":"name"}
+{"problem_id":"P71465","alias":"FL16Y J0316.2-5627","norm":"fl16y j0316 2 5627","kind":"name"}
+{"problem_id":"P71472","alias":"4FGL J0334.2-3725","norm":"4fgl j0334 2 3725","kind":"name"}
+{"problem_id":"P71473","alias":"FL16Y J0338.9-2846","norm":"fl16y j0338 9 2846","kind":"name"}
+{"problem_id":"P71478","alias":"FL16Y J0352.0-3702","norm":"fl16y j0352 0 3702","kind":"name"}
+{"problem_id":"P71479","alias":"FL16Y J0358.5+0631","norm":"fl16y j0358 5 0631","kind":"name"}
+{"problem_id":"P71481","alias":"4FGL J0401.3+0412","norm":"4fgl j0401 3 0412","kind":"name"}
+{"problem_id":"P71482","alias":"FL16Y J0401.7+2111","norm":"fl16y j0401 7 2111","kind":"name"}
+{"problem_id":"P71484","alias":"FL16Y J0402.5+2615","norm":"fl16y j0402 5 2615","kind":"name"}
+{"problem_id":"P71486","alias":"FL16Y J0407.4+0741","norm":"fl16y j0407 4 0741","kind":"name"}
+{"problem_id":"P71493","alias":"FL16Y J0435.3-1506","norm":"fl16y j0435 3 1506","kind":"name"}
+{"problem_id":"P71494","alias":"4FGL J0440.8+2749","norm":"4fgl j0440 8 2749","kind":"name"}
+{"problem_id":"P71495","alias":"FL16Y J0453.1-2806","norm":"fl16y j0453 1 2806","kind":"name"}
+{"problem_id":"P71499","alias":"FL16Y J0511.6-6804","norm":"fl16y j0511 6 6804","kind":"name"}
+{"problem_id":"P71511","alias":"4FGL J0611.1+4325","norm":"4fgl j0611 1 4325","kind":"name"}
+{"problem_id":"P71512","alias":"FL16Y J0611.7-2916","norm":"fl16y j0611 7 2916","kind":"name"}
+{"problem_id":"P71519","alias":"FL16Y J0647.9-4419","norm":"fl16y j0647 9 4419","kind":"name"}
+{"problem_id":"P71526","alias":"4FGL J0709.2-1527","norm":"4fgl j0709 2 1527","kind":"name"}
+{"problem_id":"P71555","alias":"FL16Y J0948.4-3857","norm":"fl16y j0948 4 3857","kind":"name"}
+{"problem_id":"P71569","alias":"4FGL J1036.2+2202","norm":"4fgl j1036 2 2202","kind":"name"}
+{"problem_id":"P71589","alias":"FL16Y J1128.6+5833","norm":"fl16y j1128 6 5833","kind":"name"}
+{"problem_id":"P71593","alias":"FL16Y J1205.6-2635","norm":"fl16y j1205 6 2635","kind":"name"}
+{"problem_id":"P71604","alias":"4FGL J1230.8+1223","norm":"4fgl j1230 8 1223","kind":"name"}
+{"problem_id":"P71613","alias":"FL16Y J1312.6+4828","norm":"fl16y j1312 6 4828","kind":"name"}
+{"problem_id":"P71623","alias":"4FGL J1354.2+6934","norm":"4fgl j1354 2 6934","kind":"name"}
+{"problem_id":"P71625","alias":"FL16Y J1356.3-1725","norm":"fl16y j1356 3 1725","kind":"name"}
 {"problem_id":"P7164","alias":"Authors at NDSS 2026","norm":"authors at ndss 2026","kind":"name"}
+{"problem_id":"P71671","alias":"4FGL J1644.1-3055","norm":"4fgl j1644 1 3055","kind":"name"}
+{"problem_id":"P71671","alias":"FL16Y J1644.7-3103","norm":"fl16y j1644 7 3103","kind":"name"}
+{"problem_id":"P71682","alias":"FL16Y J1713.8+0747","norm":"fl16y j1713 8 0747","kind":"name"}
+{"problem_id":"P71689","alias":"FL16Y J1719.4-2919","norm":"fl16y j1719 4 2919","kind":"name"}
+{"problem_id":"P71697","alias":"FL16Y J1735.7-3026","norm":"fl16y j1735 7 3026","kind":"name"}
 {"problem_id":"P717","alias":"Erdos717.erdos_717.variants.erdos_fajtlowicz","norm":"erdos717 erdos 717 variants erdos fajtlowicz","kind":"lean_name"}
+{"problem_id":"P71705","alias":"4FGL J1744.9-2905","norm":"4fgl j1744 9 2905","kind":"name"}
+{"problem_id":"P71717","alias":"4FGL J1808.1-1234","norm":"4fgl j1808 1 1234","kind":"name"}
+{"problem_id":"P71724","alias":"4FGL J1815.3-1336","norm":"4fgl j1815 3 1336","kind":"name"}
+{"problem_id":"P71736","alias":"4FGL J1829.1+2729","norm":"4fgl j1829 1 2729","kind":"name"}
+{"problem_id":"P71738","alias":"FL16Y J1829.9-1515","norm":"fl16y j1829 9 1515","kind":"name"}
+{"problem_id":"P71743","alias":"FL16Y J1842.1+7611","norm":"fl16y j1842 1 7611","kind":"name"}
+{"problem_id":"P71754","alias":"4FGL J1902.4-0629","norm":"4fgl j1902 4 0629","kind":"name"}
+{"problem_id":"P71763","alias":"FL16Y J1934.4+1038","norm":"fl16y j1934 4 1038","kind":"name"}
+{"problem_id":"P71767","alias":"FL16Y J1939.7-4928","norm":"fl16y j1939 7 4928","kind":"name"}
+{"problem_id":"P71781","alias":"FL16Y J2015.4-1431","norm":"fl16y j2015 4 1431","kind":"name"}
+{"problem_id":"P71788","alias":"FL16Y J2036.5-0605","norm":"fl16y j2036 5 0605","kind":"name"}
 {"problem_id":"P7179","alias":"10.56553/popets-2025-0065","norm":"10 56553 popets 2025 0065","kind":"external_id"}
+{"problem_id":"P71806","alias":"4FGL J2235.8-3627","norm":"4fgl j2235 8 3627","kind":"name"}
+{"problem_id":"P71809","alias":"FL16Y J2253.9+4303","norm":"fl16y j2253 9 4303","kind":"name"}
+{"problem_id":"P71810","alias":"4FGL J2254.9+5802","norm":"4fgl j2254 9 5802","kind":"name"}
+{"problem_id":"P71813","alias":"4FGL J2300.3-6401","norm":"4fgl j2300 3 6401","kind":"name"}
 {"problem_id":"P7183","alias":"Mullowney et al. (2021)","norm":"mullowney et al 2021","kind":"name"}
+{"problem_id":"P71831","alias":"FL16Y J0116.7-7636","norm":"fl16y j0116 7 7636","kind":"name"}
+{"problem_id":"P71837","alias":"FL16Y J0403.2-2429","norm":"fl16y j0403 2 2429","kind":"name"}
+{"problem_id":"P71839","alias":"FL16Y J0425.9+3021","norm":"fl16y j0425 9 3021","kind":"name"}
+{"problem_id":"P71850","alias":"FL16Y J1059.5+0140","norm":"fl16y j1059 5 0140","kind":"name"}
+{"problem_id":"P71851","alias":"FL16Y J1153.3-6231","norm":"fl16y j1153 3 6231","kind":"name"}
+{"problem_id":"P71857","alias":"FL16Y J1457.5-5514","norm":"fl16y j1457 5 5514","kind":"name"}
+{"problem_id":"P71864","alias":"3FGL J1754.0-3321","norm":"3fgl j1754 0 3321","kind":"name"}
+{"problem_id":"P71872","alias":"FL16Y J2004.2-3602","norm":"fl16y j2004 2 3602","kind":"name"}
+{"problem_id":"P71881","alias":"FL16Y J2325.4+6131","norm":"fl16y j2325 4 6131","kind":"name"}
+{"problem_id":"P71888","alias":"FL16Y J0009.1+0628","norm":"fl16y j0009 1 0628","kind":"name"}
+{"problem_id":"P71892","alias":"FL16Y J0014.2-5022","norm":"fl16y j0014 2 5022","kind":"name"}
+{"problem_id":"P71905","alias":"FL16Y J0102.8-2001","norm":"fl16y j0102 8 2001","kind":"name"}
 {"problem_id":"P7191","alias":"Townley et al. (2022)","norm":"townley et al 2022","kind":"name"}
+{"problem_id":"P71912","alias":"4FGL J0132.7-1654","norm":"4fgl j0132 7 1654","kind":"name"}
+{"problem_id":"P71915","alias":"4FGL J0147.6-0825","norm":"4fgl j0147 6 0825","kind":"name"}
+{"problem_id":"P71925","alias":"4FGL J0221.5+2513","norm":"4fgl j0221 5 2513","kind":"name"}
+{"problem_id":"P71935","alias":"4FGL J0316.2+0905","norm":"4fgl j0316 2 0905","kind":"name"}
+{"problem_id":"P71950","alias":"FL16Y J0433.0+1326","norm":"fl16y j0433 0 1326","kind":"name"}
+{"problem_id":"P71959","alias":"4FGL J0516.7-6207","norm":"4fgl j0516 7 6207","kind":"name"}
 {"problem_id":"P7196","alias":"Di Bartolomeo et al. (2023)","norm":"di bartolomeo et al 2023","kind":"name"}
+{"problem_id":"P71964","alias":"FL16Y J0532.6+0732","norm":"fl16y j0532 6 0732","kind":"name"}
+{"problem_id":"P71968","alias":"4FGL J0540.0+3501c","norm":"4fgl j0540 0 3501c","kind":"name"}
+{"problem_id":"P71978","alias":"FL16Y J0625.6+7029","norm":"fl16y j0625 6 7029","kind":"name"}
+{"problem_id":"P71984","alias":"FL16Y J0650.2-5145","norm":"fl16y j0650 2 5145","kind":"name"}
+{"problem_id":"P71994","alias":"FL16Y J0723.4+5840","norm":"fl16y j0723 4 5840","kind":"name"}
+{"problem_id":"P72009","alias":"4FGL J0758.8-1450","norm":"4fgl j0758 8 1450","kind":"name"}
+{"problem_id":"P72013","alias":"4FGL J0829.7+5105","norm":"4fgl j0829 7 5105","kind":"name"}
+{"problem_id":"P72019","alias":"4FGL J0839.8+0105","norm":"4fgl j0839 8 0105","kind":"name"}
+{"problem_id":"P72019","alias":"FL16Y J0839.7+0104","norm":"fl16y j0839 7 0104","kind":"name"}
+{"problem_id":"P72027","alias":"4FGL J0901.4+4542","norm":"4fgl j0901 4 4542","kind":"name"}
+{"problem_id":"P72044","alias":"4FGL J1018.9-5856","norm":"4fgl j1018 9 5856","kind":"name"}
+{"problem_id":"P72048","alias":"FL16Y J1033.9+6050","norm":"fl16y j1033 9 6050","kind":"name"}
+{"problem_id":"P72062","alias":"FL16Y J1102.5+6715","norm":"fl16y j1102 5 6715","kind":"name"}
+{"problem_id":"P72069","alias":"FL16Y J1124.6-0808","norm":"fl16y j1124 6 0808","kind":"name"}
+{"problem_id":"P72071","alias":"FL16Y J1129.6+3035","norm":"fl16y j1129 6 3035","kind":"name"}
+{"problem_id":"P72092","alias":"4FGL J1226.9+6405","norm":"4fgl j1226 9 6405","kind":"name"}
+{"problem_id":"P72095","alias":"4FGL J1232.5+4821","norm":"4fgl j1232 5 4821","kind":"name"}
+{"problem_id":"P72127","alias":"FL16Y J1409.6+5940","norm":"fl16y j1409 6 5940","kind":"name"}
+{"problem_id":"P72152","alias":"FL16Y J1517.6-4447","norm":"fl16y j1517 6 4447","kind":"name"}
+{"problem_id":"P72164","alias":"FL16Y J1557.7-1404","norm":"fl16y j1557 7 1404","kind":"name"}
+{"problem_id":"P72179","alias":"FL16Y J1635.4-3251","norm":"fl16y j1635 4 3251","kind":"name"}
+{"problem_id":"P72184","alias":"FL16Y J1646.4-2155","norm":"fl16y j1646 4 2155","kind":"name"}
+{"problem_id":"P72187","alias":"4FGL J1659.6+4918","norm":"4fgl j1659 6 4918","kind":"name"}
+{"problem_id":"P72195","alias":"4FGL J1720.6+0708","norm":"4fgl j1720 6 0708","kind":"name"}
 {"problem_id":"P7221","alias":"Authors at USENIX Security 2026","norm":"authors at usenix security 2026","kind":"name"}
+{"problem_id":"P72223","alias":"4FGL J1801.3+0554","norm":"4fgl j1801 3 0554","kind":"name"}
+{"problem_id":"P72225","alias":"FL16Y J1808.1-5013","norm":"fl16y j1808 1 5013","kind":"name"}
+{"problem_id":"P72234","alias":"FL16Y J1830.7-3220","norm":"fl16y j1830 7 3220","kind":"name"}
+{"problem_id":"P72235","alias":"4FGL J1834.3+0613","norm":"4fgl j1834 3 0613","kind":"name"}
+{"problem_id":"P72250","alias":"4FGL J1907.2+2323","norm":"4fgl j1907 2 2323","kind":"name"}
+{"problem_id":"P72264","alias":"FL16Y J1942.7+1033","norm":"fl16y j1942 7 1033","kind":"name"}
+{"problem_id":"P72269","alias":"4FGL J1959.5+2048","norm":"4fgl j1959 5 2048","kind":"name"}
+{"problem_id":"P72277","alias":"FL16Y J2028.6+4110e","norm":"fl16y j2028 6 4110e","kind":"name"}
 {"problem_id":"P723","alias":"Erdos723.erdos_723.variants.eq_12","norm":"erdos723 erdos 723 variants eq 12","kind":"lean_name"}
+{"problem_id":"P72304","alias":"4FGL J2225.6+2120","norm":"4fgl j2225 6 2120","kind":"name"}
+{"problem_id":"P72307","alias":"FL16Y J2243.3-3932","norm":"fl16y j2243 3 3932","kind":"name"}
 {"problem_id":"P7231","alias":"Authors at USENIX ATC 2026","norm":"authors at usenix atc 2026","kind":"name"}
+{"problem_id":"P72310","alias":"4FGL J2252.0+4031","norm":"4fgl j2252 0 4031","kind":"name"}
+{"problem_id":"P72313","alias":"4FGL J2253.9+1609","norm":"4fgl j2253 9 1609","kind":"name"}
+{"problem_id":"P72313","alias":"FL16Y J2253.9+1608","norm":"fl16y j2253 9 1608","kind":"name"}
+{"problem_id":"P72351","alias":"FL16Y J1419.8-5412","norm":"fl16y j1419 8 5412","kind":"name"}
+{"problem_id":"P72373","alias":"FL16Y J0000.5+0747","norm":"fl16y j0000 5 0747","kind":"name"}
+{"problem_id":"P72374","alias":"4FGL J0001.6+3503","norm":"4fgl j0001 6 3503","kind":"name"}
+{"problem_id":"P72374","alias":"FL16Y J0001.6+3501","norm":"fl16y j0001 6 3501","kind":"name"}
+{"problem_id":"P72381","alias":"FL16Y J0024.6-0810","norm":"fl16y j0024 6 0810","kind":"name"}
+{"problem_id":"P72400","alias":"FL16Y J0140.7-0758","norm":"fl16y j0140 7 0758","kind":"name"}
+{"problem_id":"P72403","alias":"FL16Y J0153.3+5417","norm":"fl16y j0153 3 5417","kind":"name"}
+{"problem_id":"P72407","alias":"FL16Y J0214.4-5822","norm":"fl16y j0214 4 5822","kind":"name"}
+{"problem_id":"P72408","alias":"FL16Y J0215.9+0521","norm":"fl16y j0215 9 0521","kind":"name"}
+{"problem_id":"P72429","alias":"4FGL J0429.8+2843","norm":"4fgl j0429 8 2843","kind":"name"}
+{"problem_id":"P72432","alias":"4FGL J0449.1+1121","norm":"4fgl j0449 1 1121","kind":"name"}
 {"problem_id":"P7245","alias":"Authors at NDSS 2026","norm":"authors at ndss 2026","kind":"name"}
+{"problem_id":"P72451","alias":"4FGL J0545.8-0905","norm":"4fgl j0545 8 0905","kind":"name"}
+{"problem_id":"P72464","alias":"FL16Y J0654.7+4247","norm":"fl16y j0654 7 4247","kind":"name"}
+{"problem_id":"P72468","alias":"FL16Y J0700.7+3557","norm":"fl16y j0700 7 3557","kind":"name"}
+{"problem_id":"P72477","alias":"4FGL J0742.8-2822","norm":"4fgl j0742 8 2822","kind":"name"}
+{"problem_id":"P72480","alias":"4FGL J0750.0+8238","norm":"4fgl j0750 0 8238","kind":"name"}
+{"problem_id":"P72485","alias":"4FGL J0803.2-0337","norm":"4fgl j0803 2 0337","kind":"name"}
+{"problem_id":"P72492","alias":"4FGL J0816.4-1311","norm":"4fgl j0816 4 1311","kind":"name"}
+{"problem_id":"P72493","alias":"4FGL J0820.9-1258","norm":"4fgl j0820 9 1258","kind":"name"}
 {"problem_id":"P725","alias":"Erdős 725","norm":"erdos 725","kind":"external_id"}
+{"problem_id":"P72503","alias":"4FGL J0843.3+6712","norm":"4fgl j0843 3 6712","kind":"name"}
+{"problem_id":"P72520","alias":"4FGL J0928.1-2035","norm":"4fgl j0928 1 2035","kind":"name"}
+{"problem_id":"P72531","alias":"FL16Y J1017.2-1549","norm":"fl16y j1017 2 1549","kind":"name"}
+{"problem_id":"P72547","alias":"4FGL J1127.6-4920","norm":"4fgl j1127 6 4920","kind":"name"}
+{"problem_id":"P72548","alias":"4FGL J1128.3-1301","norm":"4fgl j1128 3 1301","kind":"name"}
+{"problem_id":"P72552","alias":"FL16Y J1145.0+1936","norm":"fl16y j1145 0 1936","kind":"name"}
+{"problem_id":"P72555","alias":"FL16Y J1153.7-3211","norm":"fl16y j1153 7 3211","kind":"name"}
+{"problem_id":"P72561","alias":"4FGL J1215.0+1656","norm":"4fgl j1215 0 1656","kind":"name"}
+{"problem_id":"P72575","alias":"4FGL J1257.2+3646","norm":"4fgl j1257 2 3646","kind":"name"}
+{"problem_id":"P72582","alias":"FL16Y J1315.5+1134","norm":"fl16y j1315 5 1134","kind":"name"}
+{"problem_id":"P72584","alias":"4FGL J1320.7+3314","norm":"4fgl j1320 7 3314","kind":"name"}
+{"problem_id":"P72584","alias":"FL16Y J1320.7+3311","norm":"fl16y j1320 7 3311","kind":"name"}
+{"problem_id":"P72586","alias":"FL16Y J1325.9+3505","norm":"fl16y j1325 9 3505","kind":"name"}
 {"problem_id":"P7260","alias":"Authors at PETS 2025","norm":"authors at pets 2025","kind":"name"}
+{"problem_id":"P72601","alias":"4FGL J1420.3-6046e","norm":"4fgl j1420 3 6046e","kind":"name"}
+{"problem_id":"P72610","alias":"4FGL J1438.0-3128","norm":"4fgl j1438 0 3128","kind":"name"}
+{"problem_id":"P72614","alias":"FL16Y J1454.5+5124","norm":"fl16y j1454 5 5124","kind":"name"}
+{"problem_id":"P72619","alias":"4FGL J1507.3-3710","norm":"4fgl j1507 3 3710","kind":"name"}
+{"problem_id":"P72621","alias":"4FGL J1513.0-6549","norm":"4fgl j1513 0 6549","kind":"name"}
+{"problem_id":"P72629","alias":"4FGL J1530.5-3026","norm":"4fgl j1530 5 3026","kind":"name"}
+{"problem_id":"P72631","alias":"FL16Y J1536.2-6021","norm":"fl16y j1536 2 6021","kind":"name"}
+{"problem_id":"P72637","alias":"FL16Y J1557.8+6238","norm":"fl16y j1557 8 6238","kind":"name"}
+{"problem_id":"P72639","alias":"FL16Y J1604.7+1733","norm":"fl16y j1604 7 1733","kind":"name"}
+{"problem_id":"P72655","alias":"FL16Y J1641.0-4618","norm":"fl16y j1641 0 4618","kind":"name"}
+{"problem_id":"P72664","alias":"4FGL J1701.3+3956","norm":"4fgl j1701 3 3956","kind":"name"}
+{"problem_id":"P72669","alias":"4FGL J1706.8+3004","norm":"4fgl j1706 8 3004","kind":"name"}
+{"problem_id":"P72678","alias":"4FGL J1728.5-7303","norm":"4fgl j1728 5 7303","kind":"name"}
 {"problem_id":"P7268","alias":"10.1145/3477132.3483579","norm":"10 1145 3477132 3483579","kind":"external_id"}
+{"problem_id":"P72683","alias":"FL16Y J1732.5-3131","norm":"fl16y j1732 5 3131","kind":"name"}
+{"problem_id":"P72684","alias":"4FGL J1733.4-3943","norm":"4fgl j1733 4 3943","kind":"name"}
 {"problem_id":"P727","alias":"Erdos727.erdos_727.variants.k_2","norm":"erdos727 erdos 727 variants k 2","kind":"lean_name"}
 {"problem_id":"P7270","alias":"10.1145/3731569.3764849","norm":"10 1145 3731569 3764849","kind":"external_id"}
+{"problem_id":"P72723","alias":"FL16Y J1908.9+2104","norm":"fl16y j1908 9 2104","kind":"name"}
+{"problem_id":"P72733","alias":"4FGL J1943.6-0533","norm":"4fgl j1943 6 0533","kind":"name"}
+{"problem_id":"P72740","alias":"FL16Y J2004.1+2520","norm":"fl16y j2004 1 2520","kind":"name"}
+{"problem_id":"P72741","alias":"FL16Y J2006.3+6424","norm":"fl16y j2006 3 6424","kind":"name"}
+{"problem_id":"P72742","alias":"4FGL J2023.6-0123","norm":"4fgl j2023 6 0123","kind":"name"}
+{"problem_id":"P72751","alias":"FL16Y J2050.4+1807","norm":"fl16y j2050 4 1807","kind":"name"}
+{"problem_id":"P72760","alias":"4FGL J2115.8+6753","norm":"4fgl j2115 8 6753","kind":"name"}
+{"problem_id":"P72765","alias":"4FGL J2141.8-3727","norm":"4fgl j2141 8 3727","kind":"name"}
+{"problem_id":"P72766","alias":"4FGL J2143.1-3929","norm":"4fgl j2143 1 3929","kind":"name"}
+{"problem_id":"P72775","alias":"FL16Y J2229.1+6114","norm":"fl16y j2229 1 6114","kind":"name"}
+{"problem_id":"P72777","alias":"4FGL J2233.3+6530c","norm":"4fgl j2233 3 6530c","kind":"name"}
+{"problem_id":"P72783","alias":"FL16Y J2250.0-1251","norm":"fl16y j2250 0 1251","kind":"name"}
+{"problem_id":"P72786","alias":"FL16Y J2256.9-1024","norm":"fl16y j2256 9 1024","kind":"name"}
+{"problem_id":"P72788","alias":"4FGL J2300.3+3136","norm":"4fgl j2300 3 3136","kind":"name"}
+{"problem_id":"P72793","alias":"4FGL J2311.8+4541","norm":"4fgl j2311 8 4541","kind":"name"}
+{"problem_id":"P72847","alias":"FL16Y J2252.1-5804","norm":"fl16y j2252 1 5804","kind":"name"}
+{"problem_id":"P72857","alias":"4FGL J0023.6-4209","norm":"4fgl j0023 6 4209","kind":"name"}
+{"problem_id":"P72859","alias":"FL16Y J0026.2+3926","norm":"fl16y j0026 2 3926","kind":"name"}
+{"problem_id":"P72874","alias":"FL16Y J0116.2+6916","norm":"fl16y j0116 2 6916","kind":"name"}
+{"problem_id":"P72885","alias":"FL16Y J0204.8+6654","norm":"fl16y j0204 8 6654","kind":"name"}
+{"problem_id":"P72908","alias":"4FGL J0359.7+4445","norm":"4fgl j0359 7 4445","kind":"name"}
+{"problem_id":"P72913","alias":"4FGL J0423.0-0943","norm":"4fgl j0423 0 0943","kind":"name"}
+{"problem_id":"P72917","alias":"FL16Y J0453.1+6322","norm":"fl16y j0453 1 6322","kind":"name"}
+{"problem_id":"P72921","alias":"FL16Y J0527.4-6223","norm":"fl16y j0527 4 6223","kind":"name"}
+{"problem_id":"P72923","alias":"4FGL J0539.2-6333","norm":"4fgl j0539 2 6333","kind":"name"}
+{"problem_id":"P72925","alias":"FL16Y J0550.2-5733","norm":"fl16y j0550 2 5733","kind":"name"}
+{"problem_id":"P72933","alias":"4FGL J0614.1+1628c","norm":"4fgl j0614 1 1628c","kind":"name"}
+{"problem_id":"P72933","alias":"FL16Y J0614.1+1625","norm":"fl16y j0614 1 1625","kind":"name"}
+{"problem_id":"P72938","alias":"FL16Y J0641.7-0320","norm":"fl16y j0641 7 0320","kind":"name"}
+{"problem_id":"P72949","alias":"FL16Y J0729.4-1450","norm":"fl16y j0729 4 1450","kind":"name"}
+{"problem_id":"P72953","alias":"FL16Y J0744.1-6211","norm":"fl16y j0744 1 6211","kind":"name"}
+{"problem_id":"P72957","alias":"4FGL J0807.7-1206","norm":"4fgl j0807 7 1206","kind":"name"}
+{"problem_id":"P72965","alias":"FL16Y J0829.5+0857","norm":"fl16y j0829 5 0857","kind":"name"}
+{"problem_id":"P72975","alias":"4FGL J0912.4-3257","norm":"4fgl j0912 4 3257","kind":"name"}
+{"problem_id":"P72991","alias":"4FGL J1018.3-3124","norm":"4fgl j1018 3 3124","kind":"name"}
+{"problem_id":"P72997","alias":"4FGL J1055.7-1807","norm":"4fgl j1055 7 1807","kind":"name"}
 {"problem_id":"P730","alias":"Erdos730.erdos_730.variants.delta_ne_one","norm":"erdos730 erdos 730 variants delta ne one","kind":"lean_name"}
+{"problem_id":"P73004","alias":"FL16Y J1116.1-4001","norm":"fl16y j1116 1 4001","kind":"name"}
+{"problem_id":"P73007","alias":"4FGL J1124.5-0658","norm":"4fgl j1124 5 0658","kind":"name"}
+{"problem_id":"P73027","alias":"4FGL J1210.4-6250","norm":"4fgl j1210 4 6250","kind":"name"}
+{"problem_id":"P73037","alias":"FL16Y J1236.8-7233","norm":"fl16y j1236 8 7233","kind":"name"}
+{"problem_id":"P73039","alias":"4FGL J1244.2-4956","norm":"4fgl j1244 2 4956","kind":"name"}
+{"problem_id":"P73057","alias":"FL16Y J1345.9-2611","norm":"fl16y j1345 9 2611","kind":"name"}
 {"problem_id":"P7306","alias":"Authors at USENIX Security 2026","norm":"authors at usenix security 2026","kind":"name"}
+{"problem_id":"P73065","alias":"4FGL J1401.3-5012","norm":"4fgl j1401 3 5012","kind":"name"}
+{"problem_id":"P73083","alias":"4FGL J1506.4+4331","norm":"4fgl j1506 4 4331","kind":"name"}
+{"problem_id":"P73085","alias":"4FGL J1509.8-2906","norm":"4fgl j1509 8 2906","kind":"name"}
+{"problem_id":"P73097","alias":"FL16Y J1550.8-0822","norm":"fl16y j1550 8 0822","kind":"name"}
+{"problem_id":"P73099","alias":"FL16Y J1557.3-5304","norm":"fl16y j1557 3 5304","kind":"name"}
+{"problem_id":"P73101","alias":"FL16Y J1559.6-4519","norm":"fl16y j1559 6 4519","kind":"name"}
+{"problem_id":"P73103","alias":"4FGL J1600.0+8510","norm":"4fgl j1600 0 8510","kind":"name"}
+{"problem_id":"P73104","alias":"4FGL J1602.2+2305","norm":"4fgl j1602 2 2305","kind":"name"}
+{"problem_id":"P73109","alias":"4FGL J1616.6+4630","norm":"4fgl j1616 6 4630","kind":"name"}
+{"problem_id":"P73116","alias":"FL16Y J1631.6-4756e","norm":"fl16y j1631 6 4756e","kind":"name"}
+{"problem_id":"P73117","alias":"FL16Y J1635.5-3453","norm":"fl16y j1635 5 3453","kind":"name"}
+{"problem_id":"P73123","alias":"4FGL J1648.4-4554","norm":"4fgl j1648 4 4554","kind":"name"}
+{"problem_id":"P73127","alias":"4FGL J1657.7-4656c","norm":"4fgl j1657 7 4656c","kind":"name"}
+{"problem_id":"P73128","alias":"FL16Y J1658.5-5323","norm":"fl16y j1658 5 5323","kind":"name"}
+{"problem_id":"P73147","alias":"4FGL J1730.8-1123","norm":"4fgl j1730 8 1123","kind":"name"}
+{"problem_id":"P73149","alias":"4FGL J1733.0-1305","norm":"4fgl j1733 0 1305","kind":"name"}
+{"problem_id":"P73166","alias":"4FGL J1758.2+6532","norm":"4fgl j1758 2 6532","kind":"name"}
+{"problem_id":"P73173","alias":"4FGL J1816.7+1749","norm":"4fgl j1816 7 1749","kind":"name"}
+{"problem_id":"P73175","alias":"4FGL J1818.5-2036","norm":"4fgl j1818 5 2036","kind":"name"}
+{"problem_id":"P73191","alias":"4FGL J1851.5+0718","norm":"4fgl j1851 5 0718","kind":"name"}
+{"problem_id":"P73200","alias":"4FGL J1912.0+1612","norm":"4fgl j1912 0 1612","kind":"name"}
+{"problem_id":"P73208","alias":"FL16Y J1924.8-2915","norm":"fl16y j1924 8 2915","kind":"name"}
+{"problem_id":"P73209","alias":"FL16Y J1931.6+5228","norm":"fl16y j1931 6 5228","kind":"name"}
+{"problem_id":"P73211","alias":"4FGL J1937.0+8354","norm":"4fgl j1937 0 8354","kind":"name"}
+{"problem_id":"P73214","alias":"4FGL J1944.0+2117","norm":"4fgl j1944 0 2117","kind":"name"}
+{"problem_id":"P73222","alias":"FL16Y J2015.5+6555","norm":"fl16y j2015 5 6555","kind":"name"}
+{"problem_id":"P73229","alias":"FL16Y J2030.3-5037","norm":"fl16y j2030 3 5037","kind":"name"}
+{"problem_id":"P73242","alias":"4FGL J2109.7-4109","norm":"4fgl j2109 7 4109","kind":"name"}
+{"problem_id":"P73257","alias":"FL16Y J2212.9+0648","norm":"fl16y j2212 9 0648","kind":"name"}
+{"problem_id":"P73266","alias":"FL16Y J2250.4-4206","norm":"fl16y j2250 4 4206","kind":"name"}
+{"problem_id":"P73267","alias":"4FGL J2259.8-1552","norm":"4fgl j2259 8 1552","kind":"name"}
+{"problem_id":"P73268","alias":"4FGL J2311.0+3425","norm":"4fgl j2311 0 3425","kind":"name"}
+{"problem_id":"P73286","alias":"FL16Y J0046.6-7057","norm":"fl16y j0046 6 7057","kind":"name"}
+{"problem_id":"P73298","alias":"FL16Y J1322.9-6230","norm":"fl16y j1322 9 6230","kind":"name"}
+{"problem_id":"P73321","alias":"4FGL J0021.9-5140","norm":"4fgl j0021 9 5140","kind":"name"}
+{"problem_id":"P73323","alias":"4FGL J0038.1+0012","norm":"4fgl j0038 1 0012","kind":"name"}
+{"problem_id":"P73328","alias":"FL16Y J0049.7+0237","norm":"fl16y j0049 7 0237","kind":"name"}
+{"problem_id":"P73334","alias":"4FGL J0133.0+5931","norm":"4fgl j0133 0 5931","kind":"name"}
+{"problem_id":"P73347","alias":"4FGL J0212.2-2559","norm":"4fgl j0212 2 2559","kind":"name"}
+{"problem_id":"P73356","alias":"4FGL J0226.7+2312","norm":"4fgl j0226 7 2312","kind":"name"}
+{"problem_id":"P73362","alias":"FL16Y J0238.6+1637","norm":"fl16y j0238 6 1637","kind":"name"}
+{"problem_id":"P73366","alias":"FL16Y J0302.7-7915","norm":"fl16y j0302 7 7915","kind":"name"}
+{"problem_id":"P73368","alias":"4FGL J0303.6+6711c","norm":"4fgl j0303 6 6711c","kind":"name"}
+{"problem_id":"P73370","alias":"4FGL J0309.9-6941","norm":"4fgl j0309 9 6941","kind":"name"}
+{"problem_id":"P73407","alias":"FL16Y J0601.9-2002","norm":"fl16y j0601 9 2002","kind":"name"}
+{"problem_id":"P73411","alias":"FL16Y J0605.1+3757","norm":"fl16y j0605 1 3757","kind":"name"}
+{"problem_id":"P73421","alias":"FL16Y J0638.5+7322","norm":"fl16y j0638 5 7322","kind":"name"}
+{"problem_id":"P73428","alias":"4FGL J0727.3+2152","norm":"4fgl j0727 3 2152","kind":"name"}
+{"problem_id":"P73432","alias":"4FGL J0742.9-5242","norm":"4fgl j0742 9 5242","kind":"name"}
+{"problem_id":"P73442","alias":"4FGL J0822.9+0538","norm":"4fgl j0822 9 0538","kind":"name"}
+{"problem_id":"P73444","alias":"4FGL J0829.0+1755","norm":"4fgl j0829 0 1755","kind":"name"}
+{"problem_id":"P73448","alias":"FL16Y J0832.9+3301","norm":"fl16y j0832 9 3301","kind":"name"}
 {"problem_id":"P7345","alias":"Authors at OSDI 2025","norm":"authors at osdi 2025","kind":"name"}
+{"problem_id":"P73456","alias":"4FGL J0857.7+0137","norm":"4fgl j0857 7 0137","kind":"name"}
+{"problem_id":"P73459","alias":"4FGL J0858.4-4615c","norm":"4fgl j0858 4 4615c","kind":"name"}
+{"problem_id":"P73460","alias":"FL16Y J0900.6-7415","norm":"fl16y j0900 6 7415","kind":"name"}
+{"problem_id":"P73471","alias":"FL16Y J0958.1-3507","norm":"fl16y j0958 1 3507","kind":"name"}
+{"problem_id":"P73485","alias":"FL16Y J1032.7+6624","norm":"fl16y j1032 7 6624","kind":"name"}
+{"problem_id":"P73486","alias":"FL16Y J1033.5-5035","norm":"fl16y j1033 5 5035","kind":"name"}
+{"problem_id":"P73490","alias":"4FGL J1044.5-1439","norm":"4fgl j1044 5 1439","kind":"name"}
+{"problem_id":"P73499","alias":"FL16Y J1125.0+4933","norm":"fl16y j1125 0 4933","kind":"name"}
 {"problem_id":"P7350","alias":"Authors at PETS 2026","norm":"authors at pets 2026","kind":"name"}
+{"problem_id":"P73518","alias":"FL16Y J1210.4+3928","norm":"fl16y j1210 4 3928","kind":"name"}
+{"problem_id":"P73524","alias":"FL16Y J1229.7-3258","norm":"fl16y j1229 7 3258","kind":"name"}
+{"problem_id":"P73526","alias":"FL16Y J1250.1+3157","norm":"fl16y j1250 1 3157","kind":"name"}
+{"problem_id":"P73537","alias":"FL16Y J1331.6-0343","norm":"fl16y j1331 6 0343","kind":"name"}
+{"problem_id":"P73539","alias":"FL16Y J1404.8+0402","norm":"fl16y j1404 8 0402","kind":"name"}
+{"problem_id":"P73542","alias":"4FGL J1410.5+6215","norm":"4fgl j1410 5 6215","kind":"name"}
+{"problem_id":"P73543","alias":"4FGL J1412.2+2132","norm":"4fgl j1412 2 2132","kind":"name"}
+{"problem_id":"P73543","alias":"FL16Y J1411.8+2133","norm":"fl16y j1411 8 2133","kind":"name"}
+{"problem_id":"P73544","alias":"4FGL J1415.5+4830","norm":"4fgl j1415 5 4830","kind":"name"}
+{"problem_id":"P73548","alias":"FL16Y J1428.5+4240","norm":"fl16y j1428 5 4240","kind":"name"}
+{"problem_id":"P73554","alias":"4FGL J1440.6-3846","norm":"4fgl j1440 6 3846","kind":"name"}
+{"problem_id":"P73559","alias":"FL16Y J1502.7+4119","norm":"fl16y j1502 7 4119","kind":"name"}
+{"problem_id":"P73564","alias":"FL16Y J1517.9-5233","norm":"fl16y j1517 9 5233","kind":"name"}
 {"problem_id":"P7357","alias":"Authors at SOSP 2019","norm":"authors at sosp 2019","kind":"name"}
+{"problem_id":"P73574","alias":"4FGL J1618.5-6504","norm":"4fgl j1618 5 6504","kind":"name"}
+{"problem_id":"P73580","alias":"4FGL J1630.6+8234","norm":"4fgl j1630 6 8234","kind":"name"}
+{"problem_id":"P73581","alias":"4FGL J1633.8+0701","norm":"4fgl j1633 8 0701","kind":"name"}
+{"problem_id":"P73582","alias":"FL16Y J1635.5+1234","norm":"fl16y j1635 5 1234","kind":"name"}
+{"problem_id":"P73588","alias":"4FGL J1645.1-4123c","norm":"4fgl j1645 1 4123c","kind":"name"}
+{"problem_id":"P73593","alias":"4FGL J1702.6+3114","norm":"4fgl j1702 6 3114","kind":"name"}
+{"problem_id":"P73606","alias":"4FGL J1728.4+0427","norm":"4fgl j1728 4 0427","kind":"name"}
+{"problem_id":"P73608","alias":"FL16Y J1733.4+1517","norm":"fl16y j1733 4 1517","kind":"name"}
+{"problem_id":"P73634","alias":"FL16Y J1830.8-2416","norm":"fl16y j1830 8 2416","kind":"name"}
+{"problem_id":"P73640","alias":"FL16Y J1848.8-0129","norm":"fl16y j1848 8 0129","kind":"name"}
+{"problem_id":"P73649","alias":"FL16Y J1919.0+2353","norm":"fl16y j1919 0 2353","kind":"name"}
+{"problem_id":"P73664","alias":"4FGL J2023.2+3153","norm":"4fgl j2023 2 3153","kind":"name"}
+{"problem_id":"P73668","alias":"4FGL J2047.5+4356","norm":"4fgl j2047 5 4356","kind":"name"}
+{"problem_id":"P73674","alias":"4FGL J2058.0+3338","norm":"4fgl j2058 0 3338","kind":"name"}
+{"problem_id":"P73675","alias":"FL16Y J2101.3+0914","norm":"fl16y j2101 3 0914","kind":"name"}
+{"problem_id":"P73677","alias":"4FGL J2108.0+3655","norm":"4fgl j2108 0 3655","kind":"name"}
 {"problem_id":"P7368","alias":"Vuppalapati and Agarwal (2024)","norm":"vuppalapati and agarwal 2024","kind":"name"}
+{"problem_id":"P73682","alias":"4FGL J2118.0+0019","norm":"4fgl j2118 0 0019","kind":"name"}
+{"problem_id":"P73683","alias":"FL16Y J2127.7+3612","norm":"fl16y j2127 7 3612","kind":"name"}
+{"problem_id":"P73696","alias":"FL16Y J2217.4+6346","norm":"fl16y j2217 4 6346","kind":"name"}
+{"problem_id":"P73702","alias":"FL16Y J2250.5+1748","norm":"fl16y j2250 5 1748","kind":"name"}
+{"problem_id":"P73710","alias":"4FGL J2328.3-4036","norm":"4fgl j2328 3 4036","kind":"name"}
+{"problem_id":"P73727","alias":"FL16Y J0445.2-3528","norm":"fl16y j0445 2 3528","kind":"name"}
+{"problem_id":"P73728","alias":"FL16Y J0507.5+3020","norm":"fl16y j0507 5 3020","kind":"name"}
+{"problem_id":"P73738","alias":"FL16Y J1210.7-6431","norm":"fl16y j1210 7 6431","kind":"name"}
+{"problem_id":"P73745","alias":"FL16Y J1651.9-1434","norm":"fl16y j1651 9 1434","kind":"name"}
+{"problem_id":"P73749","alias":"FL16Y J1735.3-2709","norm":"fl16y j1735 3 2709","kind":"name"}
 {"problem_id":"P7375","alias":"Authors at IEEE S&P 2026","norm":"authors at ieee s p 2026","kind":"name"}
+{"problem_id":"P73754","alias":"FL16Y J2032.9+0550","norm":"fl16y j2032 9 0550","kind":"name"}
 {"problem_id":"P7376","alias":"Le et al. (2023)","norm":"le et al 2023","kind":"name"}
+{"problem_id":"P73776","alias":"FL16Y J0050.4-0453","norm":"fl16y j0050 4 0453","kind":"name"}
+{"problem_id":"P73779","alias":"FL16Y J0058.5-1141","norm":"fl16y j0058 5 1141","kind":"name"}
 {"problem_id":"P738","alias":"Erdős 738","norm":"erdos 738","kind":"external_id"}
+{"problem_id":"P73806","alias":"FL16Y J0245.4+2408","norm":"fl16y j0245 4 2408","kind":"name"}
+{"problem_id":"P73822","alias":"4FGL J0414.6-0842","norm":"4fgl j0414 6 0842","kind":"name"}
+{"problem_id":"P73823","alias":"FL16Y J0418.1+3808","norm":"fl16y j0418 1 3808","kind":"name"}
+{"problem_id":"P73828","alias":"4FGL J0449.2+6329","norm":"4fgl j0449 2 6329","kind":"name"}
+{"problem_id":"P73831","alias":"4FGL J0503.5-1116","norm":"4fgl j0503 5 1116","kind":"name"}
+{"problem_id":"P73846","alias":"FL16Y J0534.2+2750","norm":"fl16y j0534 2 2750","kind":"name"}
+{"problem_id":"P73856","alias":"4FGL J0600.1+0215","norm":"4fgl j0600 1 0215","kind":"name"}
+{"problem_id":"P73866","alias":"4FGL J0626.4-4259","norm":"4fgl j0626 4 4259","kind":"name"}
+{"problem_id":"P73883","alias":"FL16Y J0733.4-5445","norm":"fl16y j0733 4 5445","kind":"name"}
+{"problem_id":"P73894","alias":"4FGL J0819.5-3439","norm":"4fgl j0819 5 3439","kind":"name"}
+{"problem_id":"P73897","alias":"4FGL J0836.0-8015","norm":"4fgl j0836 0 8015","kind":"name"}
+{"problem_id":"P73899","alias":"4FGL J0842.3-6053","norm":"4fgl j0842 3 6053","kind":"name"}
+{"problem_id":"P73900","alias":"FL16Y J0845.7-5555","norm":"fl16y j0845 7 5555","kind":"name"}
+{"problem_id":"P73902","alias":"4FGL J0851.9-5229","norm":"4fgl j0851 9 5229","kind":"name"}
+{"problem_id":"P73912","alias":"FL16Y J0938.6+5151","norm":"fl16y j0938 6 5151","kind":"name"}
+{"problem_id":"P73914","alias":"4FGL J0940.7-6105","norm":"4fgl j0940 7 6105","kind":"name"}
+{"problem_id":"P73915","alias":"FL16Y J0941.0-5428","norm":"fl16y j0941 0 5428","kind":"name"}
+{"problem_id":"P73939","alias":"FL16Y J1123.2-6419","norm":"fl16y j1123 2 6419","kind":"name"}
+{"problem_id":"P73958","alias":"4FGL J1213.7+6423","norm":"4fgl j1213 7 6423","kind":"name"}
+{"problem_id":"P73959","alias":"4FGL J1227.8-7004","norm":"4fgl j1227 8 7004","kind":"name"}
+{"problem_id":"P73961","alias":"4FGL J1241.5+3439","norm":"4fgl j1241 5 3439","kind":"name"}
+{"problem_id":"P73977","alias":"4FGL J1351.6-6142","norm":"4fgl j1351 6 6142","kind":"name"}
+{"problem_id":"P73978","alias":"FL16Y J1353.5-6639","norm":"fl16y j1353 5 6639","kind":"name"}
+{"problem_id":"P73993","alias":"4FGL J1512.2+0202","norm":"4fgl j1512 2 0202","kind":"name"}
+{"problem_id":"P73996","alias":"FL16Y J1516.6-6242","norm":"fl16y j1516 6 6242","kind":"name"}
+{"problem_id":"P73998","alias":"4FGL J1517.7+6525","norm":"4fgl j1517 7 6525","kind":"name"}
+{"problem_id":"P74004","alias":"4FGL J1531.5-5612","norm":"4fgl j1531 5 5612","kind":"name"}
+{"problem_id":"P74010","alias":"FL16Y J1541.1+3451","norm":"fl16y j1541 1 3451","kind":"name"}
+{"problem_id":"P74019","alias":"FL16Y J1600.8-3054","norm":"fl16y j1600 8 3054","kind":"name"}
+{"problem_id":"P74025","alias":"4FGL J1624.3-3952","norm":"4fgl j1624 3 3952","kind":"name"}
+{"problem_id":"P74026","alias":"4FGL J1626.0-2950","norm":"4fgl j1626 0 2950","kind":"name"}
+{"problem_id":"P74034","alias":"4FGL J1643.7+3317","norm":"4fgl j1643 7 3317","kind":"name"}
+{"problem_id":"P74051","alias":"FL16Y J1735.5-4208","norm":"fl16y j1735 5 4208","kind":"name"}
+{"problem_id":"P74063","alias":"4FGL J1757.1-2848c","norm":"4fgl j1757 1 2848c","kind":"name"}
+{"problem_id":"P74064","alias":"4FGL J1757.6-2539","norm":"4fgl j1757 6 2539","kind":"name"}
+{"problem_id":"P74076","alias":"4FGL J1816.5+4510","norm":"4fgl j1816 5 4510","kind":"name"}
+{"problem_id":"P74076","alias":"FL16Y J1816.6+4509","norm":"fl16y j1816 6 4509","kind":"name"}
+{"problem_id":"P74089","alias":"FL16Y J1844.7-0958","norm":"fl16y j1844 7 0958","kind":"name"}
+{"problem_id":"P74112","alias":"4FGL J1958.5+3512","norm":"4fgl j1958 5 3512","kind":"name"}
+{"problem_id":"P74116","alias":"FL16Y J2018.5+3852","norm":"fl16y j2018 5 3852","kind":"name"}
+{"problem_id":"P74132","alias":"FL16Y J2120.9+4331","norm":"fl16y j2120 9 4331","kind":"name"}
 {"problem_id":"P7414","alias":"OQM G9","norm":"oqm g9","kind":"name"}
+{"problem_id":"P74149","alias":"FL16Y J2228.7-1636","norm":"fl16y j2228 7 1636","kind":"name"}
+{"problem_id":"P74159","alias":"4FGL J2317.3+1433","norm":"4fgl j2317 3 1433","kind":"name"}
+{"problem_id":"P74160","alias":"4FGL J2317.6+6036c","norm":"4fgl j2317 6 6036c","kind":"name"}
+{"problem_id":"P74163","alias":"FL16Y J2322.4-4840","norm":"fl16y j2322 4 4840","kind":"name"}
+{"problem_id":"P74164","alias":"FL16Y J2322.4+4443","norm":"fl16y j2322 4 4443","kind":"name"}
+{"problem_id":"P74175","alias":"FL16Y J2359.1+1719","norm":"fl16y j2359 1 1719","kind":"name"}
+{"problem_id":"P74179","alias":"FL16Y J0228.2+6128","norm":"fl16y j0228 2 6128","kind":"name"}
+{"problem_id":"P74182","alias":"FL16Y J0325.0-2523","norm":"fl16y j0325 0 2523","kind":"name"}
+{"problem_id":"P74199","alias":"FL16Y J1502.5-1510","norm":"fl16y j1502 5 1510","kind":"name"}
+{"problem_id":"P74205","alias":"FL16Y J1715.9-3210","norm":"fl16y j1715 9 3210","kind":"name"}
+{"problem_id":"P74207","alias":"FL16Y J1737.3+5701","norm":"fl16y j1737 3 5701","kind":"name"}
+{"problem_id":"P74216","alias":"FL16Y J0003.2+2506","norm":"fl16y j0003 2 2506","kind":"name"}
+{"problem_id":"P74238","alias":"4FGL J0136.4+6911","norm":"4fgl j0136 4 6911","kind":"name"}
+{"problem_id":"P74238","alias":"FL16Y J0135.2+6918","norm":"fl16y j0135 2 6918","kind":"name"}
+{"problem_id":"P74243","alias":"4FGL J0158.8+0101","norm":"4fgl j0158 8 0101","kind":"name"}
+{"problem_id":"P74243","alias":"FL16Y J0158.8+0102","norm":"fl16y j0158 8 0102","kind":"name"}
+{"problem_id":"P74245","alias":"4FGL J0215.9+0300","norm":"4fgl j0215 9 0300","kind":"name"}
+{"problem_id":"P74256","alias":"4FGL J0250.2-8224","norm":"4fgl j0250 2 8224","kind":"name"}
+{"problem_id":"P74262","alias":"4FGL J0336.0+7502","norm":"4fgl j0336 0 7502","kind":"name"}
+{"problem_id":"P74268","alias":"FL16Y J0427.4-1831","norm":"fl16y j0427 4 1831","kind":"name"}
 {"problem_id":"P7427","alias":"OQM C14","norm":"oqm c14","kind":"name"}
+{"problem_id":"P74271","alias":"FL16Y J0437.6-8323","norm":"fl16y j0437 6 8323","kind":"name"}
+{"problem_id":"P74272","alias":"FL16Y J0441.2+5058","norm":"fl16y j0441 2 5058","kind":"name"}
+{"problem_id":"P74274","alias":"FL16Y J0444.6+3425","norm":"fl16y j0444 6 3425","kind":"name"}
+{"problem_id":"P74290","alias":"4FGL J0612.5-3934","norm":"4fgl j0612 5 3934","kind":"name"}
+{"problem_id":"P74295","alias":"4FGL J0621.2+2512","norm":"4fgl j0621 2 2512","kind":"name"}
+{"problem_id":"P74308","alias":"FL16Y J0733.5+5153","norm":"fl16y j0733 5 5153","kind":"name"}
+{"problem_id":"P74313","alias":"FL16Y J0804.4+0415","norm":"fl16y j0804 4 0415","kind":"name"}
+{"problem_id":"P74318","alias":"FL16Y J0820.3-2802","norm":"fl16y j0820 3 2802","kind":"name"}
+{"problem_id":"P74323","alias":"FL16Y J0835.7+1514","norm":"fl16y j0835 7 1514","kind":"name"}
+{"problem_id":"P74337","alias":"FL16Y J0930.8+3503","norm":"fl16y j0930 8 3503","kind":"name"}
+{"problem_id":"P74343","alias":"4FGL J0958.0-0319","norm":"4fgl j0958 0 0319","kind":"name"}
+{"problem_id":"P74344","alias":"FL16Y J1006.0-5701","norm":"fl16y j1006 0 5701","kind":"name"}
+{"problem_id":"P74351","alias":"FL16Y J1036.4-1810","norm":"fl16y j1036 4 1810","kind":"name"}
+{"problem_id":"P74365","alias":"FL16Y J1151.2+0958","norm":"fl16y j1151 2 0958","kind":"name"}
+{"problem_id":"P74368","alias":"4FGL J1157.2-6059","norm":"4fgl j1157 2 6059","kind":"name"}
+{"problem_id":"P74376","alias":"4FGL J1215.0+5351","norm":"4fgl j1215 0 5351","kind":"name"}
+{"problem_id":"P74382","alias":"FL16Y J1236.3+3900","norm":"fl16y j1236 3 3900","kind":"name"}
+{"problem_id":"P74388","alias":"4FGL J1256.8+5329","norm":"4fgl j1256 8 5329","kind":"name"}
+{"problem_id":"P74397","alias":"FL16Y J1326.1+1231","norm":"fl16y j1326 1 1231","kind":"name"}
+{"problem_id":"P74401","alias":"FL16Y J1331.0-3818","norm":"fl16y j1331 0 3818","kind":"name"}
+{"problem_id":"P74441","alias":"FL16Y J1555.3+2904","norm":"fl16y j1555 3 2904","kind":"name"}
+{"problem_id":"P74457","alias":"4FGL J1636.9-4103","norm":"4fgl j1636 9 4103","kind":"name"}
+{"problem_id":"P74472","alias":"4FGL J1723.7+3600","norm":"4fgl j1723 7 3600","kind":"name"}
+{"problem_id":"P74489","alias":"4FGL J1748.4+7059","norm":"4fgl j1748 4 7059","kind":"name"}
 {"problem_id":"P745","alias":"Erdős Problem 745: Second-largest component of a random graph","norm":"erdos problem 745 second largest component of a random graph","kind":"name"}
+{"problem_id":"P74507","alias":"FL16Y J1834.3-0828","norm":"fl16y j1834 3 0828","kind":"name"}
+{"problem_id":"P74511","alias":"FL16Y J1848.5+6537","norm":"fl16y j1848 5 6537","kind":"name"}
+{"problem_id":"P74518","alias":"FL16Y J1911.4-1908","norm":"fl16y j1911 4 1908","kind":"name"}
+{"problem_id":"P74523","alias":"FL16Y J1929.3+6146","norm":"fl16y j1929 3 6146","kind":"name"}
+{"problem_id":"P74532","alias":"FL16Y J1952.6+2925","norm":"fl16y j1952 6 2925","kind":"name"}
+{"problem_id":"P74533","alias":"4FGL J1954.6-1122","norm":"4fgl j1954 6 1122","kind":"name"}
+{"problem_id":"P74541","alias":"4FGL J2024.4-0847","norm":"4fgl j2024 4 0847","kind":"name"}
+{"problem_id":"P74544","alias":"FL16Y J2035.0+3632","norm":"fl16y j2035 0 3632","kind":"name"}
+{"problem_id":"P74559","alias":"FL16Y J2120.6-1254","norm":"fl16y j2120 6 1254","kind":"name"}
+{"problem_id":"P74561","alias":"4FGL J2142.1+4501","norm":"4fgl j2142 1 4501","kind":"name"}
+{"problem_id":"P74563","alias":"4FGL J2151.2-4034","norm":"4fgl j2151 2 4034","kind":"name"}
+{"problem_id":"P74570","alias":"FL16Y J2223.1+6746","norm":"fl16y j2223 1 6746","kind":"name"}
+{"problem_id":"P74583","alias":"4FGL J2251.5-4928","norm":"4fgl j2251 5 4928","kind":"name"}
+{"problem_id":"P74586","alias":"4FGL J2302.8-1841","norm":"4fgl j2302 8 1841","kind":"name"}
+{"problem_id":"P74587","alias":"FL16Y J2307.5-1207","norm":"fl16y j2307 5 1207","kind":"name"}
+{"problem_id":"P74588","alias":"4FGL J2308.9+1111","norm":"4fgl j2308 9 1111","kind":"name"}
+{"problem_id":"P74595","alias":"FL16Y J2330.2-2336","norm":"fl16y j2330 2 2336","kind":"name"}
+{"problem_id":"P74604","alias":"FL16Y J0224.7+1804","norm":"fl16y j0224 7 1804","kind":"name"}
+{"problem_id":"P74606","alias":"FL16Y J0441.8+1142","norm":"fl16y j0441 8 1142","kind":"name"}
+{"problem_id":"P74617","alias":"FL16Y J1108.4-4735","norm":"fl16y j1108 4 4735","kind":"name"}
+{"problem_id":"P74625","alias":"FL16Y J1730.0-3759","norm":"fl16y j1730 0 3759","kind":"name"}
+{"problem_id":"P74642","alias":"4FGL J0008.0+4711","norm":"4fgl j0008 0 4711","kind":"name"}
+{"problem_id":"P74658","alias":"FL16Y J0115.2-0128","norm":"fl16y j0115 2 0128","kind":"name"}
+{"problem_id":"P74662","alias":"FL16Y J0132.3-0946","norm":"fl16y j0132 3 0946","kind":"name"}
+{"problem_id":"P74663","alias":"FL16Y J0144.9-2732","norm":"fl16y j0144 9 2732","kind":"name"}
+{"problem_id":"P74664","alias":"4FGL J0146.0-6746","norm":"4fgl j0146 0 6746","kind":"name"}
+{"problem_id":"P74667","alias":"FL16Y J0202.4+0848","norm":"fl16y j0202 4 0848","kind":"name"}
+{"problem_id":"P74672","alias":"4FGL J0225.1-2604","norm":"4fgl j0225 1 2604","kind":"name"}
+{"problem_id":"P74677","alias":"FL16Y J0248.5+4229","norm":"fl16y j0248 5 4229","kind":"name"}
 {"problem_id":"P7468","alias":"OQM N20","norm":"oqm n20","kind":"name"}
+{"problem_id":"P74688","alias":"4FGL J0326.7-3404","norm":"4fgl j0326 7 3404","kind":"name"}
+{"problem_id":"P74692","alias":"FL16Y J0349.9+0641","norm":"fl16y j0349 9 0641","kind":"name"}
+{"problem_id":"P74701","alias":"4FGL J0427.3-3900","norm":"4fgl j0427 3 3900","kind":"name"}
+{"problem_id":"P74703","alias":"FL16Y J0438.7-3440","norm":"fl16y j0438 7 3440","kind":"name"}
+{"problem_id":"P74709","alias":"FL16Y J0506.0+6113","norm":"fl16y j0506 0 6113","kind":"name"}
+{"problem_id":"P74711","alias":"4FGL J0524.5-2614","norm":"4fgl j0524 5 2614","kind":"name"}
+{"problem_id":"P74716","alias":"4FGL J0540.5+5823","norm":"4fgl j0540 5 5823","kind":"name"}
 {"problem_id":"P7472","alias":"OQM F19","norm":"oqm f19","kind":"name"}
+{"problem_id":"P74734","alias":"4FGL J0656.0+2420","norm":"4fgl j0656 0 2420","kind":"name"}
+{"problem_id":"P74742","alias":"FL16Y J0723.8+2051","norm":"fl16y j0723 8 2051","kind":"name"}
+{"problem_id":"P74746","alias":"4FGL J0741.0-5226","norm":"4fgl j0741 0 5226","kind":"name"}
+{"problem_id":"P74746","alias":"FL16Y J0741.0-5225","norm":"fl16y j0741 0 5225","kind":"name"}
+{"problem_id":"P74748","alias":"FL16Y J0748.0+7416","norm":"fl16y j0748 0 7416","kind":"name"}
+{"problem_id":"P74754","alias":"4FGL J0802.0+1006","norm":"4fgl j0802 0 1006","kind":"name"}
+{"problem_id":"P74760","alias":"FL16Y J0817.0+1957","norm":"fl16y j0817 0 1957","kind":"name"}
+{"problem_id":"P74763","alias":"FL16Y J0828.7-4448","norm":"fl16y j0828 7 4448","kind":"name"}
+{"problem_id":"P74777","alias":"FL16Y J0909.0+6647","norm":"fl16y j0909 0 6647","kind":"name"}
+{"problem_id":"P74778","alias":"FL16Y J0915.5-3028","norm":"fl16y j0915 5 3028","kind":"name"}
+{"problem_id":"P74783","alias":"FL16Y J0952.3+3931","norm":"fl16y j0952 3 3931","kind":"name"}
+{"problem_id":"P74793","alias":"FL16Y J1023.3-5747e","norm":"fl16y j1023 3 5747e","kind":"name"}
+{"problem_id":"P74796","alias":"4FGL J1030.6-2028","norm":"4fgl j1030 6 2028","kind":"name"}
 {"problem_id":"P748","alias":"Erdos748.erdos_748.variants.asymptotic","norm":"erdos748 erdos 748 variants asymptotic","kind":"lean_name"}
+{"problem_id":"P74808","alias":"FL16Y J1103.0+1157","norm":"fl16y j1103 0 1157","kind":"name"}
+{"problem_id":"P74812","alias":"FL16Y J1115.9+1407","norm":"fl16y j1115 9 1407","kind":"name"}
+{"problem_id":"P74826","alias":"4FGL J1200.8-1429","norm":"4fgl j1200 8 1429","kind":"name"}
+{"problem_id":"P74830","alias":"4FGL J1219.7+0444","norm":"4fgl j1219 7 0444","kind":"name"}
+{"problem_id":"P74841","alias":"FL16Y J1306.3-6043","norm":"fl16y j1306 3 6043","kind":"name"}
+{"problem_id":"P74863","alias":"FL16Y J1436.8+2321","norm":"fl16y j1436 8 2321","kind":"name"}
 {"problem_id":"P7487","alias":"OQM E27","norm":"oqm e27","kind":"name"}
+{"problem_id":"P74892","alias":"FL16Y J1612.2+2829","norm":"fl16y j1612 2 2829","kind":"name"}
+{"problem_id":"P74911","alias":"FL16Y J1705.6-7423","norm":"fl16y j1705 6 7423","kind":"name"}
+{"problem_id":"P74915","alias":"FL16Y J1718.5+4238","norm":"fl16y j1718 5 4238","kind":"name"}
+{"problem_id":"P74930","alias":"4FGL J1741.1-1617","norm":"4fgl j1741 1 1617","kind":"name"}
+{"problem_id":"P74943","alias":"4FGL J1809.6-2443","norm":"4fgl j1809 6 2443","kind":"name"}
+{"problem_id":"P74956","alias":"4FGL J1839.0-1502","norm":"4fgl j1839 0 1502","kind":"name"}
+{"problem_id":"P74959","alias":"4FGL J1844.7-2110","norm":"4fgl j1844 7 2110","kind":"name"}
+{"problem_id":"P74962","alias":"4FGL J1850.8-1105","norm":"4fgl j1850 8 1105","kind":"name"}
+{"problem_id":"P74962","alias":"FL16Y J1850.7-1108","norm":"fl16y j1850 7 1108","kind":"name"}
+{"problem_id":"P74965","alias":"FL16Y J1900.5+0110","norm":"fl16y j1900 5 0110","kind":"name"}
+{"problem_id":"P74966","alias":"FL16Y J1901.5-0126","norm":"fl16y j1901 5 0126","kind":"name"}
 {"problem_id":"P7497","alias":"OQM A2","norm":"oqm a2","kind":"name"}
+{"problem_id":"P74988","alias":"FL16Y J2034.8-4200","norm":"fl16y j2034 8 4200","kind":"name"}
 {"problem_id":"P7499","alias":"OQM B19","norm":"oqm b19","kind":"name"}
 {"problem_id":"P750","alias":"Erdős 750","norm":"erdos 750","kind":"external_id"}
+{"problem_id":"P75010","alias":"4FGL J2207.2-2122","norm":"4fgl j2207 2 2122","kind":"name"}
+{"problem_id":"P75020","alias":"FL16Y J2244.6+2503","norm":"fl16y j2244 6 2503","kind":"name"}
+{"problem_id":"P75026","alias":"4FGL J2304.3+0618","norm":"4fgl j2304 3 0618","kind":"name"}
+{"problem_id":"P75029","alias":"4FGL J2325.2+3957","norm":"4fgl j2325 2 3957","kind":"name"}
+{"problem_id":"P75031","alias":"FL16Y J2332.2-4118","norm":"fl16y j2332 2 4118","kind":"name"}
+{"problem_id":"P75038","alias":"FL16Y J0114.1+1225","norm":"fl16y j0114 1 1225","kind":"name"}
+{"problem_id":"P75049","alias":"FL16Y J0918.6-0629","norm":"fl16y j0918 6 0629","kind":"name"}
+{"problem_id":"P75054","alias":"FL16Y J1218.1-5953","norm":"fl16y j1218 1 5953","kind":"name"}
+{"problem_id":"P75059","alias":"FL16Y J1410.1+0516","norm":"fl16y j1410 1 0516","kind":"name"}
+{"problem_id":"P75066","alias":"FL16Y J1644.2-7537","norm":"fl16y j1644 2 7537","kind":"name"}
+{"problem_id":"P75084","alias":"FL16Y J0008.4+1455","norm":"fl16y j0008 4 1455","kind":"name"}
+{"problem_id":"P75087","alias":"4FGL J0025.2-2231","norm":"4fgl j0025 2 2231","kind":"name"}
 {"problem_id":"P751","alias":"Erdos751.erdos_751.variants.finite","norm":"erdos751 erdos 751 variants finite","kind":"lean_name"}
+{"problem_id":"P75100","alias":"4FGL J0102.6-5639","norm":"4fgl j0102 6 5639","kind":"name"}
+{"problem_id":"P75121","alias":"FL16Y J0227.8-3026","norm":"fl16y j0227 8 3026","kind":"name"}
+{"problem_id":"P75127","alias":"4FGL J0256.2-0408","norm":"4fgl j0256 2 0408","kind":"name"}
+{"problem_id":"P75133","alias":"4FGL J0310.9-3458","norm":"4fgl j0310 9 3458","kind":"name"}
+{"problem_id":"P75135","alias":"4FGL J0314.2+2419","norm":"4fgl j0314 2 2419","kind":"name"}
+{"problem_id":"P75137","alias":"FL16Y J0323.8+6142","norm":"fl16y j0323 8 6142","kind":"name"}
+{"problem_id":"P75158","alias":"FL16Y J0440.1+4245","norm":"fl16y j0440 1 4245","kind":"name"}
+{"problem_id":"P75171","alias":"4FGL J0549.0+3258c","norm":"4fgl j0549 0 3258c","kind":"name"}
+{"problem_id":"P75172","alias":"FL16Y J0558.7-4957","norm":"fl16y j0558 7 4957","kind":"name"}
+{"problem_id":"P75176","alias":"4FGL J0609.0-2219","norm":"4fgl j0609 0 2219","kind":"name"}
+{"problem_id":"P75194","alias":"FL16Y J0715.6-4530","norm":"fl16y j0715 6 4530","kind":"name"}
+{"problem_id":"P75199","alias":"4FGL J0730.5+6720","norm":"4fgl j0730 5 6720","kind":"name"}
+{"problem_id":"P75204","alias":"FL16Y J0758.0+1133","norm":"fl16y j0758 0 1133","kind":"name"}
+{"problem_id":"P75220","alias":"FL16Y J0835.3-4510","norm":"fl16y j0835 3 4510","kind":"name"}
+{"problem_id":"P75222","alias":"FL16Y J0837.2+1456","norm":"fl16y j0837 2 1456","kind":"name"}
+{"problem_id":"P75226","alias":"FL16Y J0852.6-3124","norm":"fl16y j0852 6 3124","kind":"name"}
+{"problem_id":"P75231","alias":"4FGL J0856.8+8559","norm":"4fgl j0856 8 8559","kind":"name"}
+{"problem_id":"P75233","alias":"FL16Y J0902.8-4729","norm":"fl16y j0902 8 4729","kind":"name"}
+{"problem_id":"P75234","alias":"4FGL J0911.6-4738c","norm":"4fgl j0911 6 4738c","kind":"name"}
+{"problem_id":"P75235","alias":"FL16Y J0914.6+6845","norm":"fl16y j0914 6 6845","kind":"name"}
+{"problem_id":"P75240","alias":"FL16Y J0957.8+3422","norm":"fl16y j0957 8 3422","kind":"name"}
+{"problem_id":"P75241","alias":"4FGL J1002.7+1218","norm":"4fgl j1002 7 1218","kind":"name"}
+{"problem_id":"P75244","alias":"FL16Y J1009.3+8252","norm":"fl16y j1009 3 8252","kind":"name"}
+{"problem_id":"P75245","alias":"FL16Y J1023.8-4335","norm":"fl16y j1023 8 4335","kind":"name"}
+{"problem_id":"P75257","alias":"FL16Y J1048.1-4639","norm":"fl16y j1048 1 4639","kind":"name"}
+{"problem_id":"P75260","alias":"4FGL J1057.2+5510","norm":"4fgl j1057 2 5510","kind":"name"}
+{"problem_id":"P75268","alias":"4FGL J1131.6+4657","norm":"4fgl j1131 6 4657","kind":"name"}
+{"problem_id":"P75274","alias":"FL16Y J1156.7+0641","norm":"fl16y j1156 7 0641","kind":"name"}
+{"problem_id":"P75283","alias":"4FGL J1229.1+5521","norm":"4fgl j1229 1 5521","kind":"name"}
+{"problem_id":"P75284","alias":"4FGL J1235.1-1405","norm":"4fgl j1235 1 1405","kind":"name"}
+{"problem_id":"P75293","alias":"FL16Y J1259.8-3222","norm":"fl16y j1259 8 3222","kind":"name"}
+{"problem_id":"P75306","alias":"FL16Y J1343.7+5754","norm":"fl16y j1343 7 5754","kind":"name"}
+{"problem_id":"P75309","alias":"4FGL J1348.9+0756","norm":"4fgl j1348 9 0756","kind":"name"}
+{"problem_id":"P75315","alias":"4FGL J1405.9-1853","norm":"4fgl j1405 9 1853","kind":"name"}
+{"problem_id":"P75332","alias":"FL16Y J1455.1+0248","norm":"fl16y j1455 1 0248","kind":"name"}
+{"problem_id":"P75353","alias":"4FGL J1545.5+2839","norm":"4fgl j1545 5 2839","kind":"name"}
+{"problem_id":"P75356","alias":"FL16Y J1553.3+0601","norm":"fl16y j1553 3 0601","kind":"name"}
 {"problem_id":"P7536","alias":"OQM C18","norm":"oqm c18","kind":"name"}
+{"problem_id":"P75365","alias":"4FGL J1625.2-3600","norm":"4fgl j1625 2 3600","kind":"name"}
+{"problem_id":"P75368","alias":"FL16Y J1626.9-2431e","norm":"fl16y j1626 9 2431e","kind":"name"}
+{"problem_id":"P75371","alias":"4FGL J1633.4-5845","norm":"4fgl j1633 4 5845","kind":"name"}
+{"problem_id":"P75376","alias":"FL16Y J1655.8+3247","norm":"fl16y j1655 8 3247","kind":"name"}
+{"problem_id":"P75377","alias":"4FGL J1658.4+6150","norm":"4fgl j1658 4 6150","kind":"name"}
+{"problem_id":"P75389","alias":"FL16Y J1726.7-2658","norm":"fl16y j1726 7 2658","kind":"name"}
+{"problem_id":"P75397","alias":"4FGL J1737.3-5300","norm":"4fgl j1737 3 5300","kind":"name"}
+{"problem_id":"P75409","alias":"4FGL J1747.4+2759","norm":"4fgl j1747 4 2759","kind":"name"}
+{"problem_id":"P75413","alias":"4FGL J1751.1+0109","norm":"4fgl j1751 1 0109","kind":"name"}
+{"problem_id":"P75413","alias":"FL16Y J1751.2+0110","norm":"fl16y j1751 2 0110","kind":"name"}
+{"problem_id":"P75418","alias":"4FGL J1802.1-2652","norm":"4fgl j1802 1 2652","kind":"name"}
+{"problem_id":"P75420","alias":"4FGL J1811.3+0340","norm":"4fgl j1811 3 0340","kind":"name"}
+{"problem_id":"P75431","alias":"4FGL J1826.1-2922","norm":"4fgl j1826 1 2922","kind":"name"}
+{"problem_id":"P75436","alias":"FL16Y J1836.2+5925","norm":"fl16y j1836 2 5925","kind":"name"}
+{"problem_id":"P75453","alias":"FL16Y J1918.1+3752","norm":"fl16y j1918 1 3752","kind":"name"}
+{"problem_id":"P75465","alias":"FL16Y J2000.9+6616","norm":"fl16y j2000 9 6616","kind":"name"}
+{"problem_id":"P75470","alias":"FL16Y J2021.9-7225","norm":"fl16y j2021 9 7225","kind":"name"}
+{"problem_id":"P75473","alias":"FL16Y J2027.1+2810","norm":"fl16y j2027 1 2810","kind":"name"}
+{"problem_id":"P75483","alias":"FL16Y J2108.2-2455","norm":"fl16y j2108 2 2455","kind":"name"}
+{"problem_id":"P75486","alias":"4FGL J2115.2+1218","norm":"4fgl j2115 2 1218","kind":"name"}
+{"problem_id":"P75490","alias":"FL16Y J2130.8-6625","norm":"fl16y j2130 8 6625","kind":"name"}
 {"problem_id":"P755","alias":"Erdős 755","norm":"erdos 755","kind":"external_id"}
+{"problem_id":"P75500","alias":"4FGL J2203.4+1725","norm":"4fgl j2203 4 1725","kind":"name"}
+{"problem_id":"P75500","alias":"FL16Y J2203.4+1725","norm":"fl16y j2203 4 1725","kind":"name"}
+{"problem_id":"P75523","alias":"4FGL J2343.7-5624","norm":"4fgl j2343 7 5624","kind":"name"}
+{"problem_id":"P75524","alias":"FL16Y J2354.5+4554","norm":"fl16y j2354 5 4554","kind":"name"}
+{"problem_id":"P75553","alias":"FL16Y J1640.8+5143","norm":"fl16y j1640 8 5143","kind":"name"}
+{"problem_id":"P75562","alias":"FL16Y J1901.7+0441","norm":"fl16y j1901 7 0441","kind":"name"}
+{"problem_id":"P75566","alias":"FL16Y J2120.5-7331","norm":"fl16y j2120 5 7331","kind":"name"}
+{"problem_id":"P75574","alias":"2002 BJ2","norm":"2002 bj2","kind":"name"}
+{"problem_id":"P75579","alias":"2002 XY38","norm":"2002 xy38","kind":"name"}
+{"problem_id":"P75622","alias":"2008 AN33","norm":"2008 an33","kind":"name"}
+{"problem_id":"P75650","alias":"2010 FX80","norm":"2010 fx80","kind":"name"}
+{"problem_id":"P75663","alias":"2011 EM40","norm":"2011 em40","kind":"name"}
+{"problem_id":"P75682","alias":"2012 LK9","norm":"2012 lk9","kind":"name"}
+{"problem_id":"P75688","alias":"2012 TU231","norm":"2012 tu231","kind":"name"}
+{"problem_id":"P75695","alias":"2013 EV27","norm":"2013 ev27","kind":"name"}
+{"problem_id":"P75696","alias":"2013 FW13","norm":"2013 fw13","kind":"name"}
+{"problem_id":"P75723","alias":"2016 CK137","norm":"2016 ck137","kind":"name"}
+{"problem_id":"P75751","alias":"2017 UM52","norm":"2017 um52","kind":"name"}
+{"problem_id":"P75754","alias":"2017 YO5","norm":"2017 yo5","kind":"name"}
+{"problem_id":"P75761","alias":"2018 PP29","norm":"2018 pp29","kind":"name"}
+{"problem_id":"P75763","alias":"2018 RJ3","norm":"2018 rj3","kind":"name"}
+{"problem_id":"P75790","alias":"2020 GB1","norm":"2020 gb1","kind":"name"}
+{"problem_id":"P75802","alias":"2020 XE","norm":"2020 xe","kind":"name"}
+{"problem_id":"P75813","alias":"2021 ER","norm":"2021 er","kind":"name"}
+{"problem_id":"P75839","alias":"2022 GM2","norm":"2022 gm2","kind":"name"}
+{"problem_id":"P75849","alias":"2022 UN1","norm":"2022 un1","kind":"name"}
+{"problem_id":"P75860","alias":"2023 FW3","norm":"2023 fw3","kind":"name"}
+{"problem_id":"P75864","alias":"2023 HV5","norm":"2023 hv5","kind":"name"}
+{"problem_id":"P75867","alias":"2023 MZ5","norm":"2023 mz5","kind":"name"}
+{"problem_id":"P75888","alias":"2024 QG3","norm":"2024 qg3","kind":"name"}
+{"problem_id":"P75893","alias":"2024 VE3","norm":"2024 ve3","kind":"name"}
+{"problem_id":"P75896","alias":"2024 XF6","norm":"2024 xf6","kind":"name"}
+{"problem_id":"P75907","alias":"2025 PQ1","norm":"2025 pq1","kind":"name"}
+{"problem_id":"P75918","alias":"2026 AZ2","norm":"2026 az2","kind":"name"}
+{"problem_id":"P75937","alias":"2026 XA3","norm":"2026 xa3","kind":"name"}
+{"problem_id":"P75967","alias":"2006 CU10","norm":"2006 cu10","kind":"name"}
+{"problem_id":"P75969","alias":"2006 GY2","norm":"2006 gy2","kind":"name"}
+{"problem_id":"P75984","alias":"2007 HB15","norm":"2007 hb15","kind":"name"}
+{"problem_id":"P75988","alias":"2007 RU9","norm":"2007 ru9","kind":"name"}
+{"problem_id":"P75991","alias":"2007 TL15","norm":"2007 tl15","kind":"name"}
+{"problem_id":"P75998","alias":"2008 CB6","norm":"2008 cb6","kind":"name"}
+{"problem_id":"P76030","alias":"2009 SV17","norm":"2009 sv17","kind":"name"}
+{"problem_id":"P76031","alias":"2009 UK","norm":"2009 uk","kind":"name"}
+{"problem_id":"P76067","alias":"2012 FA14","norm":"2012 fa14","kind":"name"}
+{"problem_id":"P76073","alias":"2013 BJ18","norm":"2013 bj18","kind":"name"}
+{"problem_id":"P76078","alias":"2013 GF69","norm":"2013 gf69","kind":"name"}
 {"problem_id":"P761","alias":"Erdos761.erdos_761.variants.parts_ii_imp_i","norm":"erdos761 erdos 761 variants parts ii imp i","kind":"lean_name"}
+{"problem_id":"P76106","alias":"2016 PR66","norm":"2016 pr66","kind":"name"}
+{"problem_id":"P76109","alias":"2017 AA21","norm":"2017 aa21","kind":"name"}
+{"problem_id":"P76113","alias":"2017 FC3","norm":"2017 fc3","kind":"name"}
+{"problem_id":"P76115","alias":"2017 FZ2","norm":"2017 fz2","kind":"name"}
+{"problem_id":"P76127","alias":"2018 MH7","norm":"2018 mh7","kind":"name"}
+{"problem_id":"P76155","alias":"2020 KU3","norm":"2020 ku3","kind":"name"}
+{"problem_id":"P76159","alias":"2020 SK5","norm":"2020 sk5","kind":"name"}
+{"problem_id":"P76170","alias":"2021 BP2","norm":"2021 bp2","kind":"name"}
+{"problem_id":"P76194","alias":"2022 OK","norm":"2022 ok","kind":"name"}
+{"problem_id":"P76199","alias":"2022 SU7","norm":"2022 su7","kind":"name"}
+{"problem_id":"P76211","alias":"2023 BH5","norm":"2023 bh5","kind":"name"}
+{"problem_id":"P76238","alias":"2024 FQ5","norm":"2024 fq5","kind":"name"}
+{"problem_id":"P76298","alias":"2026 RV1","norm":"2026 rv1","kind":"name"}
+{"problem_id":"P76323","alias":"2003 YG118","norm":"2003 yg118","kind":"name"}
+{"problem_id":"P76352","alias":"2007 TM15","norm":"2007 tm15","kind":"name"}
 {"problem_id":"P764","alias":"Erdős 764","norm":"erdos 764","kind":"external_id"}
+{"problem_id":"P76420","alias":"2011 CJ50","norm":"2011 cj50","kind":"name"}
+{"problem_id":"P76459","alias":"2014 OJ392","norm":"2014 oj392","kind":"name"}
+{"problem_id":"P76464","alias":"2015 CP","norm":"2015 cp","kind":"name"}
+{"problem_id":"P76468","alias":"2015 HV182","norm":"2015 hv182","kind":"name"}
+{"problem_id":"P76470","alias":"2015 OA22","norm":"2015 oa22","kind":"name"}
+{"problem_id":"P76498","alias":"2017 HG4","norm":"2017 hg4","kind":"name"}
 {"problem_id":"P765","alias":"Erdős 765","norm":"erdos 765","kind":"external_id"}
 {"problem_id":"P765","alias":"Erdos765.erdos_765.variants.second_term","norm":"erdos765 erdos 765 variants second term","kind":"lean_name"}
+{"problem_id":"P76502","alias":"2017 MA9","norm":"2017 ma9","kind":"name"}
+{"problem_id":"P76517","alias":"2018 FL29","norm":"2018 fl29","kind":"name"}
+{"problem_id":"P76537","alias":"2019 TN5","norm":"2019 tn5","kind":"name"}
+{"problem_id":"P76549","alias":"2020 FD","norm":"2020 fd","kind":"name"}
+{"problem_id":"P76553","alias":"2020 JU","norm":"2020 ju","kind":"name"}
+{"problem_id":"P76570","alias":"2021 CF6","norm":"2021 cf6","kind":"name"}
+{"problem_id":"P76582","alias":"2021 LC4","norm":"2021 lc4","kind":"name"}
+{"problem_id":"P76662","alias":"2025 HC6","norm":"2025 hc6","kind":"name"}
+{"problem_id":"P76683","alias":"2026 HM2","norm":"2026 hm2","kind":"name"}
+{"problem_id":"P76696","alias":"2026 WZ","norm":"2026 wz","kind":"name"}
+{"problem_id":"P76720","alias":"2005 BS1","norm":"2005 bs1","kind":"name"}
+{"problem_id":"P76732","alias":"2006 BQ6","norm":"2006 bq6","kind":"name"}
+{"problem_id":"P76759","alias":"2007 UW1","norm":"2007 uw1","kind":"name"}
+{"problem_id":"P76781","alias":"2010 DW1","norm":"2010 dw1","kind":"name"}
+{"problem_id":"P76800","alias":"2011 AL52","norm":"2011 al52","kind":"name"}
+{"problem_id":"P76815","alias":"2012 BG96","norm":"2012 bg96","kind":"name"}
+{"problem_id":"P76832","alias":"2014 ER49","norm":"2014 er49","kind":"name"}
+{"problem_id":"P76835","alias":"2014 KZ45","norm":"2014 kz45","kind":"name"}
+{"problem_id":"P76848","alias":"2015 XA378","norm":"2015 xa378","kind":"name"}
+{"problem_id":"P76890","alias":"2018 TG6","norm":"2018 tg6","kind":"name"}
+{"problem_id":"P76894","alias":"2018 VO6","norm":"2018 vo6","kind":"name"}
+{"problem_id":"P76911","alias":"2019 XS","norm":"2019 xs","kind":"name"}
+{"problem_id":"P76921","alias":"2020 PJ6","norm":"2020 pj6","kind":"name"}
+{"problem_id":"P76924","alias":"2020 TJ3","norm":"2020 tj3","kind":"name"}
+{"problem_id":"P76928","alias":"2020 VA5","norm":"2020 va5","kind":"name"}
+{"problem_id":"P76951","alias":"2021 UH2","norm":"2021 uh2","kind":"name"}
+{"problem_id":"P76957","alias":"2022 BM3","norm":"2022 bm3","kind":"name"}
+{"problem_id":"P77024","alias":"2025 PS2","norm":"2025 ps2","kind":"name"}
+{"problem_id":"P77033","alias":"2025 XK1","norm":"2025 xk1","kind":"name"}
+{"problem_id":"P77045","alias":"2026 RO39","norm":"2026 ro39","kind":"name"}
+{"problem_id":"P77060","alias":"2003 QQ47","norm":"2003 qq47","kind":"name"}
+{"problem_id":"P77063","alias":"2003 YT1","norm":"2003 yt1","kind":"name"}
+{"problem_id":"P77073","alias":"2005 UO","norm":"2005 uo","kind":"name"}
+{"problem_id":"P77089","alias":"2006 UU17","norm":"2006 uu17","kind":"name"}
 {"problem_id":"P7709","alias":"OQM A50","norm":"oqm a50","kind":"name"}
+{"problem_id":"P77091","alias":"2006 WQ29","norm":"2006 wq29","kind":"name"}
+{"problem_id":"P77108","alias":"2008 CD22","norm":"2008 cd22","kind":"name"}
+{"problem_id":"P77110","alias":"2008 EH85","norm":"2008 eh85","kind":"name"}
+{"problem_id":"P77111","alias":"2008 EM68","norm":"2008 em68","kind":"name"}
+{"problem_id":"P77124","alias":"2009 DH39","norm":"2009 dh39","kind":"name"}
+{"problem_id":"P77127","alias":"2009 FE","norm":"2009 fe","kind":"name"}
+{"problem_id":"P77161","alias":"2011 HO5","norm":"2011 ho5","kind":"name"}
+{"problem_id":"P77177","alias":"2013 AG69","norm":"2013 ag69","kind":"name"}
+{"problem_id":"P77181","alias":"2013 GM3","norm":"2013 gm3","kind":"name"}
+{"problem_id":"P77198","alias":"2015 FS332","norm":"2015 fs332","kind":"name"}
 {"problem_id":"P772","alias":"Erdos772.erdos_772.parts.i","norm":"erdos772 erdos 772 parts i","kind":"lean_name"}
+{"problem_id":"P77221","alias":"2017 FE1","norm":"2017 fe1","kind":"name"}
+{"problem_id":"P77315","alias":"2021 VA9","norm":"2021 va9","kind":"name"}
+{"problem_id":"P77334","alias":"2023 DO","norm":"2023 do","kind":"name"}
+{"problem_id":"P77357","alias":"2024 DB1","norm":"2024 db1","kind":"name"}
+{"problem_id":"P77368","alias":"2024 UK","norm":"2024 uk","kind":"name"}
+{"problem_id":"P77387","alias":"2025 UE7","norm":"2025 ue7","kind":"name"}
+{"problem_id":"P77388","alias":"2025 UR11","norm":"2025 ur11","kind":"name"}
+{"problem_id":"P77413","alias":"2026 KO1","norm":"2026 ko1","kind":"name"}
+{"problem_id":"P77419","alias":"2026 SZ2","norm":"2026 sz2","kind":"name"}
+{"problem_id":"P77420","alias":"2026 VE3","norm":"2026 ve3","kind":"name"}
+{"problem_id":"P77430","alias":"2002 LX","norm":"2002 lx","kind":"name"}
+{"problem_id":"P77437","alias":"2003 RN10","norm":"2003 rn10","kind":"name"}
+{"problem_id":"P77492","alias":"2008 VV4","norm":"2008 vv4","kind":"name"}
+{"problem_id":"P77537","alias":"2011 BA60","norm":"2011 ba60","kind":"name"}
+{"problem_id":"P77565","alias":"2013 FJ","norm":"2013 fj","kind":"name"}
+{"problem_id":"P77568","alias":"2013 KG6","norm":"2013 kg6","kind":"name"}
+{"problem_id":"P77587","alias":"2014 QO296","norm":"2014 qo296","kind":"name"}
+{"problem_id":"P77598","alias":"2015 TE323","norm":"2015 te323","kind":"name"}
+{"problem_id":"P77603","alias":"2016 FW3","norm":"2016 fw3","kind":"name"}
+{"problem_id":"P77605","alias":"2016 JS5","norm":"2016 js5","kind":"name"}
+{"problem_id":"P77619","alias":"2017 KC36","norm":"2017 kc36","kind":"name"}
+{"problem_id":"P77692","alias":"2021 TD1","norm":"2021 td1","kind":"name"}
+{"problem_id":"P77695","alias":"2021 UT","norm":"2021 ut","kind":"name"}
+{"problem_id":"P77709","alias":"2022 QN6","norm":"2022 qn6","kind":"name"}
+{"problem_id":"P77737","alias":"2024 EK3","norm":"2024 ek3","kind":"name"}
+{"problem_id":"P77760","alias":"2025 FU9","norm":"2025 fu9","kind":"name"}
+{"problem_id":"P77779","alias":"2026 FL12","norm":"2026 fl12","kind":"name"}
+{"problem_id":"P77780","alias":"2026 HN","norm":"2026 hn","kind":"name"}
 {"problem_id":"P778","alias":"Erdos778.erdos_778.variants.star_density","norm":"erdos778 erdos 778 variants star density","kind":"lean_name"}
+{"problem_id":"P77806","alias":"2002 AN129","norm":"2002 an129","kind":"name"}
+{"problem_id":"P77812","alias":"2002 TB70","norm":"2002 tb70","kind":"name"}
+{"problem_id":"P77844","alias":"2006 KY67","norm":"2006 ky67","kind":"name"}
+{"problem_id":"P77865","alias":"2007 PR25","norm":"2007 pr25","kind":"name"}
+{"problem_id":"P77873","alias":"2008 SH148","norm":"2008 sh148","kind":"name"}
+{"problem_id":"P77883","alias":"2009 HA21","norm":"2009 ha21","kind":"name"}
+{"problem_id":"P77927","alias":"2012 VJ38","norm":"2012 vj38","kind":"name"}
+{"problem_id":"P77947","alias":"2015 DP224","norm":"2015 dp224","kind":"name"}
+{"problem_id":"P77961","alias":"2016 AQ164","norm":"2016 aq164","kind":"name"}
+{"problem_id":"P77978","alias":"2017 GF8","norm":"2017 gf8","kind":"name"}
 {"problem_id":"P78","alias":"Erdős 78","norm":"erdos 78","kind":"external_id"}
+{"problem_id":"P78010","alias":"2019 UA2","norm":"2019 ua2","kind":"name"}
+{"problem_id":"P78020","alias":"2020 CO2","norm":"2020 co2","kind":"name"}
+{"problem_id":"P78022","alias":"2020 DR2","norm":"2020 dr2","kind":"name"}
 {"problem_id":"P7803","alias":"TOPP Problem 18","norm":"topp problem 18","kind":"name"}
+{"problem_id":"P78057","alias":"2021 TH15","norm":"2021 th15","kind":"name"}
+{"problem_id":"P78063","alias":"2021 XL5","norm":"2021 xl5","kind":"name"}
+{"problem_id":"P78068","alias":"2022 JN11","norm":"2022 jn11","kind":"name"}
 {"problem_id":"P7808","alias":"TOPP Problem 58","norm":"topp problem 58","kind":"name"}
+{"problem_id":"P78104","alias":"2023 WZ2","norm":"2023 wz2","kind":"name"}
 {"problem_id":"P7811","alias":"TOPP Problem 40","norm":"topp problem 40","kind":"name"}
+{"problem_id":"P78114","alias":"2024 HB","norm":"2024 hb","kind":"name"}
+{"problem_id":"P78165","alias":"2026 QS2","norm":"2026 qs2","kind":"name"}
+{"problem_id":"P78169","alias":"2026 VJ11","norm":"2026 vj11","kind":"name"}
+{"problem_id":"P78177","alias":"2003 FH","norm":"2003 fh","kind":"name"}
+{"problem_id":"P78190","alias":"2005 TA","norm":"2005 ta","kind":"name"}
+{"problem_id":"P78200","alias":"2006 TC1","norm":"2006 tc1","kind":"name"}
+{"problem_id":"P78252","alias":"2010 GA6","norm":"2010 ga6","kind":"name"}
+{"problem_id":"P78269","alias":"2011 AZ36","norm":"2011 az36","kind":"name"}
+{"problem_id":"P78279","alias":"2011 UW255","norm":"2011 uw255","kind":"name"}
+{"problem_id":"P78286","alias":"2012 HB25","norm":"2012 hb25","kind":"name"}
+{"problem_id":"P78309","alias":"2013 RO30","norm":"2013 ro30","kind":"name"}
+{"problem_id":"P78311","alias":"2013 TV132","norm":"2013 tv132","kind":"name"}
+{"problem_id":"P78313","alias":"2014 AG51","norm":"2014 ag51","kind":"name"}
+{"problem_id":"P78329","alias":"2015 HB10","norm":"2015 hb10","kind":"name"}
+{"problem_id":"P78340","alias":"2016 BY14","norm":"2016 by14","kind":"name"}
+{"problem_id":"P78352","alias":"2017 DA120","norm":"2017 da120","kind":"name"}
+{"problem_id":"P78369","alias":"2018 DQ","norm":"2018 dq","kind":"name"}
+{"problem_id":"P78377","alias":"2018 UN1","norm":"2018 un1","kind":"name"}
+{"problem_id":"P78379","alias":"2018 XW5","norm":"2018 xw5","kind":"name"}
+{"problem_id":"P78393","alias":"2019 UU2","norm":"2019 uu2","kind":"name"}
+{"problem_id":"P78395","alias":"2019 WG2","norm":"2019 wg2","kind":"name"}
 {"problem_id":"P784","alias":"Erdos784.erdos_784_neg","norm":"erdos784 erdos 784 neg","kind":"lean_name"}
+{"problem_id":"P78408","alias":"2020 PO4","norm":"2020 po4","kind":"name"}
+{"problem_id":"P78416","alias":"2020 WU5","norm":"2020 wu5","kind":"name"}
+{"problem_id":"P78435","alias":"2021 NS5","norm":"2021 ns5","kind":"name"}
+{"problem_id":"P78449","alias":"2022 AY6","norm":"2022 ay6","kind":"name"}
+{"problem_id":"P78457","alias":"2022 NH1","norm":"2022 nh1","kind":"name"}
+{"problem_id":"P78466","alias":"2022 UT24","norm":"2022 ut24","kind":"name"}
+{"problem_id":"P78480","alias":"2023 LP1","norm":"2023 lp1","kind":"name"}
+{"problem_id":"P78483","alias":"2023 TF3","norm":"2023 tf3","kind":"name"}
+{"problem_id":"P78516","alias":"2025 LX","norm":"2025 lx","kind":"name"}
+{"problem_id":"P78518","alias":"2025 MV89","norm":"2025 mv89","kind":"name"}
+{"problem_id":"P78527","alias":"2025 WG3","norm":"2025 wg3","kind":"name"}
+{"problem_id":"P78530","alias":"2025 YG9","norm":"2025 yg9","kind":"name"}
+{"problem_id":"P78531","alias":"2026 AC1","norm":"2026 ac1","kind":"name"}
+{"problem_id":"P78558","alias":"2026 WW4","norm":"2026 ww4","kind":"name"}
+{"problem_id":"P78565","alias":"2001 HJ31","norm":"2001 hj31","kind":"name"}
+{"problem_id":"P78566","alias":"2001 SB170","norm":"2001 sb170","kind":"name"}
+{"problem_id":"P78570","alias":"2003 CR20","norm":"2003 cr20","kind":"name"}
+{"problem_id":"P78572","alias":"2003 UB10","norm":"2003 ub10","kind":"name"}
+{"problem_id":"P78574","alias":"2004 CB","norm":"2004 cb","kind":"name"}
+{"problem_id":"P78590","alias":"2006 AU3","norm":"2006 au3","kind":"name"}
 {"problem_id":"P786","alias":"Erdos786.erdos_786.parts.i","norm":"erdos786 erdos 786 parts i","kind":"lean_name"}
+{"problem_id":"P78609","alias":"2007 YZ","norm":"2007 yz","kind":"name"}
+{"problem_id":"P78629","alias":"2008 YB29","norm":"2008 yb29","kind":"name"}
+{"problem_id":"P78645","alias":"2009 TU","norm":"2009 tu","kind":"name"}
+{"problem_id":"P78677","alias":"2011 BN24","norm":"2011 bn24","kind":"name"}
 {"problem_id":"P787","alias":"Erdos787.erdos_787.variants.choi","norm":"erdos787 erdos 787 variants choi","kind":"lean_name"}
+{"problem_id":"P78706","alias":"2014 RT17","norm":"2014 rt17","kind":"name"}
+{"problem_id":"P78709","alias":"2015 BP513","norm":"2015 bp513","kind":"name"}
+{"problem_id":"P78723","alias":"2016 CE31","norm":"2016 ce31","kind":"name"}
+{"problem_id":"P78746","alias":"2017 YO6","norm":"2017 yo6","kind":"name"}
+{"problem_id":"P78751","alias":"2018 GA5","norm":"2018 ga5","kind":"name"}
 {"problem_id":"P7876","alias":"Ba6Na2Ta2V2O17","norm":"ba6na2ta2v2o17","kind":"name"}
+{"problem_id":"P78824","alias":"2021 WC1","norm":"2021 wc1","kind":"name"}
+{"problem_id":"P78859","alias":"2023 QF5","norm":"2023 qf5","kind":"name"}
+{"problem_id":"P78866","alias":"2024 AH3","norm":"2024 ah3","kind":"name"}
+{"problem_id":"P78879","alias":"2024 UD1","norm":"2024 ud1","kind":"name"}
+{"problem_id":"P78881","alias":"2024 VK3","norm":"2024 vk3","kind":"name"}
+{"problem_id":"P78886","alias":"2024 YR6","norm":"2024 yr6","kind":"name"}
+{"problem_id":"P78898","alias":"2025 UD3","norm":"2025 ud3","kind":"name"}
+{"problem_id":"P78905","alias":"2025 XN6","norm":"2025 xn6","kind":"name"}
+{"problem_id":"P78910","alias":"2026 EJ1","norm":"2026 ej1","kind":"name"}
+{"problem_id":"P78954","alias":"2005 TS15","norm":"2005 ts15","kind":"name"}
+{"problem_id":"P78957","alias":"2006 DN","norm":"2006 dn","kind":"name"}
+{"problem_id":"P78960","alias":"2006 QY110","norm":"2006 qy110","kind":"name"}
+{"problem_id":"P78989","alias":"2008 WW32","norm":"2008 ww32","kind":"name"}
+{"problem_id":"P78999","alias":"2010 BU2","norm":"2010 bu2","kind":"name"}
+{"problem_id":"P79010","alias":"2010 RK53","norm":"2010 rk53","kind":"name"}
 {"problem_id":"P7906","alias":"NaCaMgFe(SiO3)4","norm":"nacamgfe sio3 4","kind":"name"}
+{"problem_id":"P79080","alias":"2015 KH160","norm":"2015 kh160","kind":"name"}
 {"problem_id":"P7912","alias":"CaCo(PO3)4","norm":"caco po3 4","kind":"name"}
+{"problem_id":"P79122","alias":"2018 TR","norm":"2018 tr","kind":"name"}
+{"problem_id":"P79175","alias":"2021 HR1","norm":"2021 hr1","kind":"name"}
 {"problem_id":"P7918","alias":"KBaGdWO6","norm":"kbagdwo6","kind":"name"}
+{"problem_id":"P79185","alias":"2021 TS10","norm":"2021 ts10","kind":"name"}
+{"problem_id":"P79188","alias":"2021 VA3","norm":"2021 va3","kind":"name"}
+{"problem_id":"P79189","alias":"2021 VW6","norm":"2021 vw6","kind":"name"}
+{"problem_id":"P79191","alias":"2021 XC2","norm":"2021 xc2","kind":"name"}
 {"problem_id":"P7920","alias":"CaNi(PO3)4","norm":"cani po3 4","kind":"name"}
+{"problem_id":"P79227","alias":"2023 VA","norm":"2023 va","kind":"name"}
+{"problem_id":"P79237","alias":"2024 HJ","norm":"2024 hj","kind":"name"}
+{"problem_id":"P79247","alias":"2024 UH6","norm":"2024 uh6","kind":"name"}
+{"problem_id":"P79259","alias":"2025 PM","norm":"2025 pm","kind":"name"}
 {"problem_id":"P7926","alias":"K2TiCr(PO4)3","norm":"k2ticr po4 3","kind":"name"}
 {"problem_id":"P7927","alias":"Sc3Pd2Cu","norm":"sc3pd2cu","kind":"name"}
+{"problem_id":"P79287","alias":"2026 YP","norm":"2026 yp","kind":"name"}
 {"problem_id":"P793","alias":"Erdos793.erdos_793.variants.constant","norm":"erdos793 erdos 793 variants constant","kind":"lean_name"}
+{"problem_id":"P79300","alias":"2004 BY1","norm":"2004 by1","kind":"name"}
+{"problem_id":"P79361","alias":"2009 UE","norm":"2009 ue","kind":"name"}
+{"problem_id":"P79372","alias":"2010 KX7","norm":"2010 kx7","kind":"name"}
+{"problem_id":"P79373","alias":"2010 PR66","norm":"2010 pr66","kind":"name"}
+{"problem_id":"P79390","alias":"2011 XZ1","norm":"2011 xz1","kind":"name"}
+{"problem_id":"P79398","alias":"2012 XM16","norm":"2012 xm16","kind":"name"}
+{"problem_id":"P79425","alias":"2015 TH145","norm":"2015 th145","kind":"name"}
+{"problem_id":"P79441","alias":"2016 TF94","norm":"2016 tf94","kind":"name"}
 {"problem_id":"P7948","alias":"La2PdAu2","norm":"la2pdau2","kind":"name"}
+{"problem_id":"P79487","alias":"2020 JK","norm":"2020 jk","kind":"name"}
+{"problem_id":"P79490","alias":"2020 SP4","norm":"2020 sp4","kind":"name"}
+{"problem_id":"P79501","alias":"2021 EC4","norm":"2021 ec4","kind":"name"}
+{"problem_id":"P79504","alias":"2021 EX2","norm":"2021 ex2","kind":"name"}
+{"problem_id":"P79522","alias":"2021 WL2","norm":"2021 wl2","kind":"name"}
+{"problem_id":"P79535","alias":"2022 LV","norm":"2022 lv","kind":"name"}
+{"problem_id":"P79554","alias":"2023 HX4","norm":"2023 hx4","kind":"name"}
 {"problem_id":"P7956","alias":"GdSn6Co4","norm":"gdsn6co4","kind":"name"}
+{"problem_id":"P79565","alias":"2023 XQ16","norm":"2023 xq16","kind":"name"}
+{"problem_id":"P79627","alias":"2001 AV43","norm":"2001 av43","kind":"name"}
+{"problem_id":"P79637","alias":"2003 QY29","norm":"2003 qy29","kind":"name"}
+{"problem_id":"P79654","alias":"2005 NX39","norm":"2005 nx39","kind":"name"}
 {"problem_id":"P7966","alias":"Hu et al. (2007)","norm":"hu et al 2007","kind":"name"}
 {"problem_id":"P7967","alias":"Zhong et al. (2007)","norm":"zhong et al 2007","kind":"name"}
+{"problem_id":"P79680","alias":"2007 RT12","norm":"2007 rt12","kind":"name"}
+{"problem_id":"P79681","alias":"2007 UD6","norm":"2007 ud6","kind":"name"}
+{"problem_id":"P79683","alias":"2007 VE191","norm":"2007 ve191","kind":"name"}
+{"problem_id":"P79695","alias":"2008 FN","norm":"2008 fn","kind":"name"}
+{"problem_id":"P79709","alias":"2009 BJ58","norm":"2009 bj58","kind":"name"}
 {"problem_id":"P7971","alias":"10.1107/s1600536806053232","norm":"10 1107 s1600536806053232","kind":"external_id"}
+{"problem_id":"P79713","alias":"2009 FV4","norm":"2009 fv4","kind":"name"}
+{"problem_id":"P79714","alias":"2009 SZ99","norm":"2009 sz99","kind":"name"}
+{"problem_id":"P79715","alias":"2009 TH8","norm":"2009 th8","kind":"name"}
 {"problem_id":"P7972","alias":"Qadeer et al. (2007)","norm":"qadeer et al 2007","kind":"name"}
+{"problem_id":"P79720","alias":"2010 GY6","norm":"2010 gy6","kind":"name"}
+{"problem_id":"P79729","alias":"2011 DS","norm":"2011 ds","kind":"name"}
+{"problem_id":"P79755","alias":"2014 BZ2","norm":"2014 bz2","kind":"name"}
+{"problem_id":"P79757","alias":"2014 DA","norm":"2014 da","kind":"name"}
+{"problem_id":"P79764","alias":"2014 RS17","norm":"2014 rs17","kind":"name"}
+{"problem_id":"P79778","alias":"2016 CG18","norm":"2016 cg18","kind":"name"}
 {"problem_id":"P7979","alias":"10.1107/s1600536808018539","norm":"10 1107 s1600536808018539","kind":"external_id"}
 {"problem_id":"P798","alias":"Erdos798.erdos_798.variants.upper_bound","norm":"erdos798 erdos 798 variants upper bound","kind":"lean_name"}
+{"problem_id":"P79803","alias":"2017 MF7","norm":"2017 mf7","kind":"name"}
+{"problem_id":"P79819","alias":"2017 XM1","norm":"2017 xm1","kind":"name"}
+{"problem_id":"P79825","alias":"2018 EB4","norm":"2018 eb4","kind":"name"}
 {"problem_id":"P7983","alias":"COD 2214948","norm":"cod 2214948","kind":"name"}
 {"problem_id":"P7984","alias":"Zhong et al. (2007)","norm":"zhong et al 2007","kind":"name"}
+{"problem_id":"P79848","alias":"2019 RJ1","norm":"2019 rj1","kind":"name"}
+{"problem_id":"P79869","alias":"2020 KU2","norm":"2020 ku2","kind":"name"}
+{"problem_id":"P79886","alias":"2021 CD","norm":"2021 cd","kind":"name"}
+{"problem_id":"P79889","alias":"2021 DR","norm":"2021 dr","kind":"name"}
 {"problem_id":"P799","alias":"Erdős 799","norm":"erdos 799","kind":"external_id"}
+{"problem_id":"P79914","alias":"2021 XX4","norm":"2021 xx4","kind":"name"}
+{"problem_id":"P79919","alias":"2022 BA7","norm":"2022 ba7","kind":"name"}
+{"problem_id":"P79959","alias":"2024 CW6","norm":"2024 cw6","kind":"name"}
+{"problem_id":"P79962","alias":"2024 GF2","norm":"2024 gf2","kind":"name"}
+{"problem_id":"P79982","alias":"2024 WW2","norm":"2024 ww2","kind":"name"}
 {"problem_id":"P8","alias":"Erdős 8","norm":"erdos 8","kind":"external_id"}
 {"problem_id":"P80","alias":"Erdős 80","norm":"erdos 80","kind":"external_id"}
 {"problem_id":"P8004","alias":"Li et al. (2008)","norm":"li et al 2008","kind":"name"}
+{"problem_id":"P80049","alias":"2005 GE59","norm":"2005 ge59","kind":"name"}
+{"problem_id":"P80067","alias":"2006 WA3","norm":"2006 wa3","kind":"name"}
 {"problem_id":"P8007","alias":"10.1107/s1600536806047295","norm":"10 1107 s1600536806047295","kind":"external_id"}
+{"problem_id":"P80098","alias":"2008 RM98","norm":"2008 rm98","kind":"name"}
 {"problem_id":"P801","alias":"Erdos801.erdos_801","norm":"erdos801 erdos 801","kind":"lean_name"}
+{"problem_id":"P80148","alias":"2013 RN9","norm":"2013 rn9","kind":"name"}
+{"problem_id":"P80150","alias":"2013 WT67","norm":"2013 wt67","kind":"name"}
+{"problem_id":"P80159","alias":"2014 QJ365","norm":"2014 qj365","kind":"name"}
+{"problem_id":"P80165","alias":"2015 EG7","norm":"2015 eg7","kind":"name"}
 {"problem_id":"P802","alias":"Erdős 802","norm":"erdos 802","kind":"external_id"}
+{"problem_id":"P80209","alias":"2018 DZ3","norm":"2018 dz3","kind":"name"}
 {"problem_id":"P8021","alias":"COD 2214266","norm":"cod 2214266","kind":"name"}
+{"problem_id":"P80230","alias":"2019 CJ4","norm":"2019 cj4","kind":"name"}
+{"problem_id":"P80234","alias":"2019 HR2","norm":"2019 hr2","kind":"name"}
+{"problem_id":"P80236","alias":"2019 QZ98","norm":"2019 qz98","kind":"name"}
+{"problem_id":"P80240","alias":"2019 UE4","norm":"2019 ue4","kind":"name"}
+{"problem_id":"P80249","alias":"2020 DK","norm":"2020 dk","kind":"name"}
+{"problem_id":"P80250","alias":"2020 FA1","norm":"2020 fa1","kind":"name"}
+{"problem_id":"P80259","alias":"2020 PC2","norm":"2020 pc2","kind":"name"}
+{"problem_id":"P80303","alias":"2022 DH","norm":"2022 dh","kind":"name"}
+{"problem_id":"P80305","alias":"2022 EE1","norm":"2022 ee1","kind":"name"}
+{"problem_id":"P80313","alias":"2022 PC2","norm":"2022 pc2","kind":"name"}
+{"problem_id":"P80322","alias":"2022 YY","norm":"2022 yy","kind":"name"}
 {"problem_id":"P8033","alias":"COD 2217145","norm":"cod 2217145","kind":"name"}
+{"problem_id":"P80331","alias":"2023 RF1","norm":"2023 rf1","kind":"name"}
+{"problem_id":"P80338","alias":"2023 VR2","norm":"2023 vr2","kind":"name"}
+{"problem_id":"P80371","alias":"2025 LB","norm":"2025 lb","kind":"name"}
+{"problem_id":"P80373","alias":"2025 NN1","norm":"2025 nn1","kind":"name"}
 {"problem_id":"P8039","alias":"10.1107/s1600536807038676","norm":"10 1107 s1600536807038676","kind":"external_id"}
 {"problem_id":"P8040","alias":"COD 2215128","norm":"cod 2215128","kind":"name"}
+{"problem_id":"P80401","alias":"2026 SA8","norm":"2026 sa8","kind":"name"}
+{"problem_id":"P80406","alias":"2026 WD1","norm":"2026 wd1","kind":"name"}
 {"problem_id":"P8041","alias":"Liu et al. (2007)","norm":"liu et al 2007","kind":"name"}
+{"problem_id":"P80410","alias":"99942","norm":"99942","kind":"name"}
+{"problem_id":"P80413","alias":"1998 QA62","norm":"1998 qa62","kind":"name"}
+{"problem_id":"P80416","alias":"2002 PN","norm":"2002 pn","kind":"name"}
+{"problem_id":"P80426","alias":"2005 GN59","norm":"2005 gn59","kind":"name"}
 {"problem_id":"P8043","alias":"COD 2215363","norm":"cod 2215363","kind":"name"}
+{"problem_id":"P80430","alias":"2005 UA6","norm":"2005 ua6","kind":"name"}
+{"problem_id":"P80432","alias":"2005 XN27","norm":"2005 xn27","kind":"name"}
+{"problem_id":"P80434","alias":"2006 BY8","norm":"2006 by8","kind":"name"}
+{"problem_id":"P80435","alias":"2006 EE1","norm":"2006 ee1","kind":"name"}
+{"problem_id":"P80448","alias":"2007 GU4","norm":"2007 gu4","kind":"name"}
+{"problem_id":"P80468","alias":"2008 RG1","norm":"2008 rg1","kind":"name"}
+{"problem_id":"P80474","alias":"2008 WM64","norm":"2008 wm64","kind":"name"}
+{"problem_id":"P80484","alias":"2009 SC15","norm":"2009 sc15","kind":"name"}
+{"problem_id":"P80490","alias":"2010 CJ1","norm":"2010 cj1","kind":"name"}
+{"problem_id":"P80551","alias":"2015 FN35","norm":"2015 fn35","kind":"name"}
+{"problem_id":"P80563","alias":"2016 NJ56","norm":"2016 nj56","kind":"name"}
 {"problem_id":"P8057","alias":"Zhong et al. (2007)","norm":"zhong et al 2007","kind":"name"}
 {"problem_id":"P8058","alias":"COD 2214858","norm":"cod 2214858","kind":"name"}
 {"problem_id":"P8059","alias":"10.1107/s1600536807032540","norm":"10 1107 s1600536807032540","kind":"external_id"}
 {"problem_id":"P806","alias":"Erdos806.erdos_806","norm":"erdos806 erdos 806","kind":"lean_name"}
 {"problem_id":"P8060","alias":"10.1107/s1600536807040068","norm":"10 1107 s1600536807040068","kind":"external_id"}
+{"problem_id":"P80602","alias":"2019 UC14","norm":"2019 uc14","kind":"name"}
+{"problem_id":"P80622","alias":"2020 UQ3","norm":"2020 uq3","kind":"name"}
+{"problem_id":"P80626","alias":"2020 WG","norm":"2020 wg","kind":"name"}
+{"problem_id":"P80635","alias":"2021 GT6","norm":"2021 gt6","kind":"name"}
+{"problem_id":"P80637","alias":"2021 HE1","norm":"2021 he1","kind":"name"}
 {"problem_id":"P8066","alias":"10.1107/s1600536804028296","norm":"10 1107 s1600536804028296","kind":"external_id"}
+{"problem_id":"P80670","alias":"2022 UV4","norm":"2022 uv4","kind":"name"}
+{"problem_id":"P80676","alias":"2023 FO3","norm":"2023 fo3","kind":"name"}
+{"problem_id":"P80689","alias":"2023 VO5","norm":"2023 vo5","kind":"name"}
 {"problem_id":"P8070","alias":"COD 2215144","norm":"cod 2215144","kind":"name"}
+{"problem_id":"P80712","alias":"2025 FM10","norm":"2025 fm10","kind":"name"}
+{"problem_id":"P80718","alias":"2025 QL2","norm":"2025 ql2","kind":"name"}
+{"problem_id":"P80723","alias":"2025 VA1","norm":"2025 va1","kind":"name"}
+{"problem_id":"P80728","alias":"2026 DN5","norm":"2026 dn5","kind":"name"}
+{"problem_id":"P80742","alias":"2026 WO1","norm":"2026 wo1","kind":"name"}
+{"problem_id":"P80766","alias":"2004 XK3","norm":"2004 xk3","kind":"name"}
 {"problem_id":"P8078","alias":"10.1107/s0108270107001977","norm":"10 1107 s0108270107001977","kind":"external_id"}
 {"problem_id":"P8079","alias":"Sui et al. (2006)","norm":"sui et al 2006","kind":"name"}
+{"problem_id":"P80796","alias":"2007 XF25","norm":"2007 xf25","kind":"name"}
+{"problem_id":"P80800","alias":"2008 CD6","norm":"2008 cd6","kind":"name"}
+{"problem_id":"P80803","alias":"2008 DJ5","norm":"2008 dj5","kind":"name"}
+{"problem_id":"P80816","alias":"2008 VH","norm":"2008 vh","kind":"name"}
+{"problem_id":"P80823","alias":"2009 DM40","norm":"2009 dm40","kind":"name"}
+{"problem_id":"P80830","alias":"2009 WX51","norm":"2009 wx51","kind":"name"}
+{"problem_id":"P80842","alias":"2010 VP","norm":"2010 vp","kind":"name"}
+{"problem_id":"P80846","alias":"2010 XA","norm":"2010 xa","kind":"name"}
 {"problem_id":"P8085","alias":"COD 2215994","norm":"cod 2215994","kind":"name"}
+{"problem_id":"P80852","alias":"2011 EV73","norm":"2011 ev73","kind":"name"}
+{"problem_id":"P80857","alias":"2011 UL169","norm":"2011 ul169","kind":"name"}
+{"problem_id":"P80866","alias":"2012 HG8","norm":"2012 hg8","kind":"name"}
+{"problem_id":"P80872","alias":"2012 VF37","norm":"2012 vf37","kind":"name"}
+{"problem_id":"P80879","alias":"2013 NJ4","norm":"2013 nj4","kind":"name"}
+{"problem_id":"P80884","alias":"2014 GG17","norm":"2014 gg17","kind":"name"}
+{"problem_id":"P80889","alias":"2014 HT196","norm":"2014 ht196","kind":"name"}
 {"problem_id":"P809","alias":"Erdos809.erdos_809","norm":"erdos809 erdos 809","kind":"lean_name"}
+{"problem_id":"P80948","alias":"2019 EW2","norm":"2019 ew2","kind":"name"}
+{"problem_id":"P80958","alias":"2019 TA","norm":"2019 ta","kind":"name"}
 {"problem_id":"P8096","alias":"COD 2215937","norm":"cod 2215937","kind":"name"}
+{"problem_id":"P80978","alias":"2020 VJ3","norm":"2020 vj3","kind":"name"}
+{"problem_id":"P81007","alias":"2022 OC5","norm":"2022 oc5","kind":"name"}
 {"problem_id":"P8101","alias":"COD 2218429","norm":"cod 2218429","kind":"name"}
+{"problem_id":"P81015","alias":"2022 TR5","norm":"2022 tr5","kind":"name"}
+{"problem_id":"P81028","alias":"2023 MU2","norm":"2023 mu2","kind":"name"}
+{"problem_id":"P81038","alias":"2023 XN15","norm":"2023 xn15","kind":"name"}
+{"problem_id":"P81078","alias":"2026 GK","norm":"2026 gk","kind":"name"}
 {"problem_id":"P8109","alias":"10.1107/s1600536807059077","norm":"10 1107 s1600536807059077","kind":"external_id"}
 {"problem_id":"P8109","alias":"COD 2216221","norm":"cod 2216221","kind":"name"}
 {"problem_id":"P811","alias":"Erdős 811","norm":"erdos 811","kind":"external_id"}
 {"problem_id":"P811","alias":"Erdos811.erdos_811","norm":"erdos811 erdos 811","kind":"lean_name"}
 {"problem_id":"P811","alias":"Erdos811.erdos_811.variants.k4","norm":"erdos811 erdos 811 variants k4","kind":"lean_name"}
+{"problem_id":"P81114","alias":"2005 JT1","norm":"2005 jt1","kind":"name"}
+{"problem_id":"P81131","alias":"2007 HA59","norm":"2007 ha59","kind":"name"}
+{"problem_id":"P81196","alias":"2011 CU46","norm":"2011 cu46","kind":"name"}
+{"problem_id":"P81203","alias":"2011 TQ8","norm":"2011 tq8","kind":"name"}
+{"problem_id":"P81204","alias":"2011 UD21","norm":"2011 ud21","kind":"name"}
+{"problem_id":"P81216","alias":"2012 YQ1","norm":"2012 yq1","kind":"name"}
+{"problem_id":"P81223","alias":"2013 VC13","norm":"2013 vc13","kind":"name"}
+{"problem_id":"P81225","alias":"2013 WA44","norm":"2013 wa44","kind":"name"}
+{"problem_id":"P81243","alias":"2015 HL182","norm":"2015 hl182","kind":"name"}
+{"problem_id":"P81264","alias":"2016 SJ35","norm":"2016 sj35","kind":"name"}
+{"problem_id":"P81270","alias":"2016 VH","norm":"2016 vh","kind":"name"}
+{"problem_id":"P81275","alias":"2016 YM4","norm":"2016 ym4","kind":"name"}
 {"problem_id":"P813","alias":"Erdos813.erdos_813.variants.bucic_sudakov","norm":"erdos813 erdos 813 variants bucic sudakov","kind":"lean_name"}
 {"problem_id":"P8131","alias":"10.1001/jamanetworkopen.2019.0570","norm":"10 1001 jamanetworkopen 2019 0570","kind":"external_id"}
+{"problem_id":"P81327","alias":"2019 YV1","norm":"2019 yv1","kind":"name"}
+{"problem_id":"P81333","alias":"2020 RF5","norm":"2020 rf5","kind":"name"}
+{"problem_id":"P81345","alias":"2020 YN","norm":"2020 yn","kind":"name"}
+{"problem_id":"P81354","alias":"2021 GX9","norm":"2021 gx9","kind":"name"}
+{"problem_id":"P81355","alias":"2021 JA1","norm":"2021 ja1","kind":"name"}
+{"problem_id":"P81357","alias":"2021 LC3","norm":"2021 lc3","kind":"name"}
+{"problem_id":"P81366","alias":"2022 AB4","norm":"2022 ab4","kind":"name"}
 {"problem_id":"P8137","alias":"10.1002/art.38110","norm":"10 1002 art 38110","kind":"external_id"}
+{"problem_id":"P81383","alias":"2022 UE28","norm":"2022 ue28","kind":"name"}
+{"problem_id":"P81396","alias":"2023 GE","norm":"2023 ge","kind":"name"}
+{"problem_id":"P81416","alias":"2023 YO1","norm":"2023 yo1","kind":"name"}
+{"problem_id":"P81440","alias":"2025 AC1","norm":"2025 ac1","kind":"name"}
+{"problem_id":"P81462","alias":"2026 JM1","norm":"2026 jm1","kind":"name"}
 {"problem_id":"P8158","alias":"Sanders et al. (1993)","norm":"sanders et al 1993","kind":"name"}
 {"problem_id":"P8159","alias":"Ehret et al. (2013)","norm":"ehret et al 2013","kind":"name"}
 {"problem_id":"P8165","alias":"Brown et al. (2020)","norm":"brown et al 2020","kind":"name"}

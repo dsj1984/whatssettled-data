@@ -14,6 +14,15 @@
 {"id":"arts-and-humanities/history-and-philosophy-of-science","parent_id":"arts-and-humanities","name":"History and Philosophy of Science","scheme_code":null,"openalex_id":"subfields/1207","tier":"interpretive"}
 {"id":"arts-and-humanities/language-and-linguistics","parent_id":"arts-and-humanities","name":"Language and Linguistics","scheme_code":null,"openalex_id":"subfields/1203","tier":"interpretive"}
 {"id":"arts-and-humanities/philosophy","parent_id":"arts-and-humanities","name":"Philosophy","scheme_code":null,"openalex_id":"subfields/1211","tier":"interpretive"}
+{"id":"astronomy","parent_id":null,"name":"Astronomy","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
+{"id":"astronomy/cosmology","parent_id":"astronomy","name":"Cosmology","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/exoplanets","parent_id":"astronomy","name":"Planets of other stars","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/galaxies","parent_id":"astronomy","name":"Galaxies and black holes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/gravitational-waves","parent_id":"astronomy","name":"Gravitational waves","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/life-beyond-earth","parent_id":"astronomy","name":"Life beyond Earth","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/solar-system","parent_id":"astronomy","name":"Solar System","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/space-signals","parent_id":"astronomy","name":"Signals from space","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"astronomy/stars","parent_id":"astronomy","name":"The Sun and other stars","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"biology","parent_id":null,"name":"Genetics and molecular biology","scheme_code":null,"openalex_id":"fields/13","tier":"empirical"}
 {"id":"biology/aging","parent_id":"biology","name":"Aging","scheme_code":null,"openalex_id":"subfields/1302","tier":"empirical"}
 {"id":"biology/biochemistry","parent_id":"biology","name":"Biochemistry","scheme_code":null,"openalex_id":"subfields/1303","tier":"empirical"}
@@ -225,7 +234,7 @@
 {"id":"pharmacology","parent_id":null,"name":"Pharmacology and toxicology","scheme_code":null,"openalex_id":"fields/30","tier":"empirical"}
 {"id":"pharmacology/drug-discovery","parent_id":"pharmacology","name":"Drug Discovery","scheme_code":null,"openalex_id":"subfields/3002","tier":"empirical"}
 {"id":"pharmacology/pharmacology","parent_id":"pharmacology","name":"Pharmacology","scheme_code":null,"openalex_id":"subfields/3004","tier":"empirical"}
-{"id":"physics","parent_id":null,"name":"Physics and astronomy","scheme_code":null,"openalex_id":"fields/31","tier":"empirical"}
+{"id":"physics","parent_id":null,"name":"Physics","scheme_code":null,"openalex_id":"fields/31","tier":"empirical"}
 {"id":"physics/acoustics-and-ultrasonics","parent_id":"physics","name":"Acoustics and Ultrasonics","scheme_code":null,"openalex_id":"subfields/3102","tier":"empirical"}
 {"id":"physics/astronomy-and-astrophysics","parent_id":"physics","name":"Astronomy and Astrophysics","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
 {"id":"physics/atomic-and-molecular-physics-and-optics","parent_id":"physics","name":"Atomic and Molecular Physics, and Optics","scheme_code":null,"openalex_id":"subfields/3107","tier":"empirical"}

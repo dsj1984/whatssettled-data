@@ -165,6 +165,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.fda.gov/about-fda/about-website/website-policies>
 - **Kept here:** title, drug, indication, approved_on, decided_on, group, list, trials_due, sold
 
+## Fermi Large Area Telescope source list
+
+- **Credit:** The Fermi-LAT Collaboration and NASA’s Fermi Science Support Center
+- **Home:** <https://fermi.gsfc.nasa.gov/ssc/data/access/lat/psc/>
+- **License:** None stated. Free to use with an acknowledgment. Only names, classes and a few measured values are stored. Checked 2026-12-25
+- **Terms:** <https://fermi.gsfc.nasa.gov/ssc/data/policy/>
+- **Kept here:** title, kind, object, weak_match, names, position, sigma, is_flagged
+
 ## FORRT library of repeat studies
 
 - **Credit:** FORRT Library of Reproduction and Replication Attempts (FLoRA), doi.org/10.5281/zenodo.24461022
@@ -334,6 +342,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Free to use with an acknowledgement. Only names, statuses, a few measured values and references are stored. Checked 2026-12-24
 - **Terms:** <https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html>
 - **Kept here:** title, status, names, star, period_days, method, facility, year, papers, discovery, refutations
+
+## NASA’s Sentry list of asteroids
+
+- **Credit:** NASA/JPL Center for Near Earth Object Studies
+- **Home:** <https://cneos.jpl.nasa.gov/sentry/>
+- **License:** None stated. Work of the United States government, read through the interface that it offers to programs. Checked 2026-12-25
+- **Terms:** <https://ssd-api.jpl.nasa.gov/doc/sentry.html>
+- **Kept here:** title, chance, last_seen, range, removed, size_km
 
 ## NASA's list of missing space technology
 
