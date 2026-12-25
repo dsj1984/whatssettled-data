@@ -1675,7 +1675,7 @@
 {"id":"S34211","problem_id":"P30046","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34217","problem_id":"P30052","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34222","problem_id":"P30057","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S34248","problem_id":"P30083","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S34248","problem_id":"P30083","role":"main","label":"The question","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S34263","problem_id":"P30098","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34277","problem_id":"P30112","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34282","problem_id":"P30117","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
@@ -2941,7 +2941,7 @@
 {"id":"S52321","problem_id":"P48156","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S52332","problem_id":"P48167","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S52344","problem_id":"P48179","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S5236","problem_id":"P2005","role":"main","label":"Ame 9 10 open","sort":27,"lifecycle":"active","successor_id":null}
+{"id":"S5236","problem_id":"P2005","role":"main","label":"Ame 9 10 open","sort":28,"lifecycle":"active","successor_id":null}
 {"id":"S52381","problem_id":"P48216","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S52424","problem_id":"P48259","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S52434","problem_id":"P48269","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
@@ -5798,6 +5798,7 @@
 {"id":"S92594","problem_id":"P88395","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S92620","problem_id":"P88421","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S92621","problem_id":"P88422","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S92629","problem_id":"P88430","role":"main","label":"Integrality one","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S9307","problem_id":"P5142","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S9314","problem_id":"P5149","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S9315","problem_id":"P5150","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}

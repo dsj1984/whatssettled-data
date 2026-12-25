@@ -232,11 +232,11 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Gene Curation Coalition
 
-- **Credit:** The Gene Curation Coalition (GenCC) and its member groups, thegencc.org
+- **Credit:** The Gene Curation Coalition (GenCC) and its member groups, thegencc.org. Kinds of disease: Mondo Disease Ontology
 - **Home:** <https://thegencc.org/>
-- **License:** CC0-1.0. It asks for credit to GenCC and the groups. Checked 2026-12-24
+- **License:** CC0-1.0. It asks for credit to GenCC and the groups. The kinds of disease are from Mondo, CC BY 4.0. Checked 2026-12-24
 - **Terms:** <https://thegencc.org/robots.txt>
-- **Kept here:** title, date, disease, disease_id, gene, gene_id, group, inheritance, inheritance_id, opens, verdict
+- **Kept here:** title, date, disease, disease_id, gene, gene_id, group, inheritance, inheritance_id, kinds, opens, verdict
 
 ## Codebook, a census of human transcription factors
 
@@ -252,7 +252,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://glottolog.org/>
 - **License:** CC-BY-4.0. Checked 2026-12-25
 - **Terms:** <https://glottolog.org/legal>
-- **Kept here:** title, kind, languages, where
+- **Kept here:** title, kind, languages, where, area
 
 ## Verkerk et al., a test of proposed rules of grammar
 
@@ -699,7 +699,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://www.uniprot.org>
 - **License:** CC-BY-4.0. What proteins do is not read, because much of it is about illness. Checked 2026-12-25
 - **Terms:** <https://www.uniprot.org/help/license>
-- **Kept here:** title, gene, existence, caution
+- **Kept here:** title, gene, existence, caution, family, chromosome, length
 
 ## US Preventive Services Task Force
 
