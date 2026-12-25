@@ -289,8 +289,19 @@
   {
    "id": "msgbatch_01ESGkhiPxChfWpSphuaGMCE",
    "reserved_usd": 0.0524216,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-25T13:02:57.722Z",
+    "input_tokens": 2683,
+    "output_tokens": 101,
+    "usd": 0.006376
+   },
    "submitted_at": "2026-12-25T12:50:12.165Z"
+  },
+  {
+   "id": "msgbatch_01UeNiBXTc5WmRwD1tiaVPs1",
+   "reserved_usd": 0.054208,
+   "settled": null,
+   "submitted_at": "2026-12-25T13:03:10.903Z"
   }
  ],
  "cursors": {
@@ -731,7 +742,7 @@
   },
   {
    "abstract": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01UeNiBXTc5WmRwD1tiaVPs1",
    "comments": "Revised introduction and updated references. Added a reference to the author's Lean 4 formalization of the main theorem. The proof is unchanged from v1",
    "paper_id": "arxiv:2612.33470",
    "problem_id": "P2018",
@@ -740,18 +751,6 @@
    "rule": "name",
    "stage": "read",
    "title": "A proof of the Borodin--Kostochka conjecture"
-  },
-  {
-   "abstract": "An antichain in $[t]^n=\\{0,\\dots,t-1\\}^n$ is a set of pairwise incomparable vectors. For $t=2$, counting antichains is Dedekind's problem, solved asymptotically by Korshunov; for $t=3$ the asymptotics are due to Jenssen, Park and Sarantis. We determine their number $α([t]^n)$ up to a factor $1+\\varepsilon$ with $|\\varepsilon|\\le e^{-n/3}$, uniformly for $3\\le t\\le n/(C_0\\log^4 n)$ with an absolute constant $C_0$: it is $2^{\\ell}$ (or $2^{\\ell+1}$ when $(t-1)n$ is odd) times the exponential of a truncated cluster expansion, where $\\ell$ is the size of a middle layer. Hence $\\log_2α([t]^n)=(1+2^{-Θ(n)})\\ell$ in this range, as suggested by Falgas-Ravry, Räty and Tomon. We also show that the explicit first term of the expansion dominates the others, which gives the asymptotics of $\\log_2α([t]^n)-\\ell$. The proof combines graph containers, the cluster expansion and normalized matching flows.",
-   "batch_id": "msgbatch_01ESGkhiPxChfWpSphuaGMCE",
-   "comments": "47 pages, 1 figure. Ancillary scripts included. v2: new Corollary 1.5 (the first cluster term dominates), fuller declaration on the use of AI, credit to Alekseev (1973) added, two references corrected; the other theorems are unchanged",
-   "paper_id": "arxiv:2612.37176",
-   "problem_id": "P497",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The number of antichains in $[t]^n$"
   }
  ],
  "seen": {

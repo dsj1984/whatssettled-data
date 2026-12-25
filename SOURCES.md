@@ -62,6 +62,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.crystallography.net/cod/robots.txt>
 - **Kept here:** title, authors, elements, entry, formula, journal, status, year
 
+## Wikipedia’s list of unsolved problems in computer science
+
+- **Credit:** Wikipedia contributors, “List of unsolved problems in computer science”
+- **Home:** <https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science>
+- **License:** CC-BY-SA-4.0. Facts only: which questions are listed, and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list
+
 ## Crescent Claim Index
 
 - **Credit:** Crescent Claim Index, crescentmath.org

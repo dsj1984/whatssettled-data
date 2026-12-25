@@ -7,6 +7,7 @@
 {"id":"agriculture-and-biology/forestry","parent_id":"agriculture-and-biology","name":"Forestry","scheme_code":null,"openalex_id":"subfields/1107","tier":"empirical"}
 {"id":"agriculture-and-biology/insect-science","parent_id":"agriculture-and-biology","name":"Insect Science","scheme_code":null,"openalex_id":"subfields/1109","tier":"empirical"}
 {"id":"agriculture-and-biology/plant-science","parent_id":"agriculture-and-biology","name":"Plant Science","scheme_code":null,"openalex_id":"subfields/1110","tier":"empirical"}
+{"id":"artificial-intelligence","parent_id":null,"name":"Artificial intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
 {"id":"arts-and-humanities","parent_id":null,"name":"Arts and humanities","scheme_code":null,"openalex_id":"fields/12","tier":"interpretive"}
 {"id":"arts-and-humanities/archeology-arts-and-humanities","parent_id":"arts-and-humanities","name":"Archeology (arts and humanities)","scheme_code":null,"openalex_id":"subfields/1204","tier":"interpretive"}
 {"id":"arts-and-humanities/history","parent_id":"arts-and-humanities","name":"History","scheme_code":null,"openalex_id":"subfields/1202","tier":"interpretive"}
@@ -45,8 +46,10 @@
 {"id":"computer-science/artificial-intelligence","parent_id":"computer-science","name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
 {"id":"computer-science/computational-theory-and-mathematics","parent_id":"computer-science","name":"Computational Theory and Mathematics","scheme_code":null,"openalex_id":"subfields/1703","tier":"computational"}
 {"id":"computer-science/computer-networks-and-communications","parent_id":"computer-science","name":"Computer Networks and Communications","scheme_code":null,"openalex_id":"subfields/1705","tier":"computational"}
+{"id":"computer-science/games","parent_id":"computer-science","name":"Games","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"computer-science/security","parent_id":"computer-science","name":"Security and privacy","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"computer-science/systems","parent_id":"computer-science","name":"Computer systems","scheme_code":null,"openalex_id":null,"tier":"computational"}
+{"id":"computer-science/theory","parent_id":"computer-science","name":"Theory of computing","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"cryptography","parent_id":null,"name":"Cryptography","scheme_code":null,"openalex_id":null,"tier":"security"}
 {"id":"decision-sciences","parent_id":null,"name":"Decision sciences","scheme_code":null,"openalex_id":"fields/18","tier":"empirical"}
 {"id":"decision-sciences/general-decision-sciences","parent_id":"decision-sciences","name":"General Decision Sciences","scheme_code":null,"openalex_id":"subfields/1800","tier":"empirical"}
