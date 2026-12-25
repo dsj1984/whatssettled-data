@@ -238,6 +238,34 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://gwosc.org/acknowledgement/>
 - **Kept here:** title, list, lists, probability
 
+## Predicted borides (Moore et al.)
+
+- **Credit:** Moore et al. (2026), arXiv:2606.30540
+- **Home:** <https://arxiv.org/abs/2606.30540>
+- **License:** CC-BY-4.0. Table I of the paper, version 1, and what its text says about four compounds. Checked 2026-12-25
+- **Kept here:** efa, metals, outcome
+
+## Carbide trials (Sarker et al.)
+
+- **Credit:** Sarker et al. (2018), doi:10.1038/s41467-018-07160-7
+- **Home:** <https://doi.org/10.1038/s41467-018-07160-7>
+- **License:** CC-BY-4.0. Table 1 of the paper. Checked 2026-12-25
+- **Kept here:** efa, formula, outcome
+
+## Ceramics trials (Divilov et al.)
+
+- **Credit:** Divilov et al. (2024), doi:10.1038/s41586-023-06786-y
+- **Home:** <https://doi.org/10.1038/s41586-023-06786-y>
+- **License:** CC-BY-4.0. Table 1 of the paper. Checked 2026-12-25
+- **Kept here:** deed, kind, metals, outcome, tried
+
+## Oxide trials (Mancilla et al.)
+
+- **Credit:** Mancilla et al. (2026), arXiv:2608.20596
+- **Home:** <https://arxiv.org/abs/2608.20596>
+- **License:** CC-BY-4.0. Table I of the paper, version 1. Checked 2026-12-25
+- **Kept here:** combustion, metals, solid_state, structure
+
 ## DECODE
 
 - **Credit:** The DECODE Database of Historical Ciphers and Keys, by the DECRYPT project
@@ -478,6 +506,13 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/PQShield/nist-sigs-zoo/blob/main/LICENSE.md>
 - **Kept here:** title, ngcc, primitive, category, version, version_date, sets, broken_sets, broken, warning, code_findings, papers, programmes
 
+## Superconductor trials (Prakash et al.)
+
+- **Credit:** Prakash et al. (2025), arXiv:2509.25186
+- **Home:** <https://arxiv.org/abs/2509.25186>
+- **License:** CC-BY-4.0. Table I of the paper. Checked 2026-12-25
+- **Kept here:** formula, high, low, measured, outcome
+
 ## Published lists of research priorities
 
 - **Credit:** The authors of each list, who are named on its pages
@@ -509,6 +544,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Names of authors come from DBLP, which is CC0. Checked 2026-12-24
 - **Terms:** <https://reprodb.github.io/robots.txt>
 - **Kept here:** authors, badges, category, conference, doi, link, title, year
+
+## Reviews of experiments on how research is done
+
+- **Credit:** Parker et al. (2026) and Edwards et al. (2023), Cochrane Database of Systematic Reviews; Bruce et al. (2016), BMC Medicine
+- **Home:** <https://doi.org/10.1002/14651858.MR000013.pub7>
+- **License:** CC-BY-4.0. Checked 2026-12-25
+- **Terms:** <https://doi.org/10.1002/14651858.MR000013.pub7>
+- **Kept here:** title, authors, certainty, doi, effect, finding, participants, published, result, review, spread, topic, trials, word
 
 ## Itiner-e
 
