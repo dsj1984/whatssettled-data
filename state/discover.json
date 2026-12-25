@@ -311,8 +311,19 @@
   {
    "id": "msgbatch_01Ly6Ng7w4phmUK1gbz64KW2",
    "reserved_usd": 0.054340000000000006,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-25T15:03:38.160Z",
+    "input_tokens": 3719,
+    "output_tokens": 117,
+    "usd": 0.008608
+   },
    "submitted_at": "2026-12-25T14:38:24.198Z"
+  },
+  {
+   "id": "msgbatch_013WpdqHZhkK1v1dzThFykj6",
+   "reserved_usd": 0.0546832,
+   "settled": null,
+   "submitted_at": "2026-12-25T15:03:51.780Z"
   }
  ],
  "cursors": {
@@ -752,25 +763,6 @@
    "title": "A Proof of the Inverse and Strong Littlewood Conjectures"
   },
   {
-   "abstract": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.",
-   "batch_id": "msgbatch_01Ly6Ng7w4phmUK1gbz64KW2",
-   "comments": "Revised introduction and updated references. Added a reference to the author's Lean 4 formalization of the main theorem. The proof is unchanged from v1",
-   "paper_id": "arxiv:2612.33470",
-   "problem_id": "P2018",
-   "reading": {
-    "conditional": false,
-    "quote": "In 1977 Borodin and Kostochka conjectured that every finite simple graph of maximum degree $Δ\\ge9$ with no clique of order $Δ$ is $(Δ-1)$-colorable. We prove this conjecture.",
-    "statement_ids": [
-     "S5301"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A proof of the Borodin--Kostochka conjecture"
-  },
-  {
    "abstract": "Number theory\nIt appears that both Anthropic (mainly Levent Alpöge with an anonymous collaborator) and OpenAI have succeeded in proving several further very famous conjectures in number theory (arithmetic algebraic geometry). Surprisingly, the OpenAI work appears to be related to their theory of Euclidean geometry in the asymptotic spectrum of tensors. (An attempt by Michael Rubinshtein to describe Alpöge’s work is here.) Among other major advances OpenAI announced the solution of Schanuel’s conjecture (Dec. 12) in transcendence number theory and the solution of the Birch and Swinnerton-Dyer conjecture (Dec. 20).\nMy two number theory challenges",
    "batch_id": null,
    "comments": "",
@@ -808,7 +800,7 @@
   },
   {
    "abstract": "Two-Week Update in Our Corner of the Woods: Tverberg Partitions, Matchings, Percolation, Polytopes, Arithmetic Progressions, and More\nAmong the developments of the past two weeks: the 1/3-2/3 conjecture was proved; the Erdős matching conjecture was proved for all but finitely many cases; There are asymptotically sharp bounds for Sierksma’s conjecture (related to Tverberg’s theorem); the Benjamini-Kalai-Schramm n/\\log n upper bound for the variance of planar first passage percolation was (finally) improved to the correct n^{2/3}. Ilan Doron-Arad and Elchanan Mossel proved that the Newtonian three-body problem is PSPACE-hard. There is a paper claiming a quasipolynomial lower bound for algorithms to find the sink in acyclic unique-sink orientations. (This was one of our polymath+AI projects.) There are better lower bounds for sphere packings, and there is a better upper bound n^{O(\\sqrt d}) for diameters of graphs of d-polytopes with n facets.\n3. The Erdős matching conjecture\nThe Erdős matching conjecture proposed an answer to the following question: What is the maximum size of a k-uniform hypergraph on n vertices that does not contain r pairwise disjoint edges. The conjecture asserts that the maximum is attained by one of two examples: One example is a hypergraph that contain all edges that intersect a specific set of size (r-1). The second example is a complete hypergraph on rk-1 vertices.",
-   "batch_id": null,
+   "batch_id": "msgbatch_013WpdqHZhkK1v1dzThFykj6",
    "comments": "",
    "paper_id": "gil-kalai:860855007cf8ec38",
    "problem_id": "P1020",

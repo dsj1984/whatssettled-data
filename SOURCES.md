@@ -222,6 +222,30 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://gwosc.org/acknowledgement/>
 - **Kept here:** title, list, lists, probability
 
+## DECODE
+
+- **Credit:** The DECODE Database of Historical Ciphers and Keys, by the DECRYPT project
+- **Home:** <https://de-crypt.org/decrypt-web/RecordsList>
+- **License:** None stated. No license stated. Facts and links only: where a document is kept, its year, who wrote it and whether it is read. No picture or text of a document. Checked 2026-12-25
+- **Terms:** <https://de-crypt.org/>
+- **Kept here:** title, status, place, years, author, pages
+
+## Open Historical Problems
+
+- **Credit:** Open Historical Problems, by oliverzink
+- **Home:** <https://github.com/oliverzink/open-historical-problems>
+- **License:** MIT. Which problems it lists, how old they are and links. The questions are in our words. Checked 2026-12-25
+- **Terms:** <https://github.com/oliverzink/open-historical-problems/blob/HEAD/LICENSE>
+- **Kept here:** title, era, status
+
+## Wikipedia’s history lists
+
+- **Credit:** Wikipedia contributors, its lists of missing ships and treasures and four categories
+- **Home:** <https://en.wikipedia.org/wiki/Category:Authorship_debates>
+- **License:** CC-BY-SA-4.0. Facts only: what is listed, the year and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list, year
+
 ## Hugging Face model cards
 
 - **Credit:** Hugging Face, huggingface.co
@@ -461,6 +485,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Names of authors come from DBLP, which is CC0. Checked 2026-12-24
 - **Terms:** <https://reprodb.github.io/robots.txt>
 - **Kept here:** authors, badges, category, conference, doi, link, title, year
+
+## Itiner-e
+
+- **Credit:** Itiner-e, a high-resolution dataset of roads of the Roman Empire, by Pau de Soto, Adam Pažout and others
+- **Home:** <https://itiner-e.org/>
+- **License:** CC-BY-4.0. The license of the dataset on Zenodo. Only names and certainty are copied, not the map. Checked 2026-12-25
+- **Terms:** <https://zenodo.org/records/17122148>
+- **Kept here:** title, from, to, certainty, named_in, published
 
 ## Smithsonian Global Volcanism Program
 
