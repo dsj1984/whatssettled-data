@@ -538,13 +538,13 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://pleiades.stoa.org/credits>
 - **Kept here:** title, description
 
-## Reviews of what works for climate, nature, safety and society
+## Reviews of what works for climate, nature, schools and society
 
-- **Credit:** The authors of 43 reviews, 25 of them in Campbell Systematic Reviews, each named on its page
+- **Credit:** The authors of 68 reviews, 45 of them in Campbell Systematic Reviews, each named on its page
 - **Home:** <https://www.campbellcollaboration.org/>
 - **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
-- **Kept here:** title, authors, doi, effect, finding, published, result, review, studies, subfield, topic, word
+- **Kept here:** title, authors, doi, effect, finding, participants, published, result, review, studies, subfield, topic, word
 
 ## PQShield Signatures Zoo
 
@@ -724,6 +724,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license is stated for the scores. Only numbers are stored. Checked 2026-12-25
 - **Terms:** <https://sites.research.google/gr/weatherbench/faq/>
 - **Kept here:** title, ai, physics, scores, year
+
+## What Works Clearinghouse practice guides
+
+- **Credit:** U.S. Department of Education, Institute of Education Sciences, What Works Clearinghouse
+- **Home:** <https://ies.ed.gov/ncee/wwc/PracticeGuides>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
+- **Terms:** <https://ies.ed.gov/ncee/wwc/PermissionsAndDisclaimers>
+- **Kept here:** title, advice, evidence, guide, released
+
+## What Works Clearinghouse program reviews
+
+- **Credit:** U.S. Department of Education, Institute of Education Sciences, What Works Clearinghouse, December 2026
+- **Home:** <https://ies.ed.gov/ncee/wwc/FWW>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
+- **Terms:** <https://ies.ed.gov/ncee/wwc/PermissionsAndDisclaimers>
+- **Kept here:** title, outcome, program, rating, review, students, studies
 
 ## arXiv
 
