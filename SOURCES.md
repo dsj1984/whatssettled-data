@@ -484,6 +484,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://help.overton.io/article/the-ari-org-uk-dataset/>
 - **Kept here:** title, department, published, subfield
 
+## UniProt
+
+- **Credit:** The UniProt Consortium
+- **Home:** <https://www.uniprot.org>
+- **License:** CC-BY-4.0. What proteins do is not read, because much of it is about illness. Checked 2026-12-25
+- **Terms:** <https://www.uniprot.org/help/license>
+- **Kept here:** title, gene, existence, caution
+
 ## arXiv
 
 - **Credit:** arXiv

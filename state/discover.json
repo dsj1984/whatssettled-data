@@ -223,12 +223,23 @@
   {
    "id": "msgbatch_017WzvGR42zdtBqArQrf4mBN",
    "reserved_usd": 0.21826420000000002,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-25T01:19:55.504Z",
+    "input_tokens": 14597,
+    "output_tokens": 581,
+    "usd": 0.035004
+   },
    "submitted_at": "2026-12-25T00:55:26.325Z"
+  },
+  {
+   "id": "msgbatch_01DbucqHNjEjMSwyiZzYBo6p",
+   "reserved_usd": 0.159115,
+   "settled": null,
+   "submitted_at": "2026-12-25T01:20:08.295Z"
   }
  ],
  "cursors": {
-  "arxiv": "2026-12-24"
+  "arxiv": "2026-12-25"
  },
  "leads": [
   {
@@ -557,7 +568,7 @@
   },
   {
    "abstract": "For a graph $G$, let $ν(G)$ denote the maximum number of pairwise edge-disjoint triangles and let $τ(G)$ denote the minimum number of edges meeting every triangle. Tuza's conjecture asserts that $τ(G)\\le 2ν(G)$ for every graph $G$. We first note that Tuza's conjecture is equivalent to the following statement: for every fixed $c\\ge 0$, if $G$ is a sufficiently large $n$-vertex graph with $e(G)\\ge n^2/4-cn$, then $τ(G)\\le 2ν(G)$. In this paper, we prove this statement for every $c<2$.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DbucqHNjEjMSwyiZzYBo6p",
    "comments": "",
    "paper_id": "arxiv:2610.15539",
    "problem_id": "P2367",
@@ -569,22 +580,10 @@
   },
   {
    "abstract": "Bugeaud, Haynes and Velani (2011) resolved a metric version of the $p$-adic Littlewood conjecture. We establish a fully inhomogeneous generalisation of their result, as well as a partially inhomogeneous generalisation of a result of Harrap and Haynes (2013) in the more general mixed setting.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DbucqHNjEjMSwyiZzYBo6p",
    "comments": "",
    "paper_id": "arxiv:2610.15809",
    "problem_id": "P2261",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A note on the $p$-adic inhomogeneous Littlewood conjecture"
-  },
-  {
-   "abstract": "Bugeaud, Haynes and Velani (2011) resolved a metric version of the $p$-adic Littlewood conjecture. We establish a fully inhomogeneous generalisation of their result, as well as a partially inhomogeneous generalisation of a result of Harrap and Haynes (2013) in the more general mixed setting.",
-   "batch_id": "msgbatch_017WzvGR42zdtBqArQrf4mBN",
-   "comments": "",
-   "paper_id": "arxiv:2610.15809",
-   "problem_id": "P495",
    "reading": null,
    "retried": false,
    "rule": "name",
@@ -602,23 +601,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Lower bounds for the magnitude of the minimum eigenvalue of graphs with applications to MaxCut and Chowla's cosine problem"
-  },
-  {
-   "abstract": "In 1965, Chowla conjectured that the values of the Liouville function become asymptotically uncorrelated at consecutive natural numbers. Recently, the two-point case is resolved by OpenAI. In 2026, Charamaras and Richter conjectured a generalization of the Chowla conjecture to the asymptotic independence of the consecutive prime Omega functions. In this article, we prove the two-point case of their conjecture. As a consequence, we obtain a dynamical generalization of the two-point Chowla conjecture.",
-   "batch_id": "msgbatch_017WzvGR42zdtBqArQrf4mBN",
-   "comments": "19 pages",
-   "paper_id": "arxiv:2610.16394",
-   "problem_id": "P2167",
-   "reading": {
-    "conditional": false,
-    "quote": "In this article, we prove the two-point case of their conjecture. As a consequence, we obtain a dynamical generalization of the two-point Chowla conjecture.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Dynamical generalizations of the two-point Chowla conjecture"
   },
   {
    "abstract": "We prove that for every choice of five positive masses the planar five-body problem has finitely many central configurations up to similarity. This settles Smale's sixth problem for five bodies in the plane. Albouy and Kaloshin proved it for masses outside a closed algebraic subset of codimension two. We follow their method. Infinitely many central configurations would give an algebraic curve of complex solutions. At the places at infinity of the curve the valuations of the mutual distances must balance. We determine the possible valuation vectors at all positive masses, together with the mass conditions under which each can occur. We treat limits in which four bodies form a cluster of zero potential energy by expanding the potential, which is constant along the curve, at a place. This excludes, at every positive mass, one of the two diagrams in which such clusters occur, and part of the other. The same expansion excludes one further diagram at every positive mass. What remains is an exact analysis, by computer algebra, of the sets of mass conditions that can hold together at positive masses. Exact rational certificates show that the balance fails under each of them, except on a few one-parameter families of masses, which we treat separately. On the rays through $(1,4,4,4,4)$ and $(1,1,4,4,4)$ the certificates do not apply. On the first ray they cannot apply: there the complex equations have a continuum of solutions, as Albouy and Kaloshin observed. On these rays we count the real central configurations: there are 306 and 294 up to orientation-preserving similarity. The certificates, the programs that check them and a proof of the theorem in the Lean proof assistant are available.",
@@ -669,23 +651,6 @@
    "title": "Refinements on the Restriction and Kakeya problems range in $\\mathbb{R}^4$"
   },
   {
-   "abstract": "Combining local boundary analysis, algebraic curves and the computational statements specified in the appendix, we prove that the planar Newtonian five-body problem has finitely many central configurations up to rotation, translation and scaling for every choice of positive masses. This gives the five-body statement of Smale's sixth problem. We use the singular-sequence classification of Albouy and Kaloshin and resolve the corresponding boundary equations through weighted blow-up charts, rank calculations and local compatibility conditions. For the two remaining diagrams, we prove that the product $Δ$ of all squared mutual distances vanishes. On a hypothetical solution curve containing a positive arc, a pole of a four-product therefore gives a zero of $Δ$. A pole of $Δ$ elsewhere on the completed curve, together with $Δ^4=\\prod_{i<j}p_{ij}$, then contradicts the same local vanishing result. The computational statements for Diagrams~2, 3 and~6 involve exact algebra, interval arithmetic and ball arithmetic.",
-   "batch_id": "msgbatch_017WzvGR42zdtBqArQrf4mBN",
-   "comments": "89 pages. The initial version of this paper was submitted to arXiv on October 5, 2026 (submission ID: 8179056). Shortly thereafter, arXiv:2610.13100 and arXiv.2610.28168 appeared reporting identical results",
-   "paper_id": "arxiv:2610.16107",
-   "problem_id": "P2121",
-   "reading": {
-    "conditional": false,
-    "quote": "we prove that the planar Newtonian five-body problem has finitely many central configurations up to rotation, translation and scaling for every choice of positive masses",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Finiteness of planar central configurations of five bodies for all positive masses: On Smale's sixth problem"
-  },
-  {
    "abstract": "We develop a computer-assisted approach to Krzyż's conjecture based on validated elimination of the masses in an extremal Herglotz representation. The entropy theorem of Lei and Zhang, together with the Agler--McCarthy reduction, leaves only extremals with fewer than $n$ atoms to exclude. In the critical stratum with $n-1$ atoms, the first-order conditions are linear in the masses. Validated local inversion reduces the regular search to $n$ outer parameters, with a rank-free fallback at singular configurations. This gives a proof of the sixth-coefficient conjecture, including its equality statement; the critical-stratum computation takes 8.2 minutes on an M4 Pro. We also obtain an independent proof for the seventh coefficient, recently established by Xie. The computational exclusions use explicit rounding-error bounds, and the equality cases follow analytically.",
    "batch_id": null,
    "comments": "18 pages",
@@ -711,7 +676,7 @@
   },
   {
    "abstract": "We establish two quantitative results concerning additive decompositions of the set $\\mathbb{P}$ of primes. First, we prove that, if $A,B\\subseteq\\mathbb N$ have at least two elements and $A+B$ differs from the primes by only finitely many elements, then $$ \\frac{\\sqrt{x}}{\\log x}\\ll A(x),B(x) \\ll \\sqrt{x}. $$ Second, we show that, if $k\\ge 3$ and $A_1,\\ldots,A_k\\subseteq\\mathbb N$ have at least two elements each, then $$ \\bigl((A_1+\\cdots+A_k)\\mathbin{\\bigtriangleup}\\mathbb P\\bigr)(x)\\gg \\left(\\frac{x}{\\log x}\\right)^{1-1/k}. $$ The proofs use Montgomery's large sieve, Gallagher's larger sieve, a mean-value argument for a certain multiplicative function, and a submultiplicative sumset inequality.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01DbucqHNjEjMSwyiZzYBo6p",
    "comments": "The lower bound in the second result has been improved",
    "paper_id": "arxiv:2610.15758",
    "problem_id": "P431",
@@ -720,23 +685,6 @@
    "rule": "name",
    "stage": "read",
    "title": "On the inverse Goldbach problem"
-  },
-  {
-   "abstract": "We prove the Erdős matching conjecture for every fixed $k\\ge3$, all sufficiently large $s$, and every $n\\ge k(s+1)$. In this range, the maximum number of edges in an $n$-vertex $k$-uniform hypergraph containing no $s+1$ pairwise disjoint edges is \\[ \\max\\left\\{ \\binom{k(s+1)-1}{k}, \\binom nk-\\binom{n-s}{k} \\right\\}, \\] and every extremal family consists either of all $k$-sets meeting a fixed $s$-set or of all $k$-sets contained in a fixed $(k(s+1)-1)$-set. We also establish uniform cover--clique stability across the transition between these two constructions. The proof is driven by the resolution of a conjecture of Łuczak, Mieczkowska and Šileikis on the maximum tail probability of sums of nonnegative independent and identically distributed random variables. Specifically, for every integer $k\\ge1$ and every real $0\\le x\\le1/k$, we prove \\[ \\sup_{\\mathbb{E} X_1\\le x}\\Pr(X_1+\\cdots+X_k\\ge1) =\\max\\{1-(1-x)^k,(kx)^k\\}, \\] where the supremum is taken over all nonnegative i.i.d. random variables $X_1,\\ldots,X_k$. We also determine the supremum and characterize all maximizing Borel distributions for every $k\\ge1$ and $x\\ge0$.",
-   "batch_id": "msgbatch_017WzvGR42zdtBqArQrf4mBN",
-   "comments": "",
-   "paper_id": "arxiv:2610.16203",
-   "problem_id": "P1020",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the Erdős matching conjecture for every fixed $k\\ge3$, all sufficiently large $s$, and every $n\\ge k(s+1)$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A Proof of the Erdős Matching Conjecture for Large Matchings via Sharp Tail Probability for Sums of i.i.d. Nonnegative Random Variables"
   }
  ],
  "seen": {
