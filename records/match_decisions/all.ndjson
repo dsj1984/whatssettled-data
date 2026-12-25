@@ -20,7 +20,6 @@
 {"id":"m_5bf5621fbd3a596f","left_ref":"open-quantum:M13","right_ref":"S5547","score":0,"signals_json":{"signals":[]},"state":"same","decided_by":null,"decided_at":"2026-12-24T00:00:00Z"}
 {"id":"m_622587302ab216c6","left_ref":"chronontology:CQcO5PKvJMk2","right_ref":"S19817","score":0.5,"signals_json":{"queued_at":"2026-12-25T01:39:31.570Z","signals":["same_title","similar_title"]},"state":"queued","decided_by":null,"decided_at":null}
 {"id":"m_62eb25eedec59963","left_ref":"busy-beaver:6-2","right_ref":"S5816","score":0,"signals_json":{"signals":[]},"state":"same","decided_by":null,"decided_at":"2026-12-25T00:00:00Z"}
-{"id":"m_63c1afcef5713d82","left_ref":"smithsonian-volcanoes:344020","right_ref":"S37788","score":0.5,"signals_json":{"queued_at":"2026-12-25T01:19:15.424Z","signals":["same_title","similar_title"]},"state":"queued","decided_by":null,"decided_at":null}
 {"id":"m_667209eae227ae19","left_ref":"qiqcop:op_37f7b003ec78a028","right_ref":"S3637","score":0,"signals_json":{"signals":[]},"state":"same","decided_by":null,"decided_at":"2026-12-24T00:00:00Z"}
 {"id":"m_6c8a88d5230075ae","left_ref":"left-to-solve:arxiv-2410.04024","right_ref":"S3694","score":0.75,"signals_json":{"queued_at":"2026-12-25T01:39:31.570Z","signals":["same_title","similar_title","shared_reference"]},"state":"queued","decided_by":null,"decided_at":null}
 {"id":"m_6ccd8ce17183855f","left_ref":"left-to-solve:oeis-a108306","right_ref":"S4544","score":0.65,"signals_json":{"queued_at":"2026-12-25T01:39:31.570Z","signals":["same_title","similar_title","shared_oeis"]},"state":"queued","decided_by":null,"decided_at":null}
@@ -50,3 +49,4 @@
 {"id":"m_f4a235c5e7f08074","left_ref":"left-to-solve:Erdos329.exists_sidon_pos_density","right_ref":"S947","score":0.5,"signals_json":{"queued_at":"2026-12-24T01:06:19.405Z","signals":["same_title","similar_title"]},"state":"queued","decided_by":null,"decided_at":null}
 {"id":"m_fb461c37fcc8ed90","left_ref":"busy-beaver:5-2","right_ref":"S5815","score":0,"signals_json":{"signals":[]},"state":"same","decided_by":null,"decided_at":"2026-12-25T00:00:00Z"}
 {"id":"m_fb7f5b76cce712d8","left_ref":"solved-conjectures:poincare-conjecture","right_ref":"S4499","score":0,"signals_json":{"signals":[]},"state":"same","decided_by":null,"decided_at":"2026-12-24T00:00:00Z"}
+{"id":"m_fbb027cb023634d1","left_ref":"exoplanet-eu:KIC 6756669 b","right_ref":"S27504","score":0.5,"signals_json":{"queued_at":"2026-12-25T01:52:28.499Z","signals":["same_title","similar_title"]},"state":"queued","decided_by":null,"decided_at":null}

@@ -245,8 +245,19 @@
   {
    "id": "msgbatch_01VxzxwQEMkcmpG3JPpXERdt",
    "reserved_usd": 0.1625514,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-25T01:53:08.197Z",
+    "input_tokens": 10641,
+    "output_tokens": 247,
+    "usd": 0.023752
+   },
    "submitted_at": "2026-12-25T01:40:29.402Z"
+  },
+  {
+   "id": "msgbatch_011Y8r4MZ4BP68AvpbcGUD5j",
+   "reserved_usd": 0.10615440000000001,
+   "settled": null,
+   "submitted_at": "2026-12-25T01:53:21.666Z"
   }
  ],
  "cursors": {
@@ -555,7 +566,7 @@
   },
   {
    "abstract": "We construct a sentence of $L_{ω_1,ω}$ having exactly $\\aleph_1$ many countable models up to isomorphism, but no perfect set of non-isomorphic models. This disproves Vaught's conjecture for infinitary logic. The construction follows a framework devised by Robin Knight, and the proof has been formally verified in Lean.",
-   "batch_id": null,
+   "batch_id": "msgbatch_011Y8r4MZ4BP68AvpbcGUD5j",
    "comments": "26 pages",
    "paper_id": "arxiv:2610.15217",
    "problem_id": "P2371",
@@ -567,32 +578,20 @@
   },
   {
    "abstract": "For a finite simple graph $G$, let $ν(G)$ be the maximum number of pairwise edge disjoint triangles and $τ(G)$ the minimum number of edges meeting every triangle. Tuza conjectured in 1981 that every such $G$ satisfies $τ(G) \\le 2 ν(G).$ We prove the conjecture for the class of graphs with $Δ\\le10.$",
-   "batch_id": "msgbatch_01VxzxwQEMkcmpG3JPpXERdt",
+   "batch_id": "msgbatch_011Y8r4MZ4BP68AvpbcGUD5j",
    "comments": "18 pages. Code and computational verification: https://github.com/Amkan2026/tuza-degree-ten",
    "paper_id": "arxiv:2610.15269",
    "problem_id": "P2367",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Tuza's Conjecture for Graphs of Maximum Degree at Most 10"
-  },
-  {
-   "abstract": "For a graph $G$, let $ν(G)$ denote the maximum number of pairwise edge-disjoint triangles and let $τ(G)$ denote the minimum number of edges meeting every triangle. Tuza's conjecture asserts that $τ(G)\\le 2ν(G)$ for every graph $G$. We first note that Tuza's conjecture is equivalent to the following statement: for every fixed $c\\ge 0$, if $G$ is a sufficiently large $n$-vertex graph with $e(G)\\ge n^2/4-cn$, then $τ(G)\\le 2ν(G)$. In this paper, we prove this statement for every $c<2$.",
-   "batch_id": "msgbatch_01VxzxwQEMkcmpG3JPpXERdt",
-   "comments": "",
-   "paper_id": "arxiv:2610.15539",
-   "problem_id": "P2367",
    "reading": {
     "conditional": false,
-    "quote": "In this paper, we prove this statement for every $c<2$.",
+    "quote": "We prove the conjecture for the class of graphs with $Δ\\le10.$",
     "statement_ids": [],
     "verdict": "partial"
    },
    "retried": false,
    "rule": "name",
    "stage": "check",
-   "title": "Tuza's Conjecture under an Edge-Count Condition"
+   "title": "Tuza's Conjecture for Graphs of Maximum Degree at Most 10"
   },
   {
    "abstract": "Jin, Milojević, Tomon and Zhang established a powerful recursive estimate relating the positive eigenvalues of a graph whose least eigenvalue is small in absolute value. We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem. Recent results of Janzer, Tomon and Yip allow us to directly transfer least eigenvalue estimates to the corresponding surplus estimates. Using these tools, we fully resolve a conjecture of Räty, Sudakov and Tomon. We show that, for an $n$-vertex graph $G$ with least eigenvalue $λ_n$ and surplus $\\operatorname{sp}(G)$, if $G$ is $ε$-far from all disjoint unions of cliques, then $|λ_n|\\geq Ω_ε(n^{1/4})$ and $\\operatorname{sp}(G)\\geq Ω_ε(n^{5/4})$. Furthermore, we show that when $G$ is $n^{-o(1)}$-far from all disjoint unions of cliques, we have $|λ_n|\\geq n^{1/4 - o(1)}$ and $\\operatorname{sp}(G)\\geq n^{5/4 - o(1)}$. Finally, we show that the surplus of a $K_t$-free graph with $m$ edges is at least $m^{0.614 - o(1)}$ as $m$ tends to infinity.",
@@ -677,23 +676,6 @@
    "rule": "name",
    "stage": "read",
    "title": "When the BSD Real Period Remembers Elliptic Curves over $\\mathbb{Q}$"
-  },
-  {
-   "abstract": "We establish two quantitative results concerning additive decompositions of the set $\\mathbb{P}$ of primes. First, we prove that, if $A,B\\subseteq\\mathbb N$ have at least two elements and $A+B$ differs from the primes by only finitely many elements, then $$ \\frac{\\sqrt{x}}{\\log x}\\ll A(x),B(x) \\ll \\sqrt{x}. $$ Second, we show that, if $k\\ge 3$ and $A_1,\\ldots,A_k\\subseteq\\mathbb N$ have at least two elements each, then $$ \\bigl((A_1+\\cdots+A_k)\\mathbin{\\bigtriangleup}\\mathbb P\\bigr)(x)\\gg \\left(\\frac{x}{\\log x}\\right)^{1-1/k}. $$ The proofs use Montgomery's large sieve, Gallagher's larger sieve, a mean-value argument for a certain multiplicative function, and a submultiplicative sumset inequality.",
-   "batch_id": "msgbatch_01VxzxwQEMkcmpG3JPpXERdt",
-   "comments": "The lower bound in the second result has been improved",
-   "paper_id": "arxiv:2610.15758",
-   "problem_id": "P431",
-   "reading": {
-    "conditional": false,
-    "quote": "if $A,B\\subseteq\\mathbb N$ have at least two elements and $A+B$ differs from the primes by only finitely many elements, then $$ \\frac{\\sqrt{x}}{\\log x}\\ll A(x),B(x) \\ll \\sqrt{x}. $$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "On the inverse Goldbach problem"
   }
  ],
  "seen": {

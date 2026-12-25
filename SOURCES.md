@@ -131,7 +131,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://exoplanet.eu/home/>
 - **License:** CC-BY-4.0. Only names, statuses and a few values are stored. Checked 2026-12-24
 - **Terms:** <https://exoplanet.eu/readme/>
-- **Kept here:** title, status, names, keys, star, period_days, method, year, published
+- **Kept here:** title, status, too_heavy, names, keys, star, period_days, method, year, published
 
 ## Wikipedia’s pages on famous problem lists
 
