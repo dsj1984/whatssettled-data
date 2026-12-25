@@ -58,6 +58,11 @@
 {"id":"business/organizational-behavior-and-human-resource-management","parent_id":"business","name":"Organizational Behavior and Human Resource Management","scheme_code":null,"openalex_id":"subfields/1407","tier":"empirical"}
 {"id":"business/strategy-and-management","parent_id":"business","name":"Strategy and Management","scheme_code":null,"openalex_id":"subfields/1408","tier":"empirical"}
 {"id":"business/tourism-leisure-and-hospitality-management","parent_id":"business","name":"Tourism, Leisure and Hospitality Management","scheme_code":null,"openalex_id":"subfields/1409","tier":"empirical"}
+{"id":"chemical-engineering","parent_id":null,"name":"Chemical engineering","scheme_code":null,"openalex_id":"fields/15","tier":"empirical"}
+{"id":"chemical-engineering/catalysis","parent_id":"chemical-engineering","name":"Catalysis","scheme_code":null,"openalex_id":"subfields/1503","tier":"empirical"}
+{"id":"chemical-engineering/filtration-and-separation","parent_id":"chemical-engineering","name":"Filtration and Separation","scheme_code":null,"openalex_id":"subfields/1506","tier":"empirical"}
+{"id":"chemical-engineering/fluid-flow-and-transfer-processes","parent_id":"chemical-engineering","name":"Fluid Flow and Transfer Processes","scheme_code":null,"openalex_id":"subfields/1507","tier":"empirical"}
+{"id":"chemical-engineering/process-chemistry-and-technology","parent_id":"chemical-engineering","name":"Process Chemistry and Technology","scheme_code":null,"openalex_id":"subfields/1508","tier":"empirical"}
 {"id":"chemistry","parent_id":null,"name":"Chemistry","scheme_code":null,"openalex_id":"fields/16","tier":"empirical"}
 {"id":"chemistry/analytical-chemistry","parent_id":"chemistry","name":"Analytical Chemistry","scheme_code":null,"openalex_id":"subfields/1602","tier":"empirical"}
 {"id":"chemistry/electrochemistry","parent_id":"chemistry","name":"Electrochemistry","scheme_code":null,"openalex_id":"subfields/1603","tier":"empirical"}
@@ -88,6 +93,7 @@
 {"id":"earth-science","parent_id":null,"name":"Earth and planetary science","scheme_code":null,"openalex_id":"fields/19","tier":"empirical"}
 {"id":"earth-science/atmospheric-science","parent_id":"earth-science","name":"Atmospheric Science","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
 {"id":"earth-science/earth-surface-processes","parent_id":"earth-science","name":"Earth-Surface Processes","scheme_code":null,"openalex_id":"subfields/1904","tier":"empirical"}
+{"id":"earth-science/geochemistry-and-petrology","parent_id":"earth-science","name":"Geochemistry and Petrology","scheme_code":null,"openalex_id":"subfields/1906","tier":"empirical"}
 {"id":"earth-science/geology","parent_id":"earth-science","name":"Geology","scheme_code":null,"openalex_id":"subfields/1907","tier":"empirical"}
 {"id":"earth-science/geophysics","parent_id":"earth-science","name":"Geophysics","scheme_code":null,"openalex_id":"subfields/1908","tier":"empirical"}
 {"id":"earth-science/oceanography","parent_id":"earth-science","name":"Oceanography","scheme_code":null,"openalex_id":"subfields/1910","tier":"empirical"}
@@ -147,9 +153,14 @@
 {"id":"linguistics/language-families","parent_id":"linguistics","name":"Language families","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"linguistics/writing-systems","parent_id":"linguistics","name":"Writing systems","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"materials","parent_id":null,"name":"Materials science","scheme_code":null,"openalex_id":"fields/25","tier":"empirical"}
+{"id":"materials/biomaterials","parent_id":"materials","name":"Biomaterials","scheme_code":null,"openalex_id":"subfields/2502","tier":"empirical"}
+{"id":"materials/ceramics-and-composites","parent_id":"materials","name":"Ceramics and Composites","scheme_code":null,"openalex_id":"subfields/2503","tier":"empirical"}
 {"id":"materials/electronic-optical-and-magnetic-materials","parent_id":"materials","name":"Electronic, Optical and Magnetic Materials","scheme_code":null,"openalex_id":"subfields/2504","tier":"empirical"}
+{"id":"materials/general-materials-science","parent_id":"materials","name":"General Materials Science","scheme_code":null,"openalex_id":"subfields/2500","tier":"empirical"}
 {"id":"materials/materials-chemistry","parent_id":"materials","name":"Materials Chemistry","scheme_code":null,"openalex_id":"subfields/2505","tier":"empirical"}
+{"id":"materials/metals-and-alloys","parent_id":"materials","name":"Metals and Alloys","scheme_code":null,"openalex_id":"subfields/2506","tier":"empirical"}
 {"id":"materials/polymers-and-plastics","parent_id":"materials","name":"Polymers and Plastics","scheme_code":null,"openalex_id":"subfields/2507","tier":"empirical"}
+{"id":"materials/surfaces-coatings-and-films","parent_id":"materials","name":"Surfaces, Coatings and Films","scheme_code":null,"openalex_id":"subfields/2508","tier":"empirical"}
 {"id":"mathematics","parent_id":null,"name":"Mathematics","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"mathematics/abstract-harmonic-analysis","parent_id":"mathematics","name":"Abstract harmonic analysis","scheme_code":"43","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/algebraic-geometry","parent_id":"mathematics","name":"Algebraic geometry","scheme_code":"14","openalex_id":null,"tier":"formal"}

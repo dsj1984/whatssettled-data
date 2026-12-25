@@ -47,6 +47,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://wiki.bbchallenge.org/wiki/Main_Page>
 - **Kept here:** title, states, symbols, holdouts
 
+## Wikipedia’s chemistry lists
+
+- **Credit:** Wikipedia contributors, its lists of misidentified elements and of molecules in space
+- **Home:** <https://en.wikipedia.org/wiki/List_of_misidentified_chemical_elements>
+- **License:** CC-BY-SA-4.0. Facts only: names, years, people and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list, year, claimed_by, really, formula
+
+## Open questions in papers on chemistry
+
+- **Credit:** The authors of each paper, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets are ours, and so is a subject before a colon. References are left out of quotes. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
+
 ## ChronOntology
 
 - **Credit:** ChronOntology, German Archaeological Institute (DAI)
