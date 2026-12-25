@@ -565,7 +565,7 @@
 {"id":"S18297","problem_id":"P14132","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18301","problem_id":"P14136","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18316","problem_id":"P14151","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1833","problem_id":"P638","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S1833","problem_id":"P638","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18345","problem_id":"P14180","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18376","problem_id":"P14211","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18387","problem_id":"P14222","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -3935,9 +3935,35 @@
 {"id":"S67851","problem_id":"P63686","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S67858","problem_id":"P63693","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S67880","problem_id":"P63715","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S67883","problem_id":"P675","role":"variant","label":"Variant: sums Of Two Squares prime dvd shift","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S67908","problem_id":"P63738","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S6791","problem_id":"P2626","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S67915","problem_id":"P63745","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S67925","problem_id":"P63755","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S67948","problem_id":"P63778","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S67998","problem_id":"P63828","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68036","problem_id":"P63866","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68054","problem_id":"P63884","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68075","problem_id":"P63905","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68084","problem_id":"P63914","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68098","problem_id":"P63928","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68123","problem_id":"P63953","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68139","problem_id":"P63969","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68156","problem_id":"P63986","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68161","problem_id":"P63991","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68167","problem_id":"P63997","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68168","problem_id":"P63998","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68183","problem_id":"P64013","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68194","problem_id":"P64024","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68204","problem_id":"P64034","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68207","problem_id":"P64037","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68217","problem_id":"P64047","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S6825","problem_id":"P2660","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68253","problem_id":"P64083","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68268","problem_id":"P64098","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S6827","problem_id":"P2662","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68286","problem_id":"P64116","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S68294","problem_id":"P64124","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S6850","problem_id":"P2685","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S6901","problem_id":"P2736","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S6914","problem_id":"P2749","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}

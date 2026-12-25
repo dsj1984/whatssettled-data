@@ -109,6 +109,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, section
 
+## Research needs of the US Department of Energy
+
+- **Credit:** Office of Basic Energy Sciences, US Department of Energy
+- **Home:** <https://science.osti.gov/bes/Community-Resources/Reports>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
+- **Terms:** <https://www.energy.gov/web-policies>
+- **Kept here:** title, report, subfield, topic, year
+
 ## Epoch AI benchmark runs
 
 - **Credit:** Epoch AI, “Capabilities & benchmarking”, epoch.ai/benchmarks
@@ -278,6 +286,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Free to use with an acknowledgement. Only names, statuses, a few measured values and references are stored. Checked 2026-12-24
 - **Terms:** <https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html>
 - **Kept here:** title, status, names, star, period_days, method, facility, year, papers, discovery, refutations
+
+## NASA's list of missing space technology
+
+- **Credit:** 2026 Civil Space Shortfalls, NASA Space Technology Mission Directorate
+- **Home:** <https://www.nasa.gov/spacetechpriorities/>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
+- **Terms:** <https://www.nasa.gov/nasa-brand-center/images-and-media/>
+- **Kept here:** title, released, shortfall
 
 ## Fifth US National Climate Assessment
 

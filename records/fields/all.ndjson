@@ -67,8 +67,20 @@
 {"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
 {"id":"economics/finance","parent_id":"economics","name":"Finance","scheme_code":null,"openalex_id":"subfields/2003","tier":"empirical"}
 {"id":"economics/general-economics-econometrics-and-finance","parent_id":"economics","name":"General Economics, Econometrics and Finance","scheme_code":null,"openalex_id":"subfields/2000","tier":"empirical"}
+{"id":"energy","parent_id":null,"name":"Energy","scheme_code":null,"openalex_id":"fields/21","tier":"empirical"}
+{"id":"energy/energy-engineering-and-power-technology","parent_id":"energy","name":"Energy Engineering and Power Technology","scheme_code":null,"openalex_id":"subfields/2102","tier":"empirical"}
+{"id":"energy/nuclear-energy-and-engineering","parent_id":"energy","name":"Nuclear Energy and Engineering","scheme_code":null,"openalex_id":"subfields/2104","tier":"empirical"}
+{"id":"energy/renewable-energy-sustainability-and-the-environment","parent_id":"energy","name":"Renewable Energy, Sustainability and the Environment","scheme_code":null,"openalex_id":"subfields/2105","tier":"empirical"}
+{"id":"engineering","parent_id":null,"name":"Engineering","scheme_code":null,"openalex_id":"fields/22","tier":"empirical"}
+{"id":"engineering/aerospace-engineering","parent_id":"engineering","name":"Aerospace Engineering","scheme_code":null,"openalex_id":"subfields/2202","tier":"empirical"}
+{"id":"engineering/civil-and-structural-engineering","parent_id":"engineering","name":"Civil and Structural Engineering","scheme_code":null,"openalex_id":"subfields/2205","tier":"empirical"}
+{"id":"engineering/electrical-and-electronic-engineering","parent_id":"engineering","name":"Electrical and Electronic Engineering","scheme_code":null,"openalex_id":"subfields/2208","tier":"empirical"}
+{"id":"engineering/industrial-and-manufacturing-engineering","parent_id":"engineering","name":"Industrial and Manufacturing Engineering","scheme_code":null,"openalex_id":"subfields/2209","tier":"empirical"}
+{"id":"engineering/media-technology","parent_id":"engineering","name":"Media Technology","scheme_code":null,"openalex_id":"subfields/2214","tier":"empirical"}
+{"id":"engineering/safety-risk-reliability-and-quality","parent_id":"engineering","name":"Safety, Risk, Reliability and Quality","scheme_code":null,"openalex_id":"subfields/2213","tier":"empirical"}
 {"id":"environment","parent_id":null,"name":"Environmental science","scheme_code":null,"openalex_id":"fields/23","tier":"empirical"}
 {"id":"environment/ecology","parent_id":"environment","name":"Ecology","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
+{"id":"environment/environmental-chemistry","parent_id":"environment","name":"Environmental Chemistry","scheme_code":null,"openalex_id":"subfields/2304","tier":"empirical"}
 {"id":"environment/global-and-planetary-change","parent_id":"environment","name":"Global and Planetary Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
 {"id":"environment/management-monitoring-policy-and-law","parent_id":"environment","name":"Management, Monitoring, Policy and Law","scheme_code":null,"openalex_id":"subfields/2308","tier":"empirical"}
 {"id":"environment/nature-and-landscape-conservation","parent_id":"environment","name":"Nature and Landscape Conservation","scheme_code":null,"openalex_id":"subfields/2309","tier":"empirical"}
@@ -86,7 +98,9 @@
 {"id":"immunology-and-microbiology/parasitology","parent_id":"immunology-and-microbiology","name":"Parasitology","scheme_code":null,"openalex_id":"subfields/2405","tier":"empirical"}
 {"id":"immunology-and-microbiology/virology","parent_id":"immunology-and-microbiology","name":"Virology","scheme_code":null,"openalex_id":"subfields/2406","tier":"empirical"}
 {"id":"materials","parent_id":null,"name":"Materials science","scheme_code":null,"openalex_id":"fields/25","tier":"empirical"}
+{"id":"materials/electronic-optical-and-magnetic-materials","parent_id":"materials","name":"Electronic, Optical and Magnetic Materials","scheme_code":null,"openalex_id":"subfields/2504","tier":"empirical"}
 {"id":"materials/materials-chemistry","parent_id":"materials","name":"Materials Chemistry","scheme_code":null,"openalex_id":"subfields/2505","tier":"empirical"}
+{"id":"materials/polymers-and-plastics","parent_id":"materials","name":"Polymers and Plastics","scheme_code":null,"openalex_id":"subfields/2507","tier":"empirical"}
 {"id":"mathematics","parent_id":null,"name":"Mathematics","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"mathematics/abstract-harmonic-analysis","parent_id":"mathematics","name":"Abstract harmonic analysis","scheme_code":"43","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/algebraic-geometry","parent_id":"mathematics","name":"Algebraic geometry","scheme_code":"14","openalex_id":null,"tier":"formal"}
