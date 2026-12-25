@@ -542,6 +542,126 @@
     "usd": 0.04364
    },
    "submitted_at": "2026-12-24T18:34:04.152Z"
+  },
+  {
+   "id": "msgbatch_01EQZUVQxvbYBeTUC9wPEscB",
+   "reserved_usd": 2.5064358,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:00:30.012Z",
+    "input_tokens": 124054,
+    "output_tokens": 16876,
+    "usd": 0.41686799999999996
+   },
+   "submitted_at": "2026-12-25T17:58:28.046Z"
+  },
+  {
+   "id": "msgbatch_01T25LhiNQ2t46b5AzB3Nzco",
+   "reserved_usd": 2.5261698000000004,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:02:32.216Z",
+    "input_tokens": 122490,
+    "output_tokens": 12325,
+    "usd": 0.36823
+   },
+   "submitted_at": "2026-12-25T18:00:30.321Z"
+  },
+  {
+   "id": "msgbatch_014xbt2kPg5vPzUdNRG7j99e",
+   "reserved_usd": 1.8971304,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:03:33.781Z",
+    "input_tokens": 98440,
+    "output_tokens": 12522,
+    "usd": 0.32210000000000005
+   },
+   "submitted_at": "2026-12-25T18:02:32.575Z"
+  },
+  {
+   "id": "msgbatch_01Wc5n2xNDoWZ5yzCHtZU7zw",
+   "reserved_usd": 1.8736894000000002,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:05:36.011Z",
+    "input_tokens": 86339,
+    "output_tokens": 7513,
+    "usd": 0.24780799999999997
+   },
+   "submitted_at": "2026-12-25T18:03:34.081Z"
+  },
+  {
+   "id": "msgbatch_019xzyKkUA5ShsncfzfurqPc",
+   "reserved_usd": 0.41885140000000004,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:07:38.126Z",
+    "input_tokens": 20648,
+    "output_tokens": 2623,
+    "usd": 0.067526
+   },
+   "submitted_at": "2026-12-25T18:05:36.319Z"
+  },
+  {
+   "id": "msgbatch_0147a2m9r4JwLpNnp4Bu7cx7",
+   "reserved_usd": 0.2125904,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:09:40.222Z",
+    "input_tokens": 10893,
+    "output_tokens": 880,
+    "usd": 0.030586
+   },
+   "submitted_at": "2026-12-25T18:07:38.419Z"
+  },
+  {
+   "id": "msgbatch_01HTRmvn8moYpBcT5f3x72YK",
+   "reserved_usd": 0.21110980000000001,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:10:44.137Z",
+    "input_tokens": 10769,
+    "output_tokens": 1056,
+    "usd": 0.032098
+   },
+   "submitted_at": "2026-12-25T18:09:42.958Z"
+  },
+  {
+   "id": "msgbatch_01SPVVBAYTiUCzSajq1TQiAU",
+   "reserved_usd": 0.2128016,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:12:46.213Z",
+    "input_tokens": 10579,
+    "output_tokens": 1243,
+    "usd": 0.033588
+   },
+   "submitted_at": "2026-12-25T18:10:44.479Z"
+  },
+  {
+   "id": "msgbatch_01GLwaQwPwaa5WuxKWLJfKQ5",
+   "reserved_usd": 0.2164712,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:14:48.299Z",
+    "input_tokens": 12404,
+    "output_tokens": 1775,
+    "usd": 0.042558
+   },
+   "submitted_at": "2026-12-25T18:12:46.535Z"
+  },
+  {
+   "id": "msgbatch_01LsFL7A9qdtLhnms8Q77xev",
+   "reserved_usd": 0.21279060000000002,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-25T18:16:50.334Z",
+    "input_tokens": 10578,
+    "output_tokens": 818,
+    "usd": 0.029336
+   },
+   "submitted_at": "2026-12-25T18:14:48.587Z"
   }
  ],
  "dropped": [
@@ -688,6 +808,18 @@
     "unsupported_fact: \"Mathematicians study it because it asks a basic question about independence, an idea shared by geometry and the algebra of vectors.\" This states a motive for why mathematicians study the problem, but neither cited entry gives one. Wikipedia and the formal file only state the conjecture, its triangle and vector versions, partial results and related problems. Drop the causal claim and say only what is supported, for example that the question concerns independence, which appears both for points in the plane (non-degenerate triangles) and for vectors."
    ],
    "usd": 0.203126
+  },
+  {
+   "at": "2026-12-25T18:09:40.223Z",
+   "based_on": [
+    "S29836.v1"
+   ],
+   "problem_id": "P25671",
+   "prompt_version": "fields-4cca6481",
+   "reasons": [
+    "status_leak: \"People study this question to understand early English settlement in North America.\" The present tense says that work on the question is going on, which could become false. The cited Wikipedia entry also does not say that people study the question now or give this as their motive. It only reports past investigations by the Jamestown colonists and renewed interest after Bancroft's 1834 account. Reword without claiming current study, for example: 'The question is about an early chapter of English settlement in North America.'"
+   ],
+   "usd": 0.21534199999999998
   }
  ],
  "items": [],
@@ -4560,6 +4692,402 @@
    "notes": [],
    "pack_sha256": "911910bf5c1ebe7f492cc7ad8e503712c5e864635c08bf1f62737b526925618b",
    "usd": 0.053196
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "347b25b015265bf7585c384cc5df8285345c4a03d21d5ae08214dca3a6a9fe8d",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Plasma_(physics)"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392756051",
+     "sha256": "9468f9c8818552c3e3eaf5e2ee14780771182f17e5ebf60e01bafad75f543b80",
+     "title": "Wikipedia: Fusion power",
+     "url": "https://en.wikipedia.org/wiki/Fusion_power"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392931098",
+     "sha256": "0cd0d4d5c8ab875ddf6bed5c575561f7bcb5bc6788354e70f65251b356f03f19",
+     "title": "Wikipedia: Nuclear fusion",
+     "url": "https://en.wikipedia.org/wiki/Nuclear_fusion"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1388411580",
+     "sha256": "0d69b57665f52d790cbfc117dabc441c162f68a85e1fff2cd096a5982007d525",
+     "title": "Wikipedia: ITER",
+     "url": "https://en.wikipedia.org/wiki/ITER"
+    }
+   ],
+   "explanation_id": "P25792.en.v1",
+   "notes": [],
+   "pack_sha256": "e38b9aae50b41da7daff11ccac1c6f29498e02eaf24b29ad09ab7926bbc3b395",
+   "usd": 0.083802
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "42b015369a154a4a900c19124fc1ab65e3c38f87ad4bfaae9f77a3ec16a816fe",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2404.09932"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392901057",
+     "sha256": "2b338d9aa383055eaf484416e817627507493f4fb1807c7e97f13e4fab916542",
+     "title": "Wikipedia: Large language model",
+     "url": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1385331435",
+     "sha256": "355c5e87f67675be45838da949efe7c8661fbb6801da14d9605f09871192932b",
+     "title": "Wikipedia: Reasoning model",
+     "url": "https://en.wikipedia.org/wiki/Reasoning_model"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392016786",
+     "sha256": "b966404103a8e94a1ddf948df7de980ed4908627aa75268cd75fb0dcf69dd365",
+     "title": "Wikipedia: Prompt engineering",
+     "url": "https://en.wikipedia.org/wiki/Prompt_engineering"
+    }
+   ],
+   "explanation_id": "P64212.en.v1",
+   "notes": [],
+   "pack_sha256": "b82bd0c4b825d5e0ead64ae1e52da5198b63e6f1e6fb5ee288343abdabf369cb",
+   "usd": 0.069356
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d52d740b2a63997e0f6fb56df60f55422bb3964dbc1697a97829b3321ce18014",
+     "title": "WeatherBench, a test of weather forecasts",
+     "url": "https://sites.research.google/gr/weatherbench/probabilistic-scores/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390669090",
+     "sha256": "774f86af6132b671fc6d512b565b35d883fb7089d6a31bf11d211f9f883c5670",
+     "title": "Wikipedia: Weather forecasting",
+     "url": "https://en.wikipedia.org/wiki/Weather_forecasting"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1390657928",
+     "sha256": "143607d6efa2db535e8246534d80e4288bc27075ee5f3dcaf464fb0daaeb7217",
+     "title": "Wikipedia: Numerical weather prediction",
+     "url": "https://en.wikipedia.org/wiki/Numerical_weather_prediction"
+    }
+   ],
+   "explanation_id": "P81531.en.v1",
+   "notes": [],
+   "pack_sha256": "2fe7ec0f5d173db472abf93f5468d79515c6ff79bd402d7ff1862b337f7ca9e5",
+   "usd": 0.06991800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "685da2f395c36c4822180174349fc8d321a477750ab394b41b78bbffdcc3d903",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Dark_matter"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392984313",
+     "sha256": "b471ac7f736359248f49ff3cf2c07f2c055685055a9e67702bb220a8168679e9",
+     "title": "Wikipedia: Dark matter",
+     "url": "https://en.wikipedia.org/wiki/Dark_matter"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1390736398",
+     "sha256": "a96fe8882ec630129db7c4dbe708ddef7f77e2c20562490c57a50a07b040d134",
+     "title": "Wikipedia: Galaxy rotation curve",
+     "url": "https://en.wikipedia.org/wiki/Galaxy_rotation_curve"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1370773976",
+     "sha256": "1ed839f678aee80955ea188281c382aeb234f41f1e2e91100f021fb16d5c9693",
+     "title": "Wikipedia: Bullet Cluster",
+     "url": "https://en.wikipedia.org/wiki/Bullet_Cluster"
+    }
+   ],
+   "explanation_id": "P25767.en.v1",
+   "notes": [],
+   "pack_sha256": "1cfd35a277cb1b1d86fc6c446b47dd0ab6ed69feed320ae8c88b08dc38a00aa1",
+   "usd": 0.15093199999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "c70783fa582912c8637667c5fcb8b60c604878601b8c32874cee86e31741f47c",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393016570",
+     "sha256": "6ae1bc1447c073efa42e30fc747df1cd3dd3ad05995cb661edd7e6acb9cae90f",
+     "title": "Wikipedia: Voynich manuscript",
+     "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+    }
+   ],
+   "explanation_id": "P25886.en.v1",
+   "notes": [],
+   "pack_sha256": "ce42756642f16ed86495fdbd5e77cdb990e97155345ef19b7aaebad087c80efc",
+   "usd": 0.109648
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "89284c5b1babf40158a4d8d9574150797127e7a6d909ec153a4ef8c306804422",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392745348",
+     "sha256": "06bbc3a48f7585410982cb01d8ffcf80d65152fcfc72ce108b799421990c2c23",
+     "title": "Wikipedia: Abiogenesis",
+     "url": "https://en.wikipedia.org/wiki/Abiogenesis"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1389190961",
+     "sha256": "0c9bdb9131fff7975ffd05ff0a4de579b27ba457d90b0a3f860e356c38d1a11b",
+     "title": "Wikipedia: Hydrothermal vent",
+     "url": "https://en.wikipedia.org/wiki/Hydrothermal_vent"
+    }
+   ],
+   "explanation_id": "P25849.en.v1",
+   "notes": [],
+   "pack_sha256": "fee03bfc0e94ea9053cf2133d4803bd59696ed6d015831f52f8e69cdeeb0d1b3",
+   "usd": 0.132246
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d9f19d6e0be1bf7dbef8a6d50b2957d0eb491cad1bda530f4d26b5b3ac77d1a3",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1387747950",
+     "sha256": "e440712ffc3286db01d278223fc3eed6242212a80ad4af4e40c7a5664366cf42",
+     "title": "Wikipedia: Room-temperature superconductor",
+     "url": "https://en.wikipedia.org/wiki/Room-temperature_superconductor"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1390699964",
+     "sha256": "12e85f50e98f9fbf340111b519a6a07d0a0020597673773dc5e6069b54035e42",
+     "title": "Wikipedia: Superconductivity",
+     "url": "https://en.wikipedia.org/wiki/Superconductivity"
+    }
+   ],
+   "explanation_id": "P25744.en.v1",
+   "notes": [],
+   "pack_sha256": "1417d866ea2b46256114bb1d54771a2b7e12d42144b139adeab00dd82b8908bf",
+   "usd": 0.138402
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "7ac2acecbba60c6228e654fcda9c25ddc7fe772b66d11fb02baf34501e7668ff",
+     "title": "Wikipedia’s list of proposed language families",
+     "url": "https://en.wikipedia.org/wiki/List_of_proposed_language_families"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392488449",
+     "sha256": "e4931ce84226ae1295eca69573d539c737888c80ebd646c13220c212a10d0f52",
+     "title": "Wikipedia: Altaic languages",
+     "url": "https://en.wikipedia.org/wiki/Altaic_languages"
+    }
+   ],
+   "explanation_id": "P64304.en.v1",
+   "notes": [],
+   "pack_sha256": "16f8b475c7a32f0b82c8e6cb80fbeb9ef62745b83e9d45cc7e55694e20bb1e24",
+   "usd": 0.12271599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a7a6d55bd80a5d33450895d5a70c29a505ffb291a93aff723df38803c5fc2490",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_economics"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1333106110",
+     "sha256": "b6473801a11e532e491c5b8a1cda51f56a25b6bf18ae56a413d6dbefc5cf92fe",
+     "title": "Wikipedia: Dividend puzzle",
+     "url": "https://en.wikipedia.org/wiki/Dividend_puzzle"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1391109259",
+     "sha256": "975adb58f4a378e6719ed6b88974e48698fdc07e3c5bfa52d2c77363471a7a4e",
+     "title": "Wikipedia: Dividend",
+     "url": "https://en.wikipedia.org/wiki/Dividend"
+    }
+   ],
+   "explanation_id": "P25634.en.v1",
+   "notes": [],
+   "pack_sha256": "dbe865f87256636569a577e74030a4738adc82de744fa43fba2c4b3b46c1edef",
+   "usd": 0.094166
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "1cdbd5fa72b955d463bc9789fed268e43bf5003b01066cf44e3ec67159b25ebc",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/List_of_philosophical_problems"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1389484044",
+     "sha256": "0f737c6901839fb027ac99b1dbb4080a3258eff7a72ebad31d4c86b89c1a3d17",
+     "title": "Wikipedia: Gettier problem",
+     "url": "https://en.wikipedia.org/wiki/Gettier_problem"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392215965",
+     "sha256": "78361b2cd6ea61ce0e550d4dd1c38708431008dcc153410d1b383f135a839538",
+     "title": "Wikipedia: Epistemology",
+     "url": "https://en.wikipedia.org/wiki/Epistemology"
+    }
+   ],
+   "explanation_id": "P25862.en.v1",
+   "notes": [],
+   "pack_sha256": "ea54efcdc054f66c0659548020fd6c0fec67ba4f12a774cd36c67e4a1723daa9",
+   "usd": 0.114354
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0abb5ad1b61ebd925d837200639f46f54146b2fd4da000279a584eb70296ccea",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1389414881",
+     "sha256": "3e3f73328c406c8dd1567dcb8e9b4267da538f67dec42d4e1edc05c4ea029295",
+     "title": "Wikipedia: Wow! signal",
+     "url": "https://en.wikipedia.org/wiki/Wow!_signal"
+    }
+   ],
+   "explanation_id": "P25870.en.v1",
+   "notes": [],
+   "pack_sha256": "90d24274ef9232cbdbace4c524238454e12a5aa50472125834d646b6d7980928",
+   "usd": 0.15223599999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ab38db64c41a772d432ad590b81bc1f558fdf26b5f99d1ea52bd5c15f139bb7c",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Dark_energy"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392948950",
+     "sha256": "3d22dacb3bf51db8be74c33050135b364eadf651ea575857d6bd7cc007aaa6bf",
+     "title": "Wikipedia: Dark energy",
+     "url": "https://en.wikipedia.org/wiki/Dark_energy"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1382263506",
+     "sha256": "10d16da12b06a86cdbdc6b717e1c77131e2792d85ecb48e76f7d225a6fc2dcd0",
+     "title": "Wikipedia: Accelerating expansion of the universe",
+     "url": "https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe"
+    }
+   ],
+   "explanation_id": "P25652.en.v1",
+   "notes": [],
+   "pack_sha256": "926482da04c0c9686958e1e470229ba4b3abdb50543c58d666aa3b395c328c18",
+   "usd": 0.13757999999999998
   }
  ]
 }
