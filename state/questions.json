@@ -1192,6 +1192,78 @@
     "usd": 0.3120520000000001
    },
    "submitted_at": "2026-12-24T21:04:41.461Z"
+  },
+  {
+   "id": "msgbatch_01Exh2q64QPGWbECbRteiPDA",
+   "reserved_usd": 8.291327,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-25T07:50:33.529Z",
+    "input_tokens": 310336,
+    "output_tokens": 5443,
+    "usd": 0.675102
+   },
+   "submitted_at": "2026-12-25T07:48:31.586Z"
+  },
+  {
+   "id": "msgbatch_016ktBeBamoJmy54gtooGSAN",
+   "reserved_usd": 8.135963000000004,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-25T07:52:35.658Z",
+    "input_tokens": 280930,
+    "output_tokens": 14567,
+    "usd": 0.7075299999999997
+   },
+   "submitted_at": "2026-12-25T07:50:33.897Z"
+  },
+  {
+   "id": "msgbatch_017Xu2FCxpjDHebZQ9T5cjgx",
+   "reserved_usd": 1.0850796000000003,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-25T07:54:37.613Z",
+    "input_tokens": 42155,
+    "output_tokens": 695,
+    "usd": 0.09126000000000001
+   },
+   "submitted_at": "2026-12-25T07:52:35.876Z"
+  },
+  {
+   "id": "msgbatch_01S4cxEeDGpZTgtTd4zyLjBW",
+   "reserved_usd": 0.9833516,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-25T07:56:39.622Z",
+    "input_tokens": 33878,
+    "output_tokens": 1993,
+    "usd": 0.08768600000000001
+   },
+   "submitted_at": "2026-12-25T07:54:37.801Z"
+  },
+  {
+   "id": "msgbatch_01Xpbqt87NMYFxzzgELwQx2k",
+   "reserved_usd": 0.3052456,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-25T07:58:41.396Z",
+    "input_tokens": 11469,
+    "output_tokens": 2086,
+    "usd": 0.043798000000000004
+   },
+   "submitted_at": "2026-12-25T07:56:39.774Z"
+  },
+  {
+   "id": "msgbatch_01K1gDs4YNj2H2JtG37yFyeF",
+   "reserved_usd": 0.07666120000000001,
+   "round": "settled",
+   "settled": {
+    "at": "2026-12-25T08:00:43.239Z",
+    "input_tokens": 2764,
+    "output_tokens": 349,
+    "usd": 0.009018
+   },
+   "submitted_at": "2026-12-25T07:58:41.527Z"
   }
  ],
  "dropped": [
@@ -8819,6 +8891,39 @@
    "reasons": [
     "wrong_statement: The theorem says that in every finite group meeting the conditions, for any Sylow p-subgroup, the specified subgroup is always normal. \"Can one special piece ... look the same\" only asks whether this is possible in some case, which is plainly yes from trivial examples; ask instead whether the piece built this way must always be unchanged.",
     "unclear_question: \"One special piece\", \"a small part of the system\" and \"look the same from every viewpoint within it\" are so vague that a reader could not say what is being built or what is being tested. Say that the piece is a smaller collection of symmetries, built by a fixed recipe from a part tied to an odd prime, and ask whether it always stays the same when rearranged by any symmetry of the whole system."
+   ]
+  },
+  {
+   "at": "2026-12-25T07:58:41.397Z",
+   "based_on": [
+    "S58330.v1"
+   ],
+   "problem_id": "P54165",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the two numbers decide a payment from one player to the other, so a lay reader cannot tell what the game is or what its \"one fair price\" means. Say that the picks set how much one player pays the other, and ask whether there is always a single average payoff that each side can guarantee, or come as close to as they like."
+   ]
+  },
+  {
+   "at": "2026-12-25T07:58:41.397Z",
+   "based_on": [
+    "S58338.v1"
+   ],
+   "problem_id": "P54173",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The formula summing over every arrangement\" does not say what is arranged or what is summed, so a lay reader cannot tell what quantity is supposed to be zero. Say that it is a total of weights, depending on the magnetic field, over all ways the tiny magnets can point up or down, and ask whether that total can vanish only when the field is an imaginary number."
+   ]
+  },
+  {
+   "at": "2026-12-25T07:58:41.397Z",
+   "based_on": [
+    "S58342.v1"
+   ],
+   "problem_id": "P54177",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
    ]
   }
  ],
