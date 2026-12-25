@@ -70,6 +70,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.crystallography.net/cod/robots.txt>
 - **Kept here:** title, authors, elements, entry, formula, journal, status, year
 
+## US Community Preventive Services Task Force
+
+- **Credit:** Community Preventive Services Task Force, all active findings, November 2024
+- **Home:** <https://thecommunityguide.cdc.gov/>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
+- **Terms:** <https://stacks.cdc.gov/collection_community_guide>
+- **Kept here:** title, finding, month, subfield, topic
+
 ## Wikipedia’s list of unsolved problems in computer science
 
 - **Credit:** Wikipedia contributors, “List of unsolved problems in computer science”
@@ -530,6 +538,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://pleiades.stoa.org/credits>
 - **Kept here:** title, description
 
+## Reviews of what works for climate, nature, safety and society
+
+- **Credit:** The authors of 43 reviews, 25 of them in Campbell Systematic Reviews, each named on its page
+- **Home:** <https://www.campbellcollaboration.org/>
+- **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, effect, finding, published, result, review, studies, subfield, topic, word
+
 ## PQShield Signatures Zoo
 
 - **Credit:** PQShield and Thom Wiggers, NIST PQC Signatures Zoo
@@ -593,6 +609,13 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/records/17122148>
 - **Kept here:** title, from, to, certainty, named_in, published
 
+## RTA List of Open Problems
+
+- **Credit:** The RTA List of Open Problems in rewriting, by Dershowitz and Treinen
+- **Home:** <https://www.cs.tau.ac.il/~nachum/rtaloop/>
+- **License:** None stated. No license stated. The question, the mark for solved and links only. Checked 2026-12-25
+- **Kept here:** title, solved
+
 ## Smithsonian Global Volcanism Program
 
 - **Credit:** Volcanoes of the World, Global Volcanism Program, Smithsonian Institution
@@ -648,6 +671,13 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/1000-plus/1000-plus.github.io/blob/main/LICENSE>
 - **Kept here:** title, article, subject, formalized
 
+## TLCA List of Open Problems
+
+- **Credit:** The TLCA List of Open Problems in lambda calculus, University of Turin
+- **Home:** <https://tlca.di.unito.it/opltlca/>
+- **License:** None stated. No license stated. The question, the mark for solved and links only. Checked 2026-12-25
+- **Kept here:** title, solved
+
 ## The Open Problems Project
 
 - **Credit:** The Open Problems Project, by Demaine, Mitchell and O’Rourke
@@ -670,6 +700,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. What proteins do is not read, because much of it is about illness. Checked 2026-12-25
 - **Terms:** <https://www.uniprot.org/help/license>
 - **Kept here:** title, gene, existence, caution
+
+## US Preventive Services Task Force
+
+- **Credit:** U.S. Preventive Services Task Force, published recommendations
+- **Home:** <https://uspstf.ahrq.gov/uspstf/>
+- **License:** None stated. May be reproduced unchanged with credit. We keep the topic, the group, the grade and the date. Checked 2026-12-25
+- **Terms:** <https://uspstf.ahrq.gov/uspstf/recommendation-topics/copyright-notice>
+- **Kept here:** title, topic, group, grade, date, subfield
 
 ## VISTA Enhancer Browser
 
