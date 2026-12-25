@@ -119,11 +119,11 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Research needs of the US Department of Energy
 
-- **Credit:** Office of Basic Energy Sciences, US Department of Energy
-- **Home:** <https://science.osti.gov/bes/Community-Resources/Reports>
+- **Credit:** Office of Science, US Department of Energy
+- **Home:** <https://science.osti.gov>
 - **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
 - **Terms:** <https://www.energy.gov/web-policies>
-- **Kept here:** title, report, subfield, topic, year
+- **Kept here:** title, report, subfield, topic, word, year
 
 ## Epoch AI benchmark runs
 
@@ -197,6 +197,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Copies from:** `flora`
 - **Kept here:** title, descriptions
+
+## Wurzel and Hsu, a record of fusion experiments
+
+- **Credit:** Wurzel and Hsu, “Continuing progress toward fusion energy breakeven and gain as measured against the Lawson criteria”, Physics of Plasmas, 2025
+- **Home:** <https://doi.org/10.1063/5.0297357>
+- **License:** CC-BY-4.0. Checked 2026-12-25
+- **Terms:** <https://doi.org/10.1063/5.0297357>
+- **Kept here:** title, date, experiment, first, gain, published
 
 ## Gene Curation Coalition
 
@@ -587,6 +595,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. What proteins do is not read, because much of it is about illness. Checked 2026-12-25
 - **Terms:** <https://www.uniprot.org/help/license>
 - **Kept here:** title, gene, existence, caution
+
+## WeatherBench, a test of weather forecasts
+
+- **Credit:** WeatherBench, Google Research
+- **Home:** <https://sites.research.google/gr/weatherbench/probabilistic-scores/>
+- **License:** None stated. No license is stated for the scores. Only numbers are stored. Checked 2026-12-25
+- **Terms:** <https://sites.research.google/gr/weatherbench/faq/>
+- **Kept here:** title, ai, physics, scores, year
 
 ## arXiv
 
