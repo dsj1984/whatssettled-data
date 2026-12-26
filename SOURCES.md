@@ -230,9 +230,9 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/quacktheplanet/crypto-status/blob/main/LICENSE>
 - **Kept here:** title, algorithm, aliases, use, publisher, positions, quantum_vulnerable
 
-## Wikipedia’s lists on philosophy, music, books and art
+## Wikipedia’s lists on philosophy, religion, music, books and art
 
-- **Credit:** Wikipedia contributors, its categories of philosophical problems and of doubtful, forged and lost works
+- **Credit:** Wikipedia contributors, its categories of philosophical problems, of religious hoaxes and of doubtful, forged and lost works
 - **Home:** <https://en.wikipedia.org/wiki/Category:Philosophical_problems>
 - **License:** CC-BY-SA-4.0. Facts only: what is listed, who made it and links. No text is copied. Checked 2026-12-25
 - **Terms:** <https://en.wikipedia.org/robots.txt>
@@ -299,7 +299,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://www.ema.europa.eu/en/medicines>
 - **License:** None stated. Reuse is allowed when the agency is named as the source. Checked 2026-12-26
 - **Terms:** <https://www.ema.europa.eu/en/about-us/about-website/legal-notice>
-- **Kept here:** title, area, company, decided_on, decision, group, name, status, use, year
+- **Kept here:** title, approved_later, area, company, decided_on, decision, group, name, status, use, year
 
 ## Engineering questions that US agencies settled
 
