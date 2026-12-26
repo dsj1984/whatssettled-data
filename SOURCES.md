@@ -16,6 +16,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Table I of the paper, which looks at the results as first published. Checked 2026-12-24
 - **Kept here:** entry, errors, formula
 
+## Wikipedia’s list of anonymous masters
+
+- **Credit:** Wikipedia contributors, its list of anonymous masters
+- **Home:** <https://en.wikipedia.org/wiki/List_of_anonymous_masters>
+- **License:** CC-BY-SA-4.0. Facts only: the names and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title
+
 ## Arc-melting trials (Di Gianluca et al.)
 
 - **Credit:** Di Gianluca et al. (2026), arXiv:2611.09671
@@ -149,6 +157,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. The data is CC0. Its code is MIT and is not used. Checked 2026-12-24
 - **Terms:** <https://github.com/quacktheplanet/crypto-status/blob/main/LICENSE>
 - **Kept here:** title, algorithm, aliases, use, publisher, positions, quantum_vulnerable
+
+## Wikipedia’s lists on philosophy, music, books and art
+
+- **Credit:** Wikipedia contributors, its categories of philosophical problems and of doubtful, forged and lost works
+- **Home:** <https://en.wikipedia.org/wiki/Category:Philosophical_problems>
+- **License:** CC-BY-SA-4.0. Facts only: what is listed, who made it and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list
 
 ## What's Settled curation
 
@@ -402,6 +418,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://huggingface.co/terms-of-service>
 - **Kept here:** link, model, model_key, organization, reported_at, score, test, title
 
+## Open questions of the humanities in research papers
+
+- **Credit:** The authors of each article, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. A question with a quote beside it is in our words. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
+
 ## Institute for Advanced Study search
 
 - **Credit:** IAS-O3a catalog, doi.org/10.5281/zenodo.15061562, through gwosc.org
@@ -466,6 +490,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-24
 - **Terms:** <https://github.com/JonathanChavezTamales/llm-leaderboard/blob/main/LICENSE.md>
 - **Kept here:** link, model, model_key, organization, reported_at, score, test, title
+
+## Wikipedia’s lists of lost and rediscovered films
+
+- **Credit:** Wikipedia contributors, its lists of lost and rediscovered films
+- **Home:** <https://en.wikipedia.org/wiki/List_of_lost_films>
+- **License:** CC-BY-SA-4.0. Facts only: the film, its year, its director and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list, year, director, status
 
 ## Mammal Diversity Database
 
@@ -617,6 +649,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Its data is in the public domain, as its home page says. Checked 2026-12-24
 - **Terms:** <https://perio.do/en/>
 - **Kept here:** title, places, area, by, year, work, span
+
+## Wikipedia’s list of phantom islands
+
+- **Credit:** Wikipedia contributors, its list of phantom islands
+- **Home:** <https://en.wikipedia.org/wiki/List_of_phantom_islands>
+- **License:** CC-BY-SA-4.0. Facts only: the names, the years and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, year
 
 ## Pleiades
 

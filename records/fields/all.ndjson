@@ -29,7 +29,11 @@
 {"id":"arts-and-humanities/history","parent_id":"arts-and-humanities","name":"History","scheme_code":null,"openalex_id":"subfields/1202","tier":"interpretive"}
 {"id":"arts-and-humanities/history-and-philosophy-of-science","parent_id":"arts-and-humanities","name":"History and Philosophy of Science","scheme_code":null,"openalex_id":"subfields/1207","tier":"interpretive"}
 {"id":"arts-and-humanities/language-and-linguistics","parent_id":"arts-and-humanities","name":"Language and Linguistics","scheme_code":null,"openalex_id":"subfields/1203","tier":"interpretive"}
+{"id":"arts-and-humanities/literature-and-literary-theory","parent_id":"arts-and-humanities","name":"Literature and Literary Theory","scheme_code":null,"openalex_id":"subfields/1208","tier":"interpretive"}
+{"id":"arts-and-humanities/music","parent_id":"arts-and-humanities","name":"Music","scheme_code":null,"openalex_id":"subfields/1210","tier":"interpretive"}
 {"id":"arts-and-humanities/philosophy","parent_id":"arts-and-humanities","name":"Philosophy","scheme_code":null,"openalex_id":"subfields/1211","tier":"interpretive"}
+{"id":"arts-and-humanities/religious-studies","parent_id":"arts-and-humanities","name":"Religious studies","scheme_code":null,"openalex_id":"subfields/1212","tier":"interpretive"}
+{"id":"arts-and-humanities/visual-arts-and-performing-arts","parent_id":"arts-and-humanities","name":"Visual Arts and Performing Arts","scheme_code":null,"openalex_id":"subfields/1213","tier":"interpretive"}
 {"id":"astronomy","parent_id":null,"name":"Astronomy","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
 {"id":"astronomy/cosmology","parent_id":"astronomy","name":"Cosmology","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"astronomy/exoplanets","parent_id":"astronomy","name":"Planets of other stars","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -124,6 +128,16 @@
 {"id":"economics/finance","parent_id":"economics","name":"Finance","scheme_code":null,"openalex_id":"subfields/2003","tier":"empirical"}
 {"id":"economics/general-economics-econometrics-and-finance","parent_id":"economics","name":"General Economics, Econometrics and Finance","scheme_code":null,"openalex_id":"subfields/2000","tier":"empirical"}
 {"id":"education","parent_id":null,"name":"Education","scheme_code":null,"openalex_id":"subfields/3304","tier":"empirical"}
+{"id":"education/behavior-and-attendance","parent_id":"education","name":"Behavior and attendance","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/college-and-careers","parent_id":"education","name":"College and careers","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/early-childhood","parent_id":"education","name":"Early childhood","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/education-technology","parent_id":"education","name":"Technology in teaching","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/math-and-science-teaching","parent_id":"education","name":"Math and science teaching","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/reading","parent_id":"education","name":"Reading and writing","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/schools-and-teachers","parent_id":"education","name":"Schools and teachers","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/special-needs","parent_id":"education","name":"Special needs","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/teaching-methods","parent_id":"education","name":"Teaching methods","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"education/tutoring","parent_id":"education","name":"Tutoring and extra help","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"energy","parent_id":null,"name":"Energy","scheme_code":null,"openalex_id":"fields/21","tier":"empirical"}
 {"id":"energy/energy-engineering-and-power-technology","parent_id":"energy","name":"Energy Engineering and Power Technology","scheme_code":null,"openalex_id":"subfields/2102","tier":"empirical"}
 {"id":"energy/fuel-technology","parent_id":"energy","name":"Fuel Technology","scheme_code":null,"openalex_id":"subfields/2103","tier":"empirical"}
@@ -172,7 +186,9 @@
 {"id":"immunology-and-microbiology/parasitology","parent_id":"immunology-and-microbiology","name":"Parasitology","scheme_code":null,"openalex_id":"subfields/2405","tier":"empirical"}
 {"id":"immunology-and-microbiology/virology","parent_id":"immunology-and-microbiology","name":"Virology","scheme_code":null,"openalex_id":"subfields/2406","tier":"empirical"}
 {"id":"law-and-politics","parent_id":null,"name":"Law and politics","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"law-and-politics/law","parent_id":"law-and-politics","name":"Law and crime","scheme_code":null,"openalex_id":"subfields/3308","tier":"empirical"}
+{"id":"law-and-politics/crime","parent_id":"law-and-politics","name":"Crime and policing","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"law-and-politics/forensic-science","parent_id":"law-and-politics","name":"Forensic science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"law-and-politics/law","parent_id":"law-and-politics","name":"Law and courts","scheme_code":null,"openalex_id":"subfields/3308","tier":"empirical"}
 {"id":"law-and-politics/politics","parent_id":"law-and-politics","name":"Politics","scheme_code":null,"openalex_id":"subfields/3320","tier":"empirical"}
 {"id":"law-and-politics/public-policy","parent_id":"law-and-politics","name":"Public policy","scheme_code":null,"openalex_id":"subfields/3321","tier":"empirical"}
 {"id":"linguistics","parent_id":null,"name":"Linguistics","scheme_code":null,"openalex_id":"subfields/1203","tier":"empirical"}
