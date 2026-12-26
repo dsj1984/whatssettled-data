@@ -1,6 +1,7 @@
 # Writes plain-language explanations and one-line questions for problems that
 # should have one. It ends at once, and costs nothing, when there is none to write. The code and its
-# spending cap are in packages/explain of dsj1984/whatssettled.
+# spending cap are in packages/explain of dsj1984/whatssettled. The second key pays for a few
+# rounds of its own, up to $200 in all.
 name: Explain
 
 on:
@@ -79,6 +80,7 @@ jobs:
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           LIMIT: ${{ inputs.limit }}
         run: |
           set -o pipefail
@@ -90,6 +92,7 @@ jobs:
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           LIMIT: ${{ inputs.questions_limit }}
         run: |
           set -o pipefail
@@ -100,6 +103,7 @@ jobs:
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           WRITERS: ${{ inputs.trial_writers }}
           PROBLEMS: ${{ inputs.trial_problems }}
         run: |
