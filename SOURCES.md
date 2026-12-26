@@ -2,6 +2,14 @@
 
 Written by the pipeline from the source manifests. Changes made here are overwritten.
 
+## US Physical Activity Guidelines Advisory Committee
+
+- **Credit:** 2018 Physical Activity Guidelines Advisory Committee Scientific Report
+- **Home:** <https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://odphp.health.gov/about-odphp/accessibility-privacy-policy>
+- **Kept here:** finding, grade, published, report, subfield, title, topic, url
+
 ## A-Lab (Berkeley)
 
 - **Credit:** Szymanski et al., Nature 624, 86 (2023), doi.org/10.1038/s41586-023-06734-w
@@ -71,6 +79,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
 
+## IOC comparison of world bird lists
+
+- **Credit:** Gill F, D Donsker, and P Rasmussen (Eds), IOC World Bird List, version 15.2, comparison with AviList, Clements and BirdLife
+- **Home:** <https://www.worldbirdnames.org/>
+- **License:** CC-BY-3.0. Checked 2026-12-26
+- **Terms:** <https://www.worldbirdnames.org/new/>
+- **Kept here:** title, authority, english, family, key, list, lists, name, note, order
+
 ## bbchallenge
 
 - **Credit:** bbchallenge and the contributors to BusyBeaverWiki
@@ -78,6 +94,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. The wiki is under Creative Commons Attribution. Checked 2026-12-25
 - **Terms:** <https://wiki.bbchallenge.org/wiki/Main_Page>
 - **Kept here:** title, states, symbols, holdouts
+
+## US Chemical Safety Board
+
+- **Credit:** US Chemical Safety Board
+- **Home:** <https://www.csb.gov/>
+- **License:** None stated. Public domain, as works of the United States government. The questions are ours, and so are words in square brackets. Checked 2026-12-26
+- **Terms:** <https://www.csb.gov/disclaimers/legal-affairs-foia/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## Wikipedia’s chemistry lists
 
@@ -110,6 +134,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.claymath.org/robots.txt>
 - **Kept here:** title, section
 
+## Skeptical Science
+
+- **Credit:** Skeptical Science
+- **Home:** <https://skepticalscience.com/>
+- **License:** None stated. No open license is stated. Facts only: the question is ours, with a few words of each answer and a link. Checked 2026-12-26
+- **Terms:** <https://skepticalscience.com/about.shtml>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
+## ClinGen
+
+- **Credit:** Clinical Genome Resource (ClinGen), Evidence Repository
+- **Home:** <https://erepo.clinicalgenome.org/evrepo/>
+- **License:** CC0-1.0. Checked 2026-12-26
+- **Terms:** <https://clinicalgenome.org/docs/terms-of-use/>
+- **Kept here:** title, change, clinvar, date, disease, disease_id, gene, inheritance, kind, panel, verdict
+
 ## Crystallography Open Database
 
 - **Credit:** Crystallography Open Database, crystallography.net/cod
@@ -141,6 +181,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-SA-4.0. Facts only: which questions are listed, and links. No text is copied. Checked 2026-12-25
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, list
+
+## Reviews of studies on AI, robots and statistics
+
+- **Credit:** The authors of 22 reviews, each named on its page
+- **Home:** <https://europepmc.org/>
+- **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, effect, finding, participants, published, result, review, studies, subfield, topic, word
 
 ## Crescent Claim Index
 
@@ -205,6 +253,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://doi.org/10.5281/zenodo.15722219>
 - **Kept here:** title, about, bound, designers
 
+## US Dietary Guidelines Advisory Committee
+
+- **Credit:** Scientific Report of the 2025 Dietary Guidelines Advisory Committee
+- **Home:** <https://www.dietaryguidelines.gov/2025-advisory-committee-report>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.dietaryguidelines.gov/about-us>
+- **Kept here:** finding, grade, published, report, subfield, title, topic, url
+
 ## Wikipedia’s list of superseded theories
 
 - **Credit:** Wikipedia contributors, “Superseded theories in science”
@@ -229,13 +285,21 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
 
+## European Medicines Agency
+
+- **Credit:** European Medicines Agency, list of medicines
+- **Home:** <https://www.ema.europa.eu/en/medicines>
+- **License:** None stated. Reuse is allowed when the agency is named as the source. Checked 2026-12-26
+- **Terms:** <https://www.ema.europa.eu/en/about-us/about-website/legal-notice>
+- **Kept here:** title, area, company, decided_on, decision, group, name, status, use, year
+
 ## Engineering questions that US agencies settled
 
-- **Credit:** US General Services Administration, US Nuclear Regulatory Commission and NASA, as each page says
+- **Credit:** US General Services Administration, US Nuclear Regulatory Commission, NASA and US Environmental Protection Agency, as each page says
 - **Home:** <https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations>
 - **License:** None stated. Public domain, as works of the United States government. The questions are ours, and so are words in square brackets. Checked 2026-12-25
 - **Terms:** <https://www.gsa.gov/website-information/website-policies>
-- **Kept here:** title, agency, agency_id, decided, entry, list, quote, subfield, topic, verdict, word
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## Open questions in papers on energy and engineering
 
@@ -247,11 +311,27 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on farming, nature and climate
 
-- **Credit:** The authors of 51 reviews, each named on its page
+- **Credit:** The authors of 104 reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, effect, finding, published, result, review, studies, subfield, topic, word
+
+## EPA IRIS
+
+- **Credit:** U.S. Environmental Protection Agency, Integrated Risk Information System
+- **Home:** <https://www.epa.gov/iris>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.epa.gov/web-policies-and-procedures>
+- **Kept here:** guideline, name, ratings, title, updated
+
+## EPA assessment of lead
+
+- **Credit:** U.S. Environmental Protection Agency, Integrated Science Assessment for Lead (2024)
+- **Home:** <https://www.epa.gov/isa/integrated-science-assessment-isa-lead>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.epa.gov/web-policies-and-procedures>
+- **Kept here:** finding, grade, published, report, subfield, title, topic, url
 
 ## Epoch AI benchmark runs
 
@@ -268,6 +348,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Checked 2026-12-23
 - **Terms:** <https://github.com/teorth/erdosproblems/blob/main/LICENSE>
 - **Kept here:** title, comments, formal_note, formal_state, formal_updated, formal_url, informal_note, informal_state, informal_updated, oeis, prize, status, table_row, tags
+
+## EU Register of Health Claims
+
+- **Credit:** © European Union, EU Register of Health Claims
+- **Home:** <https://ec.europa.eu/food/food-feed-portal/screen/health-claims/eu-register>
+- **License:** CC-BY-4.0. Checked 2026-12-26
+- **Terms:** <https://commission.europa.eu/legal-notice_en>
+- **Kept here:** title, claim, effect, food, opinion, opinion_url, status
+
+## Wikipedia’s tables of exact numbers
+
+- **Credit:** Wikipedia contributors, on Ramsey’s theorem, sorting networks, Golomb rulers and kissing numbers
+- **Home:** <https://en.wikipedia.org/wiki/Ramsey's_theorem>
+- **License:** CC-BY-SA-4.0. Facts only: numbers, bounds, years and names. No text is copied. Checked 2026-12-26
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, kind, size, other, low, high, year, proved_by
 
 ## Extrasolar Planets Encyclopaedia
 
@@ -390,6 +486,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://gwosc.org/acknowledgement/>
 - **Kept here:** title, list, lists, probability
 
+## Reviews of what works in health
+
+- **Credit:** The authors of 100 systematic reviews, some of them Cochrane reviews, each named on its page
+- **Home:** <https://europepmc.org/>
+- **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-26
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** authors, certainty, doi, finding, published, result, review, subfield, title, topic, word
+
 ## Predicted borides (Moore et al.)
 
 - **Credit:** Moore et al. (2026), arXiv:2606.30540
@@ -482,6 +586,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, list, word, place, country, diameter
 
+## IPBES
+
+- **Credit:** IPBES (2019), summary for policymakers of the global assessment report on biodiversity and ecosystem services
+- **Home:** <https://www.ipbes.net/global-assessment>
+- **License:** CC-BY-4.0. Checked 2026-12-26
+- **Terms:** <https://zenodo.org/records/3553579>
+- **Kept here:** finding, grade, published, report, subfield, title, topic, url
+
 ## IPCC risk diagrams ("burning embers")
 
 - **Credit:** Marbaix, P. and others: Climate change risks illustrated by the IPCC "burning embers", doi.org/10.5281/zenodo.12626977. Not an IPCC product
@@ -505,6 +617,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
 - **Terms:** <https://www.acf.gov/disclaimers>
 - **Kept here:** title, rating, subject, outcome, evidence, about, helped, good, none, bad, people
+
+## KnotInfo
+
+- **Credit:** Charles Livingston and Allison H. Moore, KnotInfo, knotinfo.org
+- **Home:** <https://knotinfo.org/>
+- **License:** None stated. No license stated. Facts only: names and invariants of knots. Checked 2026-12-26
+- **Terms:** <https://knotinfo.org/robots.txt>
+- **Kept here:** title, crossings, is_alternating, signature, genus, unknotting, slice_genus
 
 ## Kourovka Notebook
 
@@ -547,6 +667,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, author, cites, countries, family, flagged, name, note, order, year
 
+## World Register of Marine Species
+
+- **Credit:** WoRMS Editorial Board (2026), World Register of Marine Species
+- **Home:** <https://www.marinespecies.org/>
+- **License:** CC-BY-4.0. Checked 2026-12-26
+- **Terms:** <https://www.marinespecies.org/about.php>
+- **Kept here:** title, authority, family, key, kind, name, order, reason, status, updated
+
 ## MathOverflow
 
 - **Credit:** MathOverflow, and the person who asked each question
@@ -578,6 +706,22 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-25
 - **Terms:** <https://doi.org/10.7554/eLife.36842>
 - **Kept here:** title, letters, needed
+
+## MINLPLib
+
+- **Credit:** MINLPLib, maintained by Stefan Vigerske, minlplib.org
+- **Home:** <https://www.minlplib.org/>
+- **License:** CC-BY-4.0. Stated on every page. Checked 2026-12-26
+- **Terms:** <https://www.minlplib.org/robots.txt>
+- **Kept here:** title, application, kind, status, sense, variables, constraints, found, bound
+
+## MIPLIB 2017
+
+- **Credit:** MIPLIB 2017, the Mixed Integer Programming Library, miplib.zib.de
+- **Home:** <https://miplib.zib.de/>
+- **License:** None stated. No license stated. Facts only: names, sizes, the status and the best value. Checked 2026-12-26
+- **Terms:** <https://miplib.zib.de/>
+- **Kept here:** title, status, variables, constraints, submitter, group, objective
 
 ## Open collections of the Met and the National Gallery of Art
 
@@ -650,6 +794,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/>
 - **Kept here:** title, laureates, motivation, on, year
 
+## US Report on Carcinogens
+
+- **Credit:** National Toxicology Program, 15th Report on Carcinogens (2021)
+- **Home:** <https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.niehs.nih.gov/about/od/ocpl/policies>
+- **Kept here:** listing, name, published, title
+
 ## Open Problems in Quantum Mechanics
 
 - **Credit:** Open Problems in Quantum Mechanics, by Jean-Philippe Bruneton, CC BY 4.0
@@ -716,7 +868,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, materials, forensics and measurement
 
-- **Credit:** The authors of 62 papers, each named on its page
+- **Credit:** The authors of 98 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -831,6 +983,30 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://www.cs.tau.ac.il/~nachum/rtaloop/>
 - **License:** None stated. No license stated. The question, the mark for solved and links only. Checked 2026-12-25
 - **Kept here:** title, solved
+
+## Traveling Salesman Problem at Waterloo
+
+- **Credit:** William Cook, University of Waterloo, math.uwaterloo.ca/tsp
+- **Home:** <https://www.math.uwaterloo.ca/tsp/>
+- **License:** None stated. No license stated. Facts only: names, numbers of stops and lengths. Checked 2026-12-26
+- **Terms:** <https://www.math.uwaterloo.ca/robots.txt>
+- **Kept here:** title, kind, stops, status, shortest, bound, found_by, solved_in
+
+## JSPLib and FJSPLib
+
+- **Credit:** JSPLib and FJSPLib, scheduleopt.github.io/benchmarks
+- **Home:** <https://scheduleopt.github.io/benchmarks/>
+- **License:** CC-BY-SA-4.0. Facts only: names, sizes, bounds and their dates. No text is copied. Checked 2026-12-26
+- **Terms:** <https://github.com/ScheduleOpt/benchmarks/blob/main/LICENSE>
+- **Kept here:** title, status, jobs, machines, is_flexible, family, shortest, bound, solved_on
+
+## Debates that papers call settled
+
+- **Credit:** The authors of 56 papers, each named on its page
+- **Home:** <https://europepmc.org/>
+- **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, finding, published, result, review, subfield, topic, word
 
 ## Smithsonian Global Volcanism Program
 

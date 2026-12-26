@@ -71,7 +71,9 @@
 {"id":"business/strategy-and-management","parent_id":"business","name":"Strategy and Management","scheme_code":null,"openalex_id":"subfields/1408","tier":"empirical"}
 {"id":"business/tourism-leisure-and-hospitality-management","parent_id":"business","name":"Tourism, Leisure and Hospitality Management","scheme_code":null,"openalex_id":"subfields/1409","tier":"empirical"}
 {"id":"chemical-engineering","parent_id":null,"name":"Chemical Engineering","scheme_code":null,"openalex_id":"fields/15","tier":"empirical"}
+{"id":"chemical-engineering/bioengineering","parent_id":"chemical-engineering","name":"Bioengineering","scheme_code":null,"openalex_id":"subfields/1502","tier":"empirical"}
 {"id":"chemical-engineering/catalysis","parent_id":"chemical-engineering","name":"Catalysis","scheme_code":null,"openalex_id":"subfields/1503","tier":"empirical"}
+{"id":"chemical-engineering/chemical-health-and-safety","parent_id":"chemical-engineering","name":"Chemical Health and Safety","scheme_code":null,"openalex_id":"subfields/1504","tier":"empirical"}
 {"id":"chemical-engineering/filtration-and-separation","parent_id":"chemical-engineering","name":"Filtration and Separation","scheme_code":null,"openalex_id":"subfields/1506","tier":"empirical"}
 {"id":"chemical-engineering/fluid-flow-and-transfer-processes","parent_id":"chemical-engineering","name":"Fluid Flow and Transfer Processes","scheme_code":null,"openalex_id":"subfields/1507","tier":"empirical"}
 {"id":"chemical-engineering/process-chemistry-and-technology","parent_id":"chemical-engineering","name":"Process Chemistry and Technology","scheme_code":null,"openalex_id":"subfields/1508","tier":"empirical"}
@@ -125,9 +127,11 @@
 {"id":"ecology","parent_id":null,"name":"Ecology and Evolution","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology/ancient-life","parent_id":"ecology","name":"Fossils and Ancient Life","scheme_code":null,"openalex_id":"subfields/1911","tier":"empirical"}
 {"id":"ecology/animals","parent_id":"ecology","name":"Animals","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
+{"id":"ecology/birds","parent_id":"ecology","name":"Birds","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology/ecosystems","parent_id":"ecology","name":"Ecosystems","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
 {"id":"ecology/evolution","parent_id":"ecology","name":"Evolution and Behavior","scheme_code":null,"openalex_id":"subfields/1105","tier":"empirical"}
 {"id":"ecology/lost-species","parent_id":"ecology","name":"Lost and Rediscovered Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"ecology/marine-life","parent_id":"ecology","name":"Marine Life","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology/species","parent_id":"ecology","name":"Mammal Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"economics","parent_id":null,"name":"Economics and Finance","scheme_code":null,"openalex_id":"fields/20","tier":"empirical"}
 {"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
@@ -171,6 +175,7 @@
 {"id":"environment","parent_id":null,"name":"Environmental Science","scheme_code":null,"openalex_id":"fields/23","tier":"empirical"}
 {"id":"environment/ecology","parent_id":"environment","name":"Ecology","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
 {"id":"environment/environmental-chemistry","parent_id":"environment","name":"Environmental Chemistry","scheme_code":null,"openalex_id":"subfields/2304","tier":"empirical"}
+{"id":"environment/environmental-engineering","parent_id":"environment","name":"Environmental Engineering","scheme_code":null,"openalex_id":"subfields/2305","tier":"empirical"}
 {"id":"environment/global-and-planetary-change","parent_id":"environment","name":"Global and Planetary Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
 {"id":"environment/management-monitoring-policy-and-law","parent_id":"environment","name":"Management, Monitoring, Policy and Law","scheme_code":null,"openalex_id":"subfields/2308","tier":"empirical"}
 {"id":"environment/nature-and-landscape-conservation","parent_id":"environment","name":"Nature and Landscape Conservation","scheme_code":null,"openalex_id":"subfields/2309","tier":"empirical"}
@@ -358,6 +363,7 @@
 {"id":"psychology/experimental-and-cognitive-psychology","parent_id":"psychology","name":"Experimental and Cognitive Psychology","scheme_code":null,"openalex_id":"subfields/3205","tier":"empirical"}
 {"id":"psychology/social-psychology","parent_id":"psychology","name":"Social Psychology","scheme_code":null,"openalex_id":"subfields/3207","tier":"empirical"}
 {"id":"public-health","parent_id":null,"name":"Public Health and Nutrition","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"public-health/chemical-hazards","parent_id":"public-health","name":"Chemical Hazards","scheme_code":null,"openalex_id":"subfields/2307","tier":"empirical"}
 {"id":"public-health/epidemiology","parent_id":"public-health","name":"Epidemiology","scheme_code":null,"openalex_id":"subfields/2713","tier":"empirical"}
 {"id":"public-health/nutrition","parent_id":"public-health","name":"Nutrition","scheme_code":null,"openalex_id":"subfields/2916","tier":"empirical"}
 {"id":"public-health/population-health","parent_id":"public-health","name":"Health of the Public","scheme_code":null,"openalex_id":"subfields/2739","tier":"empirical"}
