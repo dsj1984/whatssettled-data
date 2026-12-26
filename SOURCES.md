@@ -47,6 +47,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://info.arxiv.org/help/license/index.html>
 - **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
 
+## OpenBible.info Bible Geocoding Data
+
+- **Credit:** OpenBible.info, Bible Geocoding Data
+- **Home:** <https://www.openbible.info/geo/>
+- **License:** CC-BY-4.0. Creative Commons Attribution 4.0, as the readme says. Checked 2026-12-26
+- **Terms:** <https://github.com/openbibleinfo/Bible-Geocoding-Data>
+- **Kept here:** title, confident, name, proposals, slug, verses
+
 ## The Millennium Problems for Biology
 
 - **Credit:** The Millennium Problems for Biology, by Sam Rodriques and Michaela Hinks
@@ -141,6 +149,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-24
 - **Terms:** <https://crescentmath.org/robots.txt>
 - **Kept here:** title, claimants, events, field, not_shown
+
+## CrimeSolutions
+
+- **Credit:** U.S. Department of Justice, National Institute of Justice, CrimeSolutions, December 2026
+- **Home:** <https://crimesolutions.ojp.gov>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.justice.gov/legalpolicies>
+- **Kept here:** title, rating, subject, outcome, evidence, about, helped, good, none, bad, people
 
 ## Crossref with Retraction Watch
 
@@ -261,6 +277,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://exoplanet.eu/readme/>
 - **Kept here:** title, status, too_heavy, names, keys, star, period_days, method, year, published
 
+## Title IV-E Prevention Services Clearinghouse
+
+- **Credit:** U.S. Department of Health and Human Services, Administration for Children and Families, Title IV-E Prevention Services Clearinghouse, December 2026
+- **Home:** <https://preventionservices.acf.hhs.gov>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.acf.gov/disclaimers>
+- **Kept here:** title, rating, subject, outcome, evidence, about, helped, good, none, bad, people
+
 ## Wikipedia’s pages on famous problem lists
 
 - **Credit:** Wikipedia contributors, “Hilbert’s problems”, “Smale’s problems”, “Thurston’s 24 questions” and “Simon problems”
@@ -292,6 +316,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Quotes from the papers belong to their authors and are not stored. Checked 2026-12-24
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, authors, doi, link, openalex, repeats, year
+
+## US reviews of forensic methods
+
+- **Credit:** US National Institute of Standards and Technology and US President’s Council of Advisors on Science and Technology
+- **Home:** <https://www.nist.gov/forensic-science/interdisciplinary-topics/scientific-foundation-reviews>
+- **License:** None stated. Public domain, as works of the United States government. The questions are ours. Checked 2026-12-26
+- **Terms:** <https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## Formal Conjectures
 
@@ -466,6 +498,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.itis.gov/citation.html>
 - **Kept here:** title, part_of, status, updated
 
+## Pathways to Work Evidence Clearinghouse
+
+- **Credit:** U.S. Department of Health and Human Services, Administration for Children and Families, Pathways to Work Evidence Clearinghouse, October 2026
+- **Home:** <https://pathwaystowork.acf.gov>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
+- **Terms:** <https://www.acf.gov/disclaimers>
+- **Kept here:** title, rating, subject, outcome, evidence, about, helped, good, none, bad, people
+
 ## Kourovka Notebook
 
 - **Credit:** The Kourovka Notebook, eds. E. I. Khukhro and V. D. Mazurov, as recorded in UnsolvedMath
@@ -523,6 +563,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
 
+## Wikipedia’s list of recognized minerals
+
+- **Credit:** Wikipedia contributors, their list of minerals recognized by the International Mineralogical Association
+- **Home:** <https://en.wikipedia.org/wiki/List_of_minerals_recognized_by_the_International_Mineralogical_Association>
+- **License:** CC-BY-SA-4.0. Facts only: names, numbers, years, groups and links. No text is copied. Checked 2026-12-26
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, letter, mark, approval, year, group, code, mindat
+
 ## Breuer et al., the genes of a minimal cell
 
 - **Credit:** Breuer et al., “Essential metabolism for a minimal cell”, eLife, 2019
@@ -530,6 +578,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-25
 - **Terms:** <https://doi.org/10.7554/eLife.36842>
 - **Kept here:** title, letters, needed
+
+## Open collections of the Met and the National Gallery of Art
+
+- **Credit:** The Metropolitan Museum of Art and the National Gallery of Art, December 2026
+- **Home:** <https://github.com/metmuseum/openaccess>
+- **License:** CC0-1.0. Both museums give their collection data away under Creative Commons Zero. Checked 2026-12-26
+- **Terms:** <https://github.com/NationalGalleryOfArt/opendata>
+- **Kept here:** title, culture, date, museum, number, painter, painting, word
 
 ## NASA Exoplanet Archive
 
@@ -658,6 +714,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, year
 
+## Studies of water, materials, forensics and measurement
+
+- **Credit:** The authors of 62 papers, each named on its page
+- **Home:** <https://europepmc.org/>
+- **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, finding, published, result, review, subfield, topic, word
+
 ## Pleiades
 
 - **Credit:** Pleiades, a gazetteer of ancient places, and its contributors
@@ -668,11 +732,11 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of what works for climate, nature, schools and society
 
-- **Credit:** The authors of 68 reviews, 45 of them in Campbell Systematic Reviews, each named on its page
+- **Credit:** The authors of 105 reviews, 82 of them in Campbell Systematic Reviews, each named on its page
 - **Home:** <https://www.campbellcollaboration.org/>
 - **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
-- **Kept here:** title, authors, doi, effect, finding, participants, published, result, review, studies, subfield, topic, word
+- **Kept here:** title, authors, certainty, doi, effect, finding, participants, published, result, review, spread, studies, subfield, topic, trials, word
 
 ## PQShield Signatures Zoo
 
@@ -745,6 +809,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.rewild.org/robots.txt>
 - **Kept here:** title, species, last_seen, years_lost, status
 
+## US reviews of road safety measures
+
+- **Credit:** US National Highway Traffic Safety Administration and US Federal Highway Administration
+- **Home:** <https://cmfclearinghouse.fhwa.dot.gov/>
+- **License:** None stated. Public domain, as works of the United States government. The questions are ours. Checked 2026-12-26
+- **Terms:** <https://cmfclearinghouse.fhwa.dot.gov/about.php>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
 ## Itiner-e
 
 - **Credit:** Itiner-e, a high-resolution dataset of roads of the Roman Empire, by Pau de Soto, Adam Pažout and others
@@ -767,6 +839,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. CC0 except where it says otherwise. Its descriptions and photos are not read. Checked 2026-12-25
 - **Terms:** <https://volcano.si.edu/gvp_termsofuse.cfm>
 - **Kept here:** title, evidence, country, type, last_eruption
+
+## Solar cell efficiency tables
+
+- **Credit:** The authors of the Solar Cell Efficiency Tables (Version 66) and of the Emerging Inorganic Solar Cell Efficiency Tables (Version 3)
+- **Home:** <https://doi.org/10.1002/pip.3919>
+- **License:** CC-BY-4.0. Numbers and names from two papers. The questions are ours. Checked 2026-12-26
+- **Terms:** <https://creativecommons.org/licenses/by/4.0/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## Wikipedia’s list of conjectures
 
@@ -877,6 +957,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://genome.ucsc.edu/license/>
 - **Kept here:** title, chromosome, end, seen, start
 
+## World Weather Attribution
+
+- **Credit:** World Weather Attribution
+- **Home:** <https://www.worldweatherattribution.org/>
+- **License:** None stated. The site states no license. Facts only: the question is ours, with a few words of each study and a link. Checked 2026-12-26
+- **Terms:** <https://www.worldweatherattribution.org/faqs/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
 ## WeatherBench, a test of weather forecasts
 
 - **Credit:** WeatherBench, Google Research
@@ -900,6 +988,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
 - **Terms:** <https://ies.ed.gov/ncee/wwc/PermissionsAndDisclaimers>
 - **Kept here:** title, outcome, program, rating, review, students, studies
+
+## Youth Endowment Fund Toolkit
+
+- **Credit:** Youth Endowment Fund Toolkit
+- **Home:** <https://youthendowmentfund.org.uk/toolkit/>
+- **License:** None stated. No license stated. We keep facts and links only. Checked 2026-12-26
+- **Terms:** <https://youthendowmentfund.org.uk/toolkit/>
+- **Kept here:** title, approach, aim, effect, quality
 
 ## arXiv
 
