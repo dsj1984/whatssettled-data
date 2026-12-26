@@ -126,6 +126,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Stated on every page. Names, places and dates only, not its descriptions. Checked 2026-12-24
 - **Kept here:** title, places, span
 
+## CIViC
+
+- **Credit:** CIViC, Clinical Interpretation of Variants in Cancer, civicdb.org
+- **Home:** <https://civicdb.org/>
+- **License:** CC0-1.0. Checked 2026-12-26
+- **Terms:** <https://docs.civicdb.org/en/latest/about/faq.html>
+- **Kept here:** title, date, disease, kind, level, profile, significance, summary, supports, therapies
+
 ## Clay Mathematics Institute
 
 - **Credit:** Clay Mathematics Institute
@@ -602,6 +610,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, theme, assessments
 
+## Archive of Formal Proofs
+
+- **Credit:** The authors of the Archive of Formal Proofs, each named on the page of the entry
+- **Home:** <https://www.isa-afp.org/>
+- **License:** None stated. BSD or LGPL, by entry. Titles and links only. The sentences are ours. Checked 2026-12-26
+- **Terms:** <https://www.isa-afp.org/about/>
+- **Kept here:** title, page, subject, statement, item, file
+
 ## Integrated Taxonomic Information System
 
 - **Credit:** Integrated Taxonomic Information System (ITIS), doi.org/10.5066/F7KH0KBK
@@ -667,6 +683,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, author, cites, countries, family, flagged, name, note, order, year
 
+## Marine species in WoRMS and ITIS
+
+- **Credit:** WoRMS Editorial Board (2026), World Register of Marine Species, through GBIF; Integrated Taxonomic Information System (ITIS), doi.org/10.5066/F7KH0KBK
+- **Home:** <https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527>
+- **License:** CC-BY-4.0. The names from ITIS are CC0. Checked 2026-12-26
+- **Terms:** <https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527>
+- **Kept here:** title, authority, family, key, kind, list, name, order, says, updated
+
 ## World Register of Marine Species
 
 - **Credit:** WoRMS Editorial Board (2026), World Register of Marine Species
@@ -674,6 +698,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-26
 - **Terms:** <https://www.marinespecies.org/about.php>
 - **Kept here:** title, authority, family, key, kind, name, order, reason, status, updated
+
+## Mathlib
+
+- **Credit:** The mathlib community
+- **Home:** <https://leanprover-community.github.io/mathlib4_docs/>
+- **License:** Apache-2.0. Names of theorems and links to their proofs. The sentences are ours. Checked 2026-12-26
+- **Terms:** <https://github.com/leanprover-community/mathlib4/blob/master/LICENSE>
+- **Kept here:** title, page, subject, statement, item, file
 
 ## MathOverflow
 
@@ -690,6 +722,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets explain or replace what the paper assumes, and a subject before a colon is ours. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
+
+## Metamath Proof Explorer
+
+- **Credit:** The contributors to set.mm, the Metamath database
+- **Home:** <https://us.metamath.org/mpeuni/mmset.html>
+- **License:** CC0-1.0. Checked 2026-12-26
+- **Terms:** <https://github.com/metamath/set.mm/blob/develop/LICENSE>
+- **Kept here:** title, page, subject, statement, item, file
 
 ## Wikipedia’s list of recognized minerals
 
@@ -729,7 +769,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://github.com/metmuseum/openaccess>
 - **License:** CC0-1.0. Both museums give their collection data away under Creative Commons Zero. Checked 2026-12-26
 - **Terms:** <https://github.com/NationalGalleryOfArt/opendata>
-- **Kept here:** title, culture, date, museum, number, painter, painting, word
+- **Kept here:** title, culture, date, museum, now, number, painter, painting, word
 
 ## NASA Exoplanet Archive
 
@@ -937,6 +977,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://journals.plos.org/plosone/s/licenses-and-copyright>
 - **Kept here:** title, name, kind, last_seen, found, lost, doi, paper, authors, published, year
 
+## Reports of the Institute for Replication
+
+- **Credit:** The Institute for Replication and the authors of each report
+- **Home:** <https://zenodo.org/communities/i4r-reports/records>
+- **License:** CC-BY-4.0. Creative Commons Attribution 4.0, as every report says at Zenodo. Checked 2026-12-26
+- **Terms:** <https://zenodo.org/robots.txt>
+- **Kept here:** title, authors, openalex, repeats, year
+
 ## ReproDB
 
 - **Credit:** ReproDB, reprodb.github.io
@@ -1022,6 +1070,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://doi.org/10.1002/pip.3919>
 - **License:** CC-BY-4.0. Numbers and names from two papers. The questions are ours. Checked 2026-12-26
 - **Terms:** <https://creativecommons.org/licenses/by/4.0/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
+## Precursor Genome (A-Lab)
+
+- **Credit:** Walters, McDermott, Rendy, Fei and Ceder, Precursor Genome, Lawrence Berkeley National Laboratory, 2026, doi.org/10.5281/zenodo.21285545
+- **Home:** <https://github.com/lauren-walters/precursor-genome>
+- **License:** CC-BY-4.0. The results are theirs and shortened by us. The questions are ours. Checked 2026-12-26
+- **Terms:** <https://github.com/lauren-walters/precursor-genome/blob/main/LICENSE>
 - **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## Wikipedia’s list of conjectures
@@ -1124,6 +1180,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. May be reproduced unchanged with credit. We keep the topic, the group, the grade and the date. Checked 2026-12-25
 - **Terms:** <https://uspstf.ahrq.gov/uspstf/recommendation-topics/copyright-notice>
 - **Kept here:** title, topic, group, grade, date, subfield
+
+## VibeMathed
+
+- **Credit:** VibeMathed, vibemathed.com
+- **Home:** <https://vibemathed.com/>
+- **License:** CC-BY-4.0. For its own classifications. The wordings of problems belong to others and are not read. Checked 2026-12-26
+- **Terms:** <https://vibemathed.com/data-license>
+- **Kept here:** title, asked_by, asked_in, checked, erdos, group, model, people, result, settled_on, source
 
 ## VISTA Enhancer Browser
 

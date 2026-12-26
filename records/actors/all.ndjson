@@ -2547,6 +2547,7 @@
 {"id":"inaccessible-aleph","name":"Inaccessible-Aleph","kind":"person","url":null,"operator_id":null}
 {"id":"iniesta-maria-lourdes-and-rojas-facundo","name":"Iniesta María Lourdes and Rojas Facundo","kind":"team","url":null,"operator_id":null}
 {"id":"inrap","name":"INRAP","kind":"team","url":null,"operator_id":null}
+{"id":"integrated-taxonomic-information-system","name":"Integrated Taxonomic Information System","kind":"organization","url":null,"operator_id":null}
 {"id":"intergovernmental-panel-on-climate-change","name":"Intergovernmental Panel on Climate Change","kind":"organization","url":null,"operator_id":null}
 {"id":"international-union-of-crystallography-iucr","name":"International Union of Crystallography (IUCr)","kind":"organization","url":null,"operator_id":null}
 {"id":"ioc-world-bird-list","name":"IOC World Bird List","kind":"organization","url":null,"operator_id":null}
@@ -2583,6 +2584,7 @@
 {"id":"lainsnl","name":"LainsNL","kind":"person","url":null,"operator_id":null}
 {"id":"laura-lopez-and-sebastian-pastor","name":"Laura López and Sebastián Pastor","kind":"team","url":null,"operator_id":null}
 {"id":"lazyfill","name":"Lazyfill","kind":"person","url":null,"operator_id":null}
+{"id":"lbnl-a-lab","name":"A-Lab, Lawrence Berkeley National Laboratory","kind":"organization","url":null,"operator_id":null}
 {"id":"lean-fro-and-mathlib-initiative","name":"Lean FRO and Mathlib Initiative","kind":"organization","url":"https://leanprover-community.github.io","operator_id":null}
 {"id":"ledesma-rossana","name":"Ledesma Rossana","kind":"team","url":null,"operator_id":null}
 {"id":"lefebvre-maria-gisela-and-others","name":"Lefebvre María Gisela and others","kind":"team","url":null,"operator_id":null}
@@ -3372,6 +3374,7 @@
 {"id":"study-10-1016-j-jbvi-2023-e00419","name":"Stephan et al. (2023)","kind":"team","url":"https://doi.org/10.1016/j.jbvi.2023.e00419","operator_id":null}
 {"id":"study-10-1016-j-jcorpfin-2007-03-004","name":"Miller et al. (2007)","kind":"team","url":"https://doi.org/10.1016/j.jcorpfin.2007.03.004","operator_id":null}
 {"id":"study-10-1016-j-jcps-2010-06-007","name":"Madzharov and Block (2010)","kind":"team","url":"https://doi.org/10.1016/j.jcps.2010.06.007","operator_id":null}
+{"id":"study-10-1016-j-jdeveco-2019-03-006","name":"Pan and Singhal (2019)","kind":"team","url":"https://doi.org/10.1016/j.jdeveco.2019.03.006","operator_id":null}
 {"id":"study-10-1016-j-jdeveco-2024-103263","name":"Nyqvist et al. (2024)","kind":"team","url":"https://doi.org/10.1016/j.jdeveco.2024.103263","operator_id":null}
 {"id":"study-10-1016-j-jebo-2019-03-020","name":"Lukas and Nöth (2019)","kind":"team","url":"https://doi.org/10.1016/j.jebo.2019.03.020","operator_id":null}
 {"id":"study-10-1016-j-jecp-2012-06-013","name":"Poarch and van Hell (2012)","kind":"team","url":"https://doi.org/10.1016/j.jecp.2012.06.013","operator_id":null}
@@ -3583,7 +3586,18 @@
 {"id":"study-10-1016-j-psychsport-2017-02-006","name":"Cheval et al. (2017)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2017.02.006","operator_id":null}
 {"id":"study-10-1016-j-psychsport-2019-101567","name":"Schleu et al. (2019)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2019.101567","operator_id":null}
 {"id":"study-10-1016-j-psychsport-2021-102099","name":"Kavussanu et al. (2022)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2021.102099","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2023-102537","name":"Roy et al. (2024)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2023.102537","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2024-102684","name":"Bird et al. (2024)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2024.102684","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2024-102732","name":"Peringa et al. (2025)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2024.102732","operator_id":null}
 {"id":"study-10-1016-j-psychsport-2024-102761","name":"Kavussanu et al. (2025)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2024.102761","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2024-102773","name":"Van Landeghem and Jakobson (2025)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2024.102773","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2024-102795","name":"Kim et al. (2025)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2024.102795","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2025-102870","name":"Glandorf et al. (2025)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2025.102870","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2025-103001","name":"Newson et al. (2026)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2025.103001","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2026-103117","name":"Liu et al. (2026)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2026.103117","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2026-103147","name":"Medernach et al. (2026)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2026.103147","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2026-103177","name":"Späth and Brand (2026)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2026.103177","operator_id":null}
+{"id":"study-10-1016-j-psychsport-2026-103191","name":"Taylor et al. (2026)","kind":"team","url":"https://doi.org/10.1016/j.psychsport.2026.103191","operator_id":null}
 {"id":"study-10-1016-j-psyneuen-2009-12-010","name":"Schwabe and Wolf (2010)","kind":"team","url":"https://doi.org/10.1016/j.psyneuen.2009.12.010","operator_id":null}
 {"id":"study-10-1016-j-puhip-2021-100219","name":"Carollo et al. (2021)","kind":"team","url":"https://doi.org/10.1016/j.puhip.2021.100219","operator_id":null}
 {"id":"study-10-1016-j-rasd-2013-02-007","name":"Kodak et al. (2013)","kind":"team","url":"https://doi.org/10.1016/j.rasd.2013.02.007","operator_id":null}
@@ -3675,6 +3689,7 @@
 {"id":"study-10-1017-jdm-2023-40","name":"Bogdanov et al. (2023)","kind":"team","url":"https://doi.org/10.1017/jdm.2023.40","operator_id":null}
 {"id":"study-10-1017-jdm-2023-48","name":"Shafir and Cheek (2024)","kind":"team","url":"https://doi.org/10.1017/jdm.2023.48","operator_id":null}
 {"id":"study-10-1017-jdm-2024-31","name":"Majumder et al. (2024)","kind":"team","url":"https://doi.org/10.1017/jdm.2024.31","operator_id":null}
+{"id":"study-10-1017-pan-2022-28","name":"Hill and Roberts (2023)","kind":"team","url":"https://doi.org/10.1017/pan.2022.28","operator_id":null}
 {"id":"study-10-1017-pan-2024-7","name":"Küpfer (2024)","kind":"team","url":"https://doi.org/10.1017/pan.2024.7","operator_id":null}
 {"id":"study-10-1017-prp-2020-6","name":"Qi et al. (2020)","kind":"team","url":"https://doi.org/10.1017/prp.2020.6","operator_id":null}
 {"id":"study-10-1017-psrm-2018-50","name":"Winters and Weitz-Shapiro (2018)","kind":"team","url":"https://doi.org/10.1017/psrm.2018.50","operator_id":null}
@@ -3692,10 +3707,26 @@
 {"id":"study-10-1017-s0003055421000678","name":"Stauffer (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421000678","operator_id":null}
 {"id":"study-10-1017-s0003055421000691","name":"Bisbee and Honig (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421000691","operator_id":null}
 {"id":"study-10-1017-s0003055421000800","name":"Lee (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421000800","operator_id":null}
+{"id":"study-10-1017-s0003055421000861","name":"Holman et al. (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421000861","operator_id":null}
+{"id":"study-10-1017-s0003055421000897","name":"König et al. (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421000897","operator_id":null}
 {"id":"study-10-1017-s0003055421000940","name":"Manekin and Mitts (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421000940","operator_id":null}
+{"id":"study-10-1017-s0003055421001398","name":"Cheeseman and Peiffer (2021)","kind":"team","url":"https://doi.org/10.1017/s0003055421001398","operator_id":null}
 {"id":"study-10-1017-s0003055422000107","name":"Weeks et al. (2022)","kind":"team","url":"https://doi.org/10.1017/s0003055422000107","operator_id":null}
+{"id":"study-10-1017-s0003055422000119","name":"Frederiksen (2022)","kind":"team","url":"https://doi.org/10.1017/s0003055422000119","operator_id":null}
+{"id":"study-10-1017-s000305542200034x","name":"Leininger et al. (2022)","kind":"team","url":"https://doi.org/10.1017/s000305542200034x","operator_id":null}
+{"id":"study-10-1017-s0003055422000466","name":"Grier et al. (2022)","kind":"team","url":"https://doi.org/10.1017/s0003055422000466","operator_id":null}
+{"id":"study-10-1017-s0003055422000491","name":"Adams et al. (2022)","kind":"team","url":"https://doi.org/10.1017/s0003055422000491","operator_id":null}
 {"id":"study-10-1017-s0003055422000946","name":"Nicholson and Huang (2022)","kind":"team","url":"https://doi.org/10.1017/s0003055422000946","operator_id":null}
+{"id":"study-10-1017-s0003055422001319","name":"Blair et al. (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055422001319","operator_id":null}
+{"id":"study-10-1017-s0003055423000047","name":"Graham and Singh (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000047","operator_id":null}
 {"id":"study-10-1017-s0003055423000308","name":"Colantone et al. (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000308","operator_id":null}
+{"id":"study-10-1017-s0003055423000321","name":"Morris and Shoub (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000321","operator_id":null}
+{"id":"study-10-1017-s0003055423000333","name":"Carter (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000333","operator_id":null}
+{"id":"study-10-1017-s0003055423000357","name":"Kao et al. (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000357","operator_id":null}
+{"id":"study-10-1017-s0003055423000369","name":"Tavits et al. (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000369","operator_id":null}
+{"id":"study-10-1017-s0003055423000448","name":"De Kadt et al. (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000448","operator_id":null}
+{"id":"study-10-1017-s0003055423000588","name":"Ellinas and Lamprianou (2023)","kind":"team","url":"https://doi.org/10.1017/s0003055423000588","operator_id":null}
+{"id":"study-10-1017-s0003055424000340","name":"Szakonyi (2024)","kind":"team","url":"https://doi.org/10.1017/s0003055424000340","operator_id":null}
 {"id":"study-10-1017-s0003055424001308","name":"Clark and Rogers (2025)","kind":"team","url":"https://doi.org/10.1017/s0003055424001308","operator_id":null}
 {"id":"study-10-1017-s0007123411000421","name":"Welzel and Deutsch (2011)","kind":"team","url":"https://doi.org/10.1017/s0007123411000421","operator_id":null}
 {"id":"study-10-1017-s0007123412000191","name":"Weidmann and Callen (2012)","kind":"team","url":"https://doi.org/10.1017/s0007123412000191","operator_id":null}
@@ -3706,6 +3737,7 @@
 {"id":"study-10-1017-s0007123416000144","name":"Gerber et al. (2016)","kind":"team","url":"https://doi.org/10.1017/s0007123416000144","operator_id":null}
 {"id":"study-10-1017-s0007123420000046","name":"Magni (2020)","kind":"team","url":"https://doi.org/10.1017/s0007123420000046","operator_id":null}
 {"id":"study-10-1017-s0007123421000557","name":"Laniyonu (2021)","kind":"team","url":"https://doi.org/10.1017/s0007123421000557","operator_id":null}
+{"id":"study-10-1017-s0007123425000250","name":"Breslawski and Kathman (2025)","kind":"team","url":"https://doi.org/10.1017/s0007123425000250","operator_id":null}
 {"id":"study-10-1017-s000842390002984x","name":"Segal (1970)","kind":"team","url":"https://doi.org/10.1017/s000842390002984x","operator_id":null}
 {"id":"study-10-1017-s0008423903778810","name":"Blais et al. (2003)","kind":"team","url":"https://doi.org/10.1017/s0008423903778810","operator_id":null}
 {"id":"study-10-1017-s000842392200004x","name":"Sevi et al. (2022)","kind":"team","url":"https://doi.org/10.1017/s000842392200004x","operator_id":null}
@@ -4404,12 +4436,100 @@
 {"id":"study-10-1038-s41562-018-0399-z","name":"Camerer et al. (2018)","kind":"team","url":"https://doi.org/10.1038/s41562-018-0399-z","operator_id":null}
 {"id":"study-10-1038-s41562-020-0822-0","name":"Gluth et al. (2020)","kind":"team","url":"https://doi.org/10.1038/s41562-020-0822-0","operator_id":null}
 {"id":"study-10-1038-s41562-020-0823-z","name":"Bakker et al. (2020)","kind":"team","url":"https://doi.org/10.1038/s41562-020-0823-z","operator_id":null}
+{"id":"study-10-1038-s41562-022-01452-1","name":"Cox et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01452-1","operator_id":null}
+{"id":"study-10-1038-s41562-022-01457-w","name":"Spadaro et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01457-w","operator_id":null}
+{"id":"study-10-1038-s41562-022-01459-8","name":"Taylor et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01459-8","operator_id":null}
+{"id":"study-10-1038-s41562-022-01460-1","name":"Lorenz-Spreen et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01460-1","operator_id":null}
+{"id":"study-10-1038-s41562-022-01469-6","name":"Henkel et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01469-6","operator_id":null}
+{"id":"study-10-1038-s41562-022-01474-9","name":"Goldenberg et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01474-9","operator_id":null}
+{"id":"study-10-1038-s41562-022-01480-x","name":"Enke (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01480-x","operator_id":null}
+{"id":"study-10-1038-s41562-022-01483-8","name":"Jackson et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01483-8","operator_id":null}
+{"id":"study-10-1038-s41562-022-01485-6","name":"Kristal et al. (2022)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01485-6","operator_id":null}
+{"id":"study-10-1038-s41562-022-01487-4","name":"Aggarwal et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01487-4","operator_id":null}
+{"id":"study-10-1038-s41562-022-01496-3","name":"Garcia et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01496-3","operator_id":null}
+{"id":"study-10-1038-s41562-022-01498-1","name":"Liu et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01498-1","operator_id":null}
+{"id":"study-10-1038-s41562-022-01506-4","name":"Betthäuser et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01506-4","operator_id":null}
+{"id":"study-10-1038-s41562-022-01513-5","name":"Ravindran and Shah (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01513-5","operator_id":null}
+{"id":"study-10-1038-s41562-022-01517-1","name":"The Forecasting Collaborative et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-022-01517-1","operator_id":null}
+{"id":"study-10-1038-s41562-023-01519-7","name":"Jangraw et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01519-7","operator_id":null}
+{"id":"study-10-1038-s41562-023-01522-y","name":"Calvert et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01522-y","operator_id":null}
+{"id":"study-10-1038-s41562-023-01524-w","name":"Holt and Vinopal (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01524-w","operator_id":null}
+{"id":"study-10-1038-s41562-023-01530-y","name":"Gidziela et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01530-y","operator_id":null}
+{"id":"study-10-1038-s41562-023-01537-5","name":"Zhang (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01537-5","operator_id":null}
 {"id":"study-10-1038-s41562-023-01538-4","name":"Robertson et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01538-4","operator_id":null}
+{"id":"study-10-1038-s41562-023-01540-w","name":"Rathje et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01540-w","operator_id":null}
+{"id":"study-10-1038-s41562-023-01547-3","name":"Mehmood et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01547-3","operator_id":null}
+{"id":"study-10-1038-s41562-023-01550-8","name":"Flamino et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01550-8","operator_id":null}
+{"id":"study-10-1038-s41562-023-01551-7","name":"Tappin et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01551-7","operator_id":null}
+{"id":"study-10-1038-s41562-023-01554-4","name":"Ciria et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01554-4","operator_id":null}
+{"id":"study-10-1038-s41562-023-01558-0","name":"Jackson et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01558-0","operator_id":null}
+{"id":"study-10-1038-s41562-023-01582-0","name":"Brady et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01582-0","operator_id":null}
+{"id":"study-10-1038-s41562-023-01589-7","name":"Dietrich and Sands (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01589-7","operator_id":null}
 {"id":"study-10-1038-s41562-023-01594-w","name":"Braley et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01594-w","operator_id":null}
+{"id":"study-10-1038-s41562-023-01600-1","name":"Blair and Weintraub (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01600-1","operator_id":null}
+{"id":"study-10-1038-s41562-023-01602-z","name":"Robinson and Brady (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01602-z","operator_id":null}
+{"id":"study-10-1038-s41562-023-01605-w","name":"Doyle et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01605-w","operator_id":null}
+{"id":"study-10-1038-s41562-023-01610-z","name":"Opper et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01610-z","operator_id":null}
+{"id":"study-10-1038-s41562-023-01617-6","name":"Wang et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01617-6","operator_id":null}
+{"id":"study-10-1038-s41562-023-01623-8","name":"Chan and Albarracín (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01623-8","operator_id":null}
+{"id":"study-10-1038-s41562-023-01631-8","name":"Antony et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01631-8","operator_id":null}
+{"id":"study-10-1038-s41562-023-01634-5","name":"Mascaro et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01634-5","operator_id":null}
 {"id":"study-10-1038-s41562-023-01636-3","name":"Alfani and Carballo (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01636-3","operator_id":null}
+{"id":"study-10-1038-s41562-023-01640-7","name":"Zorowitz et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01640-7","operator_id":null}
+{"id":"study-10-1038-s41562-023-01641-6","name":"Arechar et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01641-6","operator_id":null}
+{"id":"study-10-1038-s41562-023-01644-3","name":"Fasce et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01644-3","operator_id":null}
+{"id":"study-10-1038-s41562-023-01648-z","name":"Sourati and Evans (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01648-z","operator_id":null}
 {"id":"study-10-1038-s41562-023-01655-0","name":"Combs et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01655-0","operator_id":null}
+{"id":"study-10-1038-s41562-023-01661-2","name":"Brändle et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01661-2","operator_id":null}
+{"id":"study-10-1038-s41562-023-01665-y","name":"Christia et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01665-y","operator_id":null}
+{"id":"study-10-1038-s41562-023-01677-8","name":"Lackner et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01677-8","operator_id":null}
+{"id":"study-10-1038-s41562-023-01681-y","name":"Yang and Konrath (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01681-y","operator_id":null}
+{"id":"study-10-1038-s41562-023-01682-x","name":"Hawkins et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01682-x","operator_id":null}
+{"id":"study-10-1038-s41562-023-01688-5","name":"Ellis-Soto et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01688-5","operator_id":null}
 {"id":"study-10-1038-s41562-023-01691-w","name":"Lasser et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01691-w","operator_id":null}
+{"id":"study-10-1038-s41562-023-01694-7","name":"Ma et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01694-7","operator_id":null}
+{"id":"study-10-1038-s41562-023-01695-6","name":"Wolfowicz et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01695-6","operator_id":null}
+{"id":"study-10-1038-s41562-023-01696-5","name":"De Freitas et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01696-5","operator_id":null}
+{"id":"study-10-1038-s41562-023-01703-9","name":"Heiserman and Simpson (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01703-9","operator_id":null}
+{"id":"study-10-1038-s41562-023-01708-4","name":"Clark et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01708-4","operator_id":null}
 {"id":"study-10-1038-s41562-023-01712-8","name":"Sanders et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01712-8","operator_id":null}
+{"id":"study-10-1038-s41562-023-01715-5","name":"Hardy et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01715-5","operator_id":null}
+{"id":"study-10-1038-s41562-023-01731-5","name":"Nichols et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01731-5","operator_id":null}
+{"id":"study-10-1038-s41562-023-01733-3","name":"Sulaiman et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01733-3","operator_id":null}
+{"id":"study-10-1038-s41562-023-01743-1","name":"de Vries et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01743-1","operator_id":null}
+{"id":"study-10-1038-s41562-023-01745-z","name":"Castro et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01745-z","operator_id":null}
+{"id":"study-10-1038-s41562-023-01761-z","name":"Linos et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01761-z","operator_id":null}
+{"id":"study-10-1038-s41562-023-01769-5","name":"Medvedev et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01769-5","operator_id":null}
+{"id":"study-10-1038-s41562-023-01779-3","name":"Kim and Zauberman (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01779-3","operator_id":null}
+{"id":"study-10-1038-s41562-023-01787-3","name":"Schaeuffele et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01787-3","operator_id":null}
+{"id":"study-10-1038-s41562-023-01791-7","name":"Blume et al. (2023)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01791-7","operator_id":null}
+{"id":"study-10-1038-s41562-023-01798-0","name":"Tsay et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01798-0","operator_id":null}
+{"id":"study-10-1038-s41562-023-01810-7","name":"Offer-Westort et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01810-7","operator_id":null}
+{"id":"study-10-1038-s41562-023-01811-6","name":"Schone et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-023-01811-6","operator_id":null}
+{"id":"study-10-1038-s41562-024-01819-6","name":"Melnikoff and Strohminger (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01819-6","operator_id":null}
+{"id":"study-10-1038-s41562-024-01824-9","name":"Gherman et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01824-9","operator_id":null}
+{"id":"study-10-1038-s41562-024-01841-8","name":"Packheiser et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01841-8","operator_id":null}
+{"id":"study-10-1038-s41562-024-01842-7","name":"Lin et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01842-7","operator_id":null}
+{"id":"study-10-1038-s41562-024-01882-z","name":"Strachan et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01882-z","operator_id":null}
+{"id":"study-10-1038-s41562-024-01899-4","name":"Lockwood et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01899-4","operator_id":null}
+{"id":"study-10-1038-s41562-024-01904-w","name":"Majlesi et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01904-w","operator_id":null}
+{"id":"study-10-1038-s41562-024-01926-4","name":"Ialongo and Lago (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01926-4","operator_id":null}
+{"id":"study-10-1038-s41562-024-01927-3","name":"Pertl et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01927-3","operator_id":null}
+{"id":"study-10-1038-s41562-024-01928-2","name":"Većkalov et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01928-2","operator_id":null}
+{"id":"study-10-1038-s41562-024-01929-1","name":"Koren and Bukari (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01929-1","operator_id":null}
+{"id":"study-10-1038-s41562-024-01940-6","name":"Liu et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01940-6","operator_id":null}
+{"id":"study-10-1038-s41562-024-01943-3","name":"Brough et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01943-3","operator_id":null}
+{"id":"study-10-1038-s41562-024-01953-1","name":"Lee and Chung (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01953-1","operator_id":null}
+{"id":"study-10-1038-s41562-024-01973-x","name":"Martel and Rand (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01973-x","operator_id":null}
+{"id":"study-10-1038-s41562-024-01985-7","name":"Brown et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01985-7","operator_id":null}
+{"id":"study-10-1038-s41562-024-01990-w","name":"Son et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01990-w","operator_id":null}
+{"id":"study-10-1038-s41562-024-01992-8","name":"Orticio et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-01992-8","operator_id":null}
+{"id":"study-10-1038-s41562-024-02003-6","name":"Bayerl et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-02003-6","operator_id":null}
+{"id":"study-10-1038-s41562-024-02006-3","name":"Newson et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-02006-3","operator_id":null}
+{"id":"study-10-1038-s41562-024-02024-1","name":"Vaccaro et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-02024-1","operator_id":null}
+{"id":"study-10-1038-s41562-024-02033-0","name":"Zhai et al. (2024)","kind":"team","url":"https://doi.org/10.1038/s41562-024-02033-0","operator_id":null}
+{"id":"study-10-1038-s41562-025-02286-3","name":"Molho et al. (2025)","kind":"team","url":"https://doi.org/10.1038/s41562-025-02286-3","operator_id":null}
+{"id":"study-10-1038-s41562-025-02293-4","name":"Carbuccia et al. (2025)","kind":"team","url":"https://doi.org/10.1038/s41562-025-02293-4","operator_id":null}
 {"id":"study-10-1038-s41586-019-1741-y","name":"Rahwan et al. (2019)","kind":"team","url":"https://doi.org/10.1038/s41586-019-1741-y","operator_id":null}
 {"id":"study-10-1038-s41586-021-03380-y","name":"Adams et al. (2021)","kind":"team","url":"https://doi.org/10.1038/s41586-021-03380-y","operator_id":null}
 {"id":"study-10-1038-s41586-022-04452-3","name":"Shah and LaForest (2022)","kind":"team","url":"https://doi.org/10.1038/s41586-022-04452-3","operator_id":null}
@@ -4623,6 +4743,7 @@
 {"id":"study-10-1080-02619768-2014-882308","name":"Kreijns et al. (2014)","kind":"team","url":"https://doi.org/10.1080/02619768.2014.882308","operator_id":null}
 {"id":"study-10-1080-02640414-2020-1785727","name":"Zahradnik et al. (2020)","kind":"team","url":"https://doi.org/10.1080/02640414.2020.1785727","operator_id":null}
 {"id":"study-10-1080-02640414-2020-1788288","name":"Garofolini et al. (2020)","kind":"team","url":"https://doi.org/10.1080/02640414.2020.1788288","operator_id":null}
+{"id":"study-10-1080-02640414-2021-2015945","name":"Yantha et al. (2021)","kind":"team","url":"https://doi.org/10.1080/02640414.2021.2015945","operator_id":null}
 {"id":"study-10-1080-02671522-2019-1678062","name":"Moote et al. (2019)","kind":"team","url":"https://doi.org/10.1080/02671522.2019.1678062","operator_id":null}
 {"id":"study-10-1080-02673843-2025-2587284","name":"Rutter et al. (2025)","kind":"team","url":"https://doi.org/10.1080/02673843.2025.2587284","operator_id":null}
 {"id":"study-10-1080-02687030600631827","name":"Edwards and Tucker (2006)","kind":"team","url":"https://doi.org/10.1080/02687030600631827","operator_id":null}
@@ -4644,6 +4765,8 @@
 {"id":"study-10-1080-02699931-2024-2434156","name":"Chan and Feldman (2024)","kind":"team","url":"https://doi.org/10.1080/02699931.2024.2434156","operator_id":null}
 {"id":"study-10-1080-026999398379411","name":"Bradley et al. (1998)","kind":"team","url":"https://doi.org/10.1080/026999398379411","operator_id":null}
 {"id":"study-10-1080-02701367-2005-10599260","name":"Chiviacowsky and Wulf (2005)","kind":"team","url":"https://doi.org/10.1080/02701367.2005.10599260","operator_id":null}
+{"id":"study-10-1080-02701367-2021-1877246","name":"Maltagliati et al. (2021)","kind":"team","url":"https://doi.org/10.1080/02701367.2021.1877246","operator_id":null}
+{"id":"study-10-1080-02701367-2026-2686249","name":"Taghizadeh et al. (2026)","kind":"team","url":"https://doi.org/10.1080/02701367.2026.2686249","operator_id":null}
 {"id":"study-10-1080-02702711-2017-1344165","name":"Repaskey et al. (2017)","kind":"team","url":"https://doi.org/10.1080/02702711.2017.1344165","operator_id":null}
 {"id":"study-10-1080-02702711-2020-1768976","name":"Klassen (2020)","kind":"team","url":"https://doi.org/10.1080/02702711.2020.1768976","operator_id":null}
 {"id":"study-10-1080-02796015-2011-12087729","name":"Hagermoser Sanetti et al. (2011)","kind":"team","url":"https://doi.org/10.1080/02796015.2011.12087729","operator_id":null}
@@ -4696,6 +4819,8 @@
 {"id":"study-10-1080-10400419-2020-1821552","name":"Puryear and Lamb (2020)","kind":"team","url":"https://doi.org/10.1080/10400419.2020.1821552","operator_id":null}
 {"id":"study-10-1080-10409289-2018-1475202","name":"Zettler-Greeley et al. (2018)","kind":"team","url":"https://doi.org/10.1080/10409289.2018.1475202","operator_id":null}
 {"id":"study-10-1080-10410236-2016-1140268","name":"Lin and Dutta (2016)","kind":"team","url":"https://doi.org/10.1080/10410236.2016.1140268","operator_id":null}
+{"id":"study-10-1080-10413200-2023-2296911","name":"Zajonz et al. (2024)","kind":"team","url":"https://doi.org/10.1080/10413200.2023.2296911","operator_id":null}
+{"id":"study-10-1080-10413200-2024-2428649","name":"Philyaw et al. (2024)","kind":"team","url":"https://doi.org/10.1080/10413200.2024.2428649","operator_id":null}
 {"id":"study-10-1080-10447318-2026-2645767","name":"Ambalov and Samerjai (2026)","kind":"team","url":"https://doi.org/10.1080/10447318.2026.2645767","operator_id":null}
 {"id":"study-10-1080-1045988x-2012-701252","name":"Skerbetz and Kostewicz (2013)","kind":"team","url":"https://doi.org/10.1080/1045988x.2012.701252","operator_id":null}
 {"id":"study-10-1080-10503307-2012-731088","name":"Owen et al. (2013)","kind":"team","url":"https://doi.org/10.1080/10503307.2012.731088","operator_id":null}
@@ -4770,6 +4895,11 @@
 {"id":"study-10-1080-15614263-2023-2185241","name":"Nivette et al. (2023)","kind":"team","url":"https://doi.org/10.1080/15614263.2023.2185241","operator_id":null}
 {"id":"study-10-1080-15622975-2016-1190033","name":"Kesselmeier et al. (2016)","kind":"team","url":"https://doi.org/10.1080/15622975.2016.1190033","operator_id":null}
 {"id":"study-10-1080-1612197x-2016-1199580","name":"Max et al. (2016)","kind":"team","url":"https://doi.org/10.1080/1612197x.2016.1199580","operator_id":null}
+{"id":"study-10-1080-1612197x-2021-1979077","name":"Schroter et al. (2021)","kind":"team","url":"https://doi.org/10.1080/1612197x.2021.1979077","operator_id":null}
+{"id":"study-10-1080-1612197x-2022-2084140","name":"Newson et al. (2022)","kind":"team","url":"https://doi.org/10.1080/1612197x.2022.2084140","operator_id":null}
+{"id":"study-10-1080-1612197x-2022-2161106","name":"Kim et al. (2023)","kind":"team","url":"https://doi.org/10.1080/1612197x.2022.2161106","operator_id":null}
+{"id":"study-10-1080-1612197x-2024-2369219","name":"Tenenbaum et al. (2024)","kind":"team","url":"https://doi.org/10.1080/1612197x.2024.2369219","operator_id":null}
+{"id":"study-10-1080-1612197x-2026-2637011","name":"Redlich (2026)","kind":"team","url":"https://doi.org/10.1080/1612197x.2026.2637011","operator_id":null}
 {"id":"study-10-1080-16506073-2014-990050","name":"Weeks (2014)","kind":"team","url":"https://doi.org/10.1080/16506073.2014.990050","operator_id":null}
 {"id":"study-10-1080-16506073-2015-1015163","name":"Sabourin et al. (2015)","kind":"team","url":"https://doi.org/10.1080/16506073.2015.1015163","operator_id":null}
 {"id":"study-10-1080-16506073-2018-1475505","name":"Hyland et al. (2018)","kind":"team","url":"https://doi.org/10.1080/16506073.2018.1475505","operator_id":null}
@@ -4883,14 +5013,34 @@
 {"id":"study-10-1086-698750","name":"Liang et al. (2018)","kind":"team","url":"https://doi.org/10.1086/698750","operator_id":null}
 {"id":"study-10-1086-698818","name":"Wills et al. (2018)","kind":"team","url":"https://doi.org/10.1086/698818","operator_id":null}
 {"id":"study-10-1086-704385","name":"Allen et al. (2020)","kind":"team","url":"https://doi.org/10.1086/704385","operator_id":null}
+{"id":"study-10-1086-707764","name":"Monras (2020)","kind":"team","url":"https://doi.org/10.1086/707764","operator_id":null}
+{"id":"study-10-1086-714765","name":"Balcells et al. (2022)","kind":"team","url":"https://doi.org/10.1086/714765","operator_id":null}
 {"id":"study-10-1086-714924","name":"Herzog et al. (2022)","kind":"team","url":"https://doi.org/10.1086/714924","operator_id":null}
+{"id":"study-10-1086-714931","name":"Córdova and Kras (2022)","kind":"team","url":"https://doi.org/10.1086/714931","operator_id":null}
 {"id":"study-10-1086-715252","name":"Tsai et al. (2022)","kind":"team","url":"https://doi.org/10.1086/715252","operator_id":null}
+{"id":"study-10-1086-716289","name":"Hamel and Wilcox-Archuleta (2022)","kind":"team","url":"https://doi.org/10.1086/716289","operator_id":null}
 {"id":"study-10-1086-716952","name":"Bokobza et al. (2022)","kind":"team","url":"https://doi.org/10.1086/716952","operator_id":null}
 {"id":"study-10-1086-717042","name":"Montero (2022)","kind":"team","url":"https://doi.org/10.1086/717042","operator_id":null}
 {"id":"study-10-1086-717453","name":"Carlson et al. (2022)","kind":"team","url":"https://doi.org/10.1086/717453","operator_id":null}
+{"id":"study-10-1086-718370","name":"Borowiecki (2022)","kind":"team","url":"https://doi.org/10.1086/718370","operator_id":null}
 {"id":"study-10-1086-718372","name":"Mayshar et al. (2022)","kind":"team","url":"https://doi.org/10.1086/718372","operator_id":null}
+{"id":"study-10-1086-718978","name":"Mangonnet et al. (2022)","kind":"team","url":"https://doi.org/10.1086/718978","operator_id":null}
+{"id":"study-10-1086-718983","name":"Grenet et al. (2022)","kind":"team","url":"https://doi.org/10.1086/718983","operator_id":null}
+{"id":"study-10-1086-719007","name":"Chu and Recchia (2022)","kind":"team","url":"https://doi.org/10.1086/719007","operator_id":null}
+{"id":"study-10-1086-719271","name":"Porter and Wood (2022)","kind":"team","url":"https://doi.org/10.1086/719271","operator_id":null}
 {"id":"study-10-1086-719277","name":"Bianchi and Giorcelli (2022)","kind":"team","url":"https://doi.org/10.1086/719277","operator_id":null}
+{"id":"study-10-1086-719416","name":"Gubler et al. (2022)","kind":"team","url":"https://doi.org/10.1086/719416","operator_id":null}
+{"id":"study-10-1086-720140","name":"Christensen and Timmins (2022)","kind":"team","url":"https://doi.org/10.1086/720140","operator_id":null}
+{"id":"study-10-1086-720395","name":"Chowdhury et al. (2022)","kind":"team","url":"https://doi.org/10.1086/720395","operator_id":null}
+{"id":"study-10-1086-720458","name":"Martínez (2022)","kind":"team","url":"https://doi.org/10.1086/720458","operator_id":null}
 {"id":"study-10-1086-720465","name":"Orr (2022)","kind":"team","url":"https://doi.org/10.1086/720465","operator_id":null}
+{"id":"study-10-1086-722348","name":"Egel and Obermeier (2023)","kind":"team","url":"https://doi.org/10.1086/722348","operator_id":null}
+{"id":"study-10-1086-722933","name":"Magness and Makovi (2023)","kind":"team","url":"https://doi.org/10.1086/722933","operator_id":null}
+{"id":"study-10-1086-723633","name":"Dávila and Goldstein (2023)","kind":"team","url":"https://doi.org/10.1086/723633","operator_id":null}
+{"id":"study-10-1086-726921","name":"Frey (2024)","kind":"team","url":"https://doi.org/10.1086/726921","operator_id":null}
+{"id":"study-10-1086-726929","name":"Aalen et al. (2024)","kind":"team","url":"https://doi.org/10.1086/726929","operator_id":null}
+{"id":"study-10-1086-726946","name":"Karpowitz et al. (2024)","kind":"team","url":"https://doi.org/10.1086/726946","operator_id":null}
+{"id":"study-10-1086-726954","name":"Brutger (2024)","kind":"team","url":"https://doi.org/10.1086/726954","operator_id":null}
 {"id":"study-10-1089-cap-2024-0078","name":"Langfus et al. (2024)","kind":"team","url":"https://doi.org/10.1089/cap.2024.0078","operator_id":null}
 {"id":"study-10-1089-cyber-2015-0311","name":"Schroeder et al. (2016)","kind":"team","url":"https://doi.org/10.1089/cyber.2015.0311","operator_id":null}
 {"id":"study-10-1089-cyber-2016-0530","name":"van Koningsbruggen et al. (2017)","kind":"team","url":"https://doi.org/10.1089/cyber.2016.0530","operator_id":null}
@@ -4918,10 +5068,46 @@
 {"id":"study-10-1093-chemse-25-5-493","name":"Olsson (2000)","kind":"team","url":"https://doi.org/10.1093/chemse/25.5.493","operator_id":null}
 {"id":"study-10-1093-chidev-aacaf052","name":"Rimol et al. (2026)","kind":"team","url":"https://doi.org/10.1093/chidev/aacaf052","operator_id":null}
 {"id":"study-10-1093-deafed-eng009","name":"Schirmer (2003)","kind":"team","url":"https://doi.org/10.1093/deafed/eng009","operator_id":null}
+{"id":"study-10-1093-ej-ueab049","name":"Ascari and Haber (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab049","operator_id":null}
+{"id":"study-10-1093-ej-ueab051","name":"Bouton et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab051","operator_id":null}
+{"id":"study-10-1093-ej-ueab059","name":"Hoopes et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab059","operator_id":null}
+{"id":"study-10-1093-ej-ueab069","name":"Gagliarducci and Paserman (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab069","operator_id":null}
 {"id":"study-10-1093-ej-ueab076","name":"Labandeira et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab076","operator_id":null}
+{"id":"study-10-1093-ej-ueab085","name":"Bargain et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab085","operator_id":null}
+{"id":"study-10-1093-ej-ueab086","name":"Bauer et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab086","operator_id":null}
+{"id":"study-10-1093-ej-ueab089","name":"Dincecco et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab089","operator_id":null}
+{"id":"study-10-1093-ej-ueab091","name":"Hanlon and Jaworski (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab091","operator_id":null}
 {"id":"study-10-1093-ej-ueab096","name":"Forsythe (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab096","operator_id":null}
+{"id":"study-10-1093-ej-ueab102","name":"Mokyr et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueab102","operator_id":null}
+{"id":"study-10-1093-ej-ueab105","name":"Hanushek et al. (2021)","kind":"team","url":"https://doi.org/10.1093/ej/ueab105","operator_id":null}
+{"id":"study-10-1093-ej-ueac007","name":"Bajo-Buenestado and Borrella-Mas (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac007","operator_id":null}
+{"id":"study-10-1093-ej-ueac017","name":"Barro et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac017","operator_id":null}
+{"id":"study-10-1093-ej-ueac018","name":"Macours et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac018","operator_id":null}
+{"id":"study-10-1093-ej-ueac022","name":"Gsottbauer et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac022","operator_id":null}
+{"id":"study-10-1093-ej-ueac027","name":"Schulz (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac027","operator_id":null}
+{"id":"study-10-1093-ej-ueac031","name":"Bosquet et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac031","operator_id":null}
+{"id":"study-10-1093-ej-ueac032","name":"Hengel (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac032","operator_id":null}
+{"id":"study-10-1093-ej-ueac040","name":"Cerina et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac040","operator_id":null}
+{"id":"study-10-1093-ej-ueac053","name":"Comola and Prina (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac053","operator_id":null}
+{"id":"study-10-1093-ej-ueac070","name":"Gill and Prowse (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac070","operator_id":null}
+{"id":"study-10-1093-ej-ueac073","name":"Hariri and Wingender (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac073","operator_id":null}
+{"id":"study-10-1093-ej-ueac074","name":"Brouwer et al. (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac074","operator_id":null}
+{"id":"study-10-1093-ej-ueac081","name":"De Haas and Popov (2022)","kind":"team","url":"https://doi.org/10.1093/ej/ueac081","operator_id":null}
+{"id":"study-10-1093-ej-uead056","name":"Leib et al. (2023)","kind":"team","url":"https://doi.org/10.1093/ej/uead056","operator_id":null}
 {"id":"study-10-1093-ej-uead061","name":"Guo et al. (2023)","kind":"team","url":"https://doi.org/10.1093/ej/uead061","operator_id":null}
+{"id":"study-10-1093-ej-uead067","name":"Adhvaryu et al. (2023)","kind":"team","url":"https://doi.org/10.1093/ej/uead067","operator_id":null}
+{"id":"study-10-1093-ej-uead070","name":"Bindler et al. (2023)","kind":"team","url":"https://doi.org/10.1093/ej/uead070","operator_id":null}
+{"id":"study-10-1093-ej-uead087","name":"Atanasov et al. (2023)","kind":"team","url":"https://doi.org/10.1093/ej/uead087","operator_id":null}
+{"id":"study-10-1093-ej-uead117","name":"Litina and Roca Fernández (2023)","kind":"team","url":"https://doi.org/10.1093/ej/uead117","operator_id":null}
+{"id":"study-10-1093-ej-ueae012","name":"Boucher et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae012","operator_id":null}
+{"id":"study-10-1093-ej-ueae040","name":"Bartels et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae040","operator_id":null}
+{"id":"study-10-1093-ej-ueae047","name":"Battiston et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae047","operator_id":null}
+{"id":"study-10-1093-ej-ueae053","name":"Afzal et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae053","operator_id":null}
+{"id":"study-10-1093-ej-ueae059","name":"Bhalotra et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae059","operator_id":null}
 {"id":"study-10-1093-ej-ueae060","name":"Bietenbeck (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae060","operator_id":null}
+{"id":"study-10-1093-ej-ueae073","name":"Horváth (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae073","operator_id":null}
+{"id":"study-10-1093-ej-ueae097","name":"Cappelen et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae097","operator_id":null}
+{"id":"study-10-1093-ej-ueae099","name":"Dong et al. (2024)","kind":"team","url":"https://doi.org/10.1093/ej/ueae099","operator_id":null}
 {"id":"study-10-1093-erae-jbt006","name":"Bocquého et al. (2013)","kind":"team","url":"https://doi.org/10.1093/erae/jbt006","operator_id":null}
 {"id":"study-10-1093-esr-jcq033","name":"Horvat and Evans (2010)","kind":"team","url":"https://doi.org/10.1093/esr/jcq033","operator_id":null}
 {"id":"study-10-1093-esr-jcs057","name":"Tai and Treas (2012)","kind":"team","url":"https://doi.org/10.1093/esr/jcs057","operator_id":null}
@@ -4986,10 +5172,17 @@
 {"id":"study-10-1093-qje-qjab036","name":"Gethin et al. (2021)","kind":"team","url":"https://doi.org/10.1093/qje/qjab036","operator_id":null}
 {"id":"study-10-1093-qje-qjab042","name":"Alvarez et al. (2021)","kind":"team","url":"https://doi.org/10.1093/qje/qjab042","operator_id":null}
 {"id":"study-10-1093-qje-qjac001","name":"Acemoglu et al. (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac001","operator_id":null}
+{"id":"study-10-1093-qje-qjac003","name":"Exley and Kessler (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac003","operator_id":null}
+{"id":"study-10-1093-qje-qjac016","name":"Xu (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac016","operator_id":null}
+{"id":"study-10-1093-qje-qjac021","name":"Byrne et al. (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac021","operator_id":null}
+{"id":"study-10-1093-qje-qjac025","name":"Li and Camerer (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac025","operator_id":null}
 {"id":"study-10-1093-qje-qjac034","name":"Alan et al. (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac034","operator_id":null}
 {"id":"study-10-1093-qje-qjac035","name":"Cook et al. (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac035","operator_id":null}
 {"id":"study-10-1093-qje-qjac037","name":"Grosjean et al. (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac037","operator_id":null}
 {"id":"study-10-1093-qje-qjac039","name":"Moscona and Sastry (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac039","operator_id":null}
+{"id":"study-10-1093-qje-qjac041","name":"Bai et al. (2022)","kind":"team","url":"https://doi.org/10.1093/qje/qjac041","operator_id":null}
+{"id":"study-10-1093-qje-qjad002","name":"Le Pennec and Pons (2023)","kind":"team","url":"https://doi.org/10.1093/qje/qjad002","operator_id":null}
+{"id":"study-10-1093-qje-qjae012","name":"Matranga (2024)","kind":"team","url":"https://doi.org/10.1093/qje/qjae012","operator_id":null}
 {"id":"study-10-1093-qje-qjr029","name":"Jayachandran and Kuziemko (2011)","kind":"team","url":"https://doi.org/10.1093/qje/qjr029","operator_id":null}
 {"id":"study-10-1093-qje-qjr034","name":"Marzilli Ericson and Fuster (2011)","kind":"team","url":"https://doi.org/10.1093/qje/qjr034","operator_id":null}
 {"id":"study-10-1093-qje-qjt035","name":"Kuziemko et al. (2014)","kind":"team","url":"https://doi.org/10.1093/qje/qjt035","operator_id":null}
@@ -4998,6 +5191,9 @@
 {"id":"study-10-1093-restud-rdab056","name":"Carrera et al. (2021)","kind":"team","url":"https://doi.org/10.1093/restud/rdab056","operator_id":null}
 {"id":"study-10-1093-restud-rdab087","name":"Altmann et al. (2021)","kind":"team","url":"https://doi.org/10.1093/restud/rdab087","operator_id":null}
 {"id":"study-10-1093-restud-rdac011","name":"Alesina et al. (2022)","kind":"team","url":"https://doi.org/10.1093/restud/rdac011","operator_id":null}
+{"id":"study-10-1093-restud-rdac055","name":"Stango and Zinman (2022)","kind":"team","url":"https://doi.org/10.1093/restud/rdac055","operator_id":null}
+{"id":"study-10-1093-restud-rdad030","name":"Gratton and Lee (2023)","kind":"team","url":"https://doi.org/10.1093/restud/rdad030","operator_id":null}
+{"id":"study-10-1093-restud-rdae009","name":"Galanis et al. (2024)","kind":"team","url":"https://doi.org/10.1093/restud/rdae009","operator_id":null}
 {"id":"study-10-1093-rfs-hhp008","name":"Bollerslev et al. (2009)","kind":"team","url":"https://doi.org/10.1093/rfs/hhp008","operator_id":null}
 {"id":"study-10-1093-rfs-hhr027","name":"Gârleanu and Pedersen (2011)","kind":"team","url":"https://doi.org/10.1093/rfs/hhr027","operator_id":null}
 {"id":"study-10-1093-rfs-hhy109","name":"Kocher et al. (2018)","kind":"team","url":"https://doi.org/10.1093/rfs/hhy109","operator_id":null}
@@ -5314,10 +5510,20 @@
 {"id":"study-10-1111-ajps-12252","name":"Einstein and Glick (2016)","kind":"team","url":"https://doi.org/10.1111/ajps.12252","operator_id":null}
 {"id":"study-10-1111-ajps-12394","name":"Jiang (2018)","kind":"team","url":"https://doi.org/10.1111/ajps.12394","operator_id":null}
 {"id":"study-10-1111-ajps-12412","name":"Simonovits et al. (2018)","kind":"team","url":"https://doi.org/10.1111/ajps.12412","operator_id":null}
+{"id":"study-10-1111-ajps-12566","name":"López‐Moctezuma et al. (2020)","kind":"team","url":"https://doi.org/10.1111/ajps.12566","operator_id":null}
 {"id":"study-10-1111-ajps-12583","name":"Kertzer (2020)","kind":"team","url":"https://doi.org/10.1111/ajps.12583","operator_id":null}
 {"id":"study-10-1111-ajps-12594","name":"Rogowski et al. (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12594","operator_id":null}
+{"id":"study-10-1111-ajps-12595","name":"Dancygier et al. (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12595","operator_id":null}
+{"id":"study-10-1111-ajps-12599","name":"Ono and Zilis (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12599","operator_id":null}
+{"id":"study-10-1111-ajps-12606","name":"Molina‐Garzón et al. (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12606","operator_id":null}
 {"id":"study-10-1111-ajps-12624","name":"Guay and Johnston (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12624","operator_id":null}
+{"id":"study-10-1111-ajps-12636","name":"Zelizer (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12636","operator_id":null}
+{"id":"study-10-1111-ajps-12638","name":"Hollyer et al. (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12638","operator_id":null}
+{"id":"study-10-1111-ajps-12646","name":"Szakonyi (2021)","kind":"team","url":"https://doi.org/10.1111/ajps.12646","operator_id":null}
+{"id":"study-10-1111-ajps-12702","name":"Kim (2022)","kind":"team","url":"https://doi.org/10.1111/ajps.12702","operator_id":null}
+{"id":"study-10-1111-ajps-12721","name":"Weschle (2022)","kind":"team","url":"https://doi.org/10.1111/ajps.12721","operator_id":null}
 {"id":"study-10-1111-ajps-12739","name":"Mattingly (2022)","kind":"team","url":"https://doi.org/10.1111/ajps.12739","operator_id":null}
+{"id":"study-10-1111-ajps-12808","name":"Mehlhaff et al. (2023)","kind":"team","url":"https://doi.org/10.1111/ajps.12808","operator_id":null}
 {"id":"study-10-1111-ajps-12833","name":"Furnas and LaPira (2024)","kind":"team","url":"https://doi.org/10.1111/ajps.12833","operator_id":null}
 {"id":"study-10-1111-ajsp-12164","name":"Miyatake and Higuchi (2017)","kind":"team","url":"https://doi.org/10.1111/ajsp.12164","operator_id":null}
 {"id":"study-10-1111-andr-13339","name":"López-Rodríguez et al. (2022)","kind":"team","url":"https://doi.org/10.1111/andr.13339","operator_id":null}
@@ -5348,6 +5554,8 @@
 {"id":"study-10-1111-dom-70448","name":"Wu et al. (2026)","kind":"team","url":"https://doi.org/10.1111/dom.70448","operator_id":null}
 {"id":"study-10-1111-ecin-12470","name":"Huntington-Klein (2017)","kind":"team","url":"https://doi.org/10.1111/ecin.12470","operator_id":null}
 {"id":"study-10-1111-ecin-13279","name":"Li et al. (2025)","kind":"team","url":"https://doi.org/10.1111/ecin.13279","operator_id":null}
+{"id":"study-10-1111-ecoj-12306","name":"Shrestha (2016)","kind":"team","url":"https://doi.org/10.1111/ecoj.12306","operator_id":null}
+{"id":"study-10-1111-ecoj-12433","name":"Depetris‐Chauvin and Weil (2017)","kind":"team","url":"https://doi.org/10.1111/ecoj.12433","operator_id":null}
 {"id":"study-10-1111-eip-12332","name":"Nichols et al. (2018)","kind":"team","url":"https://doi.org/10.1111/eip.12332","operator_id":null}
 {"id":"study-10-1111-ejn-14347","name":"Boayue et al. (2019)","kind":"team","url":"https://doi.org/10.1111/ejn.14347","operator_id":null}
 {"id":"study-10-1111-ejn-15049","name":"Boayue et al. (2020)","kind":"team","url":"https://doi.org/10.1111/ejn.15049","operator_id":null}
@@ -5619,6 +5827,10 @@
 {"id":"study-10-1111-puar-13483","name":"Grimmelikhuijsen (2022)","kind":"team","url":"https://doi.org/10.1111/puar.13483","operator_id":null}
 {"id":"study-10-1111-sms-13021","name":"Chalmers et al. (2018)","kind":"team","url":"https://doi.org/10.1111/sms.13021","operator_id":null}
 {"id":"study-10-1111-sms-13776","name":"Norum et al. (2020)","kind":"team","url":"https://doi.org/10.1111/sms.13776","operator_id":null}
+{"id":"study-10-1111-sms-14028","name":"Plaza‐Florido et al. (2021)","kind":"team","url":"https://doi.org/10.1111/sms.14028","operator_id":null}
+{"id":"study-10-1111-sms-14487","name":"Svoboda and Kostrna (2023)","kind":"team","url":"https://doi.org/10.1111/sms.14487","operator_id":null}
+{"id":"study-10-1111-sms-14694","name":"Fosstveit et al. (2024)","kind":"team","url":"https://doi.org/10.1111/sms.14694","operator_id":null}
+{"id":"study-10-1111-sms-70298","name":"Askew et al. (2026)","kind":"team","url":"https://doi.org/10.1111/sms.70298","operator_id":null}
 {"id":"study-10-1111-ssqu-12566","name":"Kim and Berry (2018)","kind":"team","url":"https://doi.org/10.1111/ssqu.12566","operator_id":null}
 {"id":"study-10-1111-ssqu-13292","name":"Nicholson (2023)","kind":"team","url":"https://doi.org/10.1111/ssqu.13292","operator_id":null}
 {"id":"study-10-1113-expphysiol-2008-045138","name":"Eynon et al. (2009)","kind":"team","url":"https://doi.org/10.1113/expphysiol.2008.045138","operator_id":null}
@@ -5737,7 +5949,9 @@
 {"id":"study-10-1162-qjec-121-1-73","name":"Bleakley (2007)","kind":"team","url":"https://doi.org/10.1162/qjec.121.1.73","operator_id":null}
 {"id":"study-10-1162-qjec-122-3-1067","name":"Niederle and Vesterlund (2007)","kind":"team","url":"https://doi.org/10.1162/qjec.122.3.1067","operator_id":null}
 {"id":"study-10-1162-rest-a-00258","name":"Poole (2013)","kind":"team","url":"https://doi.org/10.1162/rest_a_00258","operator_id":null}
+{"id":"study-10-1162-rest-a-01096","name":"Fry (2023)","kind":"team","url":"https://doi.org/10.1162/rest_a_01096","operator_id":null}
 {"id":"study-10-1162-rest-a-01182","name":"Siddique et al. (2024)","kind":"team","url":"https://doi.org/10.1162/rest_a_01182","operator_id":null}
+{"id":"study-10-1162-rest-a-01284","name":"Bessen et al. (2025)","kind":"team","url":"https://doi.org/10.1162/rest_a_01284","operator_id":null}
 {"id":"study-10-1163-15685370260441008","name":"Bering (2002)","kind":"team","url":"https://doi.org/10.1163/15685370260441008","operator_id":null}
 {"id":"study-10-1163-156853706776931222","name":"Knobe and Burra (2006)","kind":"team","url":"https://doi.org/10.1163/156853706776931222","operator_id":null}
 {"id":"study-10-1163-156853706776931385","name":"Nichols (2006)","kind":"team","url":"https://doi.org/10.1163/156853706776931385","operator_id":null}
@@ -6040,11 +6254,69 @@
 {"id":"study-10-1177-09567976221082637","name":"Romero Verdugo et al. (2022)","kind":"team","url":"https://doi.org/10.1177/09567976221082637","operator_id":null}
 {"id":"study-10-1177-09567976221082941","name":"Devine et al. (2022)","kind":"team","url":"https://doi.org/10.1177/09567976221082941","operator_id":null}
 {"id":"study-10-1177-09567976221108944","name":"Prasad and Bainbridge (2022)","kind":"team","url":"https://doi.org/10.1177/09567976221108944","operator_id":null}
+{"id":"study-10-1177-09567976231213572","name":"Semin et al. (2023)","kind":"team","url":"https://doi.org/10.1177/09567976231213572","operator_id":null}
+{"id":"study-10-1177-09567976231214185","name":"Kathios et al. (2023)","kind":"team","url":"https://doi.org/10.1177/09567976231214185","operator_id":null}
+{"id":"study-10-1177-09567976231214739","name":"Siev and Teeny (2023)","kind":"team","url":"https://doi.org/10.1177/09567976231214739","operator_id":null}
+{"id":"study-10-1177-09567976231215238","name":"Hong et al. (2023)","kind":"team","url":"https://doi.org/10.1177/09567976231215238","operator_id":null}
+{"id":"study-10-1177-09567976231217410","name":"Brandt and Maner (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231217410","operator_id":null}
+{"id":"study-10-1177-09567976231217416","name":"Le Forestier et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231217416","operator_id":null}
+{"id":"study-10-1177-09567976231217420","name":"Sobel et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231217420","operator_id":null}
+{"id":"study-10-1177-09567976231220902","name":"Golec de Zavala et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231220902","operator_id":null}
+{"id":"study-10-1177-09567976231221756","name":"Hillman et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231221756","operator_id":null}
+{"id":"study-10-1177-09567976231221990","name":"Merrell et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231221990","operator_id":null}
 {"id":"study-10-1177-09567976231222288","name":"Aung et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231222288","operator_id":null}
+{"id":"study-10-1177-09567976231222836","name":"Martin et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231222836","operator_id":null}
+{"id":"study-10-1177-09567976231223410","name":"McEllin and Sebanz (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231223410","operator_id":null}
+{"id":"study-10-1177-09567976231223416","name":"Fath and Proudfoot (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231223416","operator_id":null}
+{"id":"study-10-1177-09567976231225091","name":"Sun et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231225091","operator_id":null}
+{"id":"study-10-1177-09567976231225094","name":"Hutchings et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976231225094","operator_id":null}
+{"id":"study-10-1177-09567976241227411","name":"Guérette et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241227411","operator_id":null}
+{"id":"study-10-1177-09567976241228504","name":"Rude and Shaddy (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241228504","operator_id":null}
+{"id":"study-10-1177-09567976241230005","name":"Wald et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241230005","operator_id":null}
 {"id":"study-10-1177-09567976241231506","name":"Michal and Shah (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241231506","operator_id":null}
+{"id":"study-10-1177-09567976241231571","name":"Ramsey et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241231571","operator_id":null}
+{"id":"study-10-1177-09567976241232891","name":"Ryan et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241232891","operator_id":null}
+{"id":"study-10-1177-09567976241232905","name":"Martel et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241232905","operator_id":null}
+{"id":"study-10-1177-09567976241234560","name":"Yoon and Woolley (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241234560","operator_id":null}
+{"id":"study-10-1177-09567976241235104","name":"Wu and Flombaum (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241235104","operator_id":null}
+{"id":"study-10-1177-09567976241236162","name":"Al-Kire et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241236162","operator_id":null}
+{"id":"study-10-1177-09567976241237737","name":"Williams and Störmer (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241237737","operator_id":null}
+{"id":"study-10-1177-09567976241238217","name":"Damiano et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241238217","operator_id":null}
+{"id":"study-10-1177-09567976241238222","name":"Mohsenin and Munz (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241238222","operator_id":null}
+{"id":"study-10-1177-09567976241239932","name":"Woitzel and Alves (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241239932","operator_id":null}
+{"id":"study-10-1177-09567976241239935","name":"Ren and Schaumberg (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241239935","operator_id":null}
+{"id":"study-10-1177-09567976241242037","name":"Graham et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241242037","operator_id":null}
+{"id":"study-10-1177-09567976241242995","name":"Goupil et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241242995","operator_id":null}
 {"id":"study-10-1177-09567976241246552","name":"Robertson et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241246552","operator_id":null}
 {"id":"study-10-1177-09567976241249183","name":"DeKay and Dou (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241249183","operator_id":null}
+{"id":"study-10-1177-09567976241251741","name":"Oktar et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241251741","operator_id":null}
+{"id":"study-10-1177-09567976241251766","name":"Prinzing (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241251766","operator_id":null}
+{"id":"study-10-1177-09567976241254037","name":"Herzenstein et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241254037","operator_id":null}
+{"id":"study-10-1177-09567976241257255","name":"Prowten et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241257255","operator_id":null}
+{"id":"study-10-1177-09567976241258149","name":"Heltzel and Laurin (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241258149","operator_id":null}
+{"id":"study-10-1177-09567976241260251","name":"Townsend et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241260251","operator_id":null}
+{"id":"study-10-1177-09567976241263347","name":"Tandoc et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241263347","operator_id":null}
+{"id":"study-10-1177-09567976241263784","name":"Huang (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241263784","operator_id":null}
+{"id":"study-10-1177-09567976241266481","name":"Hauenstein et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241266481","operator_id":null}
+{"id":"study-10-1177-09567976241266513","name":"Sels et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241266513","operator_id":null}
+{"id":"study-10-1177-09567976241266516","name":"Bennett et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241266516","operator_id":null}
+{"id":"study-10-1177-09567976241266778","name":"Wald et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241266778","operator_id":null}
+{"id":"study-10-1177-09567976241267854","name":"Kanngiesser et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241267854","operator_id":null}
+{"id":"study-10-1177-09567976241268630","name":"Santoro and Markus (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241268630","operator_id":null}
+{"id":"study-10-1177-09567976241274738","name":"Nair et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241274738","operator_id":null}
+{"id":"study-10-1177-09567976241279198","name":"Roth et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241279198","operator_id":null}
+{"id":"study-10-1177-09567976241287732","name":"Brody et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241287732","operator_id":null}
+{"id":"study-10-1177-09567976241287735","name":"Pillaud and Ric (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241287735","operator_id":null}
+{"id":"study-10-1177-09567976241296512","name":"Lind et al. (2024)","kind":"team","url":"https://doi.org/10.1177/09567976241296512","operator_id":null}
+{"id":"study-10-1177-09567976241306424","name":"Liang et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976241306424","operator_id":null}
+{"id":"study-10-1177-09567976241309615","name":"Yousif and Brannon (2025)","kind":"team","url":"https://doi.org/10.1177/09567976241309615","operator_id":null}
+{"id":"study-10-1177-09567976251315679","name":"Zhang et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251315679","operator_id":null}
+{"id":"study-10-1177-09567976251315689","name":"Navon and Bar-Anan (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251315689","operator_id":null}
+{"id":"study-10-1177-09567976251319038","name":"Coventry et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251319038","operator_id":null}
+{"id":"study-10-1177-09567976251331040","name":"Ditlmann et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251331040","operator_id":null}
 {"id":"study-10-1177-09567976251335567","name":"Willroth et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251335567","operator_id":null}
+{"id":"study-10-1177-09567976251344570","name":"Xiang et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251344570","operator_id":null}
+{"id":"study-10-1177-09567976251355594","name":"Vaz et al. (2025)","kind":"team","url":"https://doi.org/10.1177/09567976251355594","operator_id":null}
 {"id":"study-10-1177-09567976251412721","name":"Tenney et al. (2026)","kind":"team","url":"https://doi.org/10.1177/09567976251412721","operator_id":null}
 {"id":"study-10-1177-09567976261460772","name":"Hyndman and Bisin (2026)","kind":"team","url":"https://doi.org/10.1177/09567976261460772","operator_id":null}
 {"id":"study-10-1177-0963662514549688","name":"Tal and Wansink (2014)","kind":"team","url":"https://doi.org/10.1177/0963662514549688","operator_id":null}
@@ -6298,6 +6570,12 @@
 {"id":"study-10-1257-aer-102-5-2018","name":"Kessler and Roth (2012)","kind":"team","url":"https://doi.org/10.1257/aer.102.5.2018","operator_id":null}
 {"id":"study-10-1257-aer-102-7-3317","name":"Ambrus and Greiner (2012)","kind":"team","url":"https://doi.org/10.1257/aer.102.7.3317","operator_id":null}
 {"id":"study-10-1257-aer-103-1-1","name":"Ashraf and Galor (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.1.1","operator_id":null}
+{"id":"study-10-1257-aer-103-1-107","name":"Naidu and Yuchtman (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.1.107","operator_id":null}
+{"id":"study-10-1257-aer-103-1-277","name":"Aghion et al. (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.1.277","operator_id":null}
+{"id":"study-10-1257-aer-103-2-1071","name":"Bown and Crowley (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.2.1071","operator_id":null}
+{"id":"study-10-1257-aer-103-2-690","name":"Chen (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.2.690","operator_id":null}
+{"id":"study-10-1257-aer-103-2-863","name":"Berger et al. (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.2.863","operator_id":null}
+{"id":"study-10-1257-aer-103-4-1289","name":"Pop-Eleches and Urquiola (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.4.1289","operator_id":null}
 {"id":"study-10-1257-aer-103-4-1325","name":"Fehr et al. (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.4.1325","operator_id":null}
 {"id":"study-10-1257-aer-103-4-1507","name":"Cloyne (2013)","kind":"team","url":"https://doi.org/10.1257/aer.103.4.1507","operator_id":null}
 {"id":"study-10-1257-aer-104-11-3434","name":"de Clippel et al. (2014)","kind":"team","url":"https://doi.org/10.1257/aer.104.11.3434","operator_id":null}
@@ -6309,33 +6587,128 @@
 {"id":"study-10-1257-aer-20141409","name":"Di Tella et al. (2015)","kind":"team","url":"https://doi.org/10.1257/aer.20141409","operator_id":null}
 {"id":"study-10-1257-aer-20161385","name":"Hjort and Poulsen (2019)","kind":"team","url":"https://doi.org/10.1257/aer.20161385","operator_id":null}
 {"id":"study-10-1257-aer-20170029","name":"Bursztyn et al. (2017)","kind":"team","url":"https://doi.org/10.1257/aer.20170029","operator_id":null}
+{"id":"study-10-1257-aer-20170765","name":"Clemens et al. (2018)","kind":"team","url":"https://doi.org/10.1257/aer.20170765","operator_id":null}
+{"id":"study-10-1257-aer-20171474","name":"Masatlioglu et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20171474","operator_id":null}
+{"id":"study-10-1257-aer-20171867","name":"Akhtari et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20171867","operator_id":null}
 {"id":"study-10-1257-aer-20180338","name":"Bloom et al. (2020)","kind":"team","url":"https://doi.org/10.1257/aer.20180338","operator_id":null}
+{"id":"study-10-1257-aer-20180805","name":"Depetris-Chauvin et al. (2020)","kind":"team","url":"https://doi.org/10.1257/aer.20180805","operator_id":null}
+{"id":"study-10-1257-aer-20181805","name":"Corno et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20181805","operator_id":null}
 {"id":"study-10-1257-aer-20190433","name":"Butera et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20190433","operator_id":null}
 {"id":"study-10-1257-aer-20190565","name":"Bobonis et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20190565","operator_id":null}
+{"id":"study-10-1257-aer-20191068","name":"Engelmann et al. (2024)","kind":"team","url":"https://doi.org/10.1257/aer.20191068","operator_id":null}
+{"id":"study-10-1257-aer-20191849","name":"Exley and Kessler (2024)","kind":"team","url":"https://doi.org/10.1257/aer.20191849","operator_id":null}
+{"id":"study-10-1257-aer-20191852","name":"Rossi (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20191852","operator_id":null}
 {"id":"study-10-1257-aer-20191927","name":"Ngangoué and Schotter (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20191927","operator_id":null}
+{"id":"study-10-1257-aer-20200372","name":"Schwardmann et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20200372","operator_id":null}
 {"id":"study-10-1257-aer-20200751","name":"Hussam et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20200751","operator_id":null}
+{"id":"study-10-1257-aer-20200885","name":"Angelucci et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20200885","operator_id":null}
+{"id":"study-10-1257-aer-20201112","name":"Dhar et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20201112","operator_id":null}
+{"id":"study-10-1257-aer-20201248","name":"Danz et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20201248","operator_id":null}
+{"id":"study-10-1257-aer-20201283","name":"Cao and Chen (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20201283","operator_id":null}
+{"id":"study-10-1257-aer-20201333","name":"Saccardo and Serra-Garcia (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20201333","operator_id":null}
 {"id":"study-10-1257-aer-20201550","name":"Nielsen and Rehbeck (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20201550","operator_id":null}
+{"id":"study-10-1257-aer-20201940","name":"Sampson (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20201940","operator_id":null}
 {"id":"study-10-1257-aer-20202045","name":"Funke et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20202045","operator_id":null}
+{"id":"study-10-1257-aer-20210147","name":"Carlino et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20210147","operator_id":null}
+{"id":"study-10-1257-aer-20210182","name":"Braxton and Taska (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20210182","operator_id":null}
+{"id":"study-10-1257-aer-20210290","name":"Ambuehl et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20210290","operator_id":null}
+{"id":"study-10-1257-aer-20210357","name":"Janssen and Zhang (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20210357","operator_id":null}
 {"id":"study-10-1257-aer-20210369","name":"Boissel and Matray (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20210369","operator_id":null}
+{"id":"study-10-1257-aer-20210766","name":"Berkouwer and Dean (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20210766","operator_id":null}
+{"id":"study-10-1257-aer-20210795","name":"Brodeur et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20210795","operator_id":null}
+{"id":"study-10-1257-aer-20210811","name":"Boehm and Pandalai-Nayar (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20210811","operator_id":null}
+{"id":"study-10-1257-aer-20210867","name":"Allcott et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20210867","operator_id":null}
+{"id":"study-10-1257-aer-20211094","name":"Montero and Yang (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20211094","operator_id":null}
+{"id":"study-10-1257-aer-20211537","name":"Djourelova (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20211537","operator_id":null}
+{"id":"study-10-1257-aer-20211616","name":"Hussam et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aer.20211616","operator_id":null}
+{"id":"study-10-1257-aer-20211856","name":"Moscona and Seck (2024)","kind":"team","url":"https://doi.org/10.1257/aer.20211856","operator_id":null}
+{"id":"study-10-1257-aer-20211879","name":"Macchi (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20211879","operator_id":null}
+{"id":"study-10-1257-aer-20220717","name":"Riley (2024)","kind":"team","url":"https://doi.org/10.1257/aer.20220717","operator_id":null}
+{"id":"study-10-1257-aer-20220892","name":"Kinnan et al. (2024)","kind":"team","url":"https://doi.org/10.1257/aer.20220892","operator_id":null}
 {"id":"study-10-1257-aer-20221432","name":"Bach et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aer.20221432","operator_id":null}
+{"id":"study-10-1257-aer-20221509","name":"Martínez-Marquina and Shi (2024)","kind":"team","url":"https://doi.org/10.1257/aer.20221509","operator_id":null}
+{"id":"study-10-1257-aer-20241305","name":"Dupas et al. (2025)","kind":"team","url":"https://doi.org/10.1257/aer.20241305","operator_id":null}
 {"id":"study-10-1257-aer-98-3-924","name":"Hussam et al. (2008)","kind":"team","url":"https://doi.org/10.1257/aer.98.3.924","operator_id":null}
 {"id":"study-10-1257-aer-99-4-1384","name":"Angrist and Lavy (2009)","kind":"team","url":"https://doi.org/10.1257/aer.99.4.1384","operator_id":null}
+{"id":"study-10-1257-aer-p20151110","name":"Ruiz and Vargas-Silva (2015)","kind":"team","url":"https://doi.org/10.1257/aer.p20151110","operator_id":null}
+{"id":"study-10-1257-aeri-20200667","name":"Banerjee et al. (2021)","kind":"team","url":"https://doi.org/10.1257/aeri.20200667","operator_id":null}
+{"id":"study-10-1257-aeri-20200800","name":"Echenique et al. (2022)","kind":"team","url":"https://doi.org/10.1257/aeri.20200800","operator_id":null}
+{"id":"study-10-1257-aeri-20200829","name":"Drobner (2022)","kind":"team","url":"https://doi.org/10.1257/aeri.20200829","operator_id":null}
+{"id":"study-10-1257-aeri-20210014","name":"Aghion et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aeri.20210014","operator_id":null}
+{"id":"study-10-1257-aeri-20210161","name":"Figueiredo (2022)","kind":"team","url":"https://doi.org/10.1257/aeri.20210161","operator_id":null}
+{"id":"study-10-1257-aeri-20210748","name":"Jack et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aeri.20210748","operator_id":null}
+{"id":"study-10-1257-aeri-20220159","name":"Dizon-Ross and Jayachandran (2023)","kind":"team","url":"https://doi.org/10.1257/aeri.20220159","operator_id":null}
+{"id":"study-10-1257-aeri-20220163","name":"Esguerra et al. (2023)","kind":"team","url":"https://doi.org/10.1257/aeri.20220163","operator_id":null}
+{"id":"study-10-1257-aeri-20220696","name":"Brown et al. (2024)","kind":"team","url":"https://doi.org/10.1257/aeri.20220696","operator_id":null}
 {"id":"study-10-1257-app-1-3-111","name":"Deming (2009)","kind":"team","url":"https://doi.org/10.1257/app.1.3.111","operator_id":null}
 {"id":"study-10-1257-app-20130126","name":"Attanasio et al. (2015)","kind":"team","url":"https://doi.org/10.1257/app.20130126","operator_id":null}
 {"id":"study-10-1257-app-20150517","name":"Barsbai et al. (2017)","kind":"team","url":"https://doi.org/10.1257/app.20150517","operator_id":null}
+{"id":"study-10-1257-app-20180168","name":"Gendron-Carrier et al. (2022)","kind":"team","url":"https://doi.org/10.1257/app.20180168","operator_id":null}
+{"id":"study-10-1257-app-20180463","name":"Goñi (2022)","kind":"team","url":"https://doi.org/10.1257/app.20180463","operator_id":null}
+{"id":"study-10-1257-app-20190034","name":"Anderson et al. (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190034","operator_id":null}
 {"id":"study-10-1257-app-20190131","name":"Arthi et al. (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190131","operator_id":null}
+{"id":"study-10-1257-app-20190188","name":"Laouénan and Rathelot (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190188","operator_id":null}
+{"id":"study-10-1257-app-20190372","name":"Esposito (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190372","operator_id":null}
+{"id":"study-10-1257-app-20190549","name":"Williams (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190549","operator_id":null}
+{"id":"study-10-1257-app-20190629","name":"Artmann et al. (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190629","operator_id":null}
+{"id":"study-10-1257-app-20190722","name":"Lopez et al. (2022)","kind":"team","url":"https://doi.org/10.1257/app.20190722","operator_id":null}
+{"id":"study-10-1257-app-20200407","name":"Severen and Van Benthem (2022)","kind":"team","url":"https://doi.org/10.1257/app.20200407","operator_id":null}
+{"id":"study-10-1257-app-20200505","name":"He and Tanaka (2023)","kind":"team","url":"https://doi.org/10.1257/app.20200505","operator_id":null}
+{"id":"study-10-1257-app-20200547","name":"LoPalo (2023)","kind":"team","url":"https://doi.org/10.1257/app.20200547","operator_id":null}
+{"id":"study-10-1257-app-20200811","name":"Altindag et al. (2022)","kind":"team","url":"https://doi.org/10.1257/app.20200811","operator_id":null}
+{"id":"study-10-1257-app-20200863","name":"Genakos and Pagliero (2022)","kind":"team","url":"https://doi.org/10.1257/app.20200863","operator_id":null}
+{"id":"study-10-1257-app-20210068","name":"Samek and Longfield (2023)","kind":"team","url":"https://doi.org/10.1257/app.20210068","operator_id":null}
+{"id":"study-10-1257-app-20210176","name":"Mehmood (2022)","kind":"team","url":"https://doi.org/10.1257/app.20210176","operator_id":null}
+{"id":"study-10-1257-app-20210180","name":"Brock and De Haas (2023)","kind":"team","url":"https://doi.org/10.1257/app.20210180","operator_id":null}
+{"id":"study-10-1257-app-20210211","name":"Müller and Schwarz (2023)","kind":"team","url":"https://doi.org/10.1257/app.20210211","operator_id":null}
+{"id":"study-10-1257-app-20210386","name":"Axbard and Deng (2024)","kind":"team","url":"https://doi.org/10.1257/app.20210386","operator_id":null}
+{"id":"study-10-1257-app-20210529","name":"Chin (2023)","kind":"team","url":"https://doi.org/10.1257/app.20210529","operator_id":null}
 {"id":"study-10-1257-app-20210571","name":"Baseler (2023)","kind":"team","url":"https://doi.org/10.1257/app.20210571","operator_id":null}
+{"id":"study-10-1257-app-20210655","name":"Vlassopoulos et al. (2024)","kind":"team","url":"https://doi.org/10.1257/app.20210655","operator_id":null}
+{"id":"study-10-1257-app-20210840","name":"Granzier et al. (2023)","kind":"team","url":"https://doi.org/10.1257/app.20210840","operator_id":null}
+{"id":"study-10-1257-app-20220072","name":"Fabregas et al. (2025)","kind":"team","url":"https://doi.org/10.1257/app.20220072","operator_id":null}
 {"id":"study-10-1257-app-3-1-239","name":"Anderson (2011)","kind":"team","url":"https://doi.org/10.1257/app.3.1.239","operator_id":null}
 {"id":"study-10-1257-app-4-1-85","name":"Platt Boustan (2012)","kind":"team","url":"https://doi.org/10.1257/app.4.1.85","operator_id":null}
 {"id":"study-10-1257-app-5-3-91","name":"Wang (2013)","kind":"team","url":"https://doi.org/10.1257/app.5.3.91","operator_id":null}
 {"id":"study-10-1257-app-6-3-133","name":"Baccara et al. (2014)","kind":"team","url":"https://doi.org/10.1257/app.6.3.133","operator_id":null}
+{"id":"study-10-1257-mac-20170066","name":"Görtz et al. (2022)","kind":"team","url":"https://doi.org/10.1257/mac.20170066","operator_id":null}
+{"id":"study-10-1257-mac-20190230","name":"Pries and Rogerson (2022)","kind":"team","url":"https://doi.org/10.1257/mac.20190230","operator_id":null}
+{"id":"study-10-1257-mac-20190285","name":"Fiszbein (2022)","kind":"team","url":"https://doi.org/10.1257/mac.20190285","operator_id":null}
+{"id":"study-10-1257-mac-20200068","name":"Hoesch et al. (2023)","kind":"team","url":"https://doi.org/10.1257/mac.20200068","operator_id":null}
+{"id":"study-10-1257-mac-20200080","name":"Carvalho et al. (2023)","kind":"team","url":"https://doi.org/10.1257/mac.20200080","operator_id":null}
+{"id":"study-10-1257-mac-20200116","name":"Belot et al. (2022)","kind":"team","url":"https://doi.org/10.1257/mac.20200116","operator_id":null}
+{"id":"study-10-1257-mac-20200387","name":"Kim and Binder (2023)","kind":"team","url":"https://doi.org/10.1257/mac.20200387","operator_id":null}
+{"id":"study-10-1257-mac-20210052","name":"Metcalf and Stock (2023)","kind":"team","url":"https://doi.org/10.1257/mac.20210052","operator_id":null}
+{"id":"study-10-1257-mac-20220015","name":"Guerron-Quintana et al. (2023)","kind":"team","url":"https://doi.org/10.1257/mac.20220015","operator_id":null}
 {"id":"study-10-1257-mac-6-3-1","name":"Chanda et al. (2014)","kind":"team","url":"https://doi.org/10.1257/mac.6.3.1","operator_id":null}
+{"id":"study-10-1257-mic-20200015","name":"Clippel and Rozen (2022)","kind":"team","url":"https://doi.org/10.1257/mic.20200015","operator_id":null}
+{"id":"study-10-1257-pol-20170144","name":"Andersson (2019)","kind":"team","url":"https://doi.org/10.1257/pol.20170144","operator_id":null}
 {"id":"study-10-1257-pol-20180594","name":"Cohen and Dechezleprêtre (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20180594","operator_id":null}
+{"id":"study-10-1257-pol-20190245","name":"Cahyadi et al. (2020)","kind":"team","url":"https://doi.org/10.1257/pol.20190245","operator_id":null}
+{"id":"study-10-1257-pol-20190299","name":"Jones and Marinescu (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20190299","operator_id":null}
+{"id":"study-10-1257-pol-20190509","name":"Atwood (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20190509","operator_id":null}
 {"id":"study-10-1257-pol-20200008","name":"Wilson (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200008","operator_id":null}
+{"id":"study-10-1257-pol-20200092","name":"Douenne and Fabre (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200092","operator_id":null}
+{"id":"study-10-1257-pol-20200203","name":"Laffitte and Toubal (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200203","operator_id":null}
+{"id":"study-10-1257-pol-20200226","name":"Baron (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200226","operator_id":null}
+{"id":"study-10-1257-pol-20200343","name":"Fehr et al. (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200343","operator_id":null}
+{"id":"study-10-1257-pol-20200431","name":"Marcus et al. (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200431","operator_id":null}
 {"id":"study-10-1257-pol-20200559","name":"Settele (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20200559","operator_id":null}
+{"id":"study-10-1257-pol-20200563","name":"Wu et al. (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20200563","operator_id":null}
+{"id":"study-10-1257-pol-20200626","name":"Müller (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20200626","operator_id":null}
+{"id":"study-10-1257-pol-20200660","name":"Anders et al. (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20200660","operator_id":null}
+{"id":"study-10-1257-pol-20200709","name":"Ahlquist and Downey (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20200709","operator_id":null}
 {"id":"study-10-1257-pol-20200881","name":"Bi and Zubairy (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20200881","operator_id":null}
+{"id":"study-10-1257-pol-20210028","name":"Zaklan (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210028","operator_id":null}
+{"id":"study-10-1257-pol-20210037","name":"Henry et al. (2022)","kind":"team","url":"https://doi.org/10.1257/pol.20210037","operator_id":null}
+{"id":"study-10-1257-pol-20210101","name":"Rabaté et al. (2024)","kind":"team","url":"https://doi.org/10.1257/pol.20210101","operator_id":null}
 {"id":"study-10-1257-pol-20210129","name":"Liu et al. (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210129","operator_id":null}
+{"id":"study-10-1257-pol-20210221","name":"Fabra and Imelda (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210221","operator_id":null}
+{"id":"study-10-1257-pol-20210237","name":"Bagues and Roth (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210237","operator_id":null}
+{"id":"study-10-1257-pol-20210360","name":"Deneault (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210360","operator_id":null}
+{"id":"study-10-1257-pol-20210530","name":"Arora (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210530","operator_id":null}
 {"id":"study-10-1257-pol-20210812","name":"Englander (2023)","kind":"team","url":"https://doi.org/10.1257/pol.20210812","operator_id":null}
+{"id":"study-10-1257-pol-20230620","name":"Mehmood et al. (2025)","kind":"team","url":"https://doi.org/10.1257/pol.20230620","operator_id":null}
 {"id":"study-10-12688-f1000research-25573-2","name":"Guo et al. (2020)","kind":"team","url":"https://doi.org/10.12688/f1000research.25573.2","operator_id":null}
 {"id":"study-10-12688-openreseurope-17749-1","name":"Eben et al. (2024)","kind":"team","url":"https://doi.org/10.12688/openreseurope.17749.1","operator_id":null}
 {"id":"study-10-12794-metadc2415972","name":"Harris (2025)","kind":"team","url":"https://doi.org/10.12794/metadc2415972","operator_id":null}
@@ -7045,6 +7418,384 @@
 {"id":"study-10-5281-zenodo-17716240","name":"Transparent Replications and Metskas (2022)","kind":"team","url":"https://doi.org/10.5281/zenodo.17716240","operator_id":null}
 {"id":"study-10-5281-zenodo-17716306","name":"Transparent Replications and Harris (2022)","kind":"team","url":"https://doi.org/10.5281/zenodo.17716306","operator_id":null}
 {"id":"study-10-5281-zenodo-18538611","name":"Soler Cruz et al. (2020)","kind":"team","url":"https://doi.org/10.5281/zenodo.18538611","operator_id":null}
+{"id":"study-10-5281-zenodo-22713268","name":"Brodeur et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.22713268","operator_id":null}
+{"id":"study-10-5281-zenodo-24892262","name":"Khan et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892262","operator_id":null}
+{"id":"study-10-5281-zenodo-24892295","name":"Ashok et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892295","operator_id":null}
+{"id":"study-10-5281-zenodo-24892297","name":"Geissler et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892297","operator_id":null}
+{"id":"study-10-5281-zenodo-24892302","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892302","operator_id":null}
+{"id":"study-10-5281-zenodo-24892310","name":"Molo et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892310","operator_id":null}
+{"id":"study-10-5281-zenodo-24892314","name":"The Institute for Replication (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892314","operator_id":null}
+{"id":"study-10-5281-zenodo-24892322","name":"Xia et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892322","operator_id":null}
+{"id":"study-10-5281-zenodo-24892328","name":"Heitz et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892328","operator_id":null}
+{"id":"study-10-5281-zenodo-24892332","name":"Acland et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892332","operator_id":null}
+{"id":"study-10-5281-zenodo-24892338","name":"Chang and Saccardo (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892338","operator_id":null}
+{"id":"study-10-5281-zenodo-24892342","name":"Waller et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892342","operator_id":null}
+{"id":"study-10-5281-zenodo-24892344","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892344","operator_id":null}
+{"id":"study-10-5281-zenodo-24892369","name":"Hu et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892369","operator_id":null}
+{"id":"study-10-5281-zenodo-24892374","name":"Costa et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892374","operator_id":null}
+{"id":"study-10-5281-zenodo-24892378","name":"Horn et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892378","operator_id":null}
+{"id":"study-10-5281-zenodo-24892380","name":"Green et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892380","operator_id":null}
+{"id":"study-10-5281-zenodo-24892386","name":"Gauriot et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892386","operator_id":null}
+{"id":"study-10-5281-zenodo-24892388","name":"Jola et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892388","operator_id":null}
+{"id":"study-10-5281-zenodo-24892405","name":"Siepe et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892405","operator_id":null}
+{"id":"study-10-5281-zenodo-24892418","name":"Jungeblut et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892418","operator_id":null}
+{"id":"study-10-5281-zenodo-24892422","name":"Buliskeria et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892422","operator_id":null}
+{"id":"study-10-5281-zenodo-24892428","name":"López-Nicolás and Sandoval-Lentisco (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892428","operator_id":null}
+{"id":"study-10-5281-zenodo-24892434","name":"Bartoš and Godmann (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892434","operator_id":null}
+{"id":"study-10-5281-zenodo-24892467","name":"Horan et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892467","operator_id":null}
+{"id":"study-10-5281-zenodo-24892472","name":"Zaneva and Dumbalska (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892472","operator_id":null}
+{"id":"study-10-5281-zenodo-24892474","name":"Cornejo et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892474","operator_id":null}
+{"id":"study-10-5281-zenodo-24892484","name":"Thoma (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892484","operator_id":null}
+{"id":"study-10-5281-zenodo-24892491","name":"Gu et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892491","operator_id":null}
+{"id":"study-10-5281-zenodo-24892495","name":"Aubert et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892495","operator_id":null}
+{"id":"study-10-5281-zenodo-24892510","name":"Akhtar et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892510","operator_id":null}
+{"id":"study-10-5281-zenodo-24892512","name":"Bouyamourn et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892512","operator_id":null}
+{"id":"study-10-5281-zenodo-24892514","name":"Bogler et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892514","operator_id":null}
+{"id":"study-10-5281-zenodo-24892521","name":"Ohara and Hepplewhite (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892521","operator_id":null}
+{"id":"study-10-5281-zenodo-24892523","name":"Colombe et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892523","operator_id":null}
+{"id":"study-10-5281-zenodo-24892527","name":"Prochazka et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892527","operator_id":null}
+{"id":"study-10-5281-zenodo-24892554","name":"Woods (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892554","operator_id":null}
+{"id":"study-10-5281-zenodo-24892560","name":"Bersak and Zhang (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892560","operator_id":null}
+{"id":"study-10-5281-zenodo-24892568","name":"Brooker and Lo Iacono (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892568","operator_id":null}
+{"id":"study-10-5281-zenodo-24892570","name":"Batinovic et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892570","operator_id":null}
+{"id":"study-10-5281-zenodo-24892572","name":"Blagov et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892572","operator_id":null}
+{"id":"study-10-5281-zenodo-24892602","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892602","operator_id":null}
+{"id":"study-10-5281-zenodo-24892610","name":"Fitzgerald (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892610","operator_id":null}
+{"id":"study-10-5281-zenodo-24892614","name":"Habibnia et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892614","operator_id":null}
+{"id":"study-10-5281-zenodo-24892620","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892620","operator_id":null}
+{"id":"study-10-5281-zenodo-24892624","name":"Kattan et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892624","operator_id":null}
+{"id":"study-10-5281-zenodo-24892637","name":"March et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892637","operator_id":null}
+{"id":"study-10-5281-zenodo-24892687","name":"Ilyankou et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892687","operator_id":null}
+{"id":"study-10-5281-zenodo-24892689","name":"Borghi and Shankar (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892689","operator_id":null}
+{"id":"study-10-5281-zenodo-24892693","name":"Agyeah et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892693","operator_id":null}
+{"id":"study-10-5281-zenodo-24892700","name":"Adler and Kehl (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892700","operator_id":null}
+{"id":"study-10-5281-zenodo-24892704","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892704","operator_id":null}
+{"id":"study-10-5281-zenodo-24892710","name":"Gretton et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892710","operator_id":null}
+{"id":"study-10-5281-zenodo-24892742","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892742","operator_id":null}
+{"id":"study-10-5281-zenodo-24892745","name":"Delpeyrou and Bertoli (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892745","operator_id":null}
+{"id":"study-10-5281-zenodo-24892747","name":"Fossen et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892747","operator_id":null}
+{"id":"study-10-5281-zenodo-24892751","name":"He and Petrovičová (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892751","operator_id":null}
+{"id":"study-10-5281-zenodo-24892755","name":"El Fassi et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892755","operator_id":null}
+{"id":"study-10-5281-zenodo-24892780","name":"Bruns and Nguyen (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892780","operator_id":null}
+{"id":"study-10-5281-zenodo-24892784","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892784","operator_id":null}
+{"id":"study-10-5281-zenodo-24892811","name":"Markovits et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892811","operator_id":null}
+{"id":"study-10-5281-zenodo-24892816","name":"Bonander et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892816","operator_id":null}
+{"id":"study-10-5281-zenodo-24892821","name":"Snyder et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892821","operator_id":null}
+{"id":"study-10-5281-zenodo-24892827","name":"Dyroff and Miller (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892827","operator_id":null}
+{"id":"study-10-5281-zenodo-24892832","name":"Prochazka et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892832","operator_id":null}
+{"id":"study-10-5281-zenodo-24892836","name":"Beeder and Sørensen (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892836","operator_id":null}
+{"id":"study-10-5281-zenodo-24892854","name":"Woods et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892854","operator_id":null}
+{"id":"study-10-5281-zenodo-24892858","name":"Hätscher et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892858","operator_id":null}
+{"id":"study-10-5281-zenodo-24892872","name":"Coiffard et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892872","operator_id":null}
+{"id":"study-10-5281-zenodo-24892889","name":"Jadin et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892889","operator_id":null}
+{"id":"study-10-5281-zenodo-24892891","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892891","operator_id":null}
+{"id":"study-10-5281-zenodo-24892898","name":"Klünter et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892898","operator_id":null}
+{"id":"study-10-5281-zenodo-24892916","name":"Morlet et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892916","operator_id":null}
+{"id":"study-10-5281-zenodo-24892920","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892920","operator_id":null}
+{"id":"study-10-5281-zenodo-24892925","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892925","operator_id":null}
+{"id":"study-10-5281-zenodo-24892940","name":"Courbe et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892940","operator_id":null}
+{"id":"study-10-5281-zenodo-24892946","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892946","operator_id":null}
+{"id":"study-10-5281-zenodo-24892962","name":"Sesay et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892962","operator_id":null}
+{"id":"study-10-5281-zenodo-24892967","name":"Deer et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892967","operator_id":null}
+{"id":"study-10-5281-zenodo-24892969","name":"Denly and Helms (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892969","operator_id":null}
+{"id":"study-10-5281-zenodo-24892979","name":"Tenaw et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892979","operator_id":null}
+{"id":"study-10-5281-zenodo-24892981","name":"Baktash et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892981","operator_id":null}
+{"id":"study-10-5281-zenodo-24892985","name":"Auer and Ruedin (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892985","operator_id":null}
+{"id":"study-10-5281-zenodo-24892995","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892995","operator_id":null}
+{"id":"study-10-5281-zenodo-24892999","name":"Pavlov et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24892999","operator_id":null}
+{"id":"study-10-5281-zenodo-24893004","name":"Drinkell et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893004","operator_id":null}
+{"id":"study-10-5281-zenodo-24893017","name":"Buters et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893017","operator_id":null}
+{"id":"study-10-5281-zenodo-24893019","name":"Digby et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893019","operator_id":null}
+{"id":"study-10-5281-zenodo-24893021","name":"Siebenmorgen et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893021","operator_id":null}
+{"id":"study-10-5281-zenodo-24893023","name":"Holmes et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893023","operator_id":null}
+{"id":"study-10-5281-zenodo-24893025","name":"Psurek and Brown (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893025","operator_id":null}
+{"id":"study-10-5281-zenodo-24893029","name":"Hahn et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893029","operator_id":null}
+{"id":"study-10-5281-zenodo-24893046","name":"Bernasco et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893046","operator_id":null}
+{"id":"study-10-5281-zenodo-24893050","name":"Torka et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893050","operator_id":null}
+{"id":"study-10-5281-zenodo-24893056","name":"Lipari and Sartarelli (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893056","operator_id":null}
+{"id":"study-10-5281-zenodo-24893062","name":"Kushvah et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893062","operator_id":null}
+{"id":"study-10-5281-zenodo-24893064","name":"Bialek et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893064","operator_id":null}
+{"id":"study-10-5281-zenodo-24893077","name":"Backmann et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893077","operator_id":null}
+{"id":"study-10-5281-zenodo-24893097","name":"Borowsky et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893097","operator_id":null}
+{"id":"study-10-5281-zenodo-24893102","name":"Stewart et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893102","operator_id":null}
+{"id":"study-10-5281-zenodo-24893108","name":"Brailey et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893108","operator_id":null}
+{"id":"study-10-5281-zenodo-24893132","name":"Godager et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893132","operator_id":null}
+{"id":"study-10-5281-zenodo-24893136","name":"Eberle and Ullrich (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893136","operator_id":null}
+{"id":"study-10-5281-zenodo-24893141","name":"The Institute for Replication (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893141","operator_id":null}
+{"id":"study-10-5281-zenodo-24893143","name":"Acem (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893143","operator_id":null}
+{"id":"study-10-5281-zenodo-24893164","name":"Ertl et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893164","operator_id":null}
+{"id":"study-10-5281-zenodo-24893180","name":"König and Koch (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893180","operator_id":null}
+{"id":"study-10-5281-zenodo-24893188","name":"Smart et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893188","operator_id":null}
+{"id":"study-10-5281-zenodo-24893190","name":"Gáspár et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893190","operator_id":null}
+{"id":"study-10-5281-zenodo-24893212","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893212","operator_id":null}
+{"id":"study-10-5281-zenodo-24893220","name":"Hsu et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893220","operator_id":null}
+{"id":"study-10-5281-zenodo-24893222","name":"Andlib et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893222","operator_id":null}
+{"id":"study-10-5281-zenodo-24893226","name":"Fortier Chouinard et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893226","operator_id":null}
+{"id":"study-10-5281-zenodo-24893232","name":"Hess et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893232","operator_id":null}
+{"id":"study-10-5281-zenodo-24893255","name":"Dao et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893255","operator_id":null}
+{"id":"study-10-5281-zenodo-24893260","name":"Hall and Thiele (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893260","operator_id":null}
+{"id":"study-10-5281-zenodo-24893285","name":"Hwang and Chung (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893285","operator_id":null}
+{"id":"study-10-5281-zenodo-24893335","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893335","operator_id":null}
+{"id":"study-10-5281-zenodo-24893339","name":"Finstein et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893339","operator_id":null}
+{"id":"study-10-5281-zenodo-24893341","name":"Acem et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893341","operator_id":null}
+{"id":"study-10-5281-zenodo-24893347","name":"Jones et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893347","operator_id":null}
+{"id":"study-10-5281-zenodo-24893349","name":"Maimone et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893349","operator_id":null}
+{"id":"study-10-5281-zenodo-24893351","name":"Brailey et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893351","operator_id":null}
+{"id":"study-10-5281-zenodo-24893364","name":"Listo et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893364","operator_id":null}
+{"id":"study-10-5281-zenodo-24893368","name":"Arslanoglu (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893368","operator_id":null}
+{"id":"study-10-5281-zenodo-24893377","name":"Wiebe (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893377","operator_id":null}
+{"id":"study-10-5281-zenodo-24893379","name":"Akhtar et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893379","operator_id":null}
+{"id":"study-10-5281-zenodo-24893389","name":"Benatia et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893389","operator_id":null}
+{"id":"study-10-5281-zenodo-24893407","name":"Del Sordo et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893407","operator_id":null}
+{"id":"study-10-5281-zenodo-24893411","name":"Akhtar and Seri (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893411","operator_id":null}
+{"id":"study-10-5281-zenodo-24893417","name":"Bagues et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893417","operator_id":null}
+{"id":"study-10-5281-zenodo-24893458","name":"Tabanera-Bravo and Blom (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893458","operator_id":null}
+{"id":"study-10-5281-zenodo-24893465","name":"Kosmalla et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893465","operator_id":null}
+{"id":"study-10-5281-zenodo-24893467","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893467","operator_id":null}
+{"id":"study-10-5281-zenodo-24893473","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893473","operator_id":null}
+{"id":"study-10-5281-zenodo-24893475","name":"Korpershoek et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893475","operator_id":null}
+{"id":"study-10-5281-zenodo-24893490","name":"Boza Nunez et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893490","operator_id":null}
+{"id":"study-10-5281-zenodo-24893493","name":"Cappelletti et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893493","operator_id":null}
+{"id":"study-10-5281-zenodo-24893498","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893498","operator_id":null}
+{"id":"study-10-5281-zenodo-24893511","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893511","operator_id":null}
+{"id":"study-10-5281-zenodo-24893517","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893517","operator_id":null}
+{"id":"study-10-5281-zenodo-24893535","name":"Haddad et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893535","operator_id":null}
+{"id":"study-10-5281-zenodo-24893540","name":"Bulla and Mikula (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893540","operator_id":null}
+{"id":"study-10-5281-zenodo-24893564","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893564","operator_id":null}
+{"id":"study-10-5281-zenodo-24893570","name":"Chambru et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893570","operator_id":null}
+{"id":"study-10-5281-zenodo-24893574","name":"Duong et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893574","operator_id":null}
+{"id":"study-10-5281-zenodo-24893582","name":"Dang et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893582","operator_id":null}
+{"id":"study-10-5281-zenodo-24893584","name":"Adema et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893584","operator_id":null}
+{"id":"study-10-5281-zenodo-24893604","name":"Aviles et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893604","operator_id":null}
+{"id":"study-10-5281-zenodo-24893609","name":"Gibson et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893609","operator_id":null}
+{"id":"study-10-5281-zenodo-24893611","name":"Danek et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893611","operator_id":null}
+{"id":"study-10-5281-zenodo-24893622","name":"Chand et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893622","operator_id":null}
+{"id":"study-10-5281-zenodo-24893655","name":"Collins et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893655","operator_id":null}
+{"id":"study-10-5281-zenodo-24893670","name":"Duprey (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893670","operator_id":null}
+{"id":"study-10-5281-zenodo-24893678","name":"Brodeur et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893678","operator_id":null}
+{"id":"study-10-5281-zenodo-24893694","name":"Mulay et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893694","operator_id":null}
+{"id":"study-10-5281-zenodo-24893713","name":"Prudon et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893713","operator_id":null}
+{"id":"study-10-5281-zenodo-24893721","name":"Crippa (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893721","operator_id":null}
+{"id":"study-10-5281-zenodo-24893728","name":"Collins et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893728","operator_id":null}
+{"id":"study-10-5281-zenodo-24893737","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893737","operator_id":null}
+{"id":"study-10-5281-zenodo-24893754","name":"La Nauze and Tan (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893754","operator_id":null}
+{"id":"study-10-5281-zenodo-24893771","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893771","operator_id":null}
+{"id":"study-10-5281-zenodo-24893775","name":"Martinovici et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893775","operator_id":null}
+{"id":"study-10-5281-zenodo-24893784","name":"Campbell and Basdil (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893784","operator_id":null}
+{"id":"study-10-5281-zenodo-24893786","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893786","operator_id":null}
+{"id":"study-10-5281-zenodo-24893796","name":"Foutelet et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893796","operator_id":null}
+{"id":"study-10-5281-zenodo-24893812","name":"Chau Delgado et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893812","operator_id":null}
+{"id":"study-10-5281-zenodo-24893821","name":"Costanzo et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893821","operator_id":null}
+{"id":"study-10-5281-zenodo-24893829","name":"Gauriot et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893829","operator_id":null}
+{"id":"study-10-5281-zenodo-24893833","name":"Pavlov (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893833","operator_id":null}
+{"id":"study-10-5281-zenodo-24893843","name":"Jia et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893843","operator_id":null}
+{"id":"study-10-5281-zenodo-24893845","name":"Sen et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893845","operator_id":null}
+{"id":"study-10-5281-zenodo-24893858","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893858","operator_id":null}
+{"id":"study-10-5281-zenodo-24893866","name":"Degroot et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893866","operator_id":null}
+{"id":"study-10-5281-zenodo-24893874","name":"Danzer et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893874","operator_id":null}
+{"id":"study-10-5281-zenodo-24893878","name":"D'Atri (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893878","operator_id":null}
+{"id":"study-10-5281-zenodo-24893922","name":"Carraro et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893922","operator_id":null}
+{"id":"study-10-5281-zenodo-24893926","name":"Cao et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893926","operator_id":null}
+{"id":"study-10-5281-zenodo-24893930","name":"Dujeancourt et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893930","operator_id":null}
+{"id":"study-10-5281-zenodo-24893936","name":"Abajian et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893936","operator_id":null}
+{"id":"study-10-5281-zenodo-24893938","name":"Rose et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893938","operator_id":null}
+{"id":"study-10-5281-zenodo-24893942","name":"Fontaine et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893942","operator_id":null}
+{"id":"study-10-5281-zenodo-24893965","name":"Bryan et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893965","operator_id":null}
+{"id":"study-10-5281-zenodo-24893971","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893971","operator_id":null}
+{"id":"study-10-5281-zenodo-24893974","name":"Baxa et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893974","operator_id":null}
+{"id":"study-10-5281-zenodo-24893978","name":"Griffa et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893978","operator_id":null}
+{"id":"study-10-5281-zenodo-24893984","name":"Alves et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24893984","operator_id":null}
+{"id":"study-10-5281-zenodo-24894010","name":"Bonander et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894010","operator_id":null}
+{"id":"study-10-5281-zenodo-24894014","name":"Delecourt et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894014","operator_id":null}
+{"id":"study-10-5281-zenodo-24894022","name":"Batmanov and Grigoryeva (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894022","operator_id":null}
+{"id":"study-10-5281-zenodo-24894040","name":"Auer et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894040","operator_id":null}
+{"id":"study-10-5281-zenodo-24894063","name":"Brouwer et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894063","operator_id":null}
+{"id":"study-10-5281-zenodo-24894065","name":"Tastan et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894065","operator_id":null}
+{"id":"study-10-5281-zenodo-24894077","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894077","operator_id":null}
+{"id":"study-10-5281-zenodo-24894111","name":"Alapini et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894111","operator_id":null}
+{"id":"study-10-5281-zenodo-24894116","name":"Ash et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894116","operator_id":null}
+{"id":"study-10-5281-zenodo-24894118","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894118","operator_id":null}
+{"id":"study-10-5281-zenodo-24894123","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894123","operator_id":null}
+{"id":"study-10-5281-zenodo-24894127","name":"Blankenau et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894127","operator_id":null}
+{"id":"study-10-5281-zenodo-24894131","name":"van den Berg et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894131","operator_id":null}
+{"id":"study-10-5281-zenodo-24894151","name":"Chahine et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894151","operator_id":null}
+{"id":"study-10-5281-zenodo-24894155","name":"Carriere (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894155","operator_id":null}
+{"id":"study-10-5281-zenodo-24894163","name":"Akhtar et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894163","operator_id":null}
+{"id":"study-10-5281-zenodo-24894169","name":"Claes et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894169","operator_id":null}
+{"id":"study-10-5281-zenodo-24894171","name":"Kelly et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894171","operator_id":null}
+{"id":"study-10-5281-zenodo-24894175","name":"Brailey and Kelly (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894175","operator_id":null}
+{"id":"study-10-5281-zenodo-24894189","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894189","operator_id":null}
+{"id":"study-10-5281-zenodo-24894193","name":"de Gendre et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894193","operator_id":null}
+{"id":"study-10-5281-zenodo-24894206","name":"Haddad et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894206","operator_id":null}
+{"id":"study-10-5281-zenodo-24894208","name":"Bachler et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894208","operator_id":null}
+{"id":"study-10-5281-zenodo-24894212","name":"Lee et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894212","operator_id":null}
+{"id":"study-10-5281-zenodo-24894218","name":"Laukenmann and Wilson (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894218","operator_id":null}
+{"id":"study-10-5281-zenodo-24894246","name":"Woods et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894246","operator_id":null}
+{"id":"study-10-5281-zenodo-24894252","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894252","operator_id":null}
+{"id":"study-10-5281-zenodo-24894260","name":"Villalobos et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894260","operator_id":null}
+{"id":"study-10-5281-zenodo-24894266","name":"Coppock (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894266","operator_id":null}
+{"id":"study-10-5281-zenodo-24894272","name":"Papadopoulos et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894272","operator_id":null}
+{"id":"study-10-5281-zenodo-24894276","name":"Diamond et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894276","operator_id":null}
+{"id":"study-10-5281-zenodo-24894291","name":"Gallegos (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894291","operator_id":null}
+{"id":"study-10-5281-zenodo-24894296","name":"Knöpfle et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894296","operator_id":null}
+{"id":"study-10-5281-zenodo-24894298","name":"Ganly et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894298","operator_id":null}
+{"id":"study-10-5281-zenodo-24894310","name":"Forshaw et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894310","operator_id":null}
+{"id":"study-10-5281-zenodo-24894312","name":"Azami Idrissi et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894312","operator_id":null}
+{"id":"study-10-5281-zenodo-24894323","name":"Rosmer (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894323","operator_id":null}
+{"id":"study-10-5281-zenodo-24894328","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894328","operator_id":null}
+{"id":"study-10-5281-zenodo-24894332","name":"Alsalti et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894332","operator_id":null}
+{"id":"study-10-5281-zenodo-24894334","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894334","operator_id":null}
+{"id":"study-10-5281-zenodo-24894355","name":"Engel et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894355","operator_id":null}
+{"id":"study-10-5281-zenodo-24894359","name":"Granberg et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894359","operator_id":null}
+{"id":"study-10-5281-zenodo-24894369","name":"Szecsi et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894369","operator_id":null}
+{"id":"study-10-5281-zenodo-24894375","name":"Trofimchuk et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894375","operator_id":null}
+{"id":"study-10-5281-zenodo-24894379","name":"Huang et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894379","operator_id":null}
+{"id":"study-10-5281-zenodo-24894399","name":"Wu (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894399","operator_id":null}
+{"id":"study-10-5281-zenodo-24894408","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894408","operator_id":null}
+{"id":"study-10-5281-zenodo-24894410","name":"Carlsson et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894410","operator_id":null}
+{"id":"study-10-5281-zenodo-24894414","name":"Thériault et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894414","operator_id":null}
+{"id":"study-10-5281-zenodo-24894429","name":"Li et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894429","operator_id":null}
+{"id":"study-10-5281-zenodo-24894434","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894434","operator_id":null}
+{"id":"study-10-5281-zenodo-24894447","name":"Rotella and Zloteanu (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894447","operator_id":null}
+{"id":"study-10-5281-zenodo-24894451","name":"Collins et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894451","operator_id":null}
+{"id":"study-10-5281-zenodo-24894455","name":"Fiala et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894455","operator_id":null}
+{"id":"study-10-5281-zenodo-24894457","name":"Bérard et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894457","operator_id":null}
+{"id":"study-10-5281-zenodo-24894469","name":"Fiala et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894469","operator_id":null}
+{"id":"study-10-5281-zenodo-24894475","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894475","operator_id":null}
+{"id":"study-10-5281-zenodo-24894480","name":"Collins (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894480","operator_id":null}
+{"id":"study-10-5281-zenodo-24894489","name":"Hausladen et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894489","operator_id":null}
+{"id":"study-10-5281-zenodo-24894493","name":"Bennett (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894493","operator_id":null}
+{"id":"study-10-5281-zenodo-24894499","name":"Coqueret et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894499","operator_id":null}
+{"id":"study-10-5281-zenodo-24894513","name":"Zahra and Beland (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894513","operator_id":null}
+{"id":"study-10-5281-zenodo-24894517","name":"Frese (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894517","operator_id":null}
+{"id":"study-10-5281-zenodo-24894520","name":"Legewie et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894520","operator_id":null}
+{"id":"study-10-5281-zenodo-24894525","name":"Kopecky et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894525","operator_id":null}
+{"id":"study-10-5281-zenodo-24894529","name":"Brunetti et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894529","operator_id":null}
+{"id":"study-10-5281-zenodo-24894535","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894535","operator_id":null}
+{"id":"study-10-5281-zenodo-24894561","name":"Akhtar and Ye (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894561","operator_id":null}
+{"id":"study-10-5281-zenodo-24894570","name":"Connolly et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894570","operator_id":null}
+{"id":"study-10-5281-zenodo-24894578","name":"Chen et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894578","operator_id":null}
+{"id":"study-10-5281-zenodo-24894582","name":"Xu et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894582","operator_id":null}
+{"id":"study-10-5281-zenodo-24894595","name":"Liu et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894595","operator_id":null}
+{"id":"study-10-5281-zenodo-24894607","name":"Andersen et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894607","operator_id":null}
+{"id":"study-10-5281-zenodo-24894609","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894609","operator_id":null}
+{"id":"study-10-5281-zenodo-24894619","name":"Fallucchi et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894619","operator_id":null}
+{"id":"study-10-5281-zenodo-24894628","name":"Abarca et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894628","operator_id":null}
+{"id":"study-10-5281-zenodo-24894632","name":"Wiebe (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894632","operator_id":null}
+{"id":"study-10-5281-zenodo-24894639","name":"Akhtar et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894639","operator_id":null}
+{"id":"study-10-5281-zenodo-24894649","name":"Hoxha et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894649","operator_id":null}
+{"id":"study-10-5281-zenodo-24894656","name":"Lee-Whiting et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894656","operator_id":null}
+{"id":"study-10-5281-zenodo-24894675","name":"Engel et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894675","operator_id":null}
+{"id":"study-10-5281-zenodo-24894681","name":"Brun et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894681","operator_id":null}
+{"id":"study-10-5281-zenodo-24894689","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894689","operator_id":null}
+{"id":"study-10-5281-zenodo-24894700","name":"Angenendt et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894700","operator_id":null}
+{"id":"study-10-5281-zenodo-24894706","name":"Girard et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894706","operator_id":null}
+{"id":"study-10-5281-zenodo-24894710","name":"Frese et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894710","operator_id":null}
+{"id":"study-10-5281-zenodo-24894715","name":"Mupfuni et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894715","operator_id":null}
+{"id":"study-10-5281-zenodo-24894727","name":"Coulson et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894727","operator_id":null}
+{"id":"study-10-5281-zenodo-24894735","name":"Dai et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894735","operator_id":null}
+{"id":"study-10-5281-zenodo-24894744","name":"Barrafrem et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894744","operator_id":null}
+{"id":"study-10-5281-zenodo-24894748","name":"Lam et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894748","operator_id":null}
+{"id":"study-10-5281-zenodo-24894756","name":"Jetter and Stockley (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894756","operator_id":null}
+{"id":"study-10-5281-zenodo-24894763","name":"Bergeron-Boutin et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894763","operator_id":null}
+{"id":"study-10-5281-zenodo-24894776","name":"Sahragard et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894776","operator_id":null}
+{"id":"study-10-5281-zenodo-24894782","name":"Campbell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894782","operator_id":null}
+{"id":"study-10-5281-zenodo-24894786","name":"Jin et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894786","operator_id":null}
+{"id":"study-10-5281-zenodo-24894792","name":"Kutam and Roth (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894792","operator_id":null}
+{"id":"study-10-5281-zenodo-24894799","name":"Kim et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894799","operator_id":null}
+{"id":"study-10-5281-zenodo-24894813","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894813","operator_id":null}
+{"id":"study-10-5281-zenodo-24894822","name":"McKone et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894822","operator_id":null}
+{"id":"study-10-5281-zenodo-24894824","name":"Geraldes et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894824","operator_id":null}
+{"id":"study-10-5281-zenodo-24894833","name":"Cameron et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894833","operator_id":null}
+{"id":"study-10-5281-zenodo-24894843","name":"Brunninger and Scarazzato (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894843","operator_id":null}
+{"id":"study-10-5281-zenodo-24894848","name":"Hashimoto et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894848","operator_id":null}
+{"id":"study-10-5281-zenodo-24894857","name":"Ebeid et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894857","operator_id":null}
+{"id":"study-10-5281-zenodo-24894861","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894861","operator_id":null}
+{"id":"study-10-5281-zenodo-24894874","name":"Lauth (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894874","operator_id":null}
+{"id":"study-10-5281-zenodo-24894878","name":"Bacher et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894878","operator_id":null}
+{"id":"study-10-5281-zenodo-24894887","name":"Fazio et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894887","operator_id":null}
+{"id":"study-10-5281-zenodo-24894897","name":"Bacon et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894897","operator_id":null}
+{"id":"study-10-5281-zenodo-24894903","name":"Barschkett et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894903","operator_id":null}
+{"id":"study-10-5281-zenodo-24894905","name":"Ash and Nikolaishvili (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894905","operator_id":null}
+{"id":"study-10-5281-zenodo-24894926","name":"González et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894926","operator_id":null}
+{"id":"study-10-5281-zenodo-24894953","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894953","operator_id":null}
+{"id":"study-10-5281-zenodo-24894957","name":"Cermak et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894957","operator_id":null}
+{"id":"study-10-5281-zenodo-24894969","name":"De La Cruz et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894969","operator_id":null}
+{"id":"study-10-5281-zenodo-24894987","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894987","operator_id":null}
+{"id":"study-10-5281-zenodo-24894998","name":"Campos-Rodríguez and Chung (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24894998","operator_id":null}
+{"id":"study-10-5281-zenodo-24895015","name":"Lu et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895015","operator_id":null}
+{"id":"study-10-5281-zenodo-24895022","name":"Gáspár and Wroński (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895022","operator_id":null}
+{"id":"study-10-5281-zenodo-24895037","name":"Arispe Tejada and Marino Fages (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895037","operator_id":null}
+{"id":"study-10-5281-zenodo-24895045","name":"Allen et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895045","operator_id":null}
+{"id":"study-10-5281-zenodo-24895069","name":"Lindner and Urschler (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895069","operator_id":null}
+{"id":"study-10-5281-zenodo-24895073","name":"Peng et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895073","operator_id":null}
+{"id":"study-10-5281-zenodo-24895085","name":"Klotzbücher et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895085","operator_id":null}
+{"id":"study-10-5281-zenodo-24895093","name":"Bell et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895093","operator_id":null}
+{"id":"study-10-5281-zenodo-24895107","name":"Aya et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895107","operator_id":null}
+{"id":"study-10-5281-zenodo-24895109","name":"Bachmeier et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895109","operator_id":null}
+{"id":"study-10-5281-zenodo-24895114","name":"Oswald and Walterskirchen (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895114","operator_id":null}
+{"id":"study-10-5281-zenodo-24895140","name":"McWay (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895140","operator_id":null}
+{"id":"study-10-5281-zenodo-24895165","name":"de Gendre and Salamanca (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895165","operator_id":null}
+{"id":"study-10-5281-zenodo-24895175","name":"Jovanoski and Ren (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895175","operator_id":null}
+{"id":"study-10-5281-zenodo-24895177","name":"Frese (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895177","operator_id":null}
+{"id":"study-10-5281-zenodo-24895194","name":"Arrighi et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895194","operator_id":null}
+{"id":"study-10-5281-zenodo-24895228","name":"Hartley and Olson (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895228","operator_id":null}
+{"id":"study-10-5281-zenodo-24895246","name":"Brunstad and Sivakumar (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895246","operator_id":null}
+{"id":"study-10-5281-zenodo-24895252","name":"Buchot et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895252","operator_id":null}
+{"id":"study-10-5281-zenodo-24895264","name":"Wang et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895264","operator_id":null}
+{"id":"study-10-5281-zenodo-24895300","name":"Krūminas et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895300","operator_id":null}
+{"id":"study-10-5281-zenodo-24895304","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895304","operator_id":null}
+{"id":"study-10-5281-zenodo-24895307","name":"Mišák (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895307","operator_id":null}
+{"id":"study-10-5281-zenodo-24895320","name":"Hopkins et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895320","operator_id":null}
+{"id":"study-10-5281-zenodo-24895325","name":"Talemwa (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895325","operator_id":null}
+{"id":"study-10-5281-zenodo-24895360","name":"Fendt et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895360","operator_id":null}
+{"id":"study-10-5281-zenodo-24895372","name":"The Institute for Replication (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895372","operator_id":null}
+{"id":"study-10-5281-zenodo-24895379","name":"Baguley et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895379","operator_id":null}
+{"id":"study-10-5281-zenodo-24895383","name":"Chung et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895383","operator_id":null}
+{"id":"study-10-5281-zenodo-24895385","name":"Linden et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895385","operator_id":null}
+{"id":"study-10-5281-zenodo-24895424","name":"Clerc et al. (2024)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895424","operator_id":null}
+{"id":"study-10-5281-zenodo-24895446","name":"Rivers et al. (2023)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895446","operator_id":null}
+{"id":"study-10-5281-zenodo-24895449","name":"Dujeancourt et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895449","operator_id":null}
+{"id":"study-10-5281-zenodo-24895455","name":"Balietti and Marino Fages (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24895455","operator_id":null}
+{"id":"study-10-5281-zenodo-24896118","name":"Le Foll et al. (2025)","kind":"team","url":"https://doi.org/10.5281/zenodo.24896118","operator_id":null}
+{"id":"study-10-5281-zenodo-24906464","name":"Mykhailyshyna (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906464","operator_id":null}
+{"id":"study-10-5281-zenodo-24906468","name":"Elsherif (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906468","operator_id":null}
+{"id":"study-10-5281-zenodo-24906470","name":"Calarco (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906470","operator_id":null}
+{"id":"study-10-5281-zenodo-24906472","name":"Zaneva (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906472","operator_id":null}
+{"id":"study-10-5281-zenodo-24906476","name":"Teo (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906476","operator_id":null}
+{"id":"study-10-5281-zenodo-24906481","name":"Jakobsson and Uldrijan (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906481","operator_id":null}
+{"id":"study-10-5281-zenodo-24906503","name":"Ölkers et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906503","operator_id":null}
+{"id":"study-10-5281-zenodo-24906511","name":"Wu (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24906511","operator_id":null}
+{"id":"study-10-5281-zenodo-24923262","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24923262","operator_id":null}
+{"id":"study-10-5281-zenodo-24970612","name":"Wunderlich (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24970612","operator_id":null}
+{"id":"study-10-5281-zenodo-24970672","name":"Phieler (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24970672","operator_id":null}
+{"id":"study-10-5281-zenodo-24970788","name":"Yadav (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24970788","operator_id":null}
+{"id":"study-10-5281-zenodo-24970860","name":"Lu (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24970860","operator_id":null}
+{"id":"study-10-5281-zenodo-24970872","name":"Huijben (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24970872","operator_id":null}
+{"id":"study-10-5281-zenodo-24970878","name":"Mikula (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24970878","operator_id":null}
+{"id":"study-10-5281-zenodo-24974446","name":"Dowling (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24974446","operator_id":null}
+{"id":"study-10-5281-zenodo-24984894","name":"Chen (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24984894","operator_id":null}
+{"id":"study-10-5281-zenodo-24984899","name":"Jelinski (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.24984899","operator_id":null}
+{"id":"study-10-5281-zenodo-25021575","name":"Hoffmann et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25021575","operator_id":null}
+{"id":"study-10-5281-zenodo-25021583","name":"Wu et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25021583","operator_id":null}
+{"id":"study-10-5281-zenodo-25021587","name":"Araya et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25021587","operator_id":null}
+{"id":"study-10-5281-zenodo-25021589","name":"Arias et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25021589","operator_id":null}
+{"id":"study-10-5281-zenodo-25054929","name":"The Institute for Replication (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25054929","operator_id":null}
+{"id":"study-10-5281-zenodo-25074802","name":"Zhang (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25074802","operator_id":null}
+{"id":"study-10-5281-zenodo-25074804","name":"Maddah (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25074804","operator_id":null}
+{"id":"study-10-5281-zenodo-25202377","name":"Tanvir and Lechner (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25202377","operator_id":null}
+{"id":"study-10-5281-zenodo-25202387","name":"Doolan et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25202387","operator_id":null}
+{"id":"study-10-5281-zenodo-25247683","name":"Zhu (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25247683","operator_id":null}
+{"id":"study-10-5281-zenodo-25248025","name":"Bonander (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25248025","operator_id":null}
+{"id":"study-10-5281-zenodo-25248050","name":"Kocsoy (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25248050","operator_id":null}
+{"id":"study-10-5281-zenodo-25255194","name":"Collins (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25255194","operator_id":null}
+{"id":"study-10-5281-zenodo-25313098","name":"Huang et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25313098","operator_id":null}
+{"id":"study-10-5281-zenodo-25314205","name":"Hauser (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25314205","operator_id":null}
+{"id":"study-10-5281-zenodo-25336646","name":"Hormuth et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25336646","operator_id":null}
+{"id":"study-10-5281-zenodo-25345176","name":"Gandhi (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25345176","operator_id":null}
+{"id":"study-10-5281-zenodo-25345296","name":"Fiala et al. (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25345296","operator_id":null}
+{"id":"study-10-5281-zenodo-25495979","name":"Ladouce and Ajana (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25495979","operator_id":null}
+{"id":"study-10-5281-zenodo-25496433","name":"Irsova (2026)","kind":"team","url":"https://doi.org/10.5281/zenodo.25496433","operator_id":null}
 {"id":"study-10-5281-zenodo-6426882","name":"Renbarger et al. (2022)","kind":"team","url":"https://doi.org/10.5281/zenodo.6426882","operator_id":null}
 {"id":"study-10-5334-irsp-522","name":"Brohmer et al. (2024)","kind":"team","url":"https://doi.org/10.5334/irsp.522","operator_id":null}
 {"id":"study-10-5334-irsp-571","name":"Adelina and Feldman (2021)","kind":"team","url":"https://doi.org/10.5334/irsp.571","operator_id":null}
@@ -9589,6 +10340,7 @@
 {"id":"will-cook","name":"Will Cook","kind":"person","url":null,"operator_id":null}
 {"id":"will-howe","name":"Will Howe","kind":"person","url":null,"operator_id":null}
 {"id":"willeke-wendrich","name":"Willeke Wendrich","kind":"team","url":null,"operator_id":null}
+{"id":"world-register-of-marine-species","name":"World Register of Marine Species","kind":"organization","url":null,"operator_id":null}
 {"id":"world-weather-attribution","name":"World Weather Attribution","kind":"organization","url":null,"operator_id":null}
 {"id":"wurzel-and-hsu-2025","name":"Wurzel and Hsu (2025)","kind":"team","url":null,"operator_id":null}
 {"id":"xinjie-he","name":"Xinjie He","kind":"person","url":null,"operator_id":null}
