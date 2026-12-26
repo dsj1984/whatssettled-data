@@ -246,6 +246,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/quacktheplanet/crypto-status/blob/main/LICENSE>
 - **Kept here:** title, algorithm, aliases, use, publisher, positions, quantum_vulnerable
 
+## Research papers on history, museums and conservation
+
+- **Credit:** The authors of each article, who are named on its pages
+- **Home:** <https://doi.org>
+- **License:** CC-BY-4.0. Each file links its paper. The questions and the short answers are in our words, with a sentence of the paper beside them. Checked 2026-12-26
+- **Terms:** <https://creativecommons.org/licenses/by/4.0/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
 ## Wikipedia’s lists on philosophy, religion, music, books and art
 
 - **Credit:** Wikipedia contributors, its categories of philosophical problems, of religious hoaxes and of doubtful, forged and lost works
@@ -327,7 +335,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, oceans, weather, hazards and fossils
 
-- **Credit:** The authors of 129 papers, each named on its page
+- **Credit:** The authors of 152 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -359,7 +367,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of engineering, buildings and transport
 
-- **Credit:** The authors of 99 papers, each named on its page
+- **Credit:** The authors of 119 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -367,7 +375,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on farming, nature and climate
 
-- **Credit:** The authors of 104 reviews, each named on its page
+- **Credit:** The authors of 111 reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
@@ -705,6 +713,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. BSD or LGPL, by entry. Titles and links only. The sentences are ours. Checked 2026-12-26
 - **Terms:** <https://www.isa-afp.org/about/>
 - **Kept here:** title, page, subject, statement, item, file
+
+## Manuscripts of Isidore
+
+- **Credit:** Evina Steinova, Early Medieval Latin Manuscripts Transmitting the Text of the Etymologiae of Isidore of Seville
+- **Home:** <https://db.innovatingknowledge.nl>
+- **License:** CC-BY-4.0. Version 2.3.7 at Zenodo. Changed: we took the dates, their sources and the places, and wrote the questions. Checked 2026-12-26
+- **Terms:** <https://creativecommons.org/licenses/by/4.0/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## Integrated Taxonomic Information System
 
@@ -1083,7 +1099,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, materials, forensics and measurement
 
-- **Credit:** The authors of 98 papers, each named on its page
+- **Credit:** The authors of 142 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1416,6 +1432,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** OGL-UK-3.0. Contains public sector information licensed under the Open Government Licence v3.0. Checked 2026-12-24
 - **Terms:** <https://help.overton.io/article/the-ari-org-uk-dataset/>
 - **Kept here:** title, department, published, subfield
+
+## UK Hydrographic Office wrecks
+
+- **Credit:** UK Hydrographic Office, through EMODnet. Contains public sector information licensed under the Open Government Licence v3.0
+- **Home:** <https://emodnet.ec.europa.eu/en/extensive-wreck-data-set-now-available-emodnet>
+- **License:** OGL-UK-3.0. Open Government Licence. Changed: names are in normal case, dates are written out, and the questions and answers are ours. Checked 2026-12-26
+- **Terms:** <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## UniProt
 
