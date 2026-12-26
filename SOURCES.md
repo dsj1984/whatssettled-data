@@ -47,6 +47,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Two tables of the paper, version 2. Checked 2026-12-24
 - **Kept here:** formula, group, outcome, symmetry
 
+## Uppsala Conflict Data Program
+
+- **Credit:** UCDP Conflict Termination Dataset, version 4-2024, Uppsala Conflict Data Program. Kreutz, J. (2010), How and when armed conflicts end, Journal of Peace Research 47(2), https://doi.org/10.1177/0022343309353108. CC BY 4.0
+- **Home:** <https://ucdp.uu.se>
+- **License:** CC-BY-4.0. CC BY 4.0, as its download page says. The questions and the short answers are ours. Checked 2026-12-26
+- **Terms:** <https://ucdp.uu.se/downloads/>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
 ## arXiv
 
 - **Credit:** arXiv, through DataCite
@@ -62,6 +70,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. A question with a quote beside it is in our words. Checked 2026-12-25
 - **Terms:** <https://info.arxiv.org/help/license/index.html>
 - **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
+
+## XBandgap, measured band gaps
+
+- **Credit:** Mohamed Tawfik and Wael Badawy
+- **Home:** <https://zenodo.org/records/20777921>
+- **License:** CC-BY-4.0. Compounds with a band gap above zero, rounded and sorted by us. The measurements were collected by Zhuo, Mansouri Tehrani and Brgoch, https://doi.org/10.1021/acs.jpclett.8b00124. Checked 2026-12-26
+- **Terms:** <https://zenodo.org/records/20777921>
+- **Kept here:** title, base, decided, details, group, heading, list, lists, note, subfield, word
 
 ## OpenBible.info Bible Geocoding Data
 
@@ -94,6 +110,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-3.0. Checked 2026-12-26
 - **Terms:** <https://www.worldbirdnames.org/new/>
 - **Kept here:** title, authority, english, family, key, list, lists, name, note, order
+
+## Reviews of studies on how the body and brain work
+
+- **Credit:** The authors of 24 reviews, each named on its page
+- **Home:** <https://europepmc.org/>
+- **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-26
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, effect, finding, published, result, review, studies, subfield, topic, word
 
 ## bbchallenge
 
@@ -208,7 +232,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of AI, software, forecasts and decisions
 
-- **Credit:** The authors of 92 papers, each named on its page
+- **Credit:** The authors of 134 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
@@ -372,6 +396,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, finding, published, replaces, result, review, subfield, topic, word
+
+## Environment Agency, England
+
+- **Credit:** © Environment Agency copyright and/or database right 2026. All rights reserved
+- **Home:** <https://environment.data.gov.uk/catchment-planning/>
+- **License:** OGL-UK-3.0. Sorted by catchment. The names of the lists are ours. Checked 2026-12-26
+- **Terms:** <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>
+- **Kept here:** title, base, decided, details, group, heading, list, lists, note, subfield, word
 
 ## Reviews of studies on farming, nature and climate
 
@@ -576,7 +608,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of what works in health
 
-- **Credit:** The authors of 243 systematic reviews, some of them Cochrane reviews, each named on its page
+- **Credit:** The authors of 244 systematic reviews, some of them Cochrane reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -649,6 +681,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-SA-4.0. Facts only: what is listed, a short answer in our words and links. No text is copied. Checked 2026-12-26
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
+## HOL Light
+
+- **Credit:** John Harrison and the contributors to HOL Light
+- **Home:** <https://hol-light.github.io/>
+- **License:** BSD-2-Clause. Checked 2026-12-26
+- **Terms:** <https://github.com/jrh13/hol-light/blob/master/LICENSE>
+- **Kept here:** title, page, subject, statement, item, file
 
 ## Hugging Face model cards
 
@@ -765,7 +805,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on animals, plants and conservation
 
-- **Credit:** The authors of 120 reviews, each named on its page
+- **Credit:** The authors of 139 reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
@@ -978,6 +1018,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://nca5.climate.us/robots.txt>
 - **Kept here:** title, chapter, message, text, ratings
 
+## Verification of Neural Networks Competition
+
+- **Credit:** The organizers of VNN-COMP 2026. We counted the results
+- **Home:** <https://sites.google.com/view/vnn2026>
+- **License:** MIT. Checked 2026-12-26
+- **Terms:** <https://github.com/VNN-COMP/vnncomp2026_results/blob/main/LICENSE>
+- **Kept here:** title, about, subfield, holds, fails, undecided, note
+
 ## ngcc.dev
 
 - **Credit:** ngcc.dev, maintained by Markku-Juhani O. Saarinen
@@ -1105,6 +1153,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, finding, published, result, review, subfield, topic, word
 
+## Physlib, the Lean library of physics
+
+- **Credit:** The Physlib contributors
+- **Home:** <https://github.com/leanprover-community/physlib>
+- **License:** Apache-2.0. Names, links and the first sentences of its descriptions. Checked 2026-12-26
+- **Terms:** <https://github.com/leanprover-community/physlib/blob/master/LICENSE>
+- **Kept here:** title, folder, subject, about, results
+
 ## Pleiades
 
 - **Credit:** Pleiades, a gazetteer of ancient places, and its contributors
@@ -1191,6 +1247,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://rescience.github.io/faq/>
 - **Kept here:** title, authors, doi, effect, finding, participants, published, result, review, studies, subfield, topic, word
+
+## US vehicle safety investigations (NHTSA)
+
+- **Credit:** US National Highway Traffic Safety Administration
+- **Home:** <https://www.nhtsa.gov/>
+- **License:** None stated. Public domain, as works of the United States government. Names are written in our style. Checked 2026-12-26
+- **Terms:** <https://catalog.data.gov/dataset/nhtsas-office-of-defects-investigation-odi-investigations>
+- **Kept here:** title, base, decided, details, group, heading, list, lists, note, subfield, word
 
 ## The World’s Rediscovered Species
 
@@ -1319,9 +1383,9 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on work, money, cities, media and politics
 
-- **Credit:** The authors of 300 reviews, each named on its page
+- **Credit:** The authors of 320 reviews, each named on its page
 - **Home:** <https://openalex.org>
-- **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Checked 2026-12-26
+- **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Words in square brackets replace an abbreviation. Checked 2026-12-26
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/>
 - **Kept here:** title, authors, certainty, doi, effect, finding, participants, published, result, review, spread, studies, subfield, topic, trials, word
 
@@ -1395,6 +1459,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. The table in one figure of the paper, version 1. Checked 2026-12-24
 - **Kept here:** comment, database, formed, formula
 
+## Termination Competition
+
+- **Credit:** Florian Frohn, results of the Termination Competition 2025. We counted them
+- **Home:** <https://termination-portal.org/wiki/Termination_Competition_2025>
+- **License:** CC-BY-4.0. Checked 2026-12-26
+- **Terms:** <https://doi.org/10.5281/zenodo.17076326>
+- **Kept here:** title, category, answers
+
 ## 1000+ theorems
 
 - **Credit:** The contributors to 1000+ theorems
@@ -1424,6 +1496,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Work of the United States government, with unrestricted access. Checked 2026-12-25
 - **Terms:** <https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02151>
 - **Kept here:** title, validity, cause, country, year, month, day, height, namesake
+
+## UK Competition and Markets Authority
+
+- **Credit:** Competition and Markets Authority. Contains public sector information licensed under the Open Government Licence v3.0
+- **Home:** <https://www.gov.uk/cma-cases>
+- **License:** OGL-UK-3.0. Contains public sector information licensed under the Open Government Licence v3.0. Only the facts of a case are read, and no evidence of others. Checked 2026-12-26
+- **Terms:** <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>
+- **Kept here:** title, about, case, closed, kind, opened, outcome, sector
 
 ## UK public bodies
 
@@ -1512,6 +1592,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license is stated for the scores. Only numbers are stored. Checked 2026-12-25
 - **Terms:** <https://sites.research.google/gr/weatherbench/faq/>
 - **Kept here:** title, ai, physics, scores, year
+
+## World Bank Independent Evaluation Group
+
+- **Credit:** World Bank Independent Evaluation Group, IEG World Bank Project Performance Ratings. CC BY 4.0
+- **Home:** <https://ieg.worldbankgroup.org>
+- **License:** CC-BY-4.0. CC BY 4.0, as the page of the dataset says. The questions and the short answers are ours. Checked 2026-12-26
+- **Terms:** <https://financesone.worldbank.org/ieg-world-bank-project-performance-ratings/DS00053>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
 ## What Works Clearinghouse practice guides
 
