@@ -3813,8 +3813,116 @@
    "id": "msgbatch_01ExQhwuvbGrRkjD1K9RhfsE",
    "reserved_usd": 0.151294,
    "round": "mathoverflow",
-   "settled": null,
+   "settled": {
+    "at": "2026-12-26T20:39:00.820Z",
+    "input_tokens": 4890,
+    "output_tokens": 1352,
+    "usd": 0.0233
+   },
    "submitted_at": "2026-12-26T19:48:28.521Z"
+  },
+  {
+   "id": "msgbatch_01JqerqBNYAERwy5MY7M4ZgW",
+   "reserved_usd": 0.146685,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:41:07.727Z",
+    "input_tokens": 3881,
+    "output_tokens": 1124,
+    "usd": 0.019001999999999998
+   },
+   "submitted_at": "2026-12-26T20:39:04.563Z"
+  },
+  {
+   "id": "msgbatch_01883dkCBBpcV4b8uF2NhzDK",
+   "reserved_usd": 0.15149420000000002,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:44:12.885Z",
+    "input_tokens": 5044,
+    "output_tokens": 127,
+    "usd": 0.011358
+   },
+   "submitted_at": "2026-12-26T20:41:08.800Z"
+  },
+  {
+   "id": "msgbatch_015Gcwhtj8Mhys7zdym34Zue",
+   "reserved_usd": 0.07110400000000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:45:15.286Z",
+    "input_tokens": 1213,
+    "output_tokens": 516,
+    "usd": 0.007586
+   },
+   "submitted_at": "2026-12-26T20:44:14.003Z"
+  },
+  {
+   "id": "msgbatch_01Wr48g7S2Nj4iBCdJoHsMj5",
+   "reserved_usd": 0.073436,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:46:17.735Z",
+    "input_tokens": 1734,
+    "output_tokens": 57,
+    "usd": 0.004038
+   },
+   "submitted_at": "2026-12-26T20:45:16.311Z"
+  },
+  {
+   "id": "msgbatch_01SmQtuCmcD3S3KtaqXfbhZ8",
+   "reserved_usd": 0.07110400000000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:47:20.089Z",
+    "input_tokens": 1209,
+    "output_tokens": 435,
+    "usd": 0.006768
+   },
+   "submitted_at": "2026-12-26T20:46:18.858Z"
+  },
+  {
+   "id": "msgbatch_014SnEzXN77v6X3TaGTmJVeu",
+   "reserved_usd": 0.07646320000000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:49:23.885Z",
+    "input_tokens": 2986,
+    "output_tokens": 626,
+    "usd": 0.012232
+   },
+   "submitted_at": "2026-12-26T20:47:21.199Z"
+  },
+  {
+   "id": "msgbatch_01JWeCBS1gdgE4L1xPt36LSv",
+   "reserved_usd": 0.07908780000000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:51:27.581Z",
+    "input_tokens": 3597,
+    "output_tokens": 762,
+    "usd": 0.014814
+   },
+   "submitted_at": "2026-12-26T20:49:24.864Z"
+  },
+  {
+   "id": "msgbatch_01HHVNTUH7cj6nn1Bqhj9nkw",
+   "reserved_usd": 0.07643460000000002,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T20:52:30.089Z",
+    "input_tokens": 2971,
+    "output_tokens": 424,
+    "usd": 0.010182
+   },
+   "submitted_at": "2026-12-26T20:51:28.553Z"
+  },
+  {
+   "id": "msgbatch_01Tj7NxbQiE6Bg4onsumn6Sh",
+   "reserved_usd": 0.0787336,
+   "round": "mathoverflow",
+   "settled": null,
+   "submitted_at": "2026-12-26T20:52:31.143Z"
   }
  ],
  "dropped": [
@@ -25860,6 +25968,40 @@
    "reasons": [
     "unclear_question: A lay reader cannot tell what \"space of arrows scaled by one fixed number system has coordinate axes\" means, since ordinary arrows plainly have axes, and \"choose from infinitely many sets simultaneously\" does not say what is chosen. Nothing signals that this is about whether one assumed principle of mathematics implies another. Fix it by naming the axiom of choice with a short gloss (picking one element from each of any collection of nonempty sets) and saying plainly that the assumption is that every vector space over one given number system has a basis, glossed as a set of building blocks giving each vector in exactly one way."
    ]
+  },
+  {
+   "at": "2026-12-26T20:41:07.729Z",
+   "based_on": [
+    "S35346.v1"
+   ],
+   "problem_id": "P31181",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Pattern of what-contains-what\" and \"collections of symmetries lying between some finite collection and a smaller one inside it\" are too vague to picture in one reading, and \"can any\" could mean \"some\" or \"every\". Say that the symmetry collections are groups (closed under combining and undoing), ask about \"every\" small lattice-like diagram, and describe plainly that the diagram should show all the groups between a smaller group and a larger finite one."
+   ]
+  },
+  {
+   "at": "2026-12-26T20:41:07.730Z",
+   "based_on": [
+    "S35347.v1"
+   ],
+   "problem_id": "P31182",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Each allowed multiplication\" is never explained, and the clause \"that each allowed multiplication turns into the same result as some family member\" is hard to parse, so a lay reader cannot tell what is multiplied by what or what is being compared. Say that the grids are multiplied by another grid of a fixed smaller width, and that for every such multiplier the product must match the product of some grid in the family, possibly a different one each time.",
+    "wrong_statement: \"A family of number grids\" reads as an arbitrary or finite list, but the problem is about a linear space of matrices, containing all sums and multiples of a few given ones. For a finite list over the rationals the condition gives back only the list itself, so the question would be trivial; say that the family consists of all combinations of some given grids."
+   ]
+  },
+  {
+   "at": "2026-12-26T20:47:20.091Z",
+   "based_on": [
+    "S35348.v1"
+   ],
+   "problem_id": "P31183",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths would not know what a 'basis', a 'deformed algebra' or 'a space it acts on' is, and 'connect them' does not say what the formulas would compute. Describe the bases as sets of building blocks, one of operations and one of the objects they act on, and ask whether there are explicit formulas for what each basic operation does to each basic object."
+   ]
   }
  ],
  "items": [
@@ -26982,57 +27124,13 @@
   {
    "attempt": 3,
    "based_on": [
-    "S35346.v1"
-   ],
-   "batch_id": "msgbatch_01ExQhwuvbGrRkjD1K9RhfsE",
-   "draft": "Can every small containment diagram where pairs have a smallest common container and largest common part describe all groups between two nested finite symmetry groups?",
-   "issues": [
-    "unclear_question: The dense phrase \"containment diagram where pairs have a smallest common container and largest common part\" does not tell a lay reader what the objects are, and \"describe all groups between two nested finite symmetry groups\" does not make clear that the two groups may be chosen to fit the diagram. Say it more plainly, e.g. start from a pattern of a few items ordered by containment and ask whether one can always find a finite group and a smaller group inside it whose in-between groups form exactly that pattern."
-   ],
-   "problem_id": "P31181",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S35347.v1"
-   ],
-   "batch_id": "msgbatch_01ExQhwuvbGrRkjD1K9RhfsE",
-   "draft": "Is there a step-by-step method to find every number grid that, whichever grid of a set size multiplies it, gives the same product as some member of a given family?",
-   "issues": [
-    "unclear_question: The nested clause \"whichever grid of a set size multiplies it, gives the same product as some member of a given family\" is hard to follow in one reading. It does not say that the family member is multiplied by the same grid, or that the matching member may change with the multiplier, and a lay reader does not know that grids can be multiplied. Naming matrices as number grids that can be multiplied, and saying that for each multiplier some member of the family gives the same result when multiplied by it, would fix this."
-   ],
-   "problem_id": "P31182",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 2,
-   "based_on": [
-    "S35348.v1"
-   ],
-   "batch_id": null,
-   "draft": "Are there explicit formulas for how one standard set of building blocks in an abstract algebra of symmetries acts on another such set?",
-   "issues": [
-    "unclear_question: \"One standard set of building blocks in an abstract algebra of symmetries\" acting on \"another such set\" is so generic that a lay reader cannot say what objects are meant or what is being computed. Name the setting, e.g. Lusztig's canonical basis of a quantum version of the algebra of n-by-n matrices, and say in plain words that its elements act on a space with its own standard basis (Gelfand-Tsetlin).",
-    "wrong_statement: \"Another such set\" suggests that both sets are building blocks of the same algebra, but the Gelfand-Tsetlin basis belongs to a Verma module, a separate space on which the algebra acts. Say that the canonical basis elements act on a space, and that the formulas are to be written in that space's standard basis."
-   ],
-   "problem_id": "P31183",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
     "S35349.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
+   "batch_id": "msgbatch_01Tj7NxbQiE6Bg4onsumn6Sh",
+   "draft": "Can number grids that never crowd together form a multiplication system that no finite set generates and cannot be partly collapsed to something simpler?",
+   "issues": [
+    "unclear_question: The question stacks vague metaphors: \"number grids that never crowd together\", \"multiplication system\" and \"partly collapsed to something simpler\", plus the unexplained \"no finite set generates\". A lay reader could not say what is being asked after one reading. Say plainly that it concerns an infinite collection of square matrices closed under multiplying and undoing, spaced apart from each other, not all obtainable by combining finitely many of them, and explain in concrete words what having no simpler version means."
+   ],
    "problem_id": "P31184",
    "prompt_version": "question-498a0ae9",
    "retried": false,
