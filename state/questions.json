@@ -2680,6 +2680,78 @@
     "usd": 0.008028
    },
    "submitted_at": "2026-12-26T00:14:51.247Z"
+  },
+  {
+   "id": "msgbatch_01QcSuXUEiXJob5jpke4yc7S",
+   "reserved_usd": 7.417366,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T14:30:12.559Z",
+    "input_tokens": 210881,
+    "output_tokens": 14381,
+    "usd": 0.5655719999999999
+   },
+   "submitted_at": "2026-12-26T14:28:09.683Z"
+  },
+  {
+   "id": "msgbatch_01Gi4yScmDrr6fdRv8FHq8NK",
+   "reserved_usd": 7.283614800000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T14:32:16.165Z",
+    "input_tokens": 186050,
+    "output_tokens": 29466,
+    "usd": 0.6667600000000006
+   },
+   "submitted_at": "2026-12-26T14:30:13.598Z"
+  },
+  {
+   "id": "msgbatch_01RTyxK67AKS8t3gseJPiTQE",
+   "reserved_usd": 3.5851090000000005,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T14:34:19.727Z",
+    "input_tokens": 108027,
+    "output_tokens": 16527,
+    "usd": 0.381324
+   },
+   "submitted_at": "2026-12-26T14:32:17.272Z"
+  },
+  {
+   "id": "msgbatch_015QcaGfEuyVnpjMukQoJTAN",
+   "reserved_usd": 3.357578400000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T14:36:22.791Z",
+    "input_tokens": 86789,
+    "output_tokens": 19648,
+    "usd": 0.37005800000000005
+   },
+   "submitted_at": "2026-12-26T14:34:20.718Z"
+  },
+  {
+   "id": "msgbatch_01CiszLEx9g6voKa3kDpQyQh",
+   "reserved_usd": 2.3084754,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T14:38:25.859Z",
+    "input_tokens": 66966,
+    "output_tokens": 14075,
+    "usd": 0.2746820000000001
+   },
+   "submitted_at": "2026-12-26T14:36:23.793Z"
+  },
+  {
+   "id": "msgbatch_01J8dzCC7upq6iZNmT2oJtQ5",
+   "reserved_usd": 1.8112556000000002,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-26T14:40:29.001Z",
+    "input_tokens": 42758,
+    "output_tokens": 11810,
+    "usd": 0.20361600000000002
+   },
+   "submitted_at": "2026-12-26T14:38:26.717Z"
   }
  ],
  "dropped": [
@@ -19290,6 +19362,328 @@
    "prompt_version": "question-498a0ae9",
    "reasons": [
     "unclear_question: A reader with school arithmetic cannot tell what it means for two polynomials to be \"locally reversible\", and \"without new fractions\" has nothing to refer to because the coefficients are never mentioned. Say that the pair (A, B) as a map of the plane can be undone near every point, and ask whether the other polynomial must be a polynomial in A with coefficients from the same number system, such as the integers."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:32:16.175Z",
+   "based_on": [
+    "S33734.v1"
+   ],
+   "problem_id": "P29569",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "stopped with refusal"
+   ]
+  },
+  {
+   "at": "2026-12-26T14:36:22.794Z",
+   "based_on": [
+    "S33711.v1"
+   ],
+   "problem_id": "P29546",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks about the growth of the discriminant, which is the product of the squared differences between all pairs of such values of c (on a log scale). \"Overall spread between values\" reads as the range or width of the set, which stays bounded because all these c lie within distance 2 of 0, so the reader gets a different and trivial question. Say instead something like \"how fast does the product of all the differences between the values of c that first return to 0 after n steps grow?\""
+   ]
+  },
+  {
+   "at": "2026-12-26T14:38:25.860Z",
+   "based_on": [
+    "S33655.v1"
+   ],
+   "problem_id": "P29490",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question mentions only paths, but the asker already says that ordinary paths settle the non-derived case with a simple arrow diagram. The real problem is whether higher-dimensional path information (paths between paths, and so on) gives such a description for the derived version, so the question should mention that higher information.",
+    "wrong_statement: It asks only about the sphere split into a point and the rest, which the asker gives as an example. The main question is about concrete descriptions for simple spaces cut into pieces in general, so it should ask about those, with the sphere at most as an example.",
+    "unclear_question: A lay reader cannot tell what \"algebraic data varying steadily on each piece\" or a \"small arrow diagram\" describing it means, and \"varying steadily\" wrongly suggests steady change rather than data that is locally constant. Say plainly that data is attached to the points of a space and stays essentially the same within each piece, and that the diagram is a finite recipe of points and arrows."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:38:25.861Z",
+   "based_on": [
+    "S33674.v1"
+   ],
+   "problem_id": "P29509",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"system of reversible moves where order barely matters\" is, what \"merged\" means, or how a subsystem of an infinite system can be \"one-third as large\". Say that the two systems are glued together along a shared part, and explain the fraction concretely, e.g. that finitely many, but more than two, shifted copies of a subsystem fill the whole."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:38:25.861Z",
+   "based_on": [
+    "S33679.v1"
+   ],
+   "problem_id": "P29514",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"twisted family of shapes\" is, or how \"wrapping the space over itself\" would untwist it; \"one large region at a time\" sounds like a step-by-step process rather than the family being untwisted on each of several large regions that cover the space. Say plainly that copies of one symmetric object are attached to each point of a doughnut-like space, and ask whether, after pulling the family back along a map that wraps the space around itself several times, it always looks like a plain untwisted stack over each large region."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:38:25.861Z",
+   "based_on": [
+    "S33681.v1"
+   ],
+   "problem_id": "P29516",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:38:25.862Z",
+   "based_on": [
+    "S33702.v1"
+   ],
+   "problem_id": "P29537",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:38:25.863Z",
+   "based_on": [
+    "S33748.v1"
+   ],
+   "problem_id": "P29583",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The person asks for a rule that turns each matrix into another matrix, so that the matrix and its n-1 successive images give a factorization of its characteristic polynomial. The question mentions only shuffling the eigenvalues, which is just the person's attempted construction, and it never says that the rule outputs a new grid or what the shuffle is for. To fix it, ask on how large a set of n-by-n grids a well-behaved rule, returning to the start after n steps, can produce companion grids that together factor the grid's associated polynomial."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.002Z",
+   "based_on": [
+    "S33652.v1"
+   ],
+   "problem_id": "P29487",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The group's basic functions\" is an unexplained stand-in for irreducible characters, and \"result counts\" does not say what is counted, so a lay reader cannot tell what property is being asked about. Say that we count how many ways each group element arises as a value of the formula, and describe the target functions briefly, e.g. as the basic building-block functions (characters) that come from representing the group by matrices."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.003Z",
+   "based_on": [
+    "S33658.v1"
+   ],
+   "problem_id": "P29493",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what a \"matching number\" in a \"diagonal block\" is, since the question never says that the first group of numbers is paired with the block where the first groups of rows and columns meet, and so on; \"two slightly over a third\" is also cryptic, and \"Sudoku-style\" suggests the usual 3×3 boxes. Say that each number appears once in every row and column, that rows, columns and numbers are each split into three groups, two of them just over a third of the total, and ask why some number must land where its own group's rows and columns cross."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.003Z",
+   "based_on": [
+    "S33660.v1"
+   ],
+   "problem_id": "P29495",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Worlds\", \"maps preserving basic relations or all truths\" and \"one web\" are unexplained metaphors, so a lay reader would not see that this is about mathematical structures satisfying the same axioms, or that there are two networks, one for each kind of map. Say plainly that the mathematical structures obeying a set of axioms form two networks, one linked by maps that keep basic relations and one by maps that keep every statement true, and ask which features of one network must also appear in the other."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.003Z",
+   "based_on": [
+    "S33668.v1"
+   ],
+   "problem_id": "P29503",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school algebra cannot tell what it means for solutions to \"never merge, even modulo primes\": the equations have fixed coefficients, so nothing seems to move, and reducing such series modulo a prime is not explained. Say it plainly, e.g. ask which new number systems can be built by adding roots of polynomial equations whose roots stay distinct when the coefficients are replaced by their remainders on division by any prime."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.004Z",
+   "based_on": [
+    "S33669.v1"
+   ],
+   "problem_id": "P29504",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Certain systems, where smooth functions act as multipliers, obey only equations forced by those functions\" is too vague for a lay reader to picture: it is not clear what the systems are, what equations they obey, or what being \"forced\" means. Say more concretely that these are collections whose members can be added together and multiplied by complex-differentiable functions, and that if no nonzero function times a nonzero member gives zero, then every relation among members comes from relations among the functions; then ask what use this has in complex analysis."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.004Z",
+   "based_on": [
+    "S33685.v1"
+   ],
+   "problem_id": "P29520",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"turning arrows evenly everywhere as they travel\" means, since nothing says there is a rule for carrying arrows along paths, and a \"closed surface\" that suddenly has \"one hole\" is confusing (it could mean a doughnut hole). Say that there are two kinds of rules for carrying arrows along paths, one with twisting spread evenly over the surface and one with no local twisting but a fixed turn around a small removed disc, and ask why they match."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.005Z",
+   "based_on": [
+    "S33686.v1"
+   ],
+   "problem_id": "P29521",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader cannot tell what \"a certain algebraic measurement\", \"its two-group version\" or \"become this\" refer to, and \"two-group\" wrongly suggests two separate groups rather than a symmetry group taken together with a compact subgroup inside it. Say plainly that a standard invariant of a continuous symmetry group's infinitesimal version is described by maps between two objects in a known framework, and ask which framework does the same for the variant that also keeps track of a compact subgroup."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.005Z",
+   "based_on": [
+    "S33687.v1"
+   ],
+   "problem_id": "P29522",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the map must send the space into itself, which is essential. If any target is allowed, very large Banach spaces always have non-compact maps with smaller range (for example into the space of bounded sequences), so the answer is yes for a reason that misses the problem. Say that the map goes from the space back into itself.",
+    "unclear_question: A reader with school maths would not know what an 'infinite-dimensional space' or 'continuous linear map' is, and 'shrink it to a smaller infinite size without making it almost finite-dimensional' gives no usable picture. Say in plain words that the space is a huge one with a notion of length, that the map is a transformation of it into itself respecting addition and scaling, and that its outputs fill a much smaller part yet it is not closely approximable by trivial finite-dimensional behaviour."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.005Z",
+   "based_on": [
+    "S33690.v1"
+   ],
+   "problem_id": "P29525",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths would have to look up \"abstract compact space\", and \"buildable from open regions\" does not say what building steps are allowed, so the condition has no clear meaning. Replace \"compact\" with a plain description or drop it, and say that sets are built from open regions by countably many steps of combining and taking complements."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.005Z",
+   "based_on": [
+    "S33709.v1"
+   ],
+   "problem_id": "P29544",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question is so compressed that a lay reader cannot tell what \"merged sets give merged results\" and \"every set is produced\" mean, or how a rule could \"require infinitely many arbitrary choices\"; it sounds as if applying the rule involves choices, rather than proving that such a rule exists. Fix it by first describing the rule plainly (it turns each set of whole numbers into itself or a larger set, handles a combined set by combining the results, and has every set as an output), then asking whether showing that such a rule exists must rely on the axiom of choice, glossed as making infinitely many choices with no recipe."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.006Z",
+   "based_on": [
+    "S33712.v1"
+   ],
+   "problem_id": "P29547",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what it means for \"one object of truth values\" to \"label the parts of everything\" in a \"mathematical world\"; the phrases stand in for a subobject classifier and a category without explaining either. Say plainly that in ordinary set theory each part of a collection is described by answering true or false for each member, and ask whether a similar system exists whose truth values follow a logic where using a fact twice differs from using it once."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.006Z",
+   "based_on": [
+    "S33714.v1"
+   ],
+   "problem_id": "P29549",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"all failures of unique prime factoring come from repeatedly combining one\" has no plain meaning for this reader: it does not say what \"one\" is or how a failure can be combined with itself. Say instead that a finite group measures how unique factoring fails in the number system built from the solutions of x^n=1, and ask for which n repeating a single element of that group produces all the others."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.006Z",
+   "based_on": [
+    "S33715.v1"
+   ],
+   "problem_id": "P29550",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The ending \"from a corner to every other odd?\" misreads on first pass, as \"every other odd\" runs together, and \"certain networks of clockwise triangles\" gives no picture of the layout, so a reader cannot easily tell what is counted or claimed. Say that one-way streets form clockwise triangles meeting at corners, fix a starting corner, and ask whether the number of ways to keep just enough streets for one route to each other corner is always odd."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.006Z",
+   "based_on": [
+    "S33716.v1"
+   ],
+   "problem_id": "P29551",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell what a \"boundary-like operation\" on arrows is, or what it means to add and scale arrows in a \"network\", so the objects being combined stay opaque. Drop the boundary phrase and say plainly that these are systems of objects and composable arrows with extra algebraic structure, then ask what the right way is to merge a linked family of them into one."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.006Z",
+   "based_on": [
+    "S33720.v1"
+   ],
+   "problem_id": "P29555",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"counts of numbers with exactly $k$ sums from the first $n$ terms\" is too compressed: a reader cannot tell that it means how many numbers can be written in exactly $k$ ways as a sum of different terms among the first $n$. Say that outright, e.g. \"count the numbers that are a sum of distinct terms among the first $n$ in exactly $k$ ways\", and then ask whether these counts, as $n$ grows, also follow a Fibonacci-like rule."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.007Z",
+   "based_on": [
+    "S33725.v1"
+   ],
+   "problem_id": "P29560",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks which structures give the underlying manifold a natural analytic structure, meaning coordinates whose changes are given by convergent power series. The question instead says that any function on the space is determined by a tiny patch, which is false even for complex manifolds and Lie groups, since they still carry ordinary smooth functions that can be changed locally. Fix it by asking which geometric structures on a smooth space automatically give it coordinate systems related by power series, rather than claiming that functions in general become rigid."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.007Z",
+   "based_on": [
+    "S33738.v1"
+   ],
+   "problem_id": "P29573",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"The maximum\" is never said to be the maximum number of dots, and \"each color running between j groups\" does not convey that, for each color separately, the dots split into j groups with no line of that color inside a group. \"Negligible beside j^k\" also gives no hint that j is fixed while k grows, so a lay reader could not say what is being compared. Fix it by naming the number of dots as the quantity, saying that each color has its own split into j groups, and asking whether for some fixed j that number becomes a vanishing fraction of j^k as k grows."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.007Z",
+   "based_on": [
+    "S33741.v1"
+   ],
+   "problem_id": "P29576",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says what the second way of measuring holes is, calling it only \"the other\", and \"the one whose symmetries also act on the number system used\" is hard to parse, so a reader cannot tell what is being compared. Describe both methods briefly, e.g. one lets the symmetries also act on the coefficients used for counting, while the other indexes holes by spaces on which the symmetries act instead of by whole-number dimensions, then ask whether the first is a special case of the second."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.007Z",
+   "based_on": [
+    "S33745.v1"
+   ],
+   "problem_id": "P29580",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"enlarging the universe of sets\" means, which \"certain infinite sets\" are meant, or in what sense they stay \"large\"; \"all possibly making changes\" is also cryptic as a stand-in for full support. Say briefly that mathematicians extend the universe of sets by adding new sets, that each step is known to be well behaved in not destroying a notion of largeness for sets, and ask whether combining uncountably many such steps, with no limit on how many are active at once, is still well behaved."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.008Z",
+   "based_on": [
+    "S33747.v1"
+   ],
+   "problem_id": "P29582",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what it means for symmetries to \"contain\" a \"flat or twisted grid\", or for a space to be \"saddle-shaped at large scales\", so the condition and the conclusion are both undeciphered metaphors. Say it in plain terms, e.g. that no symmetries of the pattern combine like steps on a flat grid or a stretched version of one, and ask whether large triangles in the space must always be thin, as in hyperbolic geometry."
+   ]
+  },
+  {
+   "at": "2026-12-26T14:40:29.008Z",
+   "based_on": [
+    "S33751.v1"
+   ],
+   "problem_id": "P29586",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"symmetry systems\", \"pass an approximation test equally well\" or \"the system they build toward\" refer to, so the question reads as a string of vague placeholders. Say plainly that these are infinite groups (collections of symmetries), that each can be approximated by simpler, finite-like pieces with one shared limit on the cost, and ask what this implies for the group obtained as their limit."
    ]
   }
  ],
