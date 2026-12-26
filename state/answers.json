@@ -1,0 +1,1667 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_01LuZVAJfuyoMLK6t1go1BYR",
+   "reserved_usd": 0.0747604,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T19:05:27.010Z",
+    "input_tokens": 8726,
+    "output_tokens": 498,
+    "usd": 0.022432
+   },
+   "submitted_at": "2026-12-26T19:00:10.001Z"
+  },
+  {
+   "id": "msgbatch_01FqM1b17GX1idqpvDDPHeed",
+   "reserved_usd": 0.048534200000000007,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T19:14:52.508Z",
+    "input_tokens": 929,
+    "output_tokens": 85,
+    "usd": 0.002708
+   },
+   "submitted_at": "2026-12-26T19:09:06.292Z"
+  },
+  {
+   "id": "msgbatch_016ZPq9KKF7iufxMfJaQi7N7",
+   "reserved_usd": 0.09633800000000001,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T19:14:52.993Z",
+    "input_tokens": 15289,
+    "output_tokens": 538,
+    "usd": 0.035958
+   },
+   "submitted_at": "2026-12-26T19:13:50.802Z"
+  },
+  {
+   "id": "msgbatch_01BzynGbn155oPAKh1KXAqF9",
+   "reserved_usd": 0.04990700000000001,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T19:23:14.552Z",
+    "input_tokens": 1335,
+    "output_tokens": 67,
+    "usd": 0.00334
+   },
+   "submitted_at": "2026-12-26T19:17:58.214Z"
+  },
+  {
+   "id": "msgbatch_012inhwL9m6AWKzTCCv2Cxyn",
+   "reserved_usd": 0.0918698,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T20:03:07.173Z",
+    "input_tokens": 12863,
+    "output_tokens": 355,
+    "usd": 0.029276
+   },
+   "submitted_at": "2026-12-26T19:57:12.041Z"
+  },
+  {
+   "id": "msgbatch_01Q3myLNVZ3zZXRyhuts7bk8",
+   "reserved_usd": 0.18199720000000003,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T20:19:23.167Z",
+    "input_tokens": 26539,
+    "output_tokens": 711,
+    "usd": 0.060188
+   },
+   "submitted_at": "2026-12-26T20:18:22.314Z"
+  },
+  {
+   "id": "msgbatch_01UTYi32LP4ooKr4kk6TBPxx",
+   "reserved_usd": 0.10419420000000001,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T20:30:45.219Z",
+    "input_tokens": 3855,
+    "output_tokens": 191,
+    "usd": 0.00962
+   },
+   "submitted_at": "2026-12-26T20:22:36.937Z"
+  },
+  {
+   "id": "msgbatch_01VcPeiX3Y2QehQ8F47PeKvS",
+   "reserved_usd": 0.1827012,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T20:34:49.452Z",
+    "input_tokens": 27844,
+    "output_tokens": 196,
+    "usd": 0.057648
+   },
+   "submitted_at": "2026-12-26T20:29:44.327Z"
+  },
+  {
+   "id": "msgbatch_0158XAwLF4W9eV7RqLRcbJiB",
+   "reserved_usd": 0.2608474,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T20:48:05.167Z",
+    "input_tokens": 36290,
+    "output_tokens": 948,
+    "usd": 0.08206
+   },
+   "submitted_at": "2026-12-26T20:41:59.711Z"
+  },
+  {
+   "id": "msgbatch_01XCcHQNkVWvkiqgEe3NF6au",
+   "reserved_usd": 0.15201340000000002,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T20:56:16.119Z",
+    "input_tokens": 4604,
+    "output_tokens": 256,
+    "usd": 0.011768
+   },
+   "submitted_at": "2026-12-26T20:51:19.559Z"
+  },
+  {
+   "id": "msgbatch_01NNJTwEdVKRWmp9GxWmJX8Z",
+   "reserved_usd": 0.1683484,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T21:28:59.914Z",
+    "input_tokens": 23730,
+    "output_tokens": 832,
+    "usd": 0.055779999999999996
+   },
+   "submitted_at": "2026-12-26T21:10:06.403Z"
+  },
+  {
+   "id": "msgbatch_01FZMjrFSwnUDRKTyPnhifVn",
+   "reserved_usd": 0.8244368000000001,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T21:33:52.264Z",
+    "input_tokens": 121446,
+    "output_tokens": 3344,
+    "usd": 0.276332
+   },
+   "submitted_at": "2026-12-26T21:27:58.980Z"
+  },
+  {
+   "id": "msgbatch_01TxTJmpixiaLMXgRKejhXFC",
+   "reserved_usd": 0.1368994,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T21:38:18.893Z",
+    "input_tokens": 13270,
+    "output_tokens": 472,
+    "usd": 0.03126
+   },
+   "submitted_at": "2026-12-26T21:32:51.336Z"
+  },
+  {
+   "id": "msgbatch_01Ejsjd4zYj2kqjK7BdMwLLj",
+   "reserved_usd": 0.2610564,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T21:42:36.288Z",
+    "input_tokens": 10099,
+    "output_tokens": 445,
+    "usd": 0.024648
+   },
+   "submitted_at": "2026-12-26T21:37:18.036Z"
+  },
+  {
+   "id": "msgbatch_01CT3iwWrYmcVfak8BaBJosB",
+   "reserved_usd": 0.0804364,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T22:47:50.242Z",
+    "input_tokens": 11051,
+    "output_tokens": 625,
+    "usd": 0.028352
+   },
+   "submitted_at": "2026-12-26T22:42:00.201Z"
+  },
+  {
+   "id": "msgbatch_013p6UYdVXGKNQyUZtj8F7fY",
+   "reserved_usd": 0.05216640000000001,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T22:57:05.079Z",
+    "input_tokens": 2021,
+    "output_tokens": 282,
+    "usd": 0.006862
+   },
+   "submitted_at": "2026-12-26T22:51:59.410Z"
+  },
+  {
+   "id": "msgbatch_01QSukQJn2NaPAMn5wEshN7V",
+   "reserved_usd": 0.0968748,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T23:05:38.855Z",
+    "input_tokens": 14549,
+    "output_tokens": 275,
+    "usd": 0.031848
+   },
+   "submitted_at": "2026-12-26T23:04:37.399Z"
+  },
+  {
+   "id": "msgbatch_01Mtz7a4MKNBePPEguYxaB3M",
+   "reserved_usd": 0.053658000000000004,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T23:09:51.041Z",
+    "input_tokens": 2372,
+    "output_tokens": 86,
+    "usd": 0.005604
+   },
+   "submitted_at": "2026-12-26T23:08:50.138Z"
+  },
+  {
+   "id": "msgbatch_01WiJxTokxAYVniC5QjLHYAV",
+   "reserved_usd": 0.0793232,
+   "round": "answers",
+   "settled": null,
+   "submitted_at": "2026-12-26T23:16:18.520Z"
+  }
+ ],
+ "items": [
+  {
+   "batch_id": "msgbatch_01WiJxTokxAYVniC5QjLHYAV",
+   "finding": "",
+   "offered": [
+    {
+     "doi": "10.1364/optica.4.001344",
+     "id": "W2766864703",
+     "quote": "",
+     "title": "Efficient picosecond x-ray pulse generation from plasmas in the radiation dominated regime",
+     "year": 2017
+    },
+    {
+     "doi": "10.1103/physrevx.10.011061",
+     "id": "W2972403940",
+     "quote": "",
+     "title": "Hard X Rays from Laser-Wakefield Accelerators in Density Tailored Plasmas",
+     "year": 2020
+    },
+    {
+     "doi": "10.1063/5.0142033",
+     "id": "W4376256492",
+     "quote": "",
+     "title": "Principles and applications of x-ray light sources driven by laser wakefield acceleration",
+     "year": 2023
+    },
+    {
+     "doi": "10.1063/1.5048288",
+     "id": "W2894990091",
+     "quote": "",
+     "title": "Conversion efficiency of a laser-plasma source based on a Xe jet in the vicinity of a wavelength of 11 nm",
+     "year": 2018
+    },
+    {
+     "doi": "10.1063/1.5115785",
+     "id": "W2973043755",
+     "quote": "",
+     "title": "Xe laser-plasma EUV radiation source with a wavelength near 11 nm—Optimization and conversion efficiency",
+     "year": 2019
+    },
+    {
+     "doi": "10.1088/0741-3335/58/3/034005",
+     "id": "W2272831554",
+     "quote": "",
+     "title": "An all-optical Compton source for single-exposure x-ray imaging",
+     "year": 2016
+    },
+    {
+     "doi": "10.1063/1.5091798",
+     "id": "W2969732381",
+     "quote": "",
+     "title": "X-ray sources using a picosecond laser driven plasma accelerator",
+     "year": 2019
+    },
+    {
+     "doi": "10.1063/1.5015927",
+     "id": "W2790678416",
+     "quote": "",
+     "title": "Development of high intensity X-ray sources at the National Ignition Facility",
+     "year": 2018
+    },
+    {
+     "doi": "10.3367/ufne.2018.06.038447",
+     "id": "W2947002546",
+     "quote": "",
+     "title": "Plasma-based sources of extreme ultraviolet radiation for lithography and mask inspection (50th anniversary of the Institute of Spectroscopy, Russian Academy of Sciences)",
+     "year": 2018
+    },
+    {
+     "doi": "10.1117/12.2530976",
+     "id": "W2972730282",
+     "quote": "",
+     "title": "Plasma accelerator-based ultrabright x-ray beams from ultrabright electron beams",
+     "year": 2019
+    },
+    {
+     "doi": "10.1103/physrevapplied.22.044004",
+     "id": "W4403065381",
+     "quote": "",
+     "title": "Plasma-guided Compton source",
+     "year": 2024
+    },
+    {
+     "doi": "10.1088/1361-6587/ac0fcf",
+     "id": "W3175510683",
+     "quote": "",
+     "title": "Characterisation of a laser plasma betatron source for high resolution x-ray imaging",
+     "year": 2021
+    },
+    {
+     "doi": "10.1088/1361-6587/adcf4d",
+     "id": "W4409671524",
+     "quote": "",
+     "title": "Optimization of 1.6–4.0 keV broadband x-ray backlighting source from high-Z mixture plasmas irradiated by intense nanosecond laser",
+     "year": 2025
+    },
+    {
+     "doi": "10.1364/ol.480553",
+     "id": "W4313590384",
+     "quote": "",
+     "title": "High-flux and bright betatron X-ray source generated from femtosecond laser pulse interaction with sub-critical density plasma",
+     "year": 2023
+    },
+    {
+     "doi": "10.1117/12.2520952",
+     "id": "W2940925549",
+     "quote": "",
+     "title": "Commissioning of a laser-plasma x-ray micro-focus source for phase contrast imaging.",
+     "year": 2019
+    },
+    {
+     "doi": "10.1103/physreve.97.063203",
+     "id": "W2804708251",
+     "quote": "",
+     "title": "Production of photoionized plasmas in the laboratory with x-ray line radiation",
+     "year": 2018
+    },
+    {
+     "doi": "10.1063/5.0025646",
+     "id": "W3107106830",
+     "quote": "",
+     "title": "Optimization of a laser plasma-based x-ray source according to WDM absorption spectroscopy requirements",
+     "year": 2020
+    },
+    {
+     "doi": "10.1103/physrevresearch.6.l032022",
+     "id": "W4401024283",
+     "quote": "",
+     "title": "Ultrabroad-band x-ray source using a picosecond, laser-driven plasma accelerator",
+     "year": 2024
+    },
+    {
+     "doi": "10.1134/s0021364017010131",
+     "id": "W2605992153",
+     "quote": "",
+     "title": "Formation of a plasma with the determining role of radiative processes in thin foils irradiated by a pulse of the PEARL subpetawatt laser",
+     "year": 2017
+    },
+    {
+     "doi": "10.3390/app122312471",
+     "id": "W4311716398",
+     "quote": "",
+     "title": "Performance Study on a Soft X-ray Betatron Radiation Source Realized in the Self-Injection Regime of Laser-Plasma Wakefield Acceleration",
+     "year": 2022
+    },
+    {
+     "doi": "10.1080/23746149.2017.1420424",
+     "id": "W2789515857",
+     "quote": "",
+     "title": "Helicon high-density plasma sources: physics and applications",
+     "year": 2018
+    },
+    {
+     "doi": "10.1007/s41614-024-00158-3",
+     "id": "W4399264230",
+     "quote": "",
+     "title": "Bright X/$$\\gamma$$-ray emission and lepton pair production by strong laser fields: a review",
+     "year": 2024
+    },
+    {
+     "doi": "10.1016/j.sab.2020.105978",
+     "id": "W3088069367",
+     "quote": "",
+     "title": "Tabletop Beams for Short Wavelength Spectrochemistry",
+     "year": 2020
+    },
+    {
+     "doi": "10.3390/met11122032",
+     "id": "W4200054475",
+     "quote": "",
+     "title": "Review on Laser Interaction in Confined Regime: Discussion about the Plasma Source Term for Laser Shock Applications and Simulations",
+     "year": 2021
+    },
+    {
+     "doi": "10.1080/23746149.2017.1383185",
+     "id": "W2762651661",
+     "quote": "",
+     "title": "Radiation emission processes and properties: synchrotron, undulator and betatron radiation",
+     "year": 2017
+    },
+    {
+     "doi": "10.1016/j.pup.2026.100024",
+     "id": "W7211986777",
+     "quote": "",
+     "title": "Research status of discharge-produced plasma EUV light sources",
+     "year": 2026
+    }
+   ],
+   "papers": [],
+   "problem_id": "P90713",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92008",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92416",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P81616",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91667",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92657",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89451",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P64005",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P81926",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92473",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P174470",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25760",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91910",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P26104",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P31389",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P26116",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25753",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91696",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92443",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P64076",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92665",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25935",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91661",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89184",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89324",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91948",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92758",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P93187",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P93110",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P90505",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92777",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91853",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P174505",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P81990",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P174504",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P31977",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P93118",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92369",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P93116",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P31318",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P26011",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25684",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92215",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89363",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25736",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91715",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89671",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P31331",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P90785",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25888",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91763",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89943",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92804",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91966",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92712",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P93169",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P89920",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P65019",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P64026",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P25884",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91343",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92816",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P31492",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P26310",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P64034",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92574",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P26274",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92907",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P99383",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P32235",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91975",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P92503",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P93092",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P65023",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P82016",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  },
+  {
+   "batch_id": null,
+   "finding": "",
+   "offered": [],
+   "papers": [],
+   "problem_id": "P91857",
+   "prompt_version": "answers-1aac8ca0",
+   "retried": false,
+   "stage": "answers",
+   "verdict": null
+  }
+ ],
+ "results": [
+  {
+   "finding": "Many investors trade as if dividends were a separate, stable income stream, overlooking the matching price drop, which helps explain demand for dividends but does not directly address their tax disadvantage.",
+   "papers": [
+    {
+     "doi": "10.1111/jofi.12785",
+     "id": "W3123007761",
+     "quote": "Many individual investors, mutual funds, and institutions trade as if dividends and capital gains are disconnected attributes, not fully appreciating that dividends result in price decreases.",
+     "title": "The Dividend Disconnect",
+     "year": 2019
+    }
+   ],
+   "problem_id": "P25634",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The abstract shows investors treat dividends as a separate, stable income stream and overlook price drops, explaining part of dividend demand, but it never addresses the tax disadvantage or settles why companies are rewarded.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "In one crop pair, simulated bee pollination showed oilseed rape pollen did not clog strawberry stigmas enough to affect pollination; how often clogging matters across natural plant communities remains unmeasured.",
+   "papers": [
+    {
+     "doi": "10.26786/1920-7603(2017)439",
+     "id": "W2767385587",
+     "quote": "In addition, we show that oilseed rape pollen is unlikely to disturb pollination success of strawberry flowers.",
+     "title": "Assessing the risk of stigma clogging in strawberry flowers due to pollinator sharing with oilseed rape",
+     "year": 2017
+    }
+   ],
+   "problem_id": "P92775",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The abstract tests one managed crop pair with simulated bee visits and finds no effect, which says nothing about how often stigma clogging matters in nature.",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P31811",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "Sound broadcast near tall towers made birds slow and turn away, and combined sensory cues or light guided fish away from water intakes, though fish results varied by species and site.",
+   "papers": [
+    {
+     "doi": "10.1371/journal.pone.0249826",
+     "id": "W3158985147",
+     "quote": "We recorded an overall 12-16% lower rate of general bird activity surrounding towers during sound treatment conditions, compared with control (no broadcast sound) conditions.",
+     "title": "Field testing an “acoustic lighthouse”: Combined acoustic and visual cues provide a multimodal solution that reduces avian collision risk with tall human-made structures",
+     "year": 2021
+    },
+    {
+     "doi": "10.3390/w18020225",
+     "id": "W7124160759",
+     "quote": "Multimodal systems that combine multiple cues show the highest mean guidance efficiency (~80%), followed by light-based deterrents (~77%).",
+     "title": "Barriers for Fish Guidance: A Systematic Review of Non-Physical and Physical Approaches",
+     "year": 2026
+    }
+   ],
+   "problem_id": "P31874",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Field broadcasts deflected and slowed birds near towers, and a review reports guidance efficiencies for fish cues at intakes, but roads, windows, turbines, wildlife crossings and other animals remain unaddressed, with fish results species- and site-specific.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "Among almost 25 million Firefox users, 75% were uniquely identifiable before new protections, and a US study found lower-income and older users at greater risk; children and pairing with other techniques remain unaddressed.",
+   "papers": [
+    {
+     "doi": "10.1145/3830454.3846585",
+     "id": "W7225855432",
+     "quote": "These protections, shipped in Firefox 143, reduce the fraction of uniquely identifiable users from 75% to 46% while maintaining web compatibility, demonstrating that practical reductions in fingerprintability are achievable in a mainstream browser.",
+     "title": "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild",
+     "year": 2026
+    },
+    {
+     "doi": "10.56553/popets-2025-0038",
+     "id": "W4404213229",
+     "quote": "For example, we find lower income users are more at risk, and find that as users' age increases, they are both more likely to be concerned about fingerprinting and at real risk of fingerprinting.",
+     "title": "How Unique is Whose Web Browser? The role of demographics in browser fingerprinting among US users",
+     "year": 2025
+    }
+   ],
+   "problem_id": "P92047",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "One abstract measures fingerprint uniqueness across almost 25 million Firefox users and another shows risk differing by income and age, but children, other marginalized groups, actual harms and pairing with other techniques remain unanswered.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P91415",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P91492",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "Formal problem formulations with provable guarantees and limits exist for robustness to adversarial test examples, and one framework models multiple attacks, but these cover only some aspects, not a general formalization.",
+   "papers": [
+    {
+     "doi": "10.48550/arxiv.2306.07723",
+     "id": "W4380714756",
+     "quote": "We illustrate the need to go beyond traditional approaches and principles such as empirical risk minimization and uniform convergence, and make contributions that can be categorized as follows: (1) introducing problem formulations capturing aspects of emerging practical challenges in robust learning, (2) designing new learning algorithms with provable robustness guarantees, and (3) characterizing the complexity of robust learning and fundamental limitations on the performance of any algorithm.",
+     "title": "Theoretical Foundations of Adversarially Robust Learning",
+     "year": 2023
+    },
+    {
+     "doi": "10.48550/arxiv.2302.10980",
+     "id": "W4321648905",
+     "quote": "Our framework is able to model different levels of learner's knowledge about the test-time adversary, allowing us to model robustness against unforeseen attacks and robustness against unions of attacks.",
+     "title": "MultiRobustBench: Benchmarking Robustness Against Multiple Attacks",
+     "year": 2023
+    }
+   ],
+   "problem_id": "P91785",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The thesis abstract states problem formulations, provably robust algorithms and fundamental limits for adversarial test examples, which formalizes one clear case, but neither abstract claims a general or settled formalization of adversarial robustness.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "For one task, numerical comparison, the circuit found consistently across Qwen models did not carry over to other transformer families, which solve it with qualitatively different internal mechanisms.",
+   "papers": [
+    {
+     "doi": "10.18653/v1/2026.acl-srw.84",
+     "id": "W7166814869",
+     "quote": "In contrast, models from other families show qualitatively different implementations, where task relevant information emerges much earlier and is distributed across components as opposed to being concentrated within a small set of attention heads.",
+     "title": "Mechanistic Analysis Of Universality: Numerical Comparison Circuits Across Transformer Architectures",
+     "year": 2026
+    }
+   ],
+   "problem_id": "P92227",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The abstract reports that for numerical comparison, circuits consistent within Qwen models differ qualitatively in other families, which settles one task's case but not the general question of transferability across model families.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "Simulations show a flare-like coronal shock hitting a prominence can drive large-amplitude longitudinal oscillations matching observed values, and one observed case was triggered by a jet-associated hot structure; transverse oscillations remain unexplained.",
+   "papers": [
+    {
+     "doi": null,
+     "id": "W7225477840",
+     "quote": "Applying the foregoing results to the solar case, we concluded that the impact of a coronal shock generated by a flare-like explosive event can produce large amplitude longitudinal prominence oscillations, with parameters in agreement with observed values.",
+     "title": "The impact of flares on prominences in the Sun",
+     "year": 2025
+    },
+    {
+     "doi": "10.3847/1538-4357/ae18c5",
+     "id": "W4417145787",
+     "quote": "Originally, the prominence oscillation was triggered by the collision and heating of an adjoining hot structure associated with two coronal jets.",
+     "title": "Magnetic Field Configuration of a Quiescent Prominence Revealed by Large-amplitude Longitudinal Oscillations in End-view Observations",
+     "year": 2025
+    }
+   ],
+   "problem_id": "P91416",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Simulations in [2] show flare-like shocks can produce large-amplitude longitudinal oscillations matching observed values, and [1] reports one jet-related trigger, but transverse oscillations and other drivers are not addressed.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P89362",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P90447",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P31722",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "too_broad"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P26101",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P91923",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "too_broad"
+  },
+  {
+   "finding": "Icon arrays bias proportion judgments when icons are randomly arranged and shapes vary in only one category, but not when grouped; violin plots seen after error bars are read as showing smaller differences.",
+   "papers": [
+    {
+     "doi": "10.1111/cogs.70227",
+     "id": "W7162328276",
+     "quote": "For random spatial arrangements, however, irrelevant shape variability in one (but not both) of the categories leads to biased proportion judgments, increasing the perceived quantity of whichever category has elements with the same shape.",
+     "title": "Asymmetric Shape Variability Biases Proportion Judgments With Icon Arrays",
+     "year": 2026
+    },
+    {
+     "doi": null,
+     "id": "W7170993052",
+     "quote": "This reliance on rendered geometry surfaces both as an order effect consistent with anchoring, in which violin plots viewed after error bars are read as showing a smaller difference, and as a modelled non-overlap threshold, at which response scatter roughly halves once the two shapes cease to overlap.",
+     "title": "Raziskava dojemanja negotovosti na statističnih grafih",
+     "year": 2026
+    }
+   ],
+   "problem_id": "P92410",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The abstracts show specific conditions producing bias in icon arrays (random arrangement, one-category shape variability) and violin plots (after error bars), but do not compare susceptibility broadly across chart designs, encodings, and contexts.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P81955",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "For particular regions at subseasonal-to-seasonal scales, leading sources were identified: atmospheric initial conditions in South America, and ENSO, Indian Ocean variability and the MJO for tropical or East Asian extremes; multi-decadal sources remain unranked.",
+   "papers": [
+    {
+     "doi": "10.1029/2025jd044428",
+     "id": "W7128722729",
+     "quote": "Results indicate that atmospheric initial conditions are essential for achieving skill, while ocean initializations contribute to skill containing interannual variability and land initializations contribute minimally to skill.",
+     "title": "Sources of Subseasonal Predictability for Precipitation in South America Based on Model Experiments",
+     "year": 2026
+    },
+    {
+     "doi": "10.1016/j.isci.2022.103855",
+     "id": "W4210546943",
+     "quote": "Model goodness-of-fit is highest in the tropics, particularly over the equatorial Pacific, the Maritime Continent, and East Africa, where ENSO, the Indian Ocean Dipole (IOD) and the MJO are the major drivers of sub-seasonal temporal clustering of extreme precipitation.",
+     "title": "The influence of modes of climate variability on the sub-seasonal temporal clustering of extreme precipitation",
+     "year": 2022
+    },
+    {
+     "doi": "10.1029/2021gl096236",
+     "id": "W3217220556",
+     "quote": "Further analyses of the large‐scale backgrounds simulated by the parent‐GCM revealed that each source of predictability comes from various flavors of El Niño/Southern Oscillation and anomalies in the Indian Ocean.",
+     "title": "Potential Seasonal Predictability of the Risk of Local Rainfall Extremes Estimated Using High‐Resolution Large Ensemble Simulations",
+     "year": 2021
+    }
+   ],
+   "problem_id": "P81551",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Experiments identify atmospheric initial conditions as the essential source of subseasonal precipitation skill over South America, and others name ENSO and Indian Ocean drivers of regional extremes, but weather and multi-decadal scales are unaddressed.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "Spatial homing was measured in a few species: 84% of common carp reused the same spawning lakes, yellow croaker homing ranged from 17% to 86% by site, and displaced lake trout mostly returned within days.",
+   "papers": [
+    {
+     "doi": "10.1111/eff.12622",
+     "id": "W3181720864",
+     "quote": "Each spring over 95% of its adults left via a single stream and swam into one of 5 shallow lakes, with most individuals (84%) selecting the same lake(s) in which to spawn each year (median Bhattacharyya affinity coefficient of similarity of 0.82).",
+     "title": "Migration, homing and spatial ecology of common carp in interconnected lakes",
+     "year": 2021
+    },
+    {
+     "doi": "10.3354/meps14941",
+     "id": "W4412892486",
+     "quote": "Homing rates of small yellow croakers were as follows: 86% in Haizhou Bay, 71% in Lvsi, 17% in Zhoushan, and 28% in Dachen.",
+     "title": "Improved method to investigate natal homing in marine fish with otolith chemistry",
+     "year": 2025
+    },
+    {
+     "doi": "10.1139/cjfas-2021-0219",
+     "id": "W3208514912",
+     "quote": "All translocated north-basin fish quickly returned to the north basin (median = 1.85 days, range = 0.36–4.5 days), apart from one fish that returned 41 days post-release, while none from the south ventured into the north basin during this time.",
+     "title": "High prevalence of basin fidelity and homing by lake trout (Salvelinus namaycush) in a small northern lake",
+     "year": 2021
+    }
+   ],
+   "problem_id": "P89985",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The abstracts give measured homing rates and return times for carp, lake trout and small yellow croaker, covering a few cases, but not a comparison of spatial and temporal accuracy and precision across migratory taxa.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "In Arctic stratiform mixed-phase clouds, small droplets convert to ice more readily, large droplets favor growth to larger crystals, and higher cloud-top liquid water enhances riming and depositional growth.",
+   "papers": [
+    {
+     "doi": "10.1029/2026jd047703",
+     "id": "W7225019237",
+     "quote": "Small droplets are more readily converted into ice crystals, whereas large droplets favor ice crystal growth to larger sizes.",
+     "title": "Revealing the Microphysical Distribution Characteristics of Arctic Mixed‐Phase Clouds",
+     "year": 2026
+    }
+   ],
+   "problem_id": "P81578",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "The abstract reports how droplet size and cloud-top liquid water relate to ice formation and growth, but only for Arctic stratiform mixed-phase clouds from one year of observations, leaving other cloud types and hydrometeor properties open.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "People often cannot tell AI-generated art from human art, though studies disagree on whether they like it equally; no abstract reports a measured effect of machine creativity on human creativity.",
+   "papers": [
+    {
+     "doi": "10.48550/arxiv.2509.11371",
+     "id": "W4415088218",
+     "quote": "Our findings challenge traditional assumptions about human creativity and demonstrate that AI systems can generate outputs that resonate with human sensibilities while meeting the criteria of creative intelligence.",
+     "title": "The Lovelace Test of Intelligence: Can Humans Recognise and Esteem AI-Generated Art?",
+     "year": 2025
+    },
+    {
+     "doi": "10.1037/aca0000570",
+     "id": "W4379015771",
+     "quote": "Results indicate that people are unable to accurately identify artwork source but prefer human art and experience more positive emotions in response to human artwork.",
+     "title": "Artificial intelligence and art: Identifying the aesthetic judgment factors that distinguish human- and machine-generated artwork.",
+     "year": 2025
+    }
+   ],
+   "problem_id": "P92283",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Both abstracts show people cannot reliably distinguish AI art from human art, which bears on whether machines can create art, but neither measures how machine creativity affects human creativity.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "Climate, land use and plant richness were linked to Chinese dryland mammal diversity, and distance and aridity to South American frog turnover; models project substantial vertebrate community turnover in many drylands.",
+   "papers": [
+    {
+     "doi": "10.21425/fob.19.187583",
+     "id": "W7171433854",
+     "quote": "The two variables most strongly associated with taxonomic, phylogenetic, and functional diversity were plant species richness and annual precipitation; land-use change 1900–1950 and mean annual temperature; and glacial–interglacial precipitation change and plant species richness, respectively.",
+     "title": "Climatic, ecological, and anthropogenic drivers of mammal diversity in arid and semi-arid regions of China",
+     "year": 2026
+    },
+    {
+     "doi": "10.22541/authorea.15009620/v1",
+     "id": "W7214714813",
+     "quote": "Geographic distance and aridity were the main drivers of β diversity, but their influence varied among domains.",
+     "title": "Aridity and geographic distance shape multiple facets of anuran diversity in the South American Dry Diagonal",
+     "year": 2026
+    },
+    {
+     "doi": "10.1111/ddi.70316",
+     "id": "W7253041470",
+     "quote": "At the community scale, species richness changed relatively little across most drylands, but widespread species gains and losses resulted in substantial community turnover in many regions.",
+     "title": "Future Climate Change Responses and Potential Refugia Patterns of Global Dryland Vertebrate Biodiversity",
+     "year": 2026
+    }
+   ],
+   "problem_id": "P92472",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Abstracts identify drivers of all three diversity facets for Chinese dryland mammals and South American frogs, plus projected vertebrate turnover, but only for particular taxa and regions, with observed changes and other organisms left unaddressed.",
+   "verdict": "partly"
+  },
+  {
+   "finding": "Simulations show that debris shed by a fast-spinning rubble-pile asteroid can quickly gather into a satellite, giving a binary and occasionally an unbound pair; this shows one workable pathway, not how actual pairs formed.",
+   "papers": [
+    {
+     "doi": "10.3847/psj/ad206b",
+     "id": "W4392246367",
+     "quote": "Finally, we show that this chaotic formation pathway occasionally forms asteroid pairs and stable triples, including coorbital satellites and satellites in mean-motion resonances.",
+     "title": "Direct N-body Simulations of Satellite Formation around Small Asteroids: Insights from DART’s Encounter with the Didymos System",
+     "year": 2024
+    },
+    {
+     "doi": "10.1016/j.icarus.2024.116223",
+     "id": "W4400843828",
+     "quote": "We find that a debris disk containing matter corresponding to a few percent of the primary asteroid mass extending beyond the fluid Roche limit can consistently form both oblate and bilobate satellites via a series of tidal encounters with the primary body and mergers with other gravitational aggregates.",
+     "title": "Rapid formation of binary asteroid systems post rotational failure: A recipe for making atypically shaped satellites",
+     "year": 2024
+    }
+   ],
+   "problem_id": "P91336",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Both abstracts simulate one possible pathway, satellite accretion after rotational mass shedding, showing it can produce binaries and occasionally pairs, but neither establishes that real systems formed this way, and satellite shapes remain partly unexplained.",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "Severity varies by species: small Apollo butterflies in three Swiss valleys appear highly connected, French mountain hares show weak genetic structure, while Alpine ibex populations are mostly disconnected; no overall assessment across alpine species exists here.",
+   "papers": [
+    {
+     "doi": "10.3897/alpento.6.80405",
+     "id": "W4220728060",
+     "quote": "We found no significant genetic structure, suggesting a currently high connectivity of this species in our studied region.",
+     "title": "Lack of genetic structure suggests high connectivity of Parnassius phoebus between nearby valleys in the Alps",
+     "year": 2022
+    },
+    {
+     "doi": "10.1111/ddi.13894",
+     "id": "W4399354360",
+     "quote": "Despite a general increase in abundance and overall distribution range, ibex populations are mostly disconnected but display intra‐population migrations.",
+     "title": "Identifying the environmental drivers of corridors and predicting connectivity between seasonal ranges in multiple populations of Alpine ibex (Capra ibex) as tools for conserving migration",
+     "year": 2024
+    },
+    {
+     "doi": "10.1111/gcb.70918",
+     "id": "W7161649212",
+     "quote": "While the genetic structure was weak in both species, connectivity patterns were species-specific and opposite, shaped by distinct environmental variables and the interspecific competition for the mountain hare.",
+     "title": "Global Change and Interspecific Competition Impacts on the Genetic Connectivity of Mountain Hare (Lepus timidus) and European Hare (Lepus europaeus) Populations in the French Alps",
+     "year": 2026
+    }
+   ],
+   "problem_id": "P31235",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "Abstracts report high connectivity for small Apollo butterflies in three Swiss valleys and weak genetic structure in French mountain hares, answering single-species cases, but none assesses severity across alpine species generally.",
+   "verdict": "partly"
+  }
+ ]
+}
