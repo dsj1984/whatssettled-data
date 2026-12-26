@@ -6442,86 +6442,842 @@
 {"problem_id":"P167587","alias":"Variostomatidae","norm":"variostomatidae","kind":"name"}
 {"problem_id":"P167593","alias":"Pontodoridae","norm":"pontodoridae","kind":"name"}
 {"problem_id":"P167594","alias":"Aphroditidae","norm":"aphroditidae","kind":"name"}
+{"problem_id":"P167601","alias":"Alcohol Use Disorder (AUD)","norm":"alcohol use disorder aud","kind":"name"}
+{"problem_id":"P167609","alias":"Pulmonary emphysema","norm":"pulmonary emphysema","kind":"name"}
+{"problem_id":"P167611","alias":"Hemophilia","norm":"hemophilia","kind":"name"}
+{"problem_id":"P167626","alias":"Dilated cardiomyopathy","norm":"dilated cardiomyopathy","kind":"name"}
+{"problem_id":"P167626","alias":"Hypertrophic cardiomyopathy","norm":"hypertrophic cardiomyopathy","kind":"name"}
 {"problem_id":"P16763","alias":"HIP 77301 b","norm":"hip 77301 b","kind":"name"}
 {"problem_id":"P16763","alias":"TIC 156067565 b","norm":"tic 156067565 b","kind":"name"}
+{"problem_id":"P167633","alias":"Granulomatosis with Polyangiitis","norm":"granulomatosis with polyangiitis","kind":"name"}
+{"problem_id":"P167639","alias":"Recklinghausen's disease","norm":"recklinghausen s disease","kind":"name"}
+{"problem_id":"P167643","alias":"Raynaud Phenomenon","norm":"raynaud phenomenon","kind":"name"}
+{"problem_id":"P167652","alias":"Herpes genitalis","norm":"herpes genitalis","kind":"name"}
+{"problem_id":"P167663","alias":"Rosacea","norm":"rosacea","kind":"name"}
+{"problem_id":"P167697","alias":"Vitiligo","norm":"vitiligo","kind":"name"}
+{"problem_id":"P167701","alias":"Crypto","norm":"crypto","kind":"name"}
+{"problem_id":"P167710","alias":"Hydrophobia","norm":"hydrophobia","kind":"name"}
 {"problem_id":"P16772","alias":"TIC 197686484 b","norm":"tic 197686484 b","kind":"name"}
+{"problem_id":"P167730","alias":"Chronic myelogenous leukemia","norm":"chronic myelogenous leukemia","kind":"name"}
+{"problem_id":"P167737","alias":"EDS","norm":"eds","kind":"name"}
+{"problem_id":"P167742","alias":"Histoplasmosis","norm":"histoplasmosis","kind":"name"}
+{"problem_id":"P167743","alias":"Kissing disease","norm":"kissing disease","kind":"name"}
+{"problem_id":"P167747","alias":"Oral Cancer","norm":"oral cancer","kind":"name"}
 {"problem_id":"P16776","alias":"HD 221287 b","norm":"hd 221287 b","kind":"name"}
+{"problem_id":"P167760","alias":"Influenza","norm":"influenza","kind":"name"}
+{"problem_id":"P167764","alias":"End-stage renal disease","norm":"end stage renal disease","kind":"name"}
+{"problem_id":"P167788","alias":"Celiac sprue","norm":"celiac sprue","kind":"name"}
 {"problem_id":"P16779","alias":"HIP 20753 b","norm":"hip 20753 b","kind":"name"}
+{"problem_id":"P167790","alias":"Major depressive disorder","norm":"major depressive disorder","kind":"name"}
+{"problem_id":"P167791","alias":"Endocarditis","norm":"endocarditis","kind":"name"}
+{"problem_id":"P167792","alias":"High Blood Pressure","norm":"high blood pressure","kind":"name"}
+{"problem_id":"P167792","alias":"HTN","norm":"htn","kind":"name"}
+{"problem_id":"P167793","alias":"Hydrocephalus","norm":"hydrocephalus","kind":"name"}
+{"problem_id":"P167803","alias":"Schizophrenia","norm":"schizophrenia","kind":"name"}
+{"problem_id":"P167806","alias":"Laryngeal cancer","norm":"laryngeal cancer","kind":"name"}
+{"problem_id":"P167806","alias":"Throat Cancer","norm":"throat cancer","kind":"name"}
+{"problem_id":"P167815","alias":"Helicobacter pylori Infections","norm":"helicobacter pylori infections","kind":"name"}
+{"problem_id":"P167835","alias":"Atrial Fibrillation","norm":"atrial fibrillation","kind":"name"}
+{"problem_id":"P167842","alias":"Hypernephroma","norm":"hypernephroma","kind":"name"}
+{"problem_id":"P167849","alias":"PID","norm":"pid","kind":"name"}
+{"problem_id":"P167852","alias":"Yeast Infections","norm":"yeast infections","kind":"name"}
+{"problem_id":"P167855","alias":"Colon cancer","norm":"colon cancer","kind":"name"}
+{"problem_id":"P167875","alias":"Manic-depressive illness","norm":"manic depressive illness","kind":"name"}
+{"problem_id":"P167883","alias":"Liver Cancer","norm":"liver cancer","kind":"name"}
+{"problem_id":"P167885","alias":"Plasma-cell myeloma","norm":"plasma cell myeloma","kind":"name"}
+{"problem_id":"P167887","alias":"OA","norm":"oa","kind":"name"}
+{"problem_id":"P167907","alias":"Pulmonary Hypertension","norm":"pulmonary hypertension","kind":"name"}
 {"problem_id":"P16791","alias":"TIC 455235218 b","norm":"tic 455235218 b","kind":"name"}
+{"problem_id":"P167911","alias":"Spinal Stenosis","norm":"spinal stenosis","kind":"name"}
+{"problem_id":"P167917","alias":"Dementia","norm":"dementia","kind":"name"}
+{"problem_id":"P167918","alias":"Diabetes Type 2","norm":"diabetes type 2","kind":"name"}
+{"problem_id":"P167935","alias":"Shokeir syndrome","norm":"shokeir syndrome","kind":"name"}
+{"problem_id":"P167945","alias":"blepharochalasis-double lip syndrome","norm":"blepharochalasis double lip syndrome","kind":"name"}
+{"problem_id":"P167962","alias":"Familial advanced sleep-phase syndrome","norm":"familial advanced sleep phase syndrome","kind":"name"}
+{"problem_id":"P167964","alias":"Goldblatt syndrome","norm":"goldblatt syndrome","kind":"name"}
+{"problem_id":"P167970","alias":"pallidopyramidal syndrome","norm":"pallidopyramidal syndrome","kind":"name"}
+{"problem_id":"P167974","alias":"trisomy of the short arm of chromosome 4","norm":"trisomy of the short arm of chromosome 4","kind":"name"}
+{"problem_id":"P167979","alias":"Thiamine-responsive encephalopathy","norm":"thiamine responsive encephalopathy","kind":"name"}
+{"problem_id":"P167980","alias":"Fraser syndrome","norm":"fraser syndrome","kind":"name"}
+{"problem_id":"P167981","alias":"whistling face syndrome","norm":"whistling face syndrome","kind":"name"}
+{"problem_id":"P168003","alias":"SLC35A1-congenital disorder of glycosylation","norm":"slc35a1 congenital disorder of glycosylation","kind":"name"}
 {"problem_id":"P16801","alias":"TIC 365259442 b","norm":"tic 365259442 b","kind":"name"}
+{"problem_id":"P168017","alias":"myopathy, lactic acidosis and sideroblastic anemia","norm":"myopathy lactic acidosis and sideroblastic anemia","kind":"name"}
+{"problem_id":"P168019","alias":"9p deletion syndrome","norm":"9p deletion syndrome","kind":"name"}
+{"problem_id":"P168020","alias":"Mesomelic dwarfism, Reinhardt-Pfeiffer type","norm":"mesomelic dwarfism reinhardt pfeiffer type","kind":"name"}
+{"problem_id":"P168032","alias":"Autosomal dominant osteopetrosis type 1","norm":"autosomal dominant osteopetrosis type 1","kind":"name"}
+{"problem_id":"P168039","alias":"Ehlers-Danlos syndrome type 4","norm":"ehlers danlos syndrome type 4","kind":"name"}
+{"problem_id":"P168045","alias":"immigration delay disease","norm":"immigration delay disease","kind":"name"}
 {"problem_id":"P16805","alias":"TIC 349445839 b","norm":"tic 349445839 b","kind":"name"}
+{"problem_id":"P168061","alias":"Der Kaloustian-Jarudi-Khoury syndrome","norm":"der kaloustian jarudi khoury syndrome","kind":"name"}
+{"problem_id":"P168071","alias":"Cenani syndactyly","norm":"cenani syndactyly","kind":"name"}
+{"problem_id":"P168083","alias":"Double outlet right ventricle","norm":"double outlet right ventricle","kind":"name"}
+{"problem_id":"P168090","alias":"X-linked dyserythropoetic anemia with abnormal platelets and neutropenia","norm":"x linked dyserythropoetic anemia with abnormal platelets and neutropenia","kind":"name"}
 {"problem_id":"P16810","alias":"K2-183 c","norm":"k2 183 c","kind":"name"}
+{"problem_id":"P168111","alias":"Autosomal dominant myopia-midfacial retrusion-sensorineural hearing loss-rhizomelic dysplasia syndrome","norm":"autosomal dominant myopia midfacial retrusion sensorineural hearing loss rhizomelic dysplasia syndrome","kind":"name"}
+{"problem_id":"P168117","alias":"DOCK2 deficiency","norm":"dock2 deficiency","kind":"name"}
 {"problem_id":"P16812","alias":"TIC 135043332 c","norm":"tic 135043332 c","kind":"name"}
+{"problem_id":"P168123","alias":"SPPRS syndrome","norm":"spprs syndrome","kind":"name"}
+{"problem_id":"P168140","alias":"HPRT deficiency grade IV","norm":"hprt deficiency grade iv","kind":"name"}
+{"problem_id":"P168140","alias":"hypoxanthine guanine phosphoribosyltransferase complete deficiency","norm":"hypoxanthine guanine phosphoribosyltransferase complete deficiency","kind":"name"}
+{"problem_id":"P168147","alias":"hereditary angioedema with normal C1 inhibitor","norm":"hereditary angioedema with normal c1 inhibitor","kind":"name"}
+{"problem_id":"P168148","alias":"Caroli disease","norm":"caroli disease","kind":"name"}
+{"problem_id":"P168157","alias":"B-cell immunodeficiency, distal limb anomalies, and urogenital malformations","norm":"b cell immunodeficiency distal limb anomalies and urogenital malformations","kind":"name"}
 {"problem_id":"P16818","alias":"K2-259 b","norm":"k2 259 b","kind":"name"}
+{"problem_id":"P168182","alias":"deeah syndrome","norm":"deeah syndrome","kind":"name"}
+{"problem_id":"P168190","alias":"Combined immunodeficiency with hypo/agammaglobulinemia and opportunistic infections","norm":"combined immunodeficiency with hypo agammaglobulinemia and opportunistic infections","kind":"name"}
+{"problem_id":"P168198","alias":"Byler disease","norm":"byler disease","kind":"name"}
+{"problem_id":"P168207","alias":"Camptodactyly-tall stature-scoliosis-hearing loss syndrome","norm":"camptodactyly tall stature scoliosis hearing loss syndrome","kind":"name"}
+{"problem_id":"P168209","alias":"Dysspondyloenchondromatosis","norm":"dysspondyloenchondromatosis","kind":"name"}
+{"problem_id":"P168220","alias":"Body skin hyperlaxity due to vitamin K-dependent coagulation factor deficiency","norm":"body skin hyperlaxity due to vitamin k dependent coagulation factor deficiency","kind":"name"}
+{"problem_id":"P168221","alias":"Isolated congenital sclerocornea","norm":"isolated congenital sclerocornea","kind":"name"}
 {"problem_id":"P16823","alias":"TIC 297373047 b","norm":"tic 297373047 b","kind":"name"}
+{"problem_id":"P168236","alias":"Autosomal dominant optic atrophy, classic form","norm":"autosomal dominant optic atrophy classic form","kind":"name"}
+{"problem_id":"P168236","alias":"optic atrophy type 1","norm":"optic atrophy type 1","kind":"name"}
+{"problem_id":"P168241","alias":"anterior limiting membrane dystrophy type II","norm":"anterior limiting membrane dystrophy type ii","kind":"name"}
+{"problem_id":"P168243","alias":"François-Neetens speckled corneal dystrophy","norm":"francois neetens speckled corneal dystrophy","kind":"name"}
+{"problem_id":"P168246","alias":"MSMD due to complete IFNgammaR1 deficiency","norm":"msmd due to complete ifngammar1 deficiency","kind":"name"}
+{"problem_id":"P168257","alias":"Charcot-Marie-Tooth disease axonal type 2K","norm":"charcot marie tooth disease axonal type 2k","kind":"name"}
+{"problem_id":"P168269","alias":"Cardiofaciocutaneous syndrome","norm":"cardiofaciocutaneous syndrome","kind":"name"}
+{"problem_id":"P168270","alias":"Mitochondrial DNA-related cardiomyopathy and hearing loss","norm":"mitochondrial dna related cardiomyopathy and hearing loss","kind":"name"}
+{"problem_id":"P168273","alias":"autosomal recessive distal spinal muscular atrophy 2","norm":"autosomal recessive distal spinal muscular atrophy 2","kind":"name"}
+{"problem_id":"P168274","alias":"Hereditary sensory and autonomic neuropathy type 1B","norm":"hereditary sensory and autonomic neuropathy type 1b","kind":"name"}
+{"problem_id":"P168279","alias":"Ring chromosome 4 syndrome","norm":"ring chromosome 4 syndrome","kind":"name"}
+{"problem_id":"P168282","alias":"Benign focal seizures of adolescence","norm":"benign focal seizures of adolescence","kind":"name"}
+{"problem_id":"P168286","alias":"Leukoencephalopathy-dystonia-motor neuropathy syndrome","norm":"leukoencephalopathy dystonia motor neuropathy syndrome","kind":"name"}
+{"problem_id":"P168299","alias":"Jalili syndrome","norm":"jalili syndrome","kind":"name"}
 {"problem_id":"P1683","alias":"OeisA179524.conjecture3","norm":"oeisa179524 conjecture3","kind":"lean_name"}
 {"problem_id":"P16830","alias":"K2-404 b","norm":"k2 404 b","kind":"name"}
+{"problem_id":"P168300","alias":"Emery-Nelson syndrome","norm":"emery nelson syndrome","kind":"name"}
+{"problem_id":"P168309","alias":"Craniosynostosis, Herrmann-Opitz type","norm":"craniosynostosis herrmann opitz type","kind":"name"}
+{"problem_id":"P168322","alias":"Yorifuji-Okuno syndrome","norm":"yorifuji okuno syndrome","kind":"name"}
+{"problem_id":"P168334","alias":"isolated thyroliberin deficiency","norm":"isolated thyroliberin deficiency","kind":"name"}
+{"problem_id":"P168343","alias":"Oppenheim dystonia","norm":"oppenheim dystonia","kind":"name"}
+{"problem_id":"P168345","alias":"14q11.2 microdeletion syndrome","norm":"14q11 2 microdeletion syndrome","kind":"name"}
+{"problem_id":"P168345","alias":"Del(14)(q11.2)","norm":"del 14 q11 2","kind":"name"}
+{"problem_id":"P168346","alias":"paternal monosomy 20q13.2q13.3","norm":"paternal monosomy 20q13 2q13 3","kind":"name"}
+{"problem_id":"P168349","alias":"carbohydrate deficient glycoprotein syndrome type III","norm":"carbohydrate deficient glycoprotein syndrome type iii","kind":"name"}
+{"problem_id":"P168349","alias":"congenital disorder of glycosylation type 2i","norm":"congenital disorder of glycosylation type 2i","kind":"name"}
+{"problem_id":"P168350","alias":"Trisomy 8p syndrome","norm":"trisomy 8p syndrome","kind":"name"}
+{"problem_id":"P168357","alias":"SCID due to DCLRE1C deficiency","norm":"scid due to dclre1c deficiency","kind":"name"}
 {"problem_id":"P16836","alias":"K2-81 b","norm":"k2 81 b","kind":"name"}
+{"problem_id":"P168408","alias":"autosomal recessive spinocerebellar ataxia 14","norm":"autosomal recessive spinocerebellar ataxia 14","kind":"name"}
+{"problem_id":"P168430","alias":"congenital disorder of glycosylation, type IIq","norm":"congenital disorder of glycosylation type iiq","kind":"name"}
+{"problem_id":"P168438","alias":"Neurodevelopmental disorder-craniofacial dysmorphism-cardiac defect-skeletal anomalies syndrome","norm":"neurodevelopmental disorder craniofacial dysmorphism cardiac defect skeletal anomalies syndrome","kind":"name"}
+{"problem_id":"P168440","alias":"Class I glucose-6-phosphate dehydrogenase deficiency","norm":"class i glucose 6 phosphate dehydrogenase deficiency","kind":"name"}
+{"problem_id":"P168450","alias":"Mégarbané-Loiselet syndrome","norm":"megarbane loiselet syndrome","kind":"name"}
+{"problem_id":"P168456","alias":"episodic choreoathetosis/spasticity","norm":"episodic choreoathetosis spasticity","kind":"name"}
+{"problem_id":"P168467","alias":"symmetric parietal foramina","norm":"symmetric parietal foramina","kind":"name"}
+{"problem_id":"P168478","alias":"EXOC6B-related spondyloepimetaphyseal dysplasia with joint laxity","norm":"exoc6b related spondyloepimetaphyseal dysplasia with joint laxity","kind":"name"}
+{"problem_id":"P168482","alias":"Nevus comedonicus syndrome","norm":"nevus comedonicus syndrome","kind":"name"}
+{"problem_id":"P168484","alias":"SLC40A1-related hemochromatosis","norm":"slc40a1 related hemochromatosis","kind":"name"}
+{"problem_id":"P168492","alias":"EBV-induced lymphoproliferative disease due to PRKCD deficiency","norm":"ebv induced lymphoproliferative disease due to prkcd deficiency","kind":"name"}
+{"problem_id":"P168504","alias":"Global developmental delay-facial dysmorphism-brachydactyly syndrome","norm":"global developmental delay facial dysmorphism brachydactyly syndrome","kind":"name"}
+{"problem_id":"P168505","alias":"Global developmental delay-facial dysmorphism-hands and feet anomalies syndrome","norm":"global developmental delay facial dysmorphism hands and feet anomalies syndrome","kind":"name"}
+{"problem_id":"P168515","alias":"Pseudohypoaldosteronism type 2","norm":"pseudohypoaldosteronism type 2","kind":"name"}
+{"problem_id":"P168518","alias":"alpha-aminoadipic aciduria","norm":"alpha aminoadipic aciduria","kind":"name"}
+{"problem_id":"P168519","alias":"Holocarboxylase synthetase deficiency","norm":"holocarboxylase synthetase deficiency","kind":"name"}
+{"problem_id":"P168529","alias":"Blau syndrome","norm":"blau syndrome","kind":"name"}
+{"problem_id":"P168533","alias":"Hypocalcemic vitamin D-resistant rickets","norm":"hypocalcemic vitamin d resistant rickets","kind":"name"}
+{"problem_id":"P168533","alias":"VDRR II","norm":"vdrr ii","kind":"name"}
+{"problem_id":"P168541","alias":"Distal duplication 13q syndrome","norm":"distal duplication 13q syndrome","kind":"name"}
+{"problem_id":"P168545","alias":"Duchenne muscular dystrophy","norm":"duchenne muscular dystrophy","kind":"name"}
+{"problem_id":"P168546","alias":"Spinal muscular atrophy with respiratory distress type 1","norm":"spinal muscular atrophy with respiratory distress type 1","kind":"name"}
+{"problem_id":"P168563","alias":"atresia of small intestine","norm":"atresia of small intestine","kind":"name"}
+{"problem_id":"P168577","alias":"Scott-Taor syndrome","norm":"scott taor syndrome","kind":"name"}
+{"problem_id":"P168585","alias":"X-linked intellectual disability-microcephaly-testicular failure syndrome","norm":"x linked intellectual disability microcephaly testicular failure syndrome","kind":"name"}
+{"problem_id":"P168587","alias":"Autosomal dominant otospondylomegaepiphyseal dysplasia","norm":"autosomal dominant otospondylomegaepiphyseal dysplasia","kind":"name"}
+{"problem_id":"P168590","alias":"Mosaic trisomy 15 syndrome","norm":"mosaic trisomy 15 syndrome","kind":"name"}
+{"problem_id":"P168590","alias":"Mosaic trisomy chromosome 15","norm":"mosaic trisomy chromosome 15","kind":"name"}
+{"problem_id":"P168591","alias":"mosaic trisomy 7","norm":"mosaic trisomy 7","kind":"name"}
+{"problem_id":"P168604","alias":"Cleft palate-stapes fixation-oligodontia syndrome","norm":"cleft palate stapes fixation oligodontia syndrome","kind":"name"}
+{"problem_id":"P168607","alias":"Autosomal recessive lower motor neuron disease with childhood onset","norm":"autosomal recessive lower motor neuron disease with childhood onset","kind":"name"}
+{"problem_id":"P168612","alias":"Sterile multifocal osteomyelitis with periostitis and pustulosis","norm":"sterile multifocal osteomyelitis with periostitis and pustulosis","kind":"name"}
+{"problem_id":"P168622","alias":"Niikawa-Kuroki syndrome","norm":"niikawa kuroki syndrome","kind":"name"}
+{"problem_id":"P168625","alias":"mirror hands and feets-nasal defects syndrome","norm":"mirror hands and feets nasal defects syndrome","kind":"name"}
+{"problem_id":"P168626","alias":"Hyperphenylalaninemia due to tetrahydrobiopterin deficiency","norm":"hyperphenylalaninemia due to tetrahydrobiopterin deficiency","kind":"name"}
+{"problem_id":"P168629","alias":"congenital disorder of glycosylation type 1n","norm":"congenital disorder of glycosylation type 1n","kind":"name"}
+{"problem_id":"P168630","alias":"argininosuccinic acid synthase deficiency","norm":"argininosuccinic acid synthase deficiency","kind":"name"}
+{"problem_id":"P168630","alias":"classic citrullinemia","norm":"classic citrullinemia","kind":"name"}
+{"problem_id":"P168651","alias":"Lower motor neuron syndrome with late-adult onset","norm":"lower motor neuron syndrome with late adult onset","kind":"name"}
+{"problem_id":"P168653","alias":"globodontia","norm":"globodontia","kind":"name"}
+{"problem_id":"P168664","alias":"BAP1-related tumor predisposition syndrome","norm":"bap1 related tumor predisposition syndrome","kind":"name"}
+{"problem_id":"P168665","alias":"Polyneuropathy-intellectual disability-acromicria-premature menopause syndrome","norm":"polyneuropathy intellectual disability acromicria premature menopause syndrome","kind":"name"}
 {"problem_id":"P16867","alias":"TIC 122450088 c","norm":"tic 122450088 c","kind":"name"}
+{"problem_id":"P168682","alias":"Stiff baby syndrome","norm":"stiff baby syndrome","kind":"name"}
+{"problem_id":"P168685","alias":"Catecholaminergic polymorphic ventricular tachycardia","norm":"catecholaminergic polymorphic ventricular tachycardia","kind":"name"}
+{"problem_id":"P168689","alias":"Holmes-Collins syndrome","norm":"holmes collins syndrome","kind":"name"}
+{"problem_id":"P168698","alias":"macroblepharon-ectropion-hypertelorism-macrostomia syndrome","norm":"macroblepharon ectropion hypertelorism macrostomia syndrome","kind":"name"}
+{"problem_id":"P168704","alias":"punctate palmoplantar keratoderma type III","norm":"punctate palmoplantar keratoderma type iii","kind":"name"}
+{"problem_id":"P168705","alias":"combined immunodeficiency with hypereosinophilia","norm":"combined immunodeficiency with hypereosinophilia","kind":"name"}
+{"problem_id":"P168709","alias":"late-onset Parkinson disease","norm":"late onset parkinson disease","kind":"name"}
+{"problem_id":"P168714","alias":"Colobomatous optic disc-macular atrophy-chorioretinopathy syndrome","norm":"colobomatous optic disc macular atrophy chorioretinopathy syndrome","kind":"name"}
+{"problem_id":"P168728","alias":"autosomal recessive limb-girdle muscular dystrophy type 2X","norm":"autosomal recessive limb girdle muscular dystrophy type 2x","kind":"name"}
+{"problem_id":"P168736","alias":"Early-onset progressive encephalopathy-hearing loss-pons hypoplasia-brain atrophy syndrome","norm":"early onset progressive encephalopathy hearing loss pons hypoplasia brain atrophy syndrome","kind":"name"}
+{"problem_id":"P168743","alias":"deafness-dystonia-optic neuronopathy syndrome","norm":"deafness dystonia optic neuronopathy syndrome","kind":"name"}
+{"problem_id":"P168751","alias":"spinocerebellar ataxia 46","norm":"spinocerebellar ataxia 46","kind":"name"}
+{"problem_id":"P168752","alias":"myotonic dystrophy type 2","norm":"myotonic dystrophy type 2","kind":"name"}
+{"problem_id":"P168752","alias":"ricker syndrome","norm":"ricker syndrome","kind":"name"}
+{"problem_id":"P168757","alias":"MIR140-related spondyloepiphyseal dysplasia","norm":"mir140 related spondyloepiphyseal dysplasia","kind":"name"}
+{"problem_id":"P168770","alias":"tumor predisposition syndrome 2","norm":"tumor predisposition syndrome 2","kind":"name"}
+{"problem_id":"P168771","alias":"neurodevelopmental disorder with craniofacial dysmorphism and skeletal defects","norm":"neurodevelopmental disorder with craniofacial dysmorphism and skeletal defects","kind":"name"}
+{"problem_id":"P168783","alias":"immunodeficiency 67","norm":"immunodeficiency 67","kind":"name"}
+{"problem_id":"P168788","alias":"GSD type IXd","norm":"gsd type ixd","kind":"name"}
+{"problem_id":"P168798","alias":"Brachytelephalangic chondrodysplasia punctata","norm":"brachytelephalangic chondrodysplasia punctata","kind":"name"}
+{"problem_id":"P168799","alias":"autosomal recessive dystrophic epidermolysis bullosa generalisata gravis","norm":"autosomal recessive dystrophic epidermolysis bullosa generalisata gravis","kind":"name"}
+{"problem_id":"P168804","alias":"Normomorphic sialidosis","norm":"normomorphic sialidosis","kind":"name"}
 {"problem_id":"P16881","alias":"TIC 272073436 c","norm":"tic 272073436 c","kind":"name"}
+{"problem_id":"P168815","alias":"X-linked cone dysfunction syndrome with myopia","norm":"x linked cone dysfunction syndrome with myopia","kind":"name"}
+{"problem_id":"P168818","alias":"Aase-Smith syndrome","norm":"aase smith syndrome","kind":"name"}
+{"problem_id":"P168825","alias":"Maroteaux-Malamut syndrome","norm":"maroteaux malamut syndrome","kind":"name"}
+{"problem_id":"P168827","alias":"distal trisomy 8q","norm":"distal trisomy 8q","kind":"name"}
+{"problem_id":"P168828","alias":"monosomy 22","norm":"monosomy 22","kind":"name"}
+{"problem_id":"P168837","alias":"adult-onset vitelliform macular dystrophy","norm":"adult onset vitelliform macular dystrophy","kind":"name"}
 {"problem_id":"P16884","alias":"TIC 273237673 b","norm":"tic 273237673 b","kind":"name"}
+{"problem_id":"P168846","alias":"X-linked Charcot-Marie-Tooth disease type 1","norm":"x linked charcot marie tooth disease type 1","kind":"name"}
+{"problem_id":"P168850","alias":"Lynch-Lee-Murday syndrome","norm":"lynch lee murday syndrome","kind":"name"}
+{"problem_id":"P168873","alias":"Spondylometaphyseal dysplasia, A4 type","norm":"spondylometaphyseal dysplasia a4 type","kind":"name"}
+{"problem_id":"P168876","alias":"Mosaic trisomy 12 syndrome","norm":"mosaic trisomy 12 syndrome","kind":"name"}
+{"problem_id":"P168878","alias":"dup(22)(q11)","norm":"dup 22 q11","kind":"name"}
+{"problem_id":"P168878","alias":"trisomy 22q11.2","norm":"trisomy 22q11 2","kind":"name"}
+{"problem_id":"P168903","alias":"Late-onset localized junctional epidermolysis bullosa-intellectual disability syndrome","norm":"late onset localized junctional epidermolysis bullosa intellectual disability syndrome","kind":"name"}
 {"problem_id":"P16891","alias":"TIC 237157751 e","norm":"tic 237157751 e","kind":"name"}
+{"problem_id":"P168912","alias":"distal dup(7)(q11.23)","norm":"distal dup 7 q11 23","kind":"name"}
+{"problem_id":"P168914","alias":"17q23.1q23.2 microdeletion syndrome","norm":"17q23 1q23 2 microdeletion syndrome","kind":"name"}
+{"problem_id":"P168919","alias":"Ophthalmoplegia-intellectual disability-lingua scrotalis syndrome","norm":"ophthalmoplegia intellectual disability lingua scrotalis syndrome","kind":"name"}
+{"problem_id":"P168922","alias":"CRASH syndrome","norm":"crash syndrome","kind":"name"}
+{"problem_id":"P168922","alias":"L1 syndrome","norm":"l1 syndrome","kind":"name"}
+{"problem_id":"P168924","alias":"methylmalonic acidemia, TCbIR type","norm":"methylmalonic acidemia tcbir type","kind":"name"}
+{"problem_id":"P168927","alias":"congenital muscular dystrophy due to phosphatidylcholine biosynthesis defect","norm":"congenital muscular dystrophy due to phosphatidylcholine biosynthesis defect","kind":"name"}
+{"problem_id":"P168929","alias":"Del(8)(q21.11)","norm":"del 8 q21 11","kind":"name"}
+{"problem_id":"P168932","alias":"PHAVER syndrome","norm":"phaver syndrome","kind":"name"}
+{"problem_id":"P168938","alias":"Transient infantile hypertriglyceridemia and hepatosteatosis","norm":"transient infantile hypertriglyceridemia and hepatosteatosis","kind":"name"}
+{"problem_id":"P168939","alias":"lethal neurodegenerative disorder due to copper transport defect","norm":"lethal neurodegenerative disorder due to copper transport defect","kind":"name"}
+{"problem_id":"P168948","alias":"bent bone dysplasia syndrome 1","norm":"bent bone dysplasia syndrome 1","kind":"name"}
+{"problem_id":"P168948","alias":"perinatal lethal bent bone dysplasia","norm":"perinatal lethal bent bone dysplasia","kind":"name"}
+{"problem_id":"P168949","alias":"PENS syndrome","norm":"pens syndrome","kind":"name"}
+{"problem_id":"P168956","alias":"Inherited cancer-predisposing syndrome due to biallelic BRCA2 mutations","norm":"inherited cancer predisposing syndrome due to biallelic brca2 mutations","kind":"name"}
+{"problem_id":"P168965","alias":"ALDD syndrome","norm":"aldd syndrome","kind":"name"}
+{"problem_id":"P168970","alias":"TRAPS syndrome","norm":"traps syndrome","kind":"name"}
+{"problem_id":"P168973","alias":"renal hypomagnesemia type 2","norm":"renal hypomagnesemia type 2","kind":"name"}
+{"problem_id":"P168994","alias":"Traboulsi syndrome","norm":"traboulsi syndrome","kind":"name"}
+{"problem_id":"P169006","alias":"Lipoyl transferase 2 deficiency","norm":"lipoyl transferase 2 deficiency","kind":"name"}
+{"problem_id":"P169010","alias":"Polyglucosan body myopathy type 2","norm":"polyglucosan body myopathy type 2","kind":"name"}
+{"problem_id":"P169034","alias":"familial leiomyomatosis and renal cell cancer","norm":"familial leiomyomatosis and renal cell cancer","kind":"name"}
+{"problem_id":"P169034","alias":"Hereditary leiomyomatosis and renal cell cancer","norm":"hereditary leiomyomatosis and renal cell cancer","kind":"name"}
+{"problem_id":"P169034","alias":"Reed syndrome","norm":"reed syndrome","kind":"name"}
+{"problem_id":"P169045","alias":"Acute reversible leukoencephalopathy with increased urinary alpha-ketoglutarate","norm":"acute reversible leukoencephalopathy with increased urinary alpha ketoglutarate","kind":"name"}
+{"problem_id":"P169045","alias":"leukoencephalopathy, acute reversible, with increased urinary alpha-ketoglutarate","norm":"leukoencephalopathy acute reversible with increased urinary alpha ketoglutarate","kind":"name"}
+{"problem_id":"P169046","alias":"neonatal-onset severe multisystemic autoinflammatory disease with increased IL18","norm":"neonatal onset severe multisystemic autoinflammatory disease with increased il18","kind":"name"}
+{"problem_id":"P169066","alias":"Sickle cell disease due to hemoglobin S and a non-S/non-C hemoglobin variant","norm":"sickle cell disease due to hemoglobin s and a non s non c hemoglobin variant","kind":"name"}
+{"problem_id":"P169080","alias":"Self-improving dystrophic epidermolysis bullosa","norm":"self improving dystrophic epidermolysis bullosa","kind":"name"}
+{"problem_id":"P169090","alias":"recessive dystrophic epidermolysis bullosa-generalized other","norm":"recessive dystrophic epidermolysis bullosa generalized other","kind":"name"}
+{"problem_id":"P169093","alias":"Partial androgen insensitivity syndrome","norm":"partial androgen insensitivity syndrome","kind":"name"}
+{"problem_id":"P169094","alias":"Persistent hyperplastic primary vitreous","norm":"persistent hyperplastic primary vitreous","kind":"name"}
 {"problem_id":"P16910","alias":"TIC 138366224 b","norm":"tic 138366224 b","kind":"name"}
+{"problem_id":"P169101","alias":"alpha-thalassemia intermedia","norm":"alpha thalassemia intermedia","kind":"name"}
 {"problem_id":"P16911","alias":"Kepler-1930 b","norm":"kepler 1930 b","kind":"name"}
+{"problem_id":"P169116","alias":"hypothyroidism, congenital, nongoitrous, 7","norm":"hypothyroidism congenital nongoitrous 7","kind":"name"}
 {"problem_id":"P16914","alias":"Kepler-196 b","norm":"kepler 196 b","kind":"name"}
+{"problem_id":"P169141","alias":"Distal hereditary motor neuropathy type 2","norm":"distal hereditary motor neuropathy type 2","kind":"name"}
+{"problem_id":"P169149","alias":"Hereditary mixed polyposis syndrome","norm":"hereditary mixed polyposis syndrome","kind":"name"}
 {"problem_id":"P16915","alias":"Kepler-1976 b","norm":"kepler 1976 b","kind":"name"}
+{"problem_id":"P169163","alias":"CAMRQ syndrome","norm":"camrq syndrome","kind":"name"}
 {"problem_id":"P16917","alias":"TIC 139036617 b","norm":"tic 139036617 b","kind":"name"}
+{"problem_id":"P169174","alias":"Axial mesodermal dysplasia spectrum","norm":"axial mesodermal dysplasia spectrum","kind":"name"}
+{"problem_id":"P169183","alias":"occipital atretic cephalocele-unusual facies-large feet syndrome","norm":"occipital atretic cephalocele unusual facies large feet syndrome","kind":"name"}
+{"problem_id":"P169185","alias":"palmer pagon syndrome","norm":"palmer pagon syndrome","kind":"name"}
+{"problem_id":"P169186","alias":"Bennion-Patterson syndrome","norm":"bennion patterson syndrome","kind":"name"}
 {"problem_id":"P16919","alias":"Kepler-215 b","norm":"kepler 215 b","kind":"name"}
+{"problem_id":"P169193","alias":"Malouf syndrome","norm":"malouf syndrome","kind":"name"}
+{"problem_id":"P169197","alias":"severe early-onset axonal neuropathy due to NEFL deficiency","norm":"severe early onset axonal neuropathy due to nefl deficiency","kind":"name"}
+{"problem_id":"P169219","alias":"Deafness-encephaloneuropathy-obesity-valvulopathy syndrome","norm":"deafness encephaloneuropathy obesity valvulopathy syndrome","kind":"name"}
+{"problem_id":"P169237","alias":"Combined immunodeficiency due to LCK deficiency","norm":"combined immunodeficiency due to lck deficiency","kind":"name"}
+{"problem_id":"P169238","alias":"distal monosomy 12p","norm":"distal monosomy 12p","kind":"name"}
+{"problem_id":"P169245","alias":"Grayson-Wilbrandt corneal dystrophy","norm":"grayson wilbrandt corneal dystrophy","kind":"name"}
+{"problem_id":"P169250","alias":"Leukocyte adhesion deficiency","norm":"leukocyte adhesion deficiency","kind":"name"}
+{"problem_id":"P169255","alias":"complex cortical dysplasia with other brain malformations 1","norm":"complex cortical dysplasia with other brain malformations 1","kind":"name"}
+{"problem_id":"P169256","alias":"spastic quadriplegia, retinitis pigmentosa, and impaired intellectual development","norm":"spastic quadriplegia retinitis pigmentosa and impaired intellectual development","kind":"name"}
+{"problem_id":"P169256","alias":"Spastic tetraplegia-retinitis pigmentosa-intellectual disability syndrome","norm":"spastic tetraplegia retinitis pigmentosa intellectual disability syndrome","kind":"name"}
+{"problem_id":"P169259","alias":"retinitis pigmentosa-intellectual disability-sensorineural hearing loss-hypogenitalism syndrome","norm":"retinitis pigmentosa intellectual disability sensorineural hearing loss hypogenitalism syndrome","kind":"name"}
+{"problem_id":"P169260","alias":"congenital diarrhea 6","norm":"congenital diarrhea 6","kind":"name"}
+{"problem_id":"P169263","alias":"familial pure nonmedullary thyroid carcinoma","norm":"familial pure nonmedullary thyroid carcinoma","kind":"name"}
+{"problem_id":"P169264","alias":"Autosomal dominant spastic paraplegia type 36","norm":"autosomal dominant spastic paraplegia type 36","kind":"name"}
+{"problem_id":"P169271","alias":"Tetraploidy syndrome","norm":"tetraploidy syndrome","kind":"name"}
+{"problem_id":"P169275","alias":"Naxos disease","norm":"naxos disease","kind":"name"}
+{"problem_id":"P169276","alias":"Goldberg syndrome","norm":"goldberg syndrome","kind":"name"}
 {"problem_id":"P16928","alias":"TIC 272489533 d","norm":"tic 272489533 d","kind":"name"}
+{"problem_id":"P169281","alias":"Imerslund-Grasbeck syndrome","norm":"imerslund grasbeck syndrome","kind":"name"}
+{"problem_id":"P169299","alias":"NDE1-related microhydranencephaly","norm":"nde1 related microhydranencephaly","kind":"name"}
+{"problem_id":"P169303","alias":"gastrointestinal stromal sarcoma","norm":"gastrointestinal stromal sarcoma","kind":"name"}
+{"problem_id":"P169308","alias":"CDG-IIo","norm":"cdg iio","kind":"name"}
+{"problem_id":"P169309","alias":"Combined oxidative phosphorylation defect type 26","norm":"combined oxidative phosphorylation defect type 26","kind":"name"}
+{"problem_id":"P169319","alias":"X-linked Moesin-associated immunodeficiency","norm":"x linked moesin associated immunodeficiency","kind":"name"}
+{"problem_id":"P169321","alias":"encephalopathy with intracranial calcification and chronic lymphocytosis of cerebrospinal fluid","norm":"encephalopathy with intracranial calcification and chronic lymphocytosis of cerebrospinal fluid","kind":"name"}
+{"problem_id":"P169343","alias":"Nephroblastoma","norm":"nephroblastoma","kind":"name"}
+{"problem_id":"P169347","alias":"DCMA syndrome","norm":"dcma syndrome","kind":"name"}
+{"problem_id":"P169355","alias":"Monogenic common variable immunodeficiency phenotype due to TACI deficiency","norm":"monogenic common variable immunodeficiency phenotype due to taci deficiency","kind":"name"}
+{"problem_id":"P169377","alias":"Partington disease","norm":"partington disease","kind":"name"}
+{"problem_id":"P169385","alias":"spondyloepimetaphyseal dysplasia with multiple dislocations, Hall type","norm":"spondyloepimetaphyseal dysplasia with multiple dislocations hall type","kind":"name"}
+{"problem_id":"P169400","alias":"Fundus pulverulentus","norm":"fundus pulverulentus","kind":"name"}
+{"problem_id":"P169407","alias":"autosomal dominant palmoplantar hyperkeratosis and congenital alopecia","norm":"autosomal dominant palmoplantar hyperkeratosis and congenital alopecia","kind":"name"}
+{"problem_id":"P169407","alias":"PPK-CA, Stevanovic type","norm":"ppk ca stevanovic type","kind":"name"}
+{"problem_id":"P169416","alias":"split hand-foot malformation 3","norm":"split hand foot malformation 3","kind":"name"}
+{"problem_id":"P169422","alias":"Ring chromosome 10 syndrome","norm":"ring chromosome 10 syndrome","kind":"name"}
+{"problem_id":"P169425","alias":"Renal coloboma syndrome","norm":"renal coloboma syndrome","kind":"name"}
+{"problem_id":"P169426","alias":"Interatrial communication","norm":"interatrial communication","kind":"name"}
+{"problem_id":"P169430","alias":"CID due to RAG 1/2 deficiency","norm":"cid due to rag 1 2 deficiency","kind":"name"}
+{"problem_id":"P169435","alias":"spondyloepiphyseal dysplasia with coronal craniosynostosis, cataracts, cleft palate, and impaired intellectual development","norm":"spondyloepiphyseal dysplasia with coronal craniosynostosis cataracts cleft palate and impaired intellectual development","kind":"name"}
+{"problem_id":"P169440","alias":"Good syndrome","norm":"good syndrome","kind":"name"}
+{"problem_id":"P169441","alias":"Intermediate nemaline myopathy","norm":"intermediate nemaline myopathy","kind":"name"}
+{"problem_id":"P169448","alias":"Cushing syndrome due to macronodular adrenal hyperplasia","norm":"cushing syndrome due to macronodular adrenal hyperplasia","kind":"name"}
+{"problem_id":"P169449","alias":"Arthrochalasia Ehlers-Danlos syndrome","norm":"arthrochalasia ehlers danlos syndrome","kind":"name"}
+{"problem_id":"P169458","alias":"ketohexokinase deficiency","norm":"ketohexokinase deficiency","kind":"name"}
 {"problem_id":"P16948","alias":"Kepler-373 b","norm":"kepler 373 b","kind":"name"}
+{"problem_id":"P169480","alias":"isolated microphthalmia 5","norm":"isolated microphthalmia 5","kind":"name"}
+{"problem_id":"P169485","alias":"Spinal muscular atrophy-progressive myoclonic epilepsy syndrome","norm":"spinal muscular atrophy progressive myoclonic epilepsy syndrome","kind":"name"}
+{"problem_id":"P169487","alias":"trisomy 17p","norm":"trisomy 17p","kind":"name"}
+{"problem_id":"P169488","alias":"Xp21 contiguous gene deletion syndrome","norm":"xp21 contiguous gene deletion syndrome","kind":"name"}
+{"problem_id":"P169490","alias":"hyperinsulinemic hypoglycemia due to HNF4A deficiency","norm":"hyperinsulinemic hypoglycemia due to hnf4a deficiency","kind":"name"}
+{"problem_id":"P169490","alias":"hyperinsulinism due to HNF4A deficiency","norm":"hyperinsulinism due to hnf4a deficiency","kind":"name"}
+{"problem_id":"P169501","alias":"keratosis palmoplantaris-corneal dystrophy syndrome","norm":"keratosis palmoplantaris corneal dystrophy syndrome","kind":"name"}
+{"problem_id":"P169504","alias":"Aneurysm-osteoarthritis syndrome","norm":"aneurysm osteoarthritis syndrome","kind":"name"}
+{"problem_id":"P169511","alias":"platyspondyly-amelogenesis imperfecta syndrome","norm":"platyspondyly amelogenesis imperfecta syndrome","kind":"name"}
+{"problem_id":"P169516","alias":"transcobalamin-1 deficiency","norm":"transcobalamin 1 deficiency","kind":"name"}
+{"problem_id":"P169520","alias":"Radio-renal syndrome","norm":"radio renal syndrome","kind":"name"}
+{"problem_id":"P169530","alias":"Marfanoid habitus-inguinal hernia-advanced bone age syndrome","norm":"marfanoid habitus inguinal hernia advanced bone age syndrome","kind":"name"}
+{"problem_id":"P169536","alias":"Senior-Loken syndrome","norm":"senior loken syndrome","kind":"name"}
 {"problem_id":"P16954","alias":"Kepler-509 b","norm":"kepler 509 b","kind":"name"}
+{"problem_id":"P169540","alias":"Combined oxidative phosphorylation defect type 13","norm":"combined oxidative phosphorylation defect type 13","kind":"name"}
+{"problem_id":"P169547","alias":"Rosenthal factor deficiency","norm":"rosenthal factor deficiency","kind":"name"}
+{"problem_id":"P169549","alias":"Isochromosome 5p","norm":"isochromosome 5p","kind":"name"}
+{"problem_id":"P169552","alias":"truncus arteriosus","norm":"truncus arteriosus","kind":"name"}
+{"problem_id":"P169554","alias":"Upington disease","norm":"upington disease","kind":"name"}
+{"problem_id":"P169565","alias":"severe combined immunodeficiency due to CARD11 deficiency","norm":"severe combined immunodeficiency due to card11 deficiency","kind":"name"}
+{"problem_id":"P169573","alias":"Congenital muscular dystrophy with cerebellar involvement","norm":"congenital muscular dystrophy with cerebellar involvement","kind":"name"}
+{"problem_id":"P169584","alias":"C9ORF72-related Huntington disease-like syndrome","norm":"c9orf72 related huntington disease like syndrome","kind":"name"}
+{"problem_id":"P169596","alias":"progressive scapulohumeroperoneal distal myopathy","norm":"progressive scapulohumeroperoneal distal myopathy","kind":"name"}
+{"problem_id":"P169599","alias":"Corticobasal syndrome","norm":"corticobasal syndrome","kind":"name"}
+{"problem_id":"P169617","alias":"Natural killer cell deficiency due to GINS1 deficiency","norm":"natural killer cell deficiency due to gins1 deficiency","kind":"name"}
+{"problem_id":"P169623","alias":"Graham-Cox syndrome","norm":"graham cox syndrome","kind":"name"}
+{"problem_id":"P169624","alias":"DURS with deafness","norm":"durs with deafness","kind":"name"}
+{"problem_id":"P169634","alias":"atelosteogenesis type 3","norm":"atelosteogenesis type 3","kind":"name"}
 {"problem_id":"P16964","alias":"Kepler-60 c","norm":"kepler 60 c","kind":"name"}
+{"problem_id":"P169640","alias":"neurodevelopmental disorder with microcephaly, epilepsy, and hypomyelination","norm":"neurodevelopmental disorder with microcephaly epilepsy and hypomyelination","kind":"name"}
+{"problem_id":"P169642","alias":"Udd myopathy","norm":"udd myopathy","kind":"name"}
+{"problem_id":"P169649","alias":"Autosomal recessive hyper-IgE syndrome due to ZNF341 deficiency","norm":"autosomal recessive hyper ige syndrome due to znf341 deficiency","kind":"name"}
+{"problem_id":"P169650","alias":"Non-saccular limited dorsal myeloschisis","norm":"non saccular limited dorsal myeloschisis","kind":"name"}
+{"problem_id":"P169651","alias":"Niemann-Pick disease type C","norm":"niemann pick disease type c","kind":"name"}
+{"problem_id":"P169676","alias":"Dermochondrocorneal dystrophy","norm":"dermochondrocorneal dystrophy","kind":"name"}
+{"problem_id":"P169677","alias":"Idiopathic trachyonychia","norm":"idiopathic trachyonychia","kind":"name"}
+{"problem_id":"P169696","alias":"palmoplantar keratoderma-clinodactyly syndrome","norm":"palmoplantar keratoderma clinodactyly syndrome","kind":"name"}
+{"problem_id":"P169699","alias":"VCAN-related vitreoretinopathy","norm":"vcan related vitreoretinopathy","kind":"name"}
 {"problem_id":"P1697","alias":"OeisA183129.conjecture","norm":"oeisa183129 conjecture","kind":"lean_name"}
+{"problem_id":"P169706","alias":"zeta-associated-protein 70 deficiency","norm":"zeta associated protein 70 deficiency","kind":"name"}
+{"problem_id":"P169714","alias":"Congenital adrenal hyperplasia due to cytochrome P450 oxidoreductase deficiency","norm":"congenital adrenal hyperplasia due to cytochrome p450 oxidoreductase deficiency","kind":"name"}
+{"problem_id":"P169715","alias":"Isochromosome 21","norm":"isochromosome 21","kind":"name"}
+{"problem_id":"P169735","alias":"PEHO-like syndrome","norm":"peho like syndrome","kind":"name"}
 {"problem_id":"P16974","alias":"TIC 122780849 b","norm":"tic 122780849 b","kind":"name"}
+{"problem_id":"P169740","alias":"early-onset familial autosomal dominant Alzheimer disease","norm":"early onset familial autosomal dominant alzheimer disease","kind":"name"}
+{"problem_id":"P169741","alias":"Leber hereditary optic neuropathy","norm":"leber hereditary optic neuropathy","kind":"name"}
+{"problem_id":"P169744","alias":"Early-onset cerebellar ataxia with retained tendon reflexes","norm":"early onset cerebellar ataxia with retained tendon reflexes","kind":"name"}
+{"problem_id":"P169744","alias":"Harding ataxia","norm":"harding ataxia","kind":"name"}
+{"problem_id":"P169751","alias":"OAV spectrum","norm":"oav spectrum","kind":"name"}
+{"problem_id":"P169751","alias":"oculo-auriculo-vertebral spectrum","norm":"oculo auriculo vertebral spectrum","kind":"name"}
+{"problem_id":"P169757","alias":"Cryptogenic late-onset epileptic spasms","norm":"cryptogenic late onset epileptic spasms","kind":"name"}
+{"problem_id":"P169759","alias":"X-linked dominant chondrodysplasia, Chassaing-Lacombe type","norm":"x linked dominant chondrodysplasia chassaing lacombe type","kind":"name"}
+{"problem_id":"P169763","alias":"X-linked corneal dermoid","norm":"x linked corneal dermoid","kind":"name"}
+{"problem_id":"P169771","alias":"PHARC syndrome","norm":"pharc syndrome","kind":"name"}
 {"problem_id":"P16978","alias":"Kepler-871 b","norm":"kepler 871 b","kind":"name"}
+{"problem_id":"P169791","alias":"Isolated Dandy-Walker malformation","norm":"isolated dandy walker malformation","kind":"name"}
+{"problem_id":"P169792","alias":"Charcot-Marie-Tooth disease recessive intermediate A","norm":"charcot marie tooth disease recessive intermediate a","kind":"name"}
+{"problem_id":"P169802","alias":"Juberg-Hayward syndrome","norm":"juberg hayward syndrome","kind":"name"}
+{"problem_id":"P169803","alias":"Kaler-Garrity-Stern syndrome","norm":"kaler garrity stern syndrome","kind":"name"}
+{"problem_id":"P169809","alias":"Familial congenital mirror movements","norm":"familial congenital mirror movements","kind":"name"}
+{"problem_id":"P169810","alias":"NBs-like disorder","norm":"nbs like disorder","kind":"name"}
+{"problem_id":"P169811","alias":"split hand with obstructive uropathy, spina bifida and diaphragmatic defects","norm":"split hand with obstructive uropathy spina bifida and diaphragmatic defects","kind":"name"}
+{"problem_id":"P169817","alias":"Micro syndrome","norm":"micro syndrome","kind":"name"}
 {"problem_id":"P16982","alias":"TIC 28361491 b","norm":"tic 28361491 b","kind":"name"}
+{"problem_id":"P169821","alias":"syndromic microphthalmia type 7","norm":"syndromic microphthalmia type 7","kind":"name"}
+{"problem_id":"P169824","alias":"familial diffuse cancer of stomach","norm":"familial diffuse cancer of stomach","kind":"name"}
+{"problem_id":"P169845","alias":"Charcot-Marie-Tooth disease axonal type 2O","norm":"charcot marie tooth disease axonal type 2o","kind":"name"}
 {"problem_id":"P16985","alias":"Kepler-948 b","norm":"kepler 948 b","kind":"name"}
 {"problem_id":"P16985","alias":"TIC 138099276 b","norm":"tic 138099276 b","kind":"name"}
+{"problem_id":"P169850","alias":"Kindler syndrome","norm":"kindler syndrome","kind":"name"}
+{"problem_id":"P169856","alias":"Non-eruption of teeth-maxillary hypoplasia-genu valgum syndrome","norm":"non eruption of teeth maxillary hypoplasia genu valgum syndrome","kind":"name"}
 {"problem_id":"P16986","alias":"Kepler-969 c","norm":"kepler 969 c","kind":"name"}
+{"problem_id":"P169889","alias":"Trigonocephaly-short stature-developmental delay syndrome","norm":"trigonocephaly short stature developmental delay syndrome","kind":"name"}
+{"problem_id":"P169905","alias":"46,XX testicular disorder of sex development","norm":"46 xx testicular disorder of sex development","kind":"name"}
+{"problem_id":"P169906","alias":"MTHFR deficiency","norm":"mthfr deficiency","kind":"name"}
+{"problem_id":"P169907","alias":"Retinal dystrophy with inner retinal dysfunction and ganglion cell anomalies","norm":"retinal dystrophy with inner retinal dysfunction and ganglion cell anomalies","kind":"name"}
+{"problem_id":"P169922","alias":"Autosomal dominant spastic paraplegia type 73","norm":"autosomal dominant spastic paraplegia type 73","kind":"name"}
+{"problem_id":"P169924","alias":"X-linked lissencephaly-corpus callosum agenesis-genital anomalies syndrome","norm":"x linked lissencephaly corpus callosum agenesis genital anomalies syndrome","kind":"name"}
+{"problem_id":"P169924","alias":"X-linked lissencephaly with abnormal genitalia","norm":"x linked lissencephaly with abnormal genitalia","kind":"name"}
+{"problem_id":"P169952","alias":"KIAA1109-related early lethal congenital brain malformations-arthrogryposis syndrome","norm":"kiaa1109 related early lethal congenital brain malformations arthrogryposis syndrome","kind":"name"}
+{"problem_id":"P169993","alias":"Niemann-Pick disease type A","norm":"niemann pick disease type a","kind":"name"}
+{"problem_id":"P169999","alias":"Congenital primary aphakia","norm":"congenital primary aphakia","kind":"name"}
 {"problem_id":"P1700","alias":"OeisA185895.conjecture_3","norm":"oeisa185895 conjecture 3","kind":"lean_name"}
+{"problem_id":"P170003","alias":"Martin-Probst syndrome","norm":"martin probst syndrome","kind":"name"}
+{"problem_id":"P170017","alias":"Brachydactyly type C","norm":"brachydactyly type c","kind":"name"}
+{"problem_id":"P170026","alias":"UPD(13)mat","norm":"upd 13 mat","kind":"name"}
+{"problem_id":"P170031","alias":"Hemophilia B","norm":"hemophilia b","kind":"name"}
 {"problem_id":"P17004","alias":"TIC 32032563 b","norm":"tic 32032563 b","kind":"name"}
+{"problem_id":"P170041","alias":"Autosomal dominant spastic paraplegia type 6","norm":"autosomal dominant spastic paraplegia type 6","kind":"name"}
+{"problem_id":"P170042","alias":"hereditary spastic paraplegia 8","norm":"hereditary spastic paraplegia 8","kind":"name"}
+{"problem_id":"P170057","alias":"Camptodactyly-fibrous tissue hyperplasia-skeletal anomalies syndrome","norm":"camptodactyly fibrous tissue hyperplasia skeletal anomalies syndrome","kind":"name"}
+{"problem_id":"P170059","alias":"atriodigital dysplasia type 2","norm":"atriodigital dysplasia type 2","kind":"name"}
+{"problem_id":"P170066","alias":"autosomal recessive limb-girdle muscular dystrophy type 2J","norm":"autosomal recessive limb girdle muscular dystrophy type 2j","kind":"name"}
+{"problem_id":"P170077","alias":"18q deletion syndrome","norm":"18q deletion syndrome","kind":"name"}
+{"problem_id":"P170078","alias":"monosomy 1p36","norm":"monosomy 1p36","kind":"name"}
+{"problem_id":"P170083","alias":"Suarez-Stickler syndrome","norm":"suarez stickler syndrome","kind":"name"}
+{"problem_id":"P170099","alias":"Ebstein malformation of the tricuspid valve","norm":"ebstein malformation of the tricuspid valve","kind":"name"}
+{"problem_id":"P170106","alias":"Lipodystrophy due to peptidic growth factors deficiency","norm":"lipodystrophy due to peptidic growth factors deficiency","kind":"name"}
+{"problem_id":"P170106","alias":"Werner-like syndrome due to combined growth factor deficiency","norm":"werner like syndrome due to combined growth factor deficiency","kind":"name"}
+{"problem_id":"P170108","alias":"bilirubin uridinediphosphate glucuronosyltransferase deficiency","norm":"bilirubin uridinediphosphate glucuronosyltransferase deficiency","kind":"name"}
 {"problem_id":"P17011","alias":"TIC 306955329 b","norm":"tic 306955329 b","kind":"name"}
+{"problem_id":"P170110","alias":"cone dystrophy with supernormal rod electroretinogram","norm":"cone dystrophy with supernormal rod electroretinogram","kind":"name"}
+{"problem_id":"P170115","alias":"hereditary cerebral cavernous malformation","norm":"hereditary cerebral cavernous malformation","kind":"name"}
+{"problem_id":"P170124","alias":"Autosomal dominant generalized dystrophic epidermolysis bullosa","norm":"autosomal dominant generalized dystrophic epidermolysis bullosa","kind":"name"}
+{"problem_id":"P170129","alias":"partial duplication of the short arm of chromosome 9","norm":"partial duplication of the short arm of chromosome 9","kind":"name"}
 {"problem_id":"P17013","alias":"TIC 237099296 b","norm":"tic 237099296 b","kind":"name"}
+{"problem_id":"P170132","alias":"Peripheral motor neuropathy-dysautonomia syndrome","norm":"peripheral motor neuropathy dysautonomia syndrome","kind":"name"}
+{"problem_id":"P170138","alias":"sickle cell-beta-thalassemia disease syndrome","norm":"sickle cell beta thalassemia disease syndrome","kind":"name"}
+{"problem_id":"P170144","alias":"glycogenosis type XV","norm":"glycogenosis type xv","kind":"name"}
+{"problem_id":"P170144","alias":"glycogenosis with severe cardiomyopathy due to glycogenin deficiency","norm":"glycogenosis with severe cardiomyopathy due to glycogenin deficiency","kind":"name"}
+{"problem_id":"P170144","alias":"GSD type 15","norm":"gsd type 15","kind":"name"}
+{"problem_id":"P170144","alias":"GSD with severe cardiomyopathy due to glycogenin deficiency","norm":"gsd with severe cardiomyopathy due to glycogenin deficiency","kind":"name"}
+{"problem_id":"P170147","alias":"Neurofaciodigitorenal syndrome","norm":"neurofaciodigitorenal syndrome","kind":"name"}
+{"problem_id":"P170159","alias":"hamartomatous intestinal polyposis","norm":"hamartomatous intestinal polyposis","kind":"name"}
+{"problem_id":"P170165","alias":"Autosomal dominant polycystic liver disease","norm":"autosomal dominant polycystic liver disease","kind":"name"}
+{"problem_id":"P170168","alias":"Ivemark II syndrome","norm":"ivemark ii syndrome","kind":"name"}
+{"problem_id":"P170171","alias":"brachydactyly-scoliosis-carpal fusion syndrome","norm":"brachydactyly scoliosis carpal fusion syndrome","kind":"name"}
+{"problem_id":"P170174","alias":"46,XX disorder of sex development-anorectal anomalies syndrome","norm":"46 xx disorder of sex development anorectal anomalies syndrome","kind":"name"}
+{"problem_id":"P170181","alias":"hereditary sensory and autonomic neuropathy type VI","norm":"hereditary sensory and autonomic neuropathy type vi","kind":"name"}
+{"problem_id":"P170186","alias":"familial AML","norm":"familial aml","kind":"name"}
+{"problem_id":"P170186","alias":"Pure familial AML","norm":"pure familial aml","kind":"name"}
+{"problem_id":"P170190","alias":"severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-positive","norm":"severe combined immunodeficiency autosomal recessive t cell negative b cell negative nk cell positive","kind":"name"}
+{"problem_id":"P170191","alias":"Thymic-renal-anal-lung dysplasia","norm":"thymic renal anal lung dysplasia","kind":"name"}
+{"problem_id":"P170194","alias":"Propionic acidemia","norm":"propionic acidemia","kind":"name"}
+{"problem_id":"P170194","alias":"propionyl-CoA carboxylase deficiency","norm":"propionyl coa carboxylase deficiency","kind":"name"}
+{"problem_id":"P170199","alias":"THOC6-related developmental delay-microcephaly-facial dysmorphism syndrome","norm":"thoc6 related developmental delay microcephaly facial dysmorphism syndrome","kind":"name"}
 {"problem_id":"P1702","alias":"OeisA189286.conjecture_3","norm":"oeisa189286 conjecture 3","kind":"lean_name"}
+{"problem_id":"P170205","alias":"proximal trisomy 16p11.2","norm":"proximal trisomy 16p11 2","kind":"name"}
+{"problem_id":"P170209","alias":"hypotonia, infantile, with psychomotor retardation and characteristic facies","norm":"hypotonia infantile with psychomotor retardation and characteristic facies","kind":"name"}
+{"problem_id":"P170210","alias":"Sclerotylosis","norm":"sclerotylosis","kind":"name"}
+{"problem_id":"P170212","alias":"familial isolated prolactin receptor deficiency","norm":"familial isolated prolactin receptor deficiency","kind":"name"}
+{"problem_id":"P170213","alias":"Periodic paralysis with transient compartment-like syndrome","norm":"periodic paralysis with transient compartment like syndrome","kind":"name"}
+{"problem_id":"P170214","alias":"Combined immunodeficiency due to IKBKB deficiency","norm":"combined immunodeficiency due to ikbkb deficiency","kind":"name"}
+{"problem_id":"P170218","alias":"X-linked spinal muscular atrophy with respiratory distress","norm":"x linked spinal muscular atrophy with respiratory distress","kind":"name"}
+{"problem_id":"P170223","alias":"Primary immunodeficiency with post-measles-mumps-rubella vaccine viral infection","norm":"primary immunodeficiency with post measles mumps rubella vaccine viral infection","kind":"name"}
+{"problem_id":"P170227","alias":"ITM2B-related cerebral amyloid angiopathy","norm":"itm2b related cerebral amyloid angiopathy","kind":"name"}
 {"problem_id":"P17023","alias":"TOI-2768 b","norm":"toi 2768 b","kind":"name"}
+{"problem_id":"P170230","alias":"Spinocerebellar ataxia type 42","norm":"spinocerebellar ataxia type 42","kind":"name"}
+{"problem_id":"P170231","alias":"Childhood-onset progressive contractures-limb-girdle weakness-muscle dystrophy syndrome","norm":"childhood onset progressive contractures limb girdle weakness muscle dystrophy syndrome","kind":"name"}
+{"problem_id":"P170250","alias":"HELIX syndrome","norm":"helix syndrome","kind":"name"}
+{"problem_id":"P170261","alias":"Mucolipidosis type IV","norm":"mucolipidosis type iv","kind":"name"}
+{"problem_id":"P170262","alias":"Mucopolysaccharidosis type 4","norm":"mucopolysaccharidosis type 4","kind":"name"}
+{"problem_id":"P170263","alias":"PUM1-associated developmental disability-ataxia-seizure syndrome","norm":"pum1 associated developmental disability ataxia seizure syndrome","kind":"name"}
+{"problem_id":"P170269","alias":"Fibrosis-neurodegeneration-cerebral angiomatosis syndrome","norm":"fibrosis neurodegeneration cerebral angiomatosis syndrome","kind":"name"}
+{"problem_id":"P170285","alias":"combined immunodeficiency due to TBX1 deficiency","norm":"combined immunodeficiency due to tbx1 deficiency","kind":"name"}
+{"problem_id":"P170299","alias":"ATRUS syndrome","norm":"atrus syndrome","kind":"name"}
+{"problem_id":"P170315","alias":"congenital disorder of glycosylation type 2a","norm":"congenital disorder of glycosylation type 2a","kind":"name"}
 {"problem_id":"P17032","alias":"TOI-5108 b","norm":"toi 5108 b","kind":"name"}
+{"problem_id":"P170324","alias":"cubitus valgus with impaired intellectual development and unusual facies","norm":"cubitus valgus with impaired intellectual development and unusual facies","kind":"name"}
+{"problem_id":"P170327","alias":"papular atrichia","norm":"papular atrichia","kind":"name"}
+{"problem_id":"P170339","alias":"Pituitary stalk interruption syndrome","norm":"pituitary stalk interruption syndrome","kind":"name"}
+{"problem_id":"P170353","alias":"Early-onset obesity-hyperphagia-severe developmental delay syndrome","norm":"early onset obesity hyperphagia severe developmental delay syndrome","kind":"name"}
 {"problem_id":"P17036","alias":"TOI-5624 f","norm":"toi 5624 f","kind":"name"}
+{"problem_id":"P170360","alias":"partial epilepsy with auditory features","norm":"partial epilepsy with auditory features","kind":"name"}
+{"problem_id":"P170364","alias":"Piussan-Lenaerts-Mathieu syndrome","norm":"piussan lenaerts mathieu syndrome","kind":"name"}
+{"problem_id":"P170365","alias":"ulnar hypoplasia-lobster-claw deformity of feet syndrome","norm":"ulnar hypoplasia lobster claw deformity of feet syndrome","kind":"name"}
+{"problem_id":"P170368","alias":"Kuskokwim syndrome","norm":"kuskokwim syndrome","kind":"name"}
+{"problem_id":"P170372","alias":"Cantrell syndrome","norm":"cantrell syndrome","kind":"name"}
+{"problem_id":"P170389","alias":"craniofacial dyssynostosis","norm":"craniofacial dyssynostosis","kind":"name"}
+{"problem_id":"P170398","alias":"Immunoglobulin heavy chain deficiency","norm":"immunoglobulin heavy chain deficiency","kind":"name"}
+{"problem_id":"P170402","alias":"Odontomicronychial dysplasia","norm":"odontomicronychial dysplasia","kind":"name"}
+{"problem_id":"P170418","alias":"Acrocephalopolydactyly","norm":"acrocephalopolydactyly","kind":"name"}
+{"problem_id":"P170428","alias":"Mammary-digital-nail syndrome","norm":"mammary digital nail syndrome","kind":"name"}
+{"problem_id":"P170431","alias":"glutaric acidemia type 1","norm":"glutaric acidemia type 1","kind":"name"}
+{"problem_id":"P170432","alias":"ACC-abnormal genitalia syndrome","norm":"acc abnormal genitalia syndrome","kind":"name"}
+{"problem_id":"P170434","alias":"ring chromosome 5","norm":"ring chromosome 5","kind":"name"}
+{"problem_id":"P170435","alias":"familial hyperaldosteronism type 3","norm":"familial hyperaldosteronism type 3","kind":"name"}
 {"problem_id":"P17044","alias":"TIC 193641523 b","norm":"tic 193641523 b","kind":"name"}
+{"problem_id":"P170458","alias":"Hereditary pheochromocytoma-paraganglioma","norm":"hereditary pheochromocytoma paraganglioma","kind":"name"}
+{"problem_id":"P170459","alias":"blepharophimosis-intellectual disability syndrome, Maat-Kievit-Brunner type","norm":"blepharophimosis intellectual disability syndrome maat kievit brunner type","kind":"name"}
+{"problem_id":"P170460","alias":"Isolated amelia of upper limb","norm":"isolated amelia of upper limb","kind":"name"}
+{"problem_id":"P170465","alias":"Bifunctional enzyme deficiency","norm":"bifunctional enzyme deficiency","kind":"name"}
+{"problem_id":"P170473","alias":"15q overgrowth syndrome","norm":"15q overgrowth syndrome","kind":"name"}
+{"problem_id":"P170475","alias":"sialuria, French type","norm":"sialuria french type","kind":"name"}
+{"problem_id":"P170478","alias":"Stern-Lubinsky-Durrie syndrome","norm":"stern lubinsky durrie syndrome","kind":"name"}
+{"problem_id":"P170481","alias":"aseptic necrosis of phalangeal epiphyses","norm":"aseptic necrosis of phalangeal epiphyses","kind":"name"}
+{"problem_id":"P170481","alias":"Osteochondrosis of phalangeal epiphyses","norm":"osteochondrosis of phalangeal epiphyses","kind":"name"}
+{"problem_id":"P170483","alias":"VACTERL with hydrocephalus","norm":"vacterl with hydrocephalus","kind":"name"}
+{"problem_id":"P170495","alias":"Severe early-childhood-onset retinal dystrophy","norm":"severe early childhood onset retinal dystrophy","kind":"name"}
+{"problem_id":"P170498","alias":"Acrodermatitis enteropathica","norm":"acrodermatitis enteropathica","kind":"name"}
+{"problem_id":"P170507","alias":"Autosomal recessive distal nebulin myopathy","norm":"autosomal recessive distal nebulin myopathy","kind":"name"}
+{"problem_id":"P170510","alias":"non-ketotic hyperglycinemia","norm":"non ketotic hyperglycinemia","kind":"name"}
+{"problem_id":"P170512","alias":"autosomal recessive severe congenital neutropenia due to JAGN1 deficiency","norm":"autosomal recessive severe congenital neutropenia due to jagn1 deficiency","kind":"name"}
 {"problem_id":"P17052","alias":"TIC 144065872 b","norm":"tic 144065872 b","kind":"name"}
+{"problem_id":"P170536","alias":"Roch-Leri mesosomatous lipomatosis","norm":"roch leri mesosomatous lipomatosis","kind":"name"}
+{"problem_id":"P170554","alias":"autosomal recessive limb-girdle muscular dystrophy type 2D","norm":"autosomal recessive limb girdle muscular dystrophy type 2d","kind":"name"}
+{"problem_id":"P170567","alias":"Neurodevelopmental disorder-brain malformation-facial dysmorphism-brachydactyly syndrome","norm":"neurodevelopmental disorder brain malformation facial dysmorphism brachydactyly syndrome","kind":"name"}
+{"problem_id":"P170581","alias":"Chylomicron retention disease","norm":"chylomicron retention disease","kind":"name"}
+{"problem_id":"P170606","alias":"congenital myopathy 3 with rigid spine","norm":"congenital myopathy 3 with rigid spine","kind":"name"}
+{"problem_id":"P170609","alias":"DPAGT1-CDG","norm":"dpagt1 cdg","kind":"name"}
+{"problem_id":"P170626","alias":"brachydactyly, Mohr-Wriedt type","norm":"brachydactyly mohr wriedt type","kind":"name"}
+{"problem_id":"P170627","alias":"achondroplasia-severe combined immunodeficiency syndrome","norm":"achondroplasia severe combined immunodeficiency syndrome","kind":"name"}
+{"problem_id":"P170633","alias":"cerebellar syndrome-pigmentary maculopathy syndrome","norm":"cerebellar syndrome pigmentary maculopathy syndrome","kind":"name"}
+{"problem_id":"P170635","alias":"Okihiro syndrome","norm":"okihiro syndrome","kind":"name"}
+{"problem_id":"P170639","alias":"paternal uniparental disomy of chromosome 21","norm":"paternal uniparental disomy of chromosome 21","kind":"name"}
+{"problem_id":"P170641","alias":"Brown-Vialetto-van Laere syndrome","norm":"brown vialetto van laere syndrome","kind":"name"}
+{"problem_id":"P170646","alias":"Lisch epithelial corneal dystrophy","norm":"lisch epithelial corneal dystrophy","kind":"name"}
+{"problem_id":"P170656","alias":"X-linked Charcot-Marie-Tooth disease type 3","norm":"x linked charcot marie tooth disease type 3","kind":"name"}
+{"problem_id":"P170668","alias":"Glycogen storage disease due to muscle and heart glycogen synthase deficiency","norm":"glycogen storage disease due to muscle and heart glycogen synthase deficiency","kind":"name"}
+{"problem_id":"P170668","alias":"GSD due to muscle and heart glycogen synthase deficiency","norm":"gsd due to muscle and heart glycogen synthase deficiency","kind":"name"}
+{"problem_id":"P170669","alias":"Hepatoencephalopathy due to combined oxidative phosphorylation defect type 1","norm":"hepatoencephalopathy due to combined oxidative phosphorylation defect type 1","kind":"name"}
 {"problem_id":"P17067","alias":"GJ 3293 c","norm":"gj 3293 c","kind":"name"}
 {"problem_id":"P17067","alias":"TIC 178872239 c","norm":"tic 178872239 c","kind":"name"}
+{"problem_id":"P170676","alias":"Cooks syndrome","norm":"cooks syndrome","kind":"name"}
+{"problem_id":"P170678","alias":"Dandy-Walker malformation-postaxial polydactyly syndrome","norm":"dandy walker malformation postaxial polydactyly syndrome","kind":"name"}
+{"problem_id":"P170697","alias":"Harlequin syndrome","norm":"harlequin syndrome","kind":"name"}
+{"problem_id":"P170706","alias":"4-hydroxyphenylpyruvic acid dioxygenase deficiency","norm":"4 hydroxyphenylpyruvic acid dioxygenase deficiency","kind":"name"}
+{"problem_id":"P170711","alias":"Autosomal dominant Charcot-Marie-Tooth disease type 2N","norm":"autosomal dominant charcot marie tooth disease type 2n","kind":"name"}
+{"problem_id":"P170714","alias":"familial joint instability syndrome","norm":"familial joint instability syndrome","kind":"name"}
+{"problem_id":"P170726","alias":"Meningioma","norm":"meningioma","kind":"name"}
+{"problem_id":"P170728","alias":"3q29 microduplication syndrome","norm":"3q29 microduplication syndrome","kind":"name"}
+{"problem_id":"P170730","alias":"Ataxia-telangiectasia-like disorder","norm":"ataxia telangiectasia like disorder","kind":"name"}
+{"problem_id":"P170737","alias":"Myopathy and diabetes mellitus","norm":"myopathy and diabetes mellitus","kind":"name"}
+{"problem_id":"P170738","alias":"trisomy 16p13.11","norm":"trisomy 16p13 11","kind":"name"}
+{"problem_id":"P170746","alias":"Spinocerebellar ataxia type 36","norm":"spinocerebellar ataxia type 36","kind":"name"}
 {"problem_id":"P17075","alias":"GJ 849 c","norm":"gj 849 c","kind":"name"}
+{"problem_id":"P170753","alias":"Acral self-healing collodion baby","norm":"acral self healing collodion baby","kind":"name"}
+{"problem_id":"P170757","alias":"persistent Müllerian derivatives","norm":"persistent mullerian derivatives","kind":"name"}
+{"problem_id":"P170758","alias":"Early-onset myopathy with fatal cardiomyopathy","norm":"early onset myopathy with fatal cardiomyopathy","kind":"name"}
+{"problem_id":"P170761","alias":"mitten hand","norm":"mitten hand","kind":"name"}
+{"problem_id":"P170761","alias":"Syndactyly type 6","norm":"syndactyly type 6","kind":"name"}
+{"problem_id":"P170770","alias":"Wolff-Zimmermann syndrome","norm":"wolff zimmermann syndrome","kind":"name"}
+{"problem_id":"P170774","alias":"Siegler-Brewer-Carey syndrome","norm":"siegler brewer carey syndrome","kind":"name"}
+{"problem_id":"P170777","alias":"Mendelian susceptibility to mycobacterial diseases due to complete IFNgammaR2 deficiency","norm":"mendelian susceptibility to mycobacterial diseases due to complete ifngammar2 deficiency","kind":"name"}
 {"problem_id":"P17078","alias":"HAT-P-21 b","norm":"hat p 21 b","kind":"name"}
+{"problem_id":"P170787","alias":"dystonia 25","norm":"dystonia 25","kind":"name"}
+{"problem_id":"P170788","alias":"chromosome 5p13 duplication syndrome","norm":"chromosome 5p13 duplication syndrome","kind":"name"}
+{"problem_id":"P170789","alias":"androgenetic/biparental mosaicism","norm":"androgenetic biparental mosaicism","kind":"name"}
+{"problem_id":"P170790","alias":"Isovaleric acidemia","norm":"isovaleric acidemia","kind":"name"}
 {"problem_id":"P1708","alias":"OeisA194806.a_div_prime_counting_bounded","norm":"oeisa194806 a div prime counting bounded","kind":"lean_name"}
+{"problem_id":"P170801","alias":"Genetic epilepsy with febrile seizure plus","norm":"genetic epilepsy with febrile seizure plus","kind":"name"}
+{"problem_id":"P170818","alias":"Congenital myopathy with myasthenic-like onset","norm":"congenital myopathy with myasthenic like onset","kind":"name"}
 {"problem_id":"P17084","alias":"HATS-37 A b","norm":"hats 37 a b","kind":"name"}
+{"problem_id":"P170845","alias":"Inclusion body myopathy with Paget disease of bone and frontotemporal dementia","norm":"inclusion body myopathy with paget disease of bone and frontotemporal dementia","kind":"name"}
 {"problem_id":"P17085","alias":"TIC 168281028 b","norm":"tic 168281028 b","kind":"name"}
+{"problem_id":"P170852","alias":"Congenital limbs-face contractures-hypotonia-developmental delay syndrome","norm":"congenital limbs face contractures hypotonia developmental delay syndrome","kind":"name"}
+{"problem_id":"P170854","alias":"POMGNT2-related LGMD R24","norm":"pomgnt2 related lgmd r24","kind":"name"}
+{"problem_id":"P170858","alias":"Choanal atresia-athelia-hypothyroidism-delayed puberty-short stature syndrome","norm":"choanal atresia athelia hypothyroidism delayed puberty short stature syndrome","kind":"name"}
+{"problem_id":"P170868","alias":"PAICS deficiency","norm":"paics deficiency","kind":"name"}
+{"problem_id":"P170871","alias":"Ferguson-Smith disease","norm":"ferguson smith disease","kind":"name"}
+{"problem_id":"P170876","alias":"X-linked congenital dyserythropoietic anemia with thrombocytopenia","norm":"x linked congenital dyserythropoietic anemia with thrombocytopenia","kind":"name"}
 {"problem_id":"P17088","alias":"TIC 428673146 c","norm":"tic 428673146 c","kind":"name"}
+{"problem_id":"P170886","alias":"Pelizaeus-Merzbacher spectrum disorder","norm":"pelizaeus merzbacher spectrum disorder","kind":"name"}
+{"problem_id":"P170888","alias":"Krause-Kivlin syndrome","norm":"krause kivlin syndrome","kind":"name"}
+{"problem_id":"P170893","alias":"PHA type 1","norm":"pha type 1","kind":"name"}
+{"problem_id":"P170897","alias":"reticular pigment anomaly of flexures","norm":"reticular pigment anomaly of flexures","kind":"name"}
 {"problem_id":"P1709","alias":"OeisA195441.conjecture","norm":"oeisa195441 conjecture","kind":"lean_name"}
+{"problem_id":"P170901","alias":"congenital disorder of glycosylation type 2b","norm":"congenital disorder of glycosylation type 2b","kind":"name"}
+{"problem_id":"P170920","alias":"Primary erythromelalgia","norm":"primary erythromelalgia","kind":"name"}
+{"problem_id":"P170930","alias":"telomeric deletion 19p","norm":"telomeric deletion 19p","kind":"name"}
+{"problem_id":"P170945","alias":"autosomal recessive spastic paraplegia type 15","norm":"autosomal recessive spastic paraplegia type 15","kind":"name"}
+{"problem_id":"P170951","alias":"distal arthrogryposis type 6","norm":"distal arthrogryposis type 6","kind":"name"}
+{"problem_id":"P170952","alias":"autosomal recessive spinocerebellar ataxia 2","norm":"autosomal recessive spinocerebellar ataxia 2","kind":"name"}
+{"problem_id":"P170953","alias":"Benign paroxysmal tonic upgaze of childhood with ataxia","norm":"benign paroxysmal tonic upgaze of childhood with ataxia","kind":"name"}
+{"problem_id":"P170955","alias":"Baller-Gerold syndrome","norm":"baller gerold syndrome","kind":"name"}
+{"problem_id":"P170961","alias":"retinopathy, Burgess-Black type","norm":"retinopathy burgess black type","kind":"name"}
+{"problem_id":"P170962","alias":"SERKAL syndrome","norm":"serkal syndrome","kind":"name"}
+{"problem_id":"P170965","alias":"Hardikar syndrome","norm":"hardikar syndrome","kind":"name"}
+{"problem_id":"P170976","alias":"Dermatoosteolysis, Kirghizian type","norm":"dermatoosteolysis kirghizian type","kind":"name"}
+{"problem_id":"P170981","alias":"distal trisomy 19q","norm":"distal trisomy 19q","kind":"name"}
+{"problem_id":"P170987","alias":"acrofacial dysostosis Rodriguez type","norm":"acrofacial dysostosis rodriguez type","kind":"name"}
+{"problem_id":"P170991","alias":"Ehlers-Danlos syndrome type 7C","norm":"ehlers danlos syndrome type 7c","kind":"name"}
+{"problem_id":"P170997","alias":"Hereditary gingival fibromatosis","norm":"hereditary gingival fibromatosis","kind":"name"}
 {"problem_id":"P17100","alias":"HIP 89583 b","norm":"hip 89583 b","kind":"name"}
+{"problem_id":"P171006","alias":"intellectual disability-epilepsy-bulbous nose syndrome","norm":"intellectual disability epilepsy bulbous nose syndrome","kind":"name"}
+{"problem_id":"P171007","alias":"Diaphragmatic defect-limb deficiency-skull defect syndrome","norm":"diaphragmatic defect limb deficiency skull defect syndrome","kind":"name"}
 {"problem_id":"P17102","alias":"HD 202206 c","norm":"hd 202206 c","kind":"name"}
+{"problem_id":"P171025","alias":"Autosomal dominant secondary erythrocytosis","norm":"autosomal dominant secondary erythrocytosis","kind":"name"}
+{"problem_id":"P171038","alias":"limb-girdle muscular dystrophy due to dysferlin deficiency","norm":"limb girdle muscular dystrophy due to dysferlin deficiency","kind":"name"}
 {"problem_id":"P17104","alias":"TIC 318707987 e","norm":"tic 318707987 e","kind":"name"}
+{"problem_id":"P171042","alias":"microphthalmia, syndromic 2","norm":"microphthalmia syndromic 2","kind":"name"}
+{"problem_id":"P171045","alias":"muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type A, 4","norm":"muscular dystrophy dystroglycanopathy congenital with brain and eye anomalies type a 4","kind":"name"}
+{"problem_id":"P171048","alias":"Osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome","norm":"osteogenesis imperfecta retinopathy seizures intellectual disability syndrome","kind":"name"}
+{"problem_id":"P171053","alias":"Short stature-valvular heart disease-characteristic facies syndrome","norm":"short stature valvular heart disease characteristic facies syndrome","kind":"name"}
+{"problem_id":"P171054","alias":"BMRS type V","norm":"bmrs type v","kind":"name"}
+{"problem_id":"P171058","alias":"pseudopapilledema-blepharophimosis-hand anomalies syndrome","norm":"pseudopapilledema blepharophimosis hand anomalies syndrome","kind":"name"}
+{"problem_id":"P171065","alias":"short stature-Pierre Robin sequence-cleft mandible-hand anomalies clubfoot syndrome","norm":"short stature pierre robin sequence cleft mandible hand anomalies clubfoot syndrome","kind":"name"}
+{"problem_id":"P171070","alias":"Dehydrated hereditary stomatocytosis","norm":"dehydrated hereditary stomatocytosis","kind":"name"}
+{"problem_id":"P171070","alias":"hereditary xerocytosis","norm":"hereditary xerocytosis","kind":"name"}
+{"problem_id":"P171073","alias":"T-cell immunodeficiency due to RHOH deficiency","norm":"t cell immunodeficiency due to rhoh deficiency","kind":"name"}
+{"problem_id":"P171080","alias":"congenital cataract-progressive muscular hypotonia-deafness-developmental delay syndrome","norm":"congenital cataract progressive muscular hypotonia deafness developmental delay syndrome","kind":"name"}
+{"problem_id":"P171082","alias":"De Vaal disease","norm":"de vaal disease","kind":"name"}
+{"problem_id":"P171087","alias":"limb-girdle muscular dystrophy due to FKRP deficiency","norm":"limb girdle muscular dystrophy due to fkrp deficiency","kind":"name"}
+{"problem_id":"P171093","alias":"infantile neuroaxonal dystrophy","norm":"infantile neuroaxonal dystrophy","kind":"name"}
+{"problem_id":"P171093","alias":"neurodegeneration with brain iron accumulation 2A","norm":"neurodegeneration with brain iron accumulation 2a","kind":"name"}
+{"problem_id":"P171096","alias":"CDG syndrome type IIm","norm":"cdg syndrome type iim","kind":"name"}
+{"problem_id":"P171112","alias":"CIDEC-related familial partial lipodystrophy","norm":"cidec related familial partial lipodystrophy","kind":"name"}
+{"problem_id":"P171117","alias":"46,XX ovarian dysgenesis-short stature syndrome","norm":"46 xx ovarian dysgenesis short stature syndrome","kind":"name"}
+{"problem_id":"P171118","alias":"Cerebellofaciodental syndrome","norm":"cerebellofaciodental syndrome","kind":"name"}
+{"problem_id":"P171128","alias":"Microcephaly-congenital cataract-psoriasiform dermatitis syndrome","norm":"microcephaly congenital cataract psoriasiform dermatitis syndrome","kind":"name"}
+{"problem_id":"P171140","alias":"mitochondrial myopathy, encephalopathy, lactic acidosis and stroke-like episodes","norm":"mitochondrial myopathy encephalopathy lactic acidosis and stroke like episodes","kind":"name"}
+{"problem_id":"P171144","alias":"NLRC4-related familial cold autoinflammatory syndrome","norm":"nlrc4 related familial cold autoinflammatory syndrome","kind":"name"}
+{"problem_id":"P171145","alias":"Myxoma with fibrous dysplasia","norm":"myxoma with fibrous dysplasia","kind":"name"}
+{"problem_id":"P171150","alias":"Iniencephaly","norm":"iniencephaly","kind":"name"}
+{"problem_id":"P171155","alias":"Saccular limited dorsal myeloschisis","norm":"saccular limited dorsal myeloschisis","kind":"name"}
+{"problem_id":"P171161","alias":"Carvajal syndrome","norm":"carvajal syndrome","kind":"name"}
+{"problem_id":"P171165","alias":"yellow nail syndrome","norm":"yellow nail syndrome","kind":"name"}
+{"problem_id":"P171169","alias":"Costeff syndrome","norm":"costeff syndrome","kind":"name"}
+{"problem_id":"P171176","alias":"Hypohidrotic ectodermal dysplasia-immunodeficiency-osteopetrosis-lymphedema syndrome","norm":"hypohidrotic ectodermal dysplasia immunodeficiency osteopetrosis lymphedema syndrome","kind":"name"}
+{"problem_id":"P171189","alias":"Low oxygen affinity hemoglobin disease","norm":"low oxygen affinity hemoglobin disease","kind":"name"}
+{"problem_id":"P171201","alias":"PNP deficiency","norm":"pnp deficiency","kind":"name"}
+{"problem_id":"P171209","alias":"CDG syndrome type Id","norm":"cdg syndrome type id","kind":"name"}
 {"problem_id":"P17122","alias":"TIC 35021200 b","norm":"tic 35021200 b","kind":"name"}
+{"problem_id":"P171220","alias":"KDM5C-related syndromic X-linked intellectual disability","norm":"kdm5c related syndromic x linked intellectual disability","kind":"name"}
+{"problem_id":"P171229","alias":"CAH due to 17-alpha-hydroxylase deficiency","norm":"cah due to 17 alpha hydroxylase deficiency","kind":"name"}
+{"problem_id":"P171236","alias":"preaxial polydactyly type 3","norm":"preaxial polydactyly type 3","kind":"name"}
+{"problem_id":"P171245","alias":"combined pituitary hormone deficiencies, genetic form","norm":"combined pituitary hormone deficiencies genetic form","kind":"name"}
+{"problem_id":"P171246","alias":"Hajdu-Cheney syndrome","norm":"hajdu cheney syndrome","kind":"name"}
+{"problem_id":"P171248","alias":"distal trisomy 10q","norm":"distal trisomy 10q","kind":"name"}
 {"problem_id":"P17126","alias":"TIC 125060509 c","norm":"tic 125060509 c","kind":"name"}
+{"problem_id":"P171270","alias":"Aplasia cutis congenita-intestinal lymphangiectasia syndrome","norm":"aplasia cutis congenita intestinal lymphangiectasia syndrome","kind":"name"}
+{"problem_id":"P171272","alias":"progressive pseudorheumatoid arthropathy of childhood","norm":"progressive pseudorheumatoid arthropathy of childhood","kind":"name"}
+{"problem_id":"P171274","alias":"Banki syndrome","norm":"banki syndrome","kind":"name"}
+{"problem_id":"P171282","alias":"Charcot-Marie-Tooth disease type 4J","norm":"charcot marie tooth disease type 4j","kind":"name"}
+{"problem_id":"P171294","alias":"13q32 deletion","norm":"13q32 deletion","kind":"name"}
+{"problem_id":"P171306","alias":"macrothrombocytopenia and granulocyte inclusions with or without nephritis or sensorineural hearing loss","norm":"macrothrombocytopenia and granulocyte inclusions with or without nephritis or sensorineural hearing loss","kind":"name"}
+{"problem_id":"P171325","alias":"Red palms disease","norm":"red palms disease","kind":"name"}
+{"problem_id":"P171329","alias":"short stature-facial and skeletal anomalies-intellectual disability-macrodontia syndrome","norm":"short stature facial and skeletal anomalies intellectual disability macrodontia syndrome","kind":"name"}
+{"problem_id":"P171332","alias":"Dyschromatosis universalis hereditaria","norm":"dyschromatosis universalis hereditaria","kind":"name"}
+{"problem_id":"P171337","alias":"7q31 microdeletion syndrome","norm":"7q31 microdeletion syndrome","kind":"name"}
+{"problem_id":"P171340","alias":"mitochondrial proton-transporting ATP synthase complex deficiency","norm":"mitochondrial proton transporting atp synthase complex deficiency","kind":"name"}
+{"problem_id":"P171342","alias":"Cystic fibrosis-gastritis-megaloblastic anemia syndrome","norm":"cystic fibrosis gastritis megaloblastic anemia syndrome","kind":"name"}
+{"problem_id":"P171343","alias":"Methylmalonic acidemia with homocystinuria","norm":"methylmalonic acidemia with homocystinuria","kind":"name"}
+{"problem_id":"P171346","alias":"chromosome 17q12 duplication syndrome","norm":"chromosome 17q12 duplication syndrome","kind":"name"}
+{"problem_id":"P171350","alias":"inverted smile-neurogenic bladder syndrome","norm":"inverted smile neurogenic bladder syndrome","kind":"name"}
+{"problem_id":"P171362","alias":"Cardiocranial syndrome, Pfeiffer type","norm":"cardiocranial syndrome pfeiffer type","kind":"name"}
+{"problem_id":"P171363","alias":"Pili torti","norm":"pili torti","kind":"name"}
+{"problem_id":"P171371","alias":"hypercalcemia, infantile","norm":"hypercalcemia infantile","kind":"name"}
+{"problem_id":"P171376","alias":"Leukoencephalopathy-thalamus and brainstem anomalies-high lactate syndrome","norm":"leukoencephalopathy thalamus and brainstem anomalies high lactate syndrome","kind":"name"}
 {"problem_id":"P17138","alias":"K2-402 b","norm":"k2 402 b","kind":"name"}
+{"problem_id":"P171382","alias":"autosomal recessive myogenic AMC","norm":"autosomal recessive myogenic amc","kind":"name"}
+{"problem_id":"P171396","alias":"Lepore-beta-thalassemia syndrome","norm":"lepore beta thalassemia syndrome","kind":"name"}
+{"problem_id":"P171408","alias":"McDuffie syndrome","norm":"mcduffie syndrome","kind":"name"}
+{"problem_id":"P171428","alias":"Neonatal encephalomyopathy-cardiomyopathy-respiratory distress syndrome","norm":"neonatal encephalomyopathy cardiomyopathy respiratory distress syndrome","kind":"name"}
+{"problem_id":"P171435","alias":"TJP2 deficit","norm":"tjp2 deficit","kind":"name"}
+{"problem_id":"P171436","alias":"plantar lipomatosis-facial dysmorphism-developmental delay syndrome","norm":"plantar lipomatosis facial dysmorphism developmental delay syndrome","kind":"name"}
+{"problem_id":"P171436","alias":"plantar lipomatosis-unusual facies-developmental delay syndrome","norm":"plantar lipomatosis unusual facies developmental delay syndrome","kind":"name"}
+{"problem_id":"P171443","alias":"otulin-related autoinflammatory syndrome","norm":"otulin related autoinflammatory syndrome","kind":"name"}
+{"problem_id":"P171449","alias":"MYSM1 deficiency","norm":"mysm1 deficiency","kind":"name"}
+{"problem_id":"P171457","alias":"Primary hypomagnesemia-refractory seizures-intellectual disability syndrome","norm":"primary hypomagnesemia refractory seizures intellectual disability syndrome","kind":"name"}
+{"problem_id":"P171458","alias":"arthrogryposis, cleft palate, craniosynostosis, and impaired intellectual development","norm":"arthrogryposis cleft palate craniosynostosis and impaired intellectual development","kind":"name"}
+{"problem_id":"P171460","alias":"multiple mitochondrial dysfunctions syndrome 6","norm":"multiple mitochondrial dysfunctions syndrome 6","kind":"name"}
+{"problem_id":"P171460","alias":"Multiple mitochondrial dysfunctions syndrome type 6","norm":"multiple mitochondrial dysfunctions syndrome type 6","kind":"name"}
 {"problem_id":"P17148","alias":"Kepler-1022 b","norm":"kepler 1022 b","kind":"name"}
+{"problem_id":"P171488","alias":"Spinal muscular atrophy-Dandy-Walker malformation-cataracts syndrome","norm":"spinal muscular atrophy dandy walker malformation cataracts syndrome","kind":"name"}
+{"problem_id":"P171489","alias":"areolar atrophy of the macula","norm":"areolar atrophy of the macula","kind":"name"}
+{"problem_id":"P171492","alias":"Trichorhinophalangeal syndrome type 1","norm":"trichorhinophalangeal syndrome type 1","kind":"name"}
+{"problem_id":"P171495","alias":"folliculitis ulerythematosa reticulate","norm":"folliculitis ulerythematosa reticulate","kind":"name"}
+{"problem_id":"P171499","alias":"congenital non-bullous ichthyosiform erythroderma","norm":"congenital non bullous ichthyosiform erythroderma","kind":"name"}
+{"problem_id":"P171505","alias":"Encephalopathy due to sulfite oxidase deficiency","norm":"encephalopathy due to sulfite oxidase deficiency","kind":"name"}
+{"problem_id":"P171526","alias":"Beemer-Langer syndrome","norm":"beemer langer syndrome","kind":"name"}
+{"problem_id":"P171531","alias":"Familial paroxysmal ataxia","norm":"familial paroxysmal ataxia","kind":"name"}
+{"problem_id":"P171532","alias":"hereditary sensory and autonomic neuropathy type II","norm":"hereditary sensory and autonomic neuropathy type ii","kind":"name"}
+{"problem_id":"P171537","alias":"butterfly-shaped pattern dystrophy","norm":"butterfly shaped pattern dystrophy","kind":"name"}
+{"problem_id":"P171537","alias":"butterfly-shaped pigmentary macular dystrophy","norm":"butterfly shaped pigmentary macular dystrophy","kind":"name"}
+{"problem_id":"P171543","alias":"intellectual disability associated with fragile site FRAXE","norm":"intellectual disability associated with fragile site fraxe","kind":"name"}
+{"problem_id":"P171544","alias":"Autosomal recessive spastic paraplegia type 20","norm":"autosomal recessive spastic paraplegia type 20","kind":"name"}
+{"problem_id":"P171556","alias":"digital anomalies with short palpebral fissures and atresia of esophagus or duodenum","norm":"digital anomalies with short palpebral fissures and atresia of esophagus or duodenum","kind":"name"}
 {"problem_id":"P17157","alias":"Kepler-1127 b","norm":"kepler 1127 b","kind":"name"}
+{"problem_id":"P171571","alias":"Leichtman-Wood-Rohn syndrome","norm":"leichtman wood rohn syndrome","kind":"name"}
+{"problem_id":"P171573","alias":"Cardiac conduction disease-dilated cardiomyopathy-brachydactyly syndrome","norm":"cardiac conduction disease dilated cardiomyopathy brachydactyly syndrome","kind":"name"}
+{"problem_id":"P171574","alias":"immunodeficiency due to C1, C4, or C2 component complement deficiency","norm":"immunodeficiency due to c1 c4 or c2 component complement deficiency","kind":"name"}
+{"problem_id":"P171576","alias":"Non-distal duplication 10q syndrome","norm":"non distal duplication 10q syndrome","kind":"name"}
 {"problem_id":"P17158","alias":"TIC 159226202 b","norm":"tic 159226202 b","kind":"name"}
 {"problem_id":"P17159","alias":"Kepler-1152 b","norm":"kepler 1152 b","kind":"name"}
+{"problem_id":"P171590","alias":"spinocerebellar ataxia and erythrokeratodermia","norm":"spinocerebellar ataxia and erythrokeratodermia","kind":"name"}
 {"problem_id":"P1716","alias":"OeisA210186.conjecture_2","norm":"oeisa210186 conjecture 2","kind":"lean_name"}
+{"problem_id":"P171604","alias":"Combined immunodeficiency due to DOCK8 deficiency","norm":"combined immunodeficiency due to dock8 deficiency","kind":"name"}
+{"problem_id":"P171606","alias":"familial hypertryptophanemia","norm":"familial hypertryptophanemia","kind":"name"}
+{"problem_id":"P171618","alias":"Congenital macroglossia","norm":"congenital macroglossia","kind":"name"}
+{"problem_id":"P171622","alias":"megalencephalic leukodystrophy","norm":"megalencephalic leukodystrophy","kind":"name"}
+{"problem_id":"P171631","alias":"UPD(X)pat","norm":"upd x pat","kind":"name"}
+{"problem_id":"P171633","alias":"acral PSS","norm":"acral pss","kind":"name"}
+{"problem_id":"P171646","alias":"Recessive intellectual disability-motor dysfunction-multiple joint contractures syndrome","norm":"recessive intellectual disability motor dysfunction multiple joint contractures syndrome","kind":"name"}
+{"problem_id":"P171649","alias":"neonatal MFS","norm":"neonatal mfs","kind":"name"}
+{"problem_id":"P171658","alias":"congenital elbow dislocation","norm":"congenital elbow dislocation","kind":"name"}
+{"problem_id":"P171663","alias":"familial primary hypomagnesemia with hypercalciuria and nephrocalcinosis","norm":"familial primary hypomagnesemia with hypercalciuria and nephrocalcinosis","kind":"name"}
+{"problem_id":"P171668","alias":"Combined oxidative phosphorylation defect type 14","norm":"combined oxidative phosphorylation defect type 14","kind":"name"}
+{"problem_id":"P171683","alias":"long eyelashes-intellectual disability syndrome","norm":"long eyelashes intellectual disability syndrome","kind":"name"}
+{"problem_id":"P171685","alias":"limb-girdle muscular dystrophy due to telethonin deficiency","norm":"limb girdle muscular dystrophy due to telethonin deficiency","kind":"name"}
+{"problem_id":"P171686","alias":"Wildervanck syndrome","norm":"wildervanck syndrome","kind":"name"}
+{"problem_id":"P171687","alias":"X-linked chondrodysplasia punctata 2","norm":"x linked chondrodysplasia punctata 2","kind":"name"}
+{"problem_id":"P171690","alias":"Mitochondrial DNA depletion syndrome, encephalomyopathic form with variable craniofacial anomalies","norm":"mitochondrial dna depletion syndrome encephalomyopathic form with variable craniofacial anomalies","kind":"name"}
+{"problem_id":"P171690","alias":"mtDNA depletion syndrome, encephalomyopathic form with variable craniofacial anomalies","norm":"mtdna depletion syndrome encephalomyopathic form with variable craniofacial anomalies","kind":"name"}
+{"problem_id":"P171691","alias":"Diffuse palmoplantar keratoderma with painful fissures","norm":"diffuse palmoplantar keratoderma with painful fissures","kind":"name"}
+{"problem_id":"P171692","alias":"Spondyloepimetaphyseal dysplasia, Isidor-Toutain type","norm":"spondyloepimetaphyseal dysplasia isidor toutain type","kind":"name"}
+{"problem_id":"P171697","alias":"Griscelli-Pruniéras syndrome","norm":"griscelli prunieras syndrome","kind":"name"}
+{"problem_id":"P171701","alias":"Autosomal recessive spastic paraplegia type 59","norm":"autosomal recessive spastic paraplegia type 59","kind":"name"}
+{"problem_id":"P171707","alias":"progressive myoclonus epilepsy type 8","norm":"progressive myoclonus epilepsy type 8","kind":"name"}
+{"problem_id":"P171708","alias":"STING-associated vasculopathy with onset in infancy","norm":"sting associated vasculopathy with onset in infancy","kind":"name"}
+{"problem_id":"P171719","alias":"7q36.3 microduplication syndrome","norm":"7q36 3 microduplication syndrome","kind":"name"}
+{"problem_id":"P171722","alias":"autosomal dominant Charcot-Marie-Tooth disease type 2 due to MORC2 mutation","norm":"autosomal dominant charcot marie tooth disease type 2 due to morc2 mutation","kind":"name"}
+{"problem_id":"P171730","alias":"Early-onset epilepsy-intellectual disability-brain anomalies syndrome","norm":"early onset epilepsy intellectual disability brain anomalies syndrome","kind":"name"}
+{"problem_id":"P171731","alias":"PPK mutilans and deafness","norm":"ppk mutilans and deafness","kind":"name"}
+{"problem_id":"P171734","alias":"MEPAN syndrome","norm":"mepan syndrome","kind":"name"}
+{"problem_id":"P171739","alias":"glycosylphosphatidylinositol biosynthesis defect 15","norm":"glycosylphosphatidylinositol biosynthesis defect 15","kind":"name"}
+{"problem_id":"P171743","alias":"microdeletion 22q11.2","norm":"microdeletion 22q11 2","kind":"name"}
+{"problem_id":"P171743","alias":"monosomy 22q11","norm":"monosomy 22q11","kind":"name"}
 {"problem_id":"P17175","alias":"Kepler-1400 b","norm":"kepler 1400 b","kind":"name"}
+{"problem_id":"P171776","alias":"Combined immunodeficiency due to dimerization defective IKAROS mutation","norm":"combined immunodeficiency due to dimerization defective ikaros mutation","kind":"name"}
+{"problem_id":"P171796","alias":"Pseudoachondroplasia","norm":"pseudoachondroplasia","kind":"name"}
+{"problem_id":"P171796","alias":"pseudoachondroplastic dysplasia","norm":"pseudoachondroplastic dysplasia","kind":"name"}
+{"problem_id":"P171800","alias":"Pycnodysostosis","norm":"pycnodysostosis","kind":"name"}
+{"problem_id":"P171819","alias":"CAH due to 11-beta-hydroxylase deficiency","norm":"cah due to 11 beta hydroxylase deficiency","kind":"name"}
+{"problem_id":"P171830","alias":"telomeric duplication 16q","norm":"telomeric duplication 16q","kind":"name"}
+{"problem_id":"P171844","alias":"Alopecia-contractures-dwarfism-intellectual disability syndrome","norm":"alopecia contractures dwarfism intellectual disability syndrome","kind":"name"}
+{"problem_id":"P171849","alias":"Teebi-Kaurah syndrome","norm":"teebi kaurah syndrome","kind":"name"}
+{"problem_id":"P171850","alias":"Anophthalmia-megalocornea-cardiopathy-skeletal anomalies syndrome","norm":"anophthalmia megalocornea cardiopathy skeletal anomalies syndrome","kind":"name"}
+{"problem_id":"P171851","alias":"microphthalmia with facial clefting","norm":"microphthalmia with facial clefting","kind":"name"}
+{"problem_id":"P171854","alias":"congenital hypotransferrinemia","norm":"congenital hypotransferrinemia","kind":"name"}
+{"problem_id":"P171871","alias":"r(8) syndrome","norm":"r 8 syndrome","kind":"name"}
+{"problem_id":"P171872","alias":"IOMID syndrome","norm":"iomid syndrome","kind":"name"}
+{"problem_id":"P171887","alias":"Non-distal duplication 13q syndrome","norm":"non distal duplication 13q syndrome","kind":"name"}
 {"problem_id":"P17189","alias":"TIC 159646633 b","norm":"tic 159646633 b","kind":"name"}
+{"problem_id":"P171902","alias":"Extrasystoles-short stature-hyperpigmentation-microcephaly syndrome","norm":"extrasystoles short stature hyperpigmentation microcephaly syndrome","kind":"name"}
+{"problem_id":"P171906","alias":"Chang-Davidson-Carlson syndrome","norm":"chang davidson carlson syndrome","kind":"name"}
+{"problem_id":"P171906","alias":"Hypogonadotropic hypogonadism-retinitis pigmentosa syndrome","norm":"hypogonadotropic hypogonadism retinitis pigmentosa syndrome","kind":"name"}
+{"problem_id":"P171908","alias":"Goldblatt-Wallis syndrome","norm":"goldblatt wallis syndrome","kind":"name"}
+{"problem_id":"P171921","alias":"Hypohidrotic ectodermal dysplasia","norm":"hypohidrotic ectodermal dysplasia","kind":"name"}
+{"problem_id":"P171928","alias":"chromosome 1q21.1 deletion syndrome","norm":"chromosome 1q21 1 deletion syndrome","kind":"name"}
+{"problem_id":"P171933","alias":"maternally-inherited Leigh disease","norm":"maternally inherited leigh disease","kind":"name"}
+{"problem_id":"P171933","alias":"maternally-inherited Leigh syndrome","norm":"maternally inherited leigh syndrome","kind":"name"}
+{"problem_id":"P171936","alias":"linear nevus sebaceous syndrome","norm":"linear nevus sebaceous syndrome","kind":"name"}
+{"problem_id":"P171941","alias":"methylmalonyl-Coenzyme A mutase deficiency","norm":"methylmalonyl coenzyme a mutase deficiency","kind":"name"}
+{"problem_id":"P171942","alias":"oculodentoosseous dysplasia","norm":"oculodentoosseous dysplasia","kind":"name"}
+{"problem_id":"P171952","alias":"Pierre Robin syndrome-congenital heart defect-talipes syndrome","norm":"pierre robin syndrome congenital heart defect talipes syndrome","kind":"name"}
+{"problem_id":"P171955","alias":"distal dup(X)q(28)","norm":"distal dup x q 28","kind":"name"}
+{"problem_id":"P171960","alias":"Absent thumb-short stature-immunodeficiency syndrome","norm":"absent thumb short stature immunodeficiency syndrome","kind":"name"}
+{"problem_id":"P171981","alias":"hereditary thrombocytosis with transverse limb defect","norm":"hereditary thrombocytosis with transverse limb defect","kind":"name"}
+{"problem_id":"P171990","alias":"phalangeal osteolysis","norm":"phalangeal osteolysis","kind":"name"}
 {"problem_id":"P1720","alias":"OeisA212496.conjecture_6","norm":"oeisa212496 conjecture 6","kind":"lean_name"}
+{"problem_id":"P172000","alias":"Glycogen storage disease due to liver glycogen phosphorylase deficiency","norm":"glycogen storage disease due to liver glycogen phosphorylase deficiency","kind":"name"}
+{"problem_id":"P172013","alias":"glucocorticoid-remediable aldosteronism","norm":"glucocorticoid remediable aldosteronism","kind":"name"}
+{"problem_id":"P172026","alias":"Miyoshi myopathy","norm":"miyoshi myopathy","kind":"name"}
+{"problem_id":"P172029","alias":"Tubulinopathy-associated dysgyria","norm":"tubulinopathy associated dysgyria","kind":"name"}
+{"problem_id":"P172030","alias":"Microcephalic cortical malformations-short stature due to RTTN deficiency","norm":"microcephalic cortical malformations short stature due to rttn deficiency","kind":"name"}
+{"problem_id":"P172033","alias":"intellectual disability, X-linked 49","norm":"intellectual disability x linked 49","kind":"name"}
+{"problem_id":"P172044","alias":"Lowe disease","norm":"lowe disease","kind":"name"}
 {"problem_id":"P17205","alias":"TIC 158494327 c","norm":"tic 158494327 c","kind":"name"}
+{"problem_id":"P172067","alias":"cerebellar ataxia, brain abnormalities, and cardiac conduction defects","norm":"cerebellar ataxia brain abnormalities and cardiac conduction defects","kind":"name"}
+{"problem_id":"P172071","alias":"Intramedullary non-dysraphic spinal cord lipoma","norm":"intramedullary non dysraphic spinal cord lipoma","kind":"name"}
+{"problem_id":"P172076","alias":"Early-onset immune dysregulation due to DOCK11 complete deficiency","norm":"early onset immune dysregulation due to dock11 complete deficiency","kind":"name"}
+{"problem_id":"P172085","alias":"RNASEH2B-related hereditary spastic paraplegia","norm":"rnaseh2b related hereditary spastic paraplegia","kind":"name"}
+{"problem_id":"P172090","alias":"Immunodeficiency due to selective anti-polysaccharide antibody deficiency","norm":"immunodeficiency due to selective anti polysaccharide antibody deficiency","kind":"name"}
+{"problem_id":"P172095","alias":"Developmental delay-cervical spine anomalies-facial dysmorphism-intellectual disability syndrome","norm":"developmental delay cervical spine anomalies facial dysmorphism intellectual disability syndrome","kind":"name"}
+{"problem_id":"P172096","alias":"platelet alpha-granule deficiency","norm":"platelet alpha granule deficiency","kind":"name"}
 {"problem_id":"P1721","alias":"OeisA212844.conjecture","norm":"oeisa212844 conjecture","kind":"lean_name"}
+{"problem_id":"P172101","alias":"Osteosclerosis-ichthyosis-premature ovarian failure syndrome","norm":"osteosclerosis ichthyosis premature ovarian failure syndrome","kind":"name"}
+{"problem_id":"P172117","alias":"pulmonic stenosis-brachytelephalangism-calcification of cartilages syndrome","norm":"pulmonic stenosis brachytelephalangism calcification of cartilages syndrome","kind":"name"}
+{"problem_id":"P172126","alias":"Familial exudative vitreoretinopathy","norm":"familial exudative vitreoretinopathy","kind":"name"}
+{"problem_id":"P172129","alias":"congenital Claude-Bernard-Horner syndrome","norm":"congenital claude bernard horner syndrome","kind":"name"}
 {"problem_id":"P17213","alias":"Kepler-207 c","norm":"kepler 207 c","kind":"name"}
+{"problem_id":"P172138","alias":"dup(7)(q11.23)","norm":"dup 7 q11 23","kind":"name"}
+{"problem_id":"P172139","alias":"distal monosomy 12q","norm":"distal monosomy 12q","kind":"name"}
+{"problem_id":"P172146","alias":"neutral lipid storage disease with myopathy without ichthyosis","norm":"neutral lipid storage disease with myopathy without ichthyosis","kind":"name"}
+{"problem_id":"P172148","alias":"spastic paraparesis type 2","norm":"spastic paraparesis type 2","kind":"name"}
+{"problem_id":"P172157","alias":"semantic variant PPA","norm":"semantic variant ppa","kind":"name"}
+{"problem_id":"P172161","alias":"Rare non-syndromic intellectual disability","norm":"rare non syndromic intellectual disability","kind":"name"}
+{"problem_id":"P172166","alias":"salt-losing tubular disorder, Henle's loop type","norm":"salt losing tubular disorder henle s loop type","kind":"name"}
+{"problem_id":"P172172","alias":"Brachydactyly-nystagmus-cerebellar ataxia syndrome","norm":"brachydactyly nystagmus cerebellar ataxia syndrome","kind":"name"}
+{"problem_id":"P172173","alias":"Blepharophimosis-ptosis-epicanthus inversus syndrome","norm":"blepharophimosis ptosis epicanthus inversus syndrome","kind":"name"}
+{"problem_id":"P172180","alias":"Cataract-ataxia-deafness syndrome","norm":"cataract ataxia deafness syndrome","kind":"name"}
+{"problem_id":"P172185","alias":"RHYNS syndrome","norm":"rhyns syndrome","kind":"name"}
+{"problem_id":"P172195","alias":"neurodegeneration with brain iron accumulation type 1","norm":"neurodegeneration with brain iron accumulation type 1","kind":"name"}
 {"problem_id":"P17221","alias":"TIC 273234825 d","norm":"tic 273234825 d","kind":"name"}
+{"problem_id":"P172214","alias":"Leber miliary aneurysm","norm":"leber miliary aneurysm","kind":"name"}
+{"problem_id":"P172216","alias":"herpes simplex encephalitis","norm":"herpes simplex encephalitis","kind":"name"}
+{"problem_id":"P172223","alias":"GAPO syndrome","norm":"gapo syndrome","kind":"name"}
 {"problem_id":"P17223","alias":"TIC 121660143 e","norm":"tic 121660143 e","kind":"name"}
+{"problem_id":"P172241","alias":"Marfanoid craniosynostosis syndrome","norm":"marfanoid craniosynostosis syndrome","kind":"name"}
+{"problem_id":"P172248","alias":"X-linked intellectual disability-microcephaly-cortical malformation-thin habitus syndrome","norm":"x linked intellectual disability microcephaly cortical malformation thin habitus syndrome","kind":"name"}
+{"problem_id":"P172254","alias":"20q13.33 microdeletion syndrome","norm":"20q13 33 microdeletion syndrome","kind":"name"}
+{"problem_id":"P172254","alias":"monosomy 20q13.33","norm":"monosomy 20q13 33","kind":"name"}
+{"problem_id":"P172255","alias":"familial adenomatous polyposis due to 5q22.2 microdeletion","norm":"familial adenomatous polyposis due to 5q22 2 microdeletion","kind":"name"}
+{"problem_id":"P172257","alias":"Mohr syndrome","norm":"mohr syndrome","kind":"name"}
+{"problem_id":"P172259","alias":"SCID due to adenosine deaminase deficiency","norm":"scid due to adenosine deaminase deficiency","kind":"name"}
+{"problem_id":"P172261","alias":"axial osteosclerosis","norm":"axial osteosclerosis","kind":"name"}
+{"problem_id":"P172280","alias":"Pyridoxine-dependent-developmental and epileptic encephalopathy","norm":"pyridoxine dependent developmental and epileptic encephalopathy","kind":"name"}
+{"problem_id":"P172298","alias":"EPAS1-related polycythemia-pheochromocytoma/paraganglioma syndrome","norm":"epas1 related polycythemia pheochromocytoma paraganglioma syndrome","kind":"name"}
+{"problem_id":"P172306","alias":"benign recurrent polyserositis","norm":"benign recurrent polyserositis","kind":"name"}
+{"problem_id":"P172321","alias":"childhood-onset spasticity with variant non-ketotic hyperglycinemia","norm":"childhood onset spasticity with variant non ketotic hyperglycinemia","kind":"name"}
+{"problem_id":"P172323","alias":"Familial median cleft of the upper and lower lips","norm":"familial median cleft of the upper and lower lips","kind":"name"}
+{"problem_id":"P172326","alias":"X-linked scapuloperoneal muscular dystrophy","norm":"x linked scapuloperoneal muscular dystrophy","kind":"name"}
+{"problem_id":"P172326","alias":"X-linked SPMD","norm":"x linked spmd","kind":"name"}
+{"problem_id":"P172337","alias":"VPS11-related autosomal recessive hypomyelinating leukodystrophy","norm":"vps11 related autosomal recessive hypomyelinating leukodystrophy","kind":"name"}
+{"problem_id":"P172345","alias":"Overgrowth-metaphyseal undermodeling-spondylar dysplasia syndrome","norm":"overgrowth metaphyseal undermodeling spondylar dysplasia syndrome","kind":"name"}
+{"problem_id":"P172362","alias":"Fukuhara syndrome","norm":"fukuhara syndrome","kind":"name"}
 {"problem_id":"P17237","alias":"Kepler-442 b","norm":"kepler 442 b","kind":"name"}
+{"problem_id":"P172370","alias":"X-linked myotubular myopathy","norm":"x linked myotubular myopathy","kind":"name"}
+{"problem_id":"P172379","alias":"Spinocerebellar ataxia with axonal neuropathy type 2","norm":"spinocerebellar ataxia with axonal neuropathy type 2","kind":"name"}
+{"problem_id":"P172387","alias":"Common variable immunodeficiency phenotype due to somatic mutations","norm":"common variable immunodeficiency phenotype due to somatic mutations","kind":"name"}
+{"problem_id":"P172388","alias":"tyrosinemia type III","norm":"tyrosinemia type iii","kind":"name"}
+{"problem_id":"P172406","alias":"familial partial lipodystrophy type 1","norm":"familial partial lipodystrophy type 1","kind":"name"}
+{"problem_id":"P172407","alias":"hereditary inclusion body myopathy type 3","norm":"hereditary inclusion body myopathy type 3","kind":"name"}
+{"problem_id":"P172408","alias":"Linear and whorled nevoid hypermelanosis","norm":"linear and whorled nevoid hypermelanosis","kind":"name"}
+{"problem_id":"P172410","alias":"glycogenosis due to liver and muscle phosphorylase kinase deficiency","norm":"glycogenosis due to liver and muscle phosphorylase kinase deficiency","kind":"name"}
+{"problem_id":"P172411","alias":"Chondrodysplasia punctata, Toriello type","norm":"chondrodysplasia punctata toriello type","kind":"name"}
+{"problem_id":"P172422","alias":"myoclonic epilepsy in infancy","norm":"myoclonic epilepsy in infancy","kind":"name"}
+{"problem_id":"P172445","alias":"dystonia 18","norm":"dystonia 18","kind":"name"}
+{"problem_id":"P172445","alias":"Paroxysmal exertion-induced dyskinesia","norm":"paroxysmal exertion induced dyskinesia","kind":"name"}
+{"problem_id":"P172455","alias":"Autosomal recessive dopa-responsive dystonia","norm":"autosomal recessive dopa responsive dystonia","kind":"name"}
+{"problem_id":"P172459","alias":"arthrogryposis- oculomotor limitation-electroretinal anomalies syndrome","norm":"arthrogryposis oculomotor limitation electroretinal anomalies syndrome","kind":"name"}
+{"problem_id":"P172461","alias":"Cerebellar ataxia-hypogonadism syndrome","norm":"cerebellar ataxia hypogonadism syndrome","kind":"name"}
+{"problem_id":"P172463","alias":"giant cell chondrodysplasia","norm":"giant cell chondrodysplasia","kind":"name"}
+{"problem_id":"P172472","alias":"congenital lipomatous overgrowth-vascular malformation-epidermal nevi-skeletal anomaly syndrome","norm":"congenital lipomatous overgrowth vascular malformation epidermal nevi skeletal anomaly syndrome","kind":"name"}
+{"problem_id":"P172475","alias":"CODAS syndrome","norm":"codas syndrome","kind":"name"}
+{"problem_id":"P172484","alias":"Dihydropyrimidine dehydrogenase deficiency","norm":"dihydropyrimidine dehydrogenase deficiency","kind":"name"}
+{"problem_id":"P172498","alias":"visceral myopathy-familial external ophthalmoplegia syndrome","norm":"visceral myopathy familial external ophthalmoplegia syndrome","kind":"name"}
+{"problem_id":"P172500","alias":"Fibrochondrogenesis","norm":"fibrochondrogenesis","kind":"name"}
+{"problem_id":"P172511","alias":"Hirschsprung disease-type D brachydactyly syndrome","norm":"hirschsprung disease type d brachydactyly syndrome","kind":"name"}
+{"problem_id":"P172515","alias":"familial hypoparathyroidism","norm":"familial hypoparathyroidism","kind":"name"}
+{"problem_id":"P172516","alias":"O'Donnell-Pappas syndrome","norm":"o donnell pappas syndrome","kind":"name"}
+{"problem_id":"P172529","alias":"RI-CMT type B","norm":"ri cmt type b","kind":"name"}
+{"problem_id":"P172530","alias":"Microphthalmia-microtia-fetal akinesia syndrome","norm":"microphthalmia microtia fetal akinesia syndrome","kind":"name"}
+{"problem_id":"P172531","alias":"Del(15)(q11.2)","norm":"del 15 q11 2","kind":"name"}
+{"problem_id":"P172541","alias":"microcephalic osteodysplastic primordial dwarfism, Taybi-Linder type","norm":"microcephalic osteodysplastic primordial dwarfism taybi linder type","kind":"name"}
+{"problem_id":"P172543","alias":"Oculotrichoanal syndrome","norm":"oculotrichoanal syndrome","kind":"name"}
+{"problem_id":"P172544","alias":"Steinert myotonic dystrophy","norm":"steinert myotonic dystrophy","kind":"name"}
 {"problem_id":"P17255","alias":"Kepler-752 b","norm":"kepler 752 b","kind":"name"}
+{"problem_id":"P172556","alias":"juvenile intestinal polyposis","norm":"juvenile intestinal polyposis","kind":"name"}
 {"problem_id":"P17259","alias":"Kepler-772 b","norm":"kepler 772 b","kind":"name"}
+{"problem_id":"P172593","alias":"mtDNA deletion syndrome with progressive myopathy","norm":"mtdna deletion syndrome with progressive myopathy","kind":"name"}
+{"problem_id":"P172607","alias":"spinocerebellar ataxia, autosomal recessive 23","norm":"spinocerebellar ataxia autosomal recessive 23","kind":"name"}
 {"problem_id":"P17261","alias":"TIC 272078218 c","norm":"tic 272078218 c","kind":"name"}
+{"problem_id":"P172614","alias":"caid syndrome","norm":"caid syndrome","kind":"name"}
+{"problem_id":"P172627","alias":"galactosylceramidase deficiency","norm":"galactosylceramidase deficiency","kind":"name"}
+{"problem_id":"P172643","alias":"muscular dystrophy, limb-girdle, autosomal dominant 4","norm":"muscular dystrophy limb girdle autosomal dominant 4","kind":"name"}
+{"problem_id":"P172646","alias":"Mucopolysaccharidosis type 3","norm":"mucopolysaccharidosis type 3","kind":"name"}
+{"problem_id":"P172646","alias":"mucopolysaccharidosis type III","norm":"mucopolysaccharidosis type iii","kind":"name"}
+{"problem_id":"P172646","alias":"Sanfilippo syndrome","norm":"sanfilippo syndrome","kind":"name"}
+{"problem_id":"P172651","alias":"KLHL7-related cold-induced sweating-like syndrome","norm":"klhl7 related cold induced sweating like syndrome","kind":"name"}
+{"problem_id":"P172652","alias":"Symptomatic form of XLMTM in female carriers","norm":"symptomatic form of xlmtm in female carriers","kind":"name"}
+{"problem_id":"P172655","alias":"Familial hyperinflammatory lymphoproliferative immunodeficiency","norm":"familial hyperinflammatory lymphoproliferative immunodeficiency","kind":"name"}
 {"problem_id":"P17268","alias":"TIC 27639443 c","norm":"tic 27639443 c","kind":"name"}
+{"problem_id":"P172688","alias":"DEND syndrome","norm":"dend syndrome","kind":"name"}
+{"problem_id":"P172690","alias":"CDG syndrome type Ic","norm":"cdg syndrome type ic","kind":"name"}
+{"problem_id":"P172703","alias":"X-linked intellectual disability-hypogammaglobulinemia-progressive neurological deterioration syndrome","norm":"x linked intellectual disability hypogammaglobulinemia progressive neurological deterioration syndrome","kind":"name"}
+{"problem_id":"P172707","alias":"triosephosphate isomerase deficiency","norm":"triosephosphate isomerase deficiency","kind":"name"}
 {"problem_id":"P17271","alias":"Kepler-9 c","norm":"kepler 9 c","kind":"name"}
+{"problem_id":"P172711","alias":"Autosomal recessive ataxia, Beauce type","norm":"autosomal recessive ataxia beauce type","kind":"name"}
+{"problem_id":"P172717","alias":"ichthyosis-follicular atrophoderma-hypotrichosis-hypohidrosis syndrome","norm":"ichthyosis follicular atrophoderma hypotrichosis hypohidrosis syndrome","kind":"name"}
+{"problem_id":"P172738","alias":"Endoepithelial corneal dystrophy","norm":"endoepithelial corneal dystrophy","kind":"name"}
+{"problem_id":"P172738","alias":"Fuchs endothelial corneal dystrophy","norm":"fuchs endothelial corneal dystrophy","kind":"name"}
+{"problem_id":"P172738","alias":"late hereditary endothelial dystrophy","norm":"late hereditary endothelial dystrophy","kind":"name"}
 {"problem_id":"P17278","alias":"TIC 92226327 b","norm":"tic 92226327 b","kind":"name"}
 {"problem_id":"P17279","alias":"MOA-2010-BLG-328L b","norm":"moa 2010 blg 328l b","kind":"name"}
 {"problem_id":"P17282","alias":"OGLE-2016-BLG-0613L AB b","norm":"ogle 2016 blg 0613l ab b","kind":"name"}

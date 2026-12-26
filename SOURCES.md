@@ -747,6 +747,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
 
+## MedlinePlus
+
+- **Credit:** MedlinePlus, National Library of Medicine, with the National Institutes of Health and the Centers for Disease Control and Prevention
+- **Home:** <https://medlineplus.gov/healthtopics.html>
+- **License:** None stated. Public domain, as works of the United States government. The encyclopedia of MedlinePlus is not, and none of it is used. Checked 2026-12-26
+- **Terms:** <https://medlineplus.gov/about/using/usingcontent/>
+- **Kept here:** cause, cure, in_text, mondo, mondo_name, names, prevent, subfield, title, treat, verdict, wiped_out
+
 ## Metamath Proof Explorer
 
 - **Credit:** The contributors to set.mm, the Metamath database
@@ -897,6 +905,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. Checked 2026-12-24
 - **Terms:** <https://api.openalex.org/robots.txt>
 - **Kept here:** subjects
+
+## Orphanet
+
+- **Credit:** Orphadata, by Orphanet and INSERM. Kinds of disease: Mondo Disease Ontology. Approved medicines: openFDA and the European Medicines Agency
+- **Home:** <https://www.orpha.net/>
+- **License:** CC-BY-4.0. Names and kinds of disease also from Mondo, CC BY 4.0. Approved uses from openFDA, CC0, and from the European Medicines Agency, which allows reuse with credit. Checked 2026-12-26
+- **Terms:** <https://www.orphadata.com/legal-notice/>
+- **Kept here:** title, genes, in_text, inheritance, kinds, linked_genes, medicines, mondo, names, onset, prevalence
 
 ## Palomar Registry
 
