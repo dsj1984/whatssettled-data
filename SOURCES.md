@@ -478,6 +478,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://glottolog.org/legal>
 - **Kept here:** title, kind, languages, where, area
 
+## Grambank
+
+- **Credit:** Skirgård et al., Grambank
+- **Home:** <https://grambank.clld.org/>
+- **License:** CC-BY-4.0. Checked 2026-12-26
+- **Terms:** <https://github.com/grambank/grambank/blob/master/LICENSE>
+- **Kept here:** title, subject, question, about, answers
+
 ## Verkerk et al., a test of proposed rules of grammar
 
 - **Credit:** Verkerk et al., “Enduring constraints on grammar revealed by Bayesian spatiophylogenetic analyses”, Nature Human Behaviour, 2025
