@@ -31,6 +31,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://support.datacite.org/docs/datacite-data-file-use-policy>
 - **Kept here:** title, authors, posted, area, says
 
+## Open questions of astronomy in research papers
+
+- **Credit:** The authors of each article, who are named on its pages
+- **Home:** <https://arxiv.org/archive/astro-ph>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. A question with a quote beside it is in our words. Checked 2026-12-25
+- **Terms:** <https://info.arxiv.org/help/license/index.html>
+- **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
+
 ## The Millennium Problems for Biology
 
 - **Credit:** The Millennium Problems for Biology, by Sam Rodriques and Michaela Hinks
