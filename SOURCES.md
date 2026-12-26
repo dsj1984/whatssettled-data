@@ -850,6 +850,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://stackoverflow.com/legal/api-terms-of-use>
 - **Kept here:** title, asker, asker_url, asked, votes, areas
 
+## Medical practices that trials overturned
+
+- **Credit:** Herrera-Perez et al. (2019), eLife 8, e45183
+- **Home:** <https://doi.org/10.7554/eLife.45183>
+- **License:** CC-BY-4.0. Each page names and links the review, and names the trial. Checked 2026-12-26
+- **Terms:** <https://elifesciences.org/terms>
+- **Kept here:** title, authors, doi, finding, published, result, review, subfield, topic, trial, word
+
 ## Open questions of medicine in research papers
 
 - **Credit:** The authors of each article, who are named on its pages
@@ -1048,6 +1056,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. The 2026 Review of Particle Physics. Names, groups and ratings are stored. Checked 2026-12-24
 - **Terms:** <https://pdgapi.lbl.gov/doc/about.html>
 - **Kept here:** title, status, ascii, group, other_names
+
+## Particle measurements that do not agree
+
+- **Credit:** Particle Data Group, Review of Particle Physics (2026)
+- **Home:** <https://pdg.lbl.gov/>
+- **License:** CC-BY-4.0. Stated in the database that the Particle Data Group offers for download. Checked 2026-12-26
+- **Terms:** <https://pdg.lbl.gov/2026/api/index.html>
+- **Kept here:** title, average, edition, highest, lowest, measurements, quantity, scale, years
 
 ## PeriodO
 
