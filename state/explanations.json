@@ -890,6 +890,126 @@
     "usd": 0.072358
    },
    "submitted_at": "2026-12-25T22:47:50.702Z"
+  },
+  {
+   "id": "msgbatch_018mWM8zSBB8CoRZaip9MQ3n",
+   "reserved_usd": 6.2262596000000014,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:44:16.968Z",
+    "input_tokens": 308483,
+    "output_tokens": 44605,
+    "usd": 1.063016
+   },
+   "submitted_at": "2026-12-26T17:42:15.062Z"
+  },
+  {
+   "id": "msgbatch_018ZohETLw9kUdokrrmnKj4b",
+   "reserved_usd": 6.2751194,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:45:18.860Z",
+    "input_tokens": 304314,
+    "output_tokens": 27459,
+    "usd": 0.8832180000000001
+   },
+   "submitted_at": "2026-12-26T17:44:17.919Z"
+  },
+  {
+   "id": "msgbatch_01SthCiXpF8kxYiodve98bgx",
+   "reserved_usd": 3.5988722000000006,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:47:21.408Z",
+    "input_tokens": 194313,
+    "output_tokens": 23008,
+    "usd": 0.6187059999999999
+   },
+   "submitted_at": "2026-12-26T17:45:19.399Z"
+  },
+  {
+   "id": "msgbatch_01YLKiTEAHpWbC3vYvmAqhRB",
+   "reserved_usd": 3.119767200000001,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:49:23.787Z",
+    "input_tokens": 144158,
+    "output_tokens": 12459,
+    "usd": 0.4129060000000001
+   },
+   "submitted_at": "2026-12-26T17:47:21.917Z"
+  },
+  {
+   "id": "msgbatch_01XJViN2HBK58tH2CU5ayZp4",
+   "reserved_usd": 0.8598194000000001,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:51:26.557Z",
+    "input_tokens": 49857,
+    "output_tokens": 5535,
+    "usd": 0.155064
+   },
+   "submitted_at": "2026-12-26T17:49:24.727Z"
+  },
+  {
+   "id": "msgbatch_01UuSSnMcALb6vbUkaZQ3zqs",
+   "reserved_usd": 0.8471210000000001,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:53:29.203Z",
+    "input_tokens": 43041,
+    "output_tokens": 3593,
+    "usd": 0.122012
+   },
+   "submitted_at": "2026-12-26T17:51:27.114Z"
+  },
+  {
+   "id": "msgbatch_01625oHsCuKkXFfgPij8zHNF",
+   "reserved_usd": 0.2041666,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:55:32.069Z",
+    "input_tokens": 9072,
+    "output_tokens": 1334,
+    "usd": 0.031484
+   },
+   "submitted_at": "2026-12-26T17:53:29.959Z"
+  },
+  {
+   "id": "msgbatch_011tA85Ai4X9HFD69zZAWAzg",
+   "reserved_usd": 0.20543820000000002,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:57:34.426Z",
+    "input_tokens": 8809,
+    "output_tokens": 910,
+    "usd": 0.026718
+   },
+   "submitted_at": "2026-12-26T17:55:32.614Z"
+  },
+  {
+   "id": "msgbatch_015CqwvmpgbX5CtsE6TFTgpS",
+   "reserved_usd": 0.2085864,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T17:59:36.764Z",
+    "input_tokens": 10525,
+    "output_tokens": 966,
+    "usd": 0.03071
+   },
+   "submitted_at": "2026-12-26T17:57:34.953Z"
+  },
+  {
+   "id": "msgbatch_01Fg6wX9LV4Lf8dtjeX6wRxj",
+   "reserved_usd": 0.20539860000000001,
+   "round": "more-texts",
+   "settled": {
+    "at": "2026-12-26T18:01:39.139Z",
+    "input_tokens": 8801,
+    "output_tokens": 637,
+    "usd": 0.023972
+   },
+   "submitted_at": "2026-12-26T17:59:37.283Z"
   }
  ],
  "dropped": [
@@ -1084,6 +1204,18 @@
     "invented_application: \"The note has also been used to test code-solving computer programs.\" This reverses what the pack reports and presents the note as having a practical use as a test case for software. In the pack, Viktor Wase's 2023 study applied cipher-solving algorithms to the Dorabella Cipher to learn about the cipher. The programs' ability was shown on other ciphers as short as this one, and their failure here was taken as evidence that it is unlikely to be a monoalphabetic substitution cipher in English or Latin. The pack documents no use of the note for testing programs, and the sentence also sits badly with the kind `none_known`. Say instead that computer programs have been used to study the note."
    ],
    "usd": 0.15287399999999998
+  },
+  {
+   "at": "2026-12-26T17:53:29.204Z",
+   "based_on": [
+    "S29587.v1"
+   ],
+   "problem_id": "P25422",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "unsupported_fact: \"Its answer does not change how the instrument sorts atoms.\" Neither cited entry says this. The Wikipedia entry says only that Thomson and Aston's experiments on positively charged particles led to the mass spectrograph, and the question entry does not mention the instrument. The pack makes no statement about whether the answer to this question affects how the instrument works. Delete the sentence, or keep only the documented point that the instrument came from work on positively charged particles (canal rays)."
+   ],
+   "usd": 0.227448
   }
  ],
  "items": [],
@@ -9572,6 +9704,878 @@
    "notes": [],
    "pack_sha256": "ba3b41933a4af98b6152d66e16dae44ef293b478995cfea06d9ae0cca0ba092a",
    "usd": 0.129398
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "5b6e9ae2e65b73dcf4d7d7bbdf4d2399f535bb0eca81dfee749e4904eeea5b77",
+     "title": "Skeptical Science",
+     "url": "https://skepticalscience.com/Tuvalu-sea-level-rise.htm"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393181319",
+     "sha256": "4ce1fd464747fa5f1eeeac68c65ca9680eb0d968791c61e4d6f1bee9889af11b",
+     "title": "Wikipedia: Tuvalu",
+     "url": "https://en.wikipedia.org/wiki/Tuvalu"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392616398",
+     "sha256": "07df2760bc482af2f95e20d96046044898da6c85186c3b4fac00400887dd222c",
+     "title": "Wikipedia: Sea level rise",
+     "url": "https://en.wikipedia.org/wiki/Sea_level_rise"
+    }
+   ],
+   "explanation_id": "P128302.en.v1",
+   "notes": [],
+   "pack_sha256": "72ad4660bf16824e94fb755fdc0b8ce993b42a505d6a4f9258c71851a6847656",
+   "usd": 0.066138
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "9ced6c6696b3020dd60339168e56d83dc48a6aed9a7f1a3d212d4770f47fff09",
+     "title": "Open questions of astronomy in research papers",
+     "url": "https://doi.org/10.1038/s41467-023-36841-1"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391999761",
+     "sha256": "b46da822c6fe89bc2614fc7d05ff73eaf97f9f949ab8609759f7d9c4dab2beab",
+     "title": "Wikipedia: Neptune",
+     "url": "https://en.wikipedia.org/wiki/Neptune"
+    }
+   ],
+   "explanation_id": "P91482.en.v1",
+   "notes": [],
+   "pack_sha256": "91e6f82e2f6da1069c0ffebe8a9dff16d39ff5bf3d06205c79aa54b51f71fa10",
+   "usd": 0.053954
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "eeb1f3c10070567772c742fd8f9ad04c3638cf911019f463bea85ad120743182",
+     "title": "Open questions of the Earth and farming in articles",
+     "url": "https://doi.org/10.5194/sd-24-93-2018"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390430881",
+     "sha256": "8539ba2f56383d84036ab145170731bf86fe0350331146815e2870eaf7357b96",
+     "title": "Wikipedia: Tsunami",
+     "url": "https://en.wikipedia.org/wiki/Tsunami"
+    }
+   ],
+   "explanation_id": "P92606.en.v1",
+   "notes": [],
+   "pack_sha256": "4e0ec07433906ccc1618ef47effbe6e83b9249af0f94100a8e8c3d33560f9cdf",
+   "usd": 0.060981999999999995
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "169380ade59f246e19a6adb9f6edaefbafad7ca00d9a3720ebcdaf1da59103f7",
+     "title": "Wikipedia’s history lists",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392090803",
+     "sha256": "e9acadaa86121bf74fbe24a6cbe240e1a8d92209655cb391e05560a00a7e4a4b",
+     "title": "Wikipedia: Gospel of Matthew",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew"
+    }
+   ],
+   "explanation_id": "P65183.en.v1",
+   "notes": [],
+   "pack_sha256": "a0848505a6b62bb7ea776712dc8702060f7f83e56dbcf6e2ef1551ae332c313a",
+   "usd": 0.052444
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "2aa860ad8901491f7f668bc5ce213d929404891ba5c4eec25609044b834f2ed7",
+     "title": "Nobel Prize in Chemistry",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1906/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393212883",
+     "sha256": "80a63117c9bc40e019dbf8b20c51f316ef4ab7cbd2af10723bdd258de53b6bfb",
+     "title": "Wikipedia: Fluorine",
+     "url": "https://en.wikipedia.org/wiki/Fluorine"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392640053",
+     "sha256": "2e68362f0759e1691327e8012df56fecfb5d91c7e54561b9d65b8e3d7914da81",
+     "title": "Wikipedia: Henri Moissan",
+     "url": "https://en.wikipedia.org/wiki/Henri_Moissan"
+    }
+   ],
+   "explanation_id": "P25470.en.v1",
+   "notes": [],
+   "pack_sha256": "6d4b3987f507316e425266f4695e61e487c7cbce00a6e45e5dbcb25edc3b63b4",
+   "usd": 0.06972400000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "c7b72760547e7159a8ddb178803aa96c39bca739cffcda5377e170229b9b78eb",
+     "title": "Nobel Prize in Physics",
+     "url": "https://www.nobelprize.org/prizes/physics/1904/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1384315157",
+     "sha256": "3c516d32360e36dfc43e8b6b5517c48481af8f4bc43542895cd2b77c940f939c",
+     "title": "Wikipedia: Argon",
+     "url": "https://en.wikipedia.org/wiki/Argon"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392524267",
+     "sha256": "2e848a447259b2a449f7cd543c0904e73aad5d8729ad9da0f18530a9544a548f",
+     "title": "Wikipedia: John William Strutt, 3rd Baron Rayleigh",
+     "url": "https://en.wikipedia.org/wiki/John_William_Strutt,_3rd_Baron_Rayleigh"
+    }
+   ],
+   "explanation_id": "P25419.en.v1",
+   "notes": [],
+   "pack_sha256": "a4ffebcc30f695f37eef6e71c0aa1462f21d64e93d7c534826c495654332297c",
+   "usd": 0.072664
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "65169ed067d0a8fa77dd1cff95dbdfb5fea23fcfe9ac6313b6c642a28b0b1642",
+     "title": "Wikipedia’s history lists",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392385490",
+     "sha256": "54529fc46f73c7b98889bd18ef7ad7d003553132bc80e1f909f618442f024221",
+     "title": "Wikipedia: Gospel of Mark",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark"
+    }
+   ],
+   "explanation_id": "P65125.en.v1",
+   "notes": [
+    "reading_level: \"you find a story in Greek origin, running from the baptism of Jesus to his empty tomb\" \"A story in Greek origin\" is garbled and a reader cannot tell what it means: it could suggest that the story comes from Greece or that a Bible opened today shows Greek text. The pack says only that the Gospel \"was written in Greek\". Write something like \"a story, first written in Greek, that runs from the baptism of Jesus to his empty tomb\"."
+   ],
+   "pack_sha256": "6b86061a193e0de26c67690093cdcf76a11ba4d77e9fc1c6badc35733df03d03",
+   "usd": 0.053308
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f302c62428dac0db0d26b6973920bfd494b70b975a986100d498b10a08ba91c5",
+     "title": "Smithsonian Global Volcanism Program",
+     "url": "https://volcano.si.edu/volcano.cfm?vn=283030"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392860979",
+     "sha256": "6febbf33caa7b7a9ae881526cc4e79939b0a93dbf3754a2636bcaa89cff667d7",
+     "title": "Wikipedia: Mount Fuji",
+     "url": "https://en.wikipedia.org/wiki/Mount_Fuji"
+    }
+   ],
+   "explanation_id": "P63298.en.v1",
+   "notes": [],
+   "pack_sha256": "07d77aa97caf1b10906963e2d6861baab25e6b2fdd302e3f9e977dd6733b3f2f",
+   "usd": 0.067248
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0a75cf59277fa3f05108c7b81510c250988e405450c10fe491604ec5539a6f28",
+     "title": "Nobel Prize in Physics",
+     "url": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393019389",
+     "sha256": "ef1a6ae90138d1287fd0d7883da57a443f47deef2e177afc7c61ecad11f31457",
+     "title": "Wikipedia: Transistor",
+     "url": "https://en.wikipedia.org/wiki/Transistor"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1391056256",
+     "sha256": "4de867de7964484e3838af38cf5cf4beae101db05f0a63927cdd3d0e9a753dbb",
+     "title": "Wikipedia: History of the transistor",
+     "url": "https://en.wikipedia.org/wiki/History_of_the_transistor"
+    }
+   ],
+   "explanation_id": "P25424.en.v1",
+   "notes": [],
+   "pack_sha256": "27740380d73ce1a7eb434c3c0155a1c31f384c06180af317f76d5a8af0077d56",
+   "usd": 0.066504
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "6cd261ea894065151a831a5fe59bcbbb98ab1afa9ff8c32115f05ede5d17cbdb",
+     "title": "Nobel Prize in Chemistry",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1904/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392401792",
+     "sha256": "e10f0b5e6437f3094d0c938d8b8663c5545be48765239b9c149300d7c62f2f93",
+     "title": "Wikipedia: Noble gas",
+     "url": "https://en.wikipedia.org/wiki/Noble_gas"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1388063452",
+     "sha256": "63b32c8782ab84cead56f86d38124f592bd6038693784d10e8e5b7755ea8a032",
+     "title": "Wikipedia: William Ramsay",
+     "url": "https://en.wikipedia.org/wiki/William_Ramsay"
+    }
+   ],
+   "explanation_id": "P25482.en.v1",
+   "notes": [],
+   "pack_sha256": "a572bb489dc870a28dceece509d89898e3dbacab4f1487ee2315aead16108a08",
+   "usd": 0.066148
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "2635d53bfdf859579edec39939df1015284b05a8a2e0fc0ab6c105638f4c2f28",
+     "title": "Nobel Prize in Physics",
+     "url": "https://www.nobelprize.org/prizes/physics/1975/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391540351",
+     "sha256": "22fdfbec868a04382b8933569c7bfcfb78bf5aafe80a010172d004eb8588312d",
+     "title": "Wikipedia: Atomic nucleus",
+     "url": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1387631348",
+     "sha256": "59fd2e34fec4a6c33f1d3e4645d37d31968267d4a6558167a798e5ad4eecc9d6",
+     "title": "Wikipedia: Rutherford scattering experiments",
+     "url": "https://en.wikipedia.org/wiki/Rutherford_scattering_experiments"
+    }
+   ],
+   "explanation_id": "P25381.en.v1",
+   "notes": [],
+   "pack_sha256": "f659ecf1c3c60d0bb77559990a6c090e3916bf92e160dfec3d5f84a9ec74f55a",
+   "usd": 0.06522
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "4ce60e72e39b0bcdda8ab4aa852b24944afb28a0a3ad063fee5b0569d9b92438",
+     "title": "Open questions of astronomy in research papers",
+     "url": "https://doi.org/10.48550/arXiv.2606.13350"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390572698",
+     "sha256": "3ff6ad29f28448821ee9b2c8e50fbc810a120b88adc806916cd0b8292df6ba40",
+     "title": "Wikipedia: Titan (moon)",
+     "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+    }
+   ],
+   "explanation_id": "P91360.en.v1",
+   "notes": [],
+   "pack_sha256": "ceee69b3e6625b7cfb68bb87de500ae52eca189965916f9c756330ca9e73da0d",
+   "usd": 0.056048
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "7f88240419f5ea24521776769a965a55678f682ef3ed6a918825d685f6c30317",
+     "title": "Open questions of astronomy in research papers",
+     "url": "https://doi.org/10.48550/arXiv.2512.15976"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391722949",
+     "sha256": "de90134d0f7b8be7e6b957268416eaa7fed10c83fd439eb42275888c81857405",
+     "title": "Wikipedia: Phobos (moon)",
+     "url": "https://en.wikipedia.org/wiki/Phobos_(moon)"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386823204",
+     "sha256": "5bce2d80ad4110aa1268b8714c7bd049f04cfd9c9120d9a70ceeeaaad602709d",
+     "title": "Wikipedia: Moons of Mars",
+     "url": "https://en.wikipedia.org/wiki/Moons_of_Mars"
+    }
+   ],
+   "explanation_id": "P91633.en.v1",
+   "notes": [],
+   "pack_sha256": "20decc8fff005ef420177707df7d39391aa7c1509687a9ef3da5f46b65f3696c",
+   "usd": 0.069408
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e0efea709fb457b129ca4bdac0c5237285bb8e9d1751b000a0ce5a3a4f88de96",
+     "title": "Studies of water, materials, forensics and measurement",
+     "url": "https://doi.org/10.1371/journal.pone.0256382"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392830640",
+     "sha256": "33fa3c1d08bfee09d7aaa2ca0e3635792135aa8b33315c01190ba12be542d73f",
+     "title": "Wikipedia: Bat",
+     "url": "https://en.wikipedia.org/wiki/Bat"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1391267175",
+     "sha256": "cba99c8d0b37d2e6f67933ea644dbbf8e121a072fd37ea64982e3fd814eb8caf",
+     "title": "Wikipedia: Environmental impact of wind power",
+     "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_wind_power"
+    }
+   ],
+   "explanation_id": "P109257.en.v1",
+   "notes": [],
+   "pack_sha256": "8e7d7f9b66ddfbcd2cc535a5c29281da76120404d7a3fb46e249bdabc23c9a15",
+   "usd": 0.106464
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "4cbb9d35a2ebd375ae5b433b328c996b68b74ee2bb5aebdb58c923bad371db76",
+     "title": "Nobel Prize in Chemistry",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1911/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388383042",
+     "sha256": "e40ab6a6d3d85ae5f6b126e90015b90bda7f919d57724b322f0ae3cf4654884e",
+     "title": "Wikipedia: Radium",
+     "url": "https://en.wikipedia.org/wiki/Radium"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393371336",
+     "sha256": "9c4cf5ea827c8656e7f7846933c9c64faa1542d5f06c4666b3a450b897fb516c",
+     "title": "Wikipedia: Polonium",
+     "url": "https://en.wikipedia.org/wiki/Polonium"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1393333755",
+     "sha256": "d0dfd9b7ce67ca93cd4ea6a9c68800aeade5197aecd8964714f37bb2fa8a05b0",
+     "title": "Wikipedia: Marie Curie",
+     "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+    }
+   ],
+   "explanation_id": "P25452.en.v1",
+   "notes": [],
+   "pack_sha256": "2ace1b10ab0836ea8170856bfd77918dcf603b969162231f0be4f92a6413baed",
+   "usd": 0.127462
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ead402c4a7947ffed2de7c4c075d94873d5695bc8f6f3de53610a0bd5705517d",
+     "title": "Research needs of the US Department of Energy",
+     "url": "https://science.osti.gov/-/media/fes/pdf/workshop-reports/Hedlp_brn_workshop_report_oct_2010.pdf"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393313477",
+     "sha256": "7c5fd5ea668d73d2575aba7973989b25a777e3513927c7611a5411faf891a83c",
+     "title": "Wikipedia: Saturn",
+     "url": "https://en.wikipedia.org/wiki/Saturn"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392275269",
+     "sha256": "37de45ebeef32dfb915db475bb1087b84c466e723c4c2149f265639b068f33b3",
+     "title": "Wikipedia: Jupiter",
+     "url": "https://en.wikipedia.org/wiki/Jupiter"
+    }
+   ],
+   "explanation_id": "P90591.en.v1",
+   "notes": [],
+   "pack_sha256": "21d183d156028d906b9ae9e842c8184b659bae28d84b615c9fb03a29d9c5c6e1",
+   "usd": 0.140038
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "10c7ee3ab8bd4c6bd087d77273809caa866b6e3abceaafe38a14445653600433",
+     "title": "Wikipedia’s chemistry lists",
+     "url": "https://en.wikipedia.org/wiki/Helium"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1389311509",
+     "sha256": "1a7f6483297e94f42d682fd7d9c8ce2cd435f76f689dcb1294396a24ba391330",
+     "title": "Wikipedia: Helium",
+     "url": "https://en.wikipedia.org/wiki/Helium"
+    }
+   ],
+   "explanation_id": "P89124.en.v1",
+   "notes": [],
+   "pack_sha256": "434a2d926243ce1766ddeee703412d91d80c41de04b536c225477e618187145d",
+   "usd": 0.12187800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "8f9848cb5ecb9924655d0a783aaace0c6c36988265213b36cba09b3a2d5151a6",
+     "title": "Debates that papers call settled",
+     "url": "https://doi.org/10.3390/molecules26216618"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392830640",
+     "sha256": "33fa3c1d08bfee09d7aaa2ca0e3635792135aa8b33315c01190ba12be542d73f",
+     "title": "Wikipedia: Bat",
+     "url": "https://en.wikipedia.org/wiki/Bat"
+    }
+   ],
+   "explanation_id": "P146998.en.v1",
+   "notes": [],
+   "pack_sha256": "a6e9ebe5e8823dc99df912e3524abd62876f02bd07e41c10a28aaa1f7cd18844",
+   "usd": 0.121668
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "10dcc7edca7d996be5c1a20ec03d45f2ab7f6de0c8fb32cd25dbba12705d74ab",
+     "title": "Debates that papers call settled",
+     "url": "https://doi.org/10.3390/ma15124106"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1389475909",
+     "sha256": "5a26bffd9c5d308021a0514243eab185ee316a31068c0de4bd0ad026ff112f52",
+     "title": "Wikipedia: Uranium",
+     "url": "https://en.wikipedia.org/wiki/Uranium"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386009688",
+     "sha256": "e8a44b908821c7c244c92ecc992563814d9b9835932b8d819bf7ea82546fb4a0",
+     "title": "Wikipedia: Actinide",
+     "url": "https://en.wikipedia.org/wiki/Actinide"
+    }
+   ],
+   "explanation_id": "P147026.en.v1",
+   "notes": [],
+   "pack_sha256": "6f1a74005f99cde53fa1eeffe7ad3afc78e03c694d2f6daa979d28f9410ff9f3",
+   "usd": 0.149508
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0aaa78e0ba730509e76fdd14d21953756f90644c69f09d2e637ddc377b06f930",
+     "title": "Wikipedia’s history lists",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_John"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392074129",
+     "sha256": "7fc9e0632fe101af64ec587a5aebda1dfc96ff56d37a07b3ee9f9f9826dca05c",
+     "title": "Wikipedia: Gospel of John",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_John"
+    }
+   ],
+   "explanation_id": "P65096.en.v1",
+   "notes": [],
+   "pack_sha256": "c2a617b4559d03acf2bae579dc4ec10df1910653010fb2b2de41db879cfa44ce",
+   "usd": 0.111478
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "25079043ece215be4be5faea498d7925c4bcb6f6eee6e25efca576e00af6fa46",
+     "title": "Wikipedia’s history lists",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Luke"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392064548",
+     "sha256": "1b843f1b152cc8305fa7eca16cfc02d443dcb73b0abff7c264e66b52b69ef1ae",
+     "title": "Wikipedia: Gospel of Luke",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Luke"
+    }
+   ],
+   "explanation_id": "P65097.en.v1",
+   "notes": [],
+   "pack_sha256": "ec008444a09a801d74bfbebdb483aad628a4f40db7c21f0cc70aa6939e120a9d",
+   "usd": 0.11651399999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0d13b4b929a64691c335d926c09125e60ed8c42eb1317d6a90afced0fc669960",
+     "title": "Open questions of the humanities in research papers",
+     "url": "https://doi.org/10.1371/journal.pone.0173193"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392653578",
+     "sha256": "be0ddeb8bde20d904163b3c06439327f6e99c4d0b6f17f1a44114250f30b222b",
+     "title": "Wikipedia: Free will",
+     "url": "https://en.wikipedia.org/wiki/Free_will"
+    }
+   ],
+   "explanation_id": "P99413.en.v1",
+   "notes": [],
+   "pack_sha256": "6cae8e17a10b70650e6c151d80318a052ad2c508e8e8cd03d79b52e0c8da9ecd",
+   "usd": 0.10035
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "32c8546d2e9eccea53b18aaa544e519ff55d0b08f1d4d05caaa452e7ae7c2b60",
+     "title": "Smithsonian Global Volcanism Program",
+     "url": "https://volcano.si.edu/volcano.cfm?vn=211020"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392839546",
+     "sha256": "b276c56ca2d21489053e0efd25a73f5ebe3d3021a49d3d2a09f71531020e2452",
+     "title": "Wikipedia: Mount Vesuvius",
+     "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+    }
+   ],
+   "explanation_id": "P63551.en.v1",
+   "notes": [],
+   "pack_sha256": "54b771d92a03bc7320fd3b88f3c098d715d23ad1eb2e833f8910b6cbe4573709",
+   "usd": 0.124954
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a77b0440077575fb9a1bbb9180547d511e95fe01e8667b4d6af3d63ebfa85e92",
+     "title": "Wikipedia’s lists of unsolved problems",
+     "url": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391540351",
+     "sha256": "22fdfbec868a04382b8933569c7bfcfb78bf5aafe80a010172d004eb8588312d",
+     "title": "Wikipedia: Atomic nucleus",
+     "url": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+    }
+   ],
+   "explanation_id": "P25696.en.v1",
+   "notes": [],
+   "pack_sha256": "4e71b02b41b5e1a5fbe134b746661b6dd37c9397e14f32a7c549e39043a1a3d6",
+   "usd": 0.120816
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "6383603c0a57bca65a3c5cb9e8937156e248a8887e1da1ee595228e725b2f01e",
+     "title": "Open questions of the Earth and farming in articles",
+     "url": "https://doi.org/10.3389/feart.2013.00002"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390066015",
+     "sha256": "9eccf84dc0ec3dd24a4f17a83e968f0ba331801770b5fb51480427eb2db84287",
+     "title": "Wikipedia: Plate tectonics",
+     "url": "https://en.wikipedia.org/wiki/Plate_tectonics"
+    }
+   ],
+   "explanation_id": "P92855.en.v1",
+   "notes": [],
+   "pack_sha256": "af290733f0818d9c750e410e849e48ae08d0f0012ca4769e6c9425a311af95b8",
+   "usd": 0.11043
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ba0bb8a8eae7efa7fd77e564633276e23c449e36d10c4a9d497773dd1def12d1",
+     "title": "Wikipedia’s list of superseded theories",
+     "url": "https://en.wikipedia.org/wiki/Granite#Granitization"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392907602",
+     "sha256": "192d54bb269d2b05e8f38dd9239349ba47c3d586f831bb6902b704c0e8e6c392",
+     "title": "Wikipedia: Granite",
+     "url": "https://en.wikipedia.org/wiki/Granite"
+    }
+   ],
+   "explanation_id": "P24599.en.v1",
+   "notes": [],
+   "pack_sha256": "499b8050808911d363ae71c604ad68b0d42fc66b6439b24489161cc419b2e0db",
+   "usd": 0.122624
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "6379eddb4c8f10d028165983c7085e529da4ce2d73091c69d20b67e15bae3091",
+     "title": "World Weather Attribution",
+     "url": "https://www.worldweatherattribution.org/low-water-levels-in-panama-canal-due-to-increasing-demand-exacerbated-by-el-nino-event/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391514190",
+     "sha256": "a997d3472c3586846a5effa2ce9ca0519419d8c2dae67f558d91709c55b869cf",
+     "title": "Wikipedia: Panama Canal",
+     "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1381121971",
+     "sha256": "b4503867a24cdae158edf3634f6a51bb6da24461455fe3cad7b636555ce8280e",
+     "title": "Wikipedia: Gatun Lake",
+     "url": "https://en.wikipedia.org/wiki/Gatun_Lake"
+    }
+   ],
+   "explanation_id": "P109673.en.v1",
+   "notes": [],
+   "pack_sha256": "91bac37dbde3828ce7de2605e40459ab872af273cfaa48e45102eb48c42b600c",
+   "usd": 0.190328
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "b9f284a0e18fe9654c3464298310a944d24112bd95c81584e1abd757af065143",
+     "title": "Nobel Prize in Physics",
+     "url": "https://www.nobelprize.org/prizes/physics/1901/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393392345",
+     "sha256": "56ee6528b4abd5cf9f435394701ef1cbbd972a5d16747d8264aaa041489a026a",
+     "title": "Wikipedia: X-ray",
+     "url": "https://en.wikipedia.org/wiki/X-ray"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386101770",
+     "sha256": "aada34b7740be47f91c0f4918a8db3e82efc61ebcb0f4d094fcf2cb88c5e46ed",
+     "title": "Wikipedia: Wilhelm Röntgen",
+     "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    }
+   ],
+   "explanation_id": "P25398.en.v1",
+   "notes": [],
+   "pack_sha256": "222b0c85b629a14f3da1469a60c37e6d6b220e32fc9ccc16969692eef97fe3fc",
+   "usd": 0.217148
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0e0f8f1844162d4006a684d609695f7622aa1bf692905fd37b8fc3319916023e",
+     "title": "Nobel Prize in Chemistry",
+     "url": "https://www.nobelprize.org/prizes/chemistry/1921/summary/"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393026615",
+     "sha256": "00d82c10b2c12277719eb861c0fb059e62f59f7b027254241e034ac3c11cb787",
+     "title": "Wikipedia: Isotope",
+     "url": "https://en.wikipedia.org/wiki/Isotope"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392734771",
+     "sha256": "5bb8b1cf32d22d34066dfb46e169db561c55e7bbf9f8315c479274501e9b9807",
+     "title": "Wikipedia: Frederick Soddy",
+     "url": "https://en.wikipedia.org/wiki/Frederick_Soddy"
+    }
+   ],
+   "explanation_id": "P25446.en.v1",
+   "notes": [],
+   "pack_sha256": "f72f2b1d552a090a7ce056846aefa498d4d3633a15d90de2ce962ce9eb59d1a5",
+   "usd": 0.226024
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "bca8c86e807dd4e4006630ff09dc8a36c0a4200dafa868bddd89c52b421f866a",
+     "title": "Open questions of astronomy in research papers",
+     "url": "https://doi.org/10.48550/arXiv.2111.15094"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392435471",
+     "sha256": "d6599bf90baead6b8075c3f9d3b6ee3bd4f6dd66e453a56c4f5418b1a6abdf40",
+     "title": "Wikipedia: Europa (moon)",
+     "url": "https://en.wikipedia.org/wiki/Europa_(moon)"
+    }
+   ],
+   "explanation_id": "P91422.en.v1",
+   "notes": [],
+   "pack_sha256": "c9e43e4197b1bf3dd8d230823afce27caf98ffa76f7a6ee44a961be5e9e3ef94",
+   "usd": 0.11288399999999998
   }
  ]
 }
