@@ -363,7 +363,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
-- **Kept here:** title, authors, doi, finding, published, result, review, subfield, topic, word
+- **Kept here:** title, authors, doi, finding, published, replaces, result, review, subfield, topic, word
 
 ## Reviews of studies on farming, nature and climate
 
@@ -1303,7 +1303,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on work, money, cities, media and politics
 
-- **Credit:** The authors of 305 reviews, each named on its page
+- **Credit:** The authors of 300 reviews, each named on its page
 - **Home:** <https://openalex.org>
 - **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Checked 2026-12-26
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/>
