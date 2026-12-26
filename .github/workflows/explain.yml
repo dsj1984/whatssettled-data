@@ -14,7 +14,7 @@ on:
         required: false
         type: string
       questions_limit:
-        description: How many one-line questions this run may start. Empty means every one that is needed
+        description: How many one-line questions this run may start. Empty means every one that is needed, 0 skips them
         required: false
         type: string
       trial_writers:
@@ -88,7 +88,7 @@ jobs:
             tee -a "$GITHUB_STEP_SUMMARY"
       # After the explanations, which come first for the money they share.
       - name: Write one-line questions
-        if: env.HAS_KEY == 'true' && !inputs.trial_writers
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers && inputs.questions_limit != '0'
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
