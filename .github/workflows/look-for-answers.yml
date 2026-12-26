@@ -1,0 +1,79 @@
+# Looks for papers that answer open questions outside mathematics. The code and its spending
+# cap are in packages/explain of dsj1984/whatssettled. No page shows the results. It can run
+# next to Explain: each has files of its own, and money of its own on the second key.
+name: Look for answers
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: How many more questions to look at
+        required: true
+        type: string
+
+concurrency:
+  group: look-for-answers
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  look:
+    name: Look
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    permissions:
+      contents: write # commits the results
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: data
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dsj1984/whatssettled
+          path: code
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: code/package.json
+      # No cache: this job can write to the repository, and a cache can be poisoned.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: code/.nvmrc
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+        working-directory: code
+      - name: Look for answers
+        working-directory: code
+        env:
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          set -o pipefail
+          pnpm explain answers run --data ../data --wait 300 --limit "$LIMIT" |
+            tee -a "$GITHUB_STEP_SUMMARY"
+      # Also after a failure: the record of what was spent must not be lost.
+      - name: Commit
+        if: always()
+        working-directory: data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet --message "data: answers to open questions, $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git show --stat --format=%s | tail -n 40
+          gh auth setup-git
+          # An ingestion run may have committed meanwhile. It never touches these files.
+          for _ in 1 2 3 4 5; do
+            git pull --quiet --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
