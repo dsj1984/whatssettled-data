@@ -7376,17 +7376,74 @@
 {"problem_id":"P172720","alias":"Spondyloepiphyseal dysplasia tarda","norm":"spondyloepiphyseal dysplasia tarda","kind":"name"}
 {"problem_id":"P172725","alias":"distal trisomy 6q","norm":"distal trisomy 6q","kind":"name"}
 {"problem_id":"P17291","alias":"TIC 52368076 d","norm":"tic 52368076 d","kind":"name"}
+{"problem_id":"P172985","alias":"j120-30","norm":"j120 30","kind":"name"}
+{"problem_id":"P172996","alias":"j120-54","norm":"j120 54","kind":"name"}
+{"problem_id":"P172997","alias":"j120-8","norm":"j120 8","kind":"name"}
 {"problem_id":"P173","alias":"Erdos173.erdos_173.variants.equilateral_exception","norm":"erdos173 erdos 173 variants equilateral exception","kind":"lean_name"}
+{"problem_id":"P173009","alias":"j30-26","norm":"j30 26","kind":"name"}
+{"problem_id":"P173023","alias":"j30-35","norm":"j30 35","kind":"name"}
+{"problem_id":"P173031","alias":"j120-37","norm":"j120 37","kind":"name"}
+{"problem_id":"P173078","alias":"j90-16","norm":"j90 16","kind":"name"}
+{"problem_id":"P173087","alias":"j30-14","norm":"j30 14","kind":"name"}
 {"problem_id":"P17309","alias":"TIC 95589845 b","norm":"tic 95589845 b","kind":"name"}
 {"problem_id":"P17314","alias":"TIC 55275863 b","norm":"tic 55275863 b","kind":"name"}
+{"problem_id":"P173160","alias":"Wil100","norm":"wil100","kind":"name"}
+{"problem_id":"P173162","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173168","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173188","alias":"Chr20c","norm":"chr20c","kind":"name"}
+{"problem_id":"P173194","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173195","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173199","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173200","alias":"Lipa60a","norm":"lipa60a","kind":"name"}
+{"problem_id":"P173206","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173209","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173214","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173224","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173229","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173230","alias":"Chr15c","norm":"chr15c","kind":"name"}
+{"problem_id":"P173236","alias":"Rou15","norm":"rou15","kind":"name"}
+{"problem_id":"P173237","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173252","alias":"Tai60a","norm":"tai60a","kind":"name"}
+{"problem_id":"P173255","alias":"Esc16e","norm":"esc16e","kind":"name"}
+{"problem_id":"P173273","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173281","alias":"quadratic assignment problem","norm":"quadratic assignment problem","kind":"name"}
+{"problem_id":"P173284","alias":"Esc32h","norm":"esc32h","kind":"name"}
 {"problem_id":"P17334","alias":"BD+48 740 b","norm":"bd 48 740 b","kind":"name"}
+{"problem_id":"P173343","alias":"Pm | pi=p; pmtn | sum wiUi","norm":"pm pi p pmtn sum wiui","kind":"name"}
 {"problem_id":"P17336","alias":"BD-08 2823 b","norm":"bd 08 2823 b","kind":"name"}
+{"problem_id":"P173365","alias":"P | pi=p; pmtn; ri | sum wiCi","norm":"p pi p pmtn ri sum wici","kind":"name"}
+{"problem_id":"P173374","alias":"R2 | chains; pmtn | Cmax","norm":"r2 chains pmtn cmax","kind":"name"}
+{"problem_id":"P173384","alias":"P | pi=1; intree; ri | Cmax","norm":"p pi 1 intree ri cmax","kind":"name"}
+{"problem_id":"P173385","alias":"P | pi=1; outtree | Lmax","norm":"p pi 1 outtree lmax","kind":"name"}
 {"problem_id":"P17340","alias":"TIC 268148971 b","norm":"tic 268148971 b","kind":"name"}
+{"problem_id":"P173401","alias":"F2 | ri | Cmax","norm":"f2 ri cmax","kind":"name"}
+{"problem_id":"P173430","alias":"O2 | chains | Cmax","norm":"o2 chains cmax","kind":"name"}
 {"problem_id":"P17345","alias":"TIC 301289516 c","norm":"tic 301289516 c","kind":"name"}
 {"problem_id":"P17348","alias":"TIC 73448352 b","norm":"tic 73448352 b","kind":"name"}
+{"problem_id":"P173481","alias":"P | intree; pmtn | Lmax","norm":"p intree pmtn lmax","kind":"name"}
+{"problem_id":"P173487","alias":"Qm | pi=p; chains | Cmax","norm":"qm pi p chains cmax","kind":"name"}
+{"problem_id":"P173504","alias":"O2 |  | sum Ci","norm":"o2 sum ci","kind":"name"}
+{"problem_id":"P173509","alias":"P | pi=p; outtree; ri | Cmax","norm":"p pi p outtree ri cmax","kind":"name"}
+{"problem_id":"P173514","alias":"P2 | pi=p; prec | Lmax","norm":"p2 pi p prec lmax","kind":"name"}
+{"problem_id":"P173515","alias":"Pm | pi=1; prec; pmtn | Cmax","norm":"pm pi 1 prec pmtn cmax","kind":"name"}
+{"problem_id":"P173516","alias":"Qm | pi=p; prec; ri | Lmax","norm":"qm pi p prec ri lmax","kind":"name"}
 {"problem_id":"P17356","alias":"HD 103949 b","norm":"hd 103949 b","kind":"name"}
+{"problem_id":"P173571","alias":"O2 |  | Lmax","norm":"o2 lmax","kind":"name"}
+{"problem_id":"P173574","alias":"O3 | pmtn | sum Ci","norm":"o3 pmtn sum ci","kind":"name"}
+{"problem_id":"P173581","alias":"1 | ri; pmtn | sum Ci","norm":"1 ri pmtn sum ci","kind":"name"}
+{"problem_id":"P173587","alias":"Fm | pij=1; intree | sum Ci","norm":"fm pij 1 intree sum ci","kind":"name"}
 {"problem_id":"P1736","alias":"OeisA219864.conjecture.variants.even","norm":"oeisa219864 conjecture variants even","kind":"lean_name"}
+{"problem_id":"P173602","alias":"Qm | pi=p; pmtn; ri | sum wiTi","norm":"qm pi p pmtn ri sum witi","kind":"name"}
+{"problem_id":"P173603","alias":"1 |  | sum Ti","norm":"1 sum ti","kind":"name"}
+{"problem_id":"P173611","alias":"O2 | pij=1; intree; ri; no-wait | Cmax","norm":"o2 pij 1 intree ri no wait cmax","kind":"name"}
+{"problem_id":"P173634","alias":"O2 | pij=1; chains; no-wait | sum Ti","norm":"o2 pij 1 chains no wait sum ti","kind":"name"}
+{"problem_id":"P173659","alias":"Pm | pi=p; tree | sum Ci","norm":"pm pi p tree sum ci","kind":"name"}
+{"problem_id":"P173669","alias":"F2 |  | sum Ci","norm":"f2 sum ci","kind":"name"}
+{"problem_id":"P173704","alias":"I080","norm":"i080","kind":"name"}
+{"problem_id":"P173714","alias":"ES10000FST","norm":"es10000fst","kind":"name"}
+{"problem_id":"P173718","alias":"Steiner tree problem","norm":"steiner tree problem","kind":"name"}
 {"problem_id":"P17372","alias":"HD 206610 b","norm":"hd 206610 b","kind":"name"}
+{"problem_id":"P173721","alias":"P4E","norm":"p4e","kind":"name"}
 {"problem_id":"P17375","alias":"HIP 116616 b","norm":"hip 116616 b","kind":"name"}
 {"problem_id":"P17381","alias":"HIP 31688 b","norm":"hip 31688 b","kind":"name"}
 {"problem_id":"P17391","alias":"TIC 21285884 b","norm":"tic 21285884 b","kind":"name"}
@@ -7400,28 +7457,110 @@
 {"problem_id":"P17448","alias":"Kepler-1103 b","norm":"kepler 1103 b","kind":"name"}
 {"problem_id":"P17448","alias":"TIC 399951202 b","norm":"tic 399951202 b","kind":"name"}
 {"problem_id":"P1746","alias":"OeisA227923.conjecture_3","norm":"oeisa227923 conjecture 3","kind":"lean_name"}
+{"problem_id":"P174645","alias":"Humpback whale","norm":"humpback whale","kind":"name"}
+{"problem_id":"P174676","alias":"Potentilla robbinsiana","norm":"potentilla robbinsiana","kind":"name"}
 {"problem_id":"P17468","alias":"Kepler-133 c","norm":"kepler 133 c","kind":"name"}
+{"problem_id":"P174689","alias":"Johnston's frankenia","norm":"johnston s frankenia","kind":"name"}
 {"problem_id":"P17469","alias":"Kepler-1348 b","norm":"kepler 1348 b","kind":"name"}
+{"problem_id":"P174695","alias":"Deseret milkvetch","norm":"deseret milkvetch","kind":"name"}
+{"problem_id":"P174706","alias":"Rhipidura lepida","norm":"rhipidura lepida","kind":"name"}
+{"problem_id":"P174708","alias":"Urocyon littoralis santarosae","norm":"urocyon littoralis santarosae","kind":"name"}
+{"problem_id":"P174717","alias":"Loxops ochraceus","norm":"loxops ochraceus","kind":"name"}
+{"problem_id":"P174719","alias":"Bridled white-eye","norm":"bridled white eye","kind":"name"}
+{"problem_id":"P174721","alias":"Epioblasma torulosa gubernaculum","norm":"epioblasma torulosa gubernaculum","kind":"name"}
+{"problem_id":"P174726","alias":"Trifolium stoloniferum","norm":"trifolium stoloniferum","kind":"name"}
+{"problem_id":"P174738","alias":"Castilleja grisea","norm":"castilleja grisea","kind":"name"}
+{"problem_id":"P174740","alias":"Chrysopsis floridana","norm":"chrysopsis floridana","kind":"name"}
 {"problem_id":"P17476","alias":"Kepler-142 d","norm":"kepler 142 d","kind":"name"}
+{"problem_id":"P174778","alias":"Methamphetamine hydrochloride","norm":"methamphetamine hydrochloride","kind":"name"}
+{"problem_id":"P174785","alias":"Paclitaxel","norm":"paclitaxel","kind":"name"}
+{"problem_id":"P174801","alias":"Toremifene citrate","norm":"toremifene citrate","kind":"name"}
+{"problem_id":"P174802","alias":"Tranylcypromine sulfate","norm":"tranylcypromine sulfate","kind":"name"}
+{"problem_id":"P174810","alias":"Capecitabine","norm":"capecitabine","kind":"name"}
+{"problem_id":"P174819","alias":"Droxidopa","norm":"droxidopa","kind":"name"}
 {"problem_id":"P17484","alias":"Kepler-1484 b","norm":"kepler 1484 b","kind":"name"}
+{"problem_id":"P174852","alias":"Selexipag","norm":"selexipag","kind":"name"}
+{"problem_id":"P174853","alias":"Ticlopidine hydrochloride","norm":"ticlopidine hydrochloride","kind":"name"}
+{"problem_id":"P174896","alias":"Moxifloxacin hydrochloride","norm":"moxifloxacin hydrochloride","kind":"name"}
+{"problem_id":"P174899","alias":"Olaparib","norm":"olaparib","kind":"name"}
 {"problem_id":"P1749","alias":"OeisA228425.conjecture_1","norm":"oeisa228425 conjecture 1","kind":"lean_name"}
 {"problem_id":"P17490","alias":"Kepler-161 b","norm":"kepler 161 b","kind":"name"}
 {"problem_id":"P17491","alias":"Kepler-1650 b","norm":"kepler 1650 b","kind":"name"}
+{"problem_id":"P174925","alias":"Apremilast","norm":"apremilast","kind":"name"}
+{"problem_id":"P174954","alias":"Meclizine hydrochloride","norm":"meclizine hydrochloride","kind":"name"}
+{"problem_id":"P174964","alias":"Nitroglycerin","norm":"nitroglycerin","kind":"name"}
+{"problem_id":"P174975","alias":"Sitagliptin phosphate","norm":"sitagliptin phosphate","kind":"name"}
+{"problem_id":"P174988","alias":"Brigatinib","norm":"brigatinib","kind":"name"}
+{"problem_id":"P174989","alias":"Canagliflozin","norm":"canagliflozin","kind":"name"}
+{"problem_id":"P174990","alias":"Ceftazidime","norm":"ceftazidime","kind":"name"}
+{"problem_id":"P175035","alias":"Tucatinib","norm":"tucatinib","kind":"name"}
+{"problem_id":"P175038","alias":"Ziprasidone hydrochloride","norm":"ziprasidone hydrochloride","kind":"name"}
+{"problem_id":"P175040","alias":"Belumosudil mesylate","norm":"belumosudil mesylate","kind":"name"}
 {"problem_id":"P17507","alias":"TIC 350814495 c","norm":"tic 350814495 c","kind":"name"}
+{"problem_id":"P175106","alias":"Betaxolol hydrochloride","norm":"betaxolol hydrochloride","kind":"name"}
+{"problem_id":"P175107","alias":"Bosutinib monohydrate","norm":"bosutinib monohydrate","kind":"name"}
+{"problem_id":"P175109","alias":"Carbinoxamine maleate","norm":"carbinoxamine maleate","kind":"name"}
 {"problem_id":"P17512","alias":"TIC 158838045 c","norm":"tic 158838045 c","kind":"name"}
+{"problem_id":"P175176","alias":"Colestipol hydrochloride","norm":"colestipol hydrochloride","kind":"name"}
 {"problem_id":"P17518","alias":"Kepler-236 c","norm":"kepler 236 c","kind":"name"}
+{"problem_id":"P175193","alias":"Meropenem","norm":"meropenem","kind":"name"}
 {"problem_id":"P1752","alias":"OeisA228623.conjecture","norm":"oeisa228623 conjecture","kind":"lean_name"}
 {"problem_id":"P17521","alias":"TIC 272942100 d","norm":"tic 272942100 d","kind":"name"}
+{"problem_id":"P175221","alias":"Amisulpride","norm":"amisulpride","kind":"name"}
+{"problem_id":"P175229","alias":"Cefepime hydrochloride","norm":"cefepime hydrochloride","kind":"name"}
+{"problem_id":"P175232","alias":"Clozapine","norm":"clozapine","kind":"name"}
+{"problem_id":"P175245","alias":"Hydroxychloroquine sulfate","norm":"hydroxychloroquine sulfate","kind":"name"}
 {"problem_id":"P17526","alias":"Kepler-268 c","norm":"kepler 268 c","kind":"name"}
 {"problem_id":"P17527","alias":"TIC 122225232 c","norm":"tic 122225232 c","kind":"name"}
+{"problem_id":"P175283","alias":"Cangrelor","norm":"cangrelor","kind":"name"}
+{"problem_id":"P175314","alias":"Piperacillin sodium","norm":"piperacillin sodium","kind":"name"}
+{"problem_id":"P175318","alias":"Sulfamethizole","norm":"sulfamethizole","kind":"name"}
 {"problem_id":"P17533","alias":"TIC 184162776 c","norm":"tic 184162776 c","kind":"name"}
+{"problem_id":"P175334","alias":"Baricitinib","norm":"baricitinib","kind":"name"}
+{"problem_id":"P175341","alias":"Cenobamate","norm":"cenobamate","kind":"name"}
+{"problem_id":"P175354","alias":"Enzalutamide","norm":"enzalutamide","kind":"name"}
+{"problem_id":"P175365","alias":"Glyburide","norm":"glyburide","kind":"name"}
 {"problem_id":"P17537","alias":"Kepler-329 b","norm":"kepler 329 b","kind":"name"}
+{"problem_id":"P175380","alias":"Oxymetholone","norm":"oxymetholone","kind":"name"}
+{"problem_id":"P175395","alias":"Azacitidine","norm":"azacitidine","kind":"name"}
+{"problem_id":"P175401","alias":"Ceritinib","norm":"ceritinib","kind":"name"}
+{"problem_id":"P175405","alias":"Codeine sulfate","norm":"codeine sulfate","kind":"name"}
+{"problem_id":"P175420","alias":"Maraviroc","norm":"maraviroc","kind":"name"}
+{"problem_id":"P175447","alias":"Valbenazine tosylate","norm":"valbenazine tosylate","kind":"name"}
+{"problem_id":"P175454","alias":"Aliskiren hemifumarate","norm":"aliskiren hemifumarate","kind":"name"}
 {"problem_id":"P17546","alias":"Kepler-389 c","norm":"kepler 389 c","kind":"name"}
+{"problem_id":"P175464","alias":"Carbidopa","norm":"carbidopa","kind":"name"}
+{"problem_id":"P175466","alias":"Cetirizine hydrochloride","norm":"cetirizine hydrochloride","kind":"name"}
+{"problem_id":"P175482","alias":"Indinavir sulfate","norm":"indinavir sulfate","kind":"name"}
+{"problem_id":"P175500","alias":"Prochlorperazine maleate","norm":"prochlorperazine maleate","kind":"name"}
+{"problem_id":"P175518","alias":"Acyclovir","norm":"acyclovir","kind":"name"}
+{"problem_id":"P175522","alias":"Ceftriaxone sodium","norm":"ceftriaxone sodium","kind":"name"}
+{"problem_id":"P175524","alias":"Cidofovir","norm":"cidofovir","kind":"name"}
+{"problem_id":"P175545","alias":"Labetalol hydrochloride","norm":"labetalol hydrochloride","kind":"name"}
+{"problem_id":"P175550","alias":"Linagliptin","norm":"linagliptin","kind":"name"}
+{"problem_id":"P175561","alias":"Pemetrexed disodium","norm":"pemetrexed disodium","kind":"name"}
+{"problem_id":"P175571","alias":"Sorafenib tosylate","norm":"sorafenib tosylate","kind":"name"}
+{"problem_id":"P175574","alias":"Thioridazine hydrochloride","norm":"thioridazine hydrochloride","kind":"name"}
+{"problem_id":"P175584","alias":"Benzbromarone","norm":"benzbromarone","kind":"name"}
+{"problem_id":"P175585","alias":"Bevacizumab","norm":"bevacizumab","kind":"name"}
+{"problem_id":"P175590","alias":"Chlorzoxazone","norm":"chlorzoxazone","kind":"name"}
 {"problem_id":"P1756","alias":"OeisA229969.conjecture_3b","norm":"oeisa229969 conjecture 3b","kind":"lean_name"}
+{"problem_id":"P175609","alias":"Hydroxyurea","norm":"hydroxyurea","kind":"name"}
+{"problem_id":"P175617","alias":"Lomustine","norm":"lomustine","kind":"name"}
+{"problem_id":"P175646","alias":"Sulfadiazine","norm":"sulfadiazine","kind":"name"}
+{"problem_id":"P175667","alias":"Cefuroxime sodium","norm":"cefuroxime sodium","kind":"name"}
+{"problem_id":"P175678","alias":"Fesoterodine fumarate","norm":"fesoterodine fumarate","kind":"name"}
+{"problem_id":"P175688","alias":"Nilutamide","norm":"nilutamide","kind":"name"}
 {"problem_id":"P17586","alias":"Kepler-85 b","norm":"kepler 85 b","kind":"name"}
 {"problem_id":"P17595","alias":"HIP 115211 b","norm":"hip 115211 b","kind":"name"}
 {"problem_id":"P17598","alias":"MASCARA-1 b","norm":"mascara 1 b","kind":"name"}
 {"problem_id":"P17602","alias":"OGLE-2012-BLG-0358L b","norm":"ogle 2012 blg 0358l b","kind":"name"}
+{"problem_id":"P176167","alias":"plicamycin","norm":"plicamycin","kind":"name"}
+{"problem_id":"P176173","alias":"germander","norm":"germander","kind":"name"}
+{"problem_id":"P176186","alias":"celandine","norm":"celandine","kind":"name"}
+{"problem_id":"P176223","alias":"amphetamines","norm":"amphetamines","kind":"name"}
+{"problem_id":"P176226","alias":"dienestrol","norm":"dienestrol","kind":"name"}
+{"problem_id":"P176230","alias":"kratom","norm":"kratom","kind":"name"}
 {"problem_id":"P17624","alias":"HD 274255 b","norm":"hd 274255 b","kind":"name"}
 {"problem_id":"P17635","alias":"TOI-4562 c","norm":"toi 4562 c","kind":"name"}
 {"problem_id":"P17636","alias":"TOI-4600 b","norm":"toi 4600 b","kind":"name"}
