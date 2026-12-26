@@ -4219,6 +4219,7 @@
 {"id":"S15840","problem_id":"P11675","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S158420","problem_id":"P154177","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S15843","problem_id":"P11678","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S158508","problem_id":"P154249","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S1586","problem_id":"P545","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S15887","problem_id":"P11722","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S15901","problem_id":"P11736","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -5043,8 +5044,8 @@
 {"id":"S27230","problem_id":"P23065","role":"main","label":"The particle","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S27242","problem_id":"P23077","role":"main","label":"The particle","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S27299","problem_id":"P23134","role":"main","label":"The particle","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S2730","problem_id":"P936","role":"variant","label":"Variant: two pow add one","sort":3,"lifecycle":"active","successor_id":null}
-{"id":"S2731","problem_id":"P936","role":"variant","label":"Variant: two pow sub one","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S2730","problem_id":"P936","role":"variant","label":"Variant: two pow add one","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S2731","problem_id":"P936","role":"variant","label":"Variant: two pow sub one","sort":6,"lifecycle":"active","successor_id":null}
 {"id":"S27317","problem_id":"P23152","role":"main","label":"The particle","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S27322","problem_id":"P23157","role":"main","label":"The particle","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S27323","problem_id":"P23158","role":"main","label":"The particle","sort":0,"lifecycle":"active","successor_id":null}

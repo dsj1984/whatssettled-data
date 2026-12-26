@@ -5754,6 +5754,8 @@
 {"problem_id":"P15408","alias":"OAEP-NTRU","norm":"oaep ntru","kind":"name"}
 {"problem_id":"P15414","alias":"QuantaSylva Hash (QSH)","norm":"quantasylva hash qsh","kind":"name"}
 {"problem_id":"P15423","alias":"DKEX (Ding Key Exchange)","norm":"dkex ding key exchange","kind":"name"}
+{"problem_id":"P154245","alias":"DavenportConstantRankThree.davenport_constant_rank_three.variants.prime_power","norm":"davenportconstantrankthree davenport constant rank three variants prime power","kind":"lean_name"}
+{"problem_id":"P154249","alias":"OddGreedyExpansion.odd_greedy_expansion_conjecture","norm":"oddgreedyexpansion odd greedy expansion conjecture","kind":"lean_name"}
 {"problem_id":"P15456","alias":"SQIsign","norm":"sqisign","kind":"name"}
 {"problem_id":"P15464","alias":"GreatWall Signature Algorithm","norm":"greatwall signature algorithm","kind":"name"}
 {"problem_id":"P15476","alias":"CHAMP","norm":"champ","kind":"name"}
@@ -13594,6 +13596,7 @@
 {"problem_id":"P9556","alias":"autosomal dominant limb-girdle muscular dystrophy type 1D (DNAJB6)","norm":"autosomal dominant limb girdle muscular dystrophy type 1d dnajb6","kind":"name"}
 {"problem_id":"P9556","alias":"DNAJB6","norm":"dnajb6","kind":"name"}
 {"problem_id":"P956","alias":"Erdős 956","norm":"erdos 956","kind":"external_id"}
+{"problem_id":"P956","alias":"Erdos956.erdos_956.variants.valtr_theta","norm":"erdos956 erdos 956 variants valtr theta","kind":"lean_name"}
 {"problem_id":"P9561","alias":"SLC30A10","norm":"slc30a10","kind":"name"}
 {"problem_id":"P957","alias":"Erdos957.erdos_957","norm":"erdos957 erdos 957","kind":"lean_name"}
 {"problem_id":"P9590","alias":"STN1","norm":"stn1","kind":"name"}
