@@ -14,7 +14,10 @@
 {"id":"archaeology/periods","parent_id":"archaeology","name":"Periods and Dates","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"archaeology/roman-roads","parent_id":"archaeology","name":"Roman Roads","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"art-history","parent_id":null,"name":"Art History and Provenance","scheme_code":null,"openalex_id":"subfields/1213","tier":"interpretive"}
+{"id":"art-history/heritage","parent_id":"art-history","name":"Heritage Conservation","scheme_code":null,"openalex_id":"subfields/1206","tier":"empirical"}
+{"id":"art-history/museums","parent_id":"art-history","name":"Museums","scheme_code":null,"openalex_id":"subfields/1209","tier":"empirical"}
 {"id":"art-history/provenance","parent_id":"art-history","name":"Provenance","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
+{"id":"art-history/works-of-art","parent_id":"art-history","name":"Works of Art and Their Makers","scheme_code":null,"openalex_id":"subfields/1213","tier":"interpretive"}
 {"id":"artificial-intelligence","parent_id":null,"name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
 {"id":"artificial-intelligence/ai-abilities","parent_id":"artificial-intelligence","name":"Abilities and Scaling","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"artificial-intelligence/ai-in-society","parent_id":"artificial-intelligence","name":"AI in Society","scheme_code":null,"openalex_id":null,"tier":"computational"}
@@ -27,6 +30,7 @@
 {"id":"arts","parent_id":null,"name":"Arts and Literature","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"arts-and-humanities","parent_id":null,"name":"Philosophy and Religion","scheme_code":null,"openalex_id":"fields/12","tier":"interpretive"}
 {"id":"arts-and-humanities/classics","parent_id":"arts-and-humanities","name":"Classics","scheme_code":null,"openalex_id":"subfields/1205","tier":"interpretive"}
+{"id":"arts-and-humanities/ethics","parent_id":"arts-and-humanities","name":"Ethics","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"arts-and-humanities/history-and-philosophy-of-science","parent_id":"arts-and-humanities","name":"History and Philosophy of Science","scheme_code":null,"openalex_id":"subfields/1207","tier":"interpretive"}
 {"id":"arts-and-humanities/philosophy","parent_id":"arts-and-humanities","name":"Philosophy","scheme_code":null,"openalex_id":"subfields/1211","tier":"interpretive"}
 {"id":"arts-and-humanities/religious-studies","parent_id":"arts-and-humanities","name":"Religious Studies","scheme_code":null,"openalex_id":"subfields/1212","tier":"interpretive"}
@@ -130,6 +134,7 @@
 {"id":"economics/general-economics-econometrics-and-finance","parent_id":"economics","name":"General Economics, Econometrics and Finance","scheme_code":null,"openalex_id":"subfields/2000","tier":"empirical"}
 {"id":"economics/poverty","parent_id":"economics","name":"Poverty and Aid","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"education","parent_id":null,"name":"Education","scheme_code":null,"openalex_id":"subfields/3304","tier":"empirical"}
+{"id":"education/achievement","parent_id":"education","name":"Achievement at School","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"education/behavior-and-attendance","parent_id":"education","name":"Behavior and Attendance","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"education/college-and-careers","parent_id":"education","name":"College and Careers","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"education/early-childhood","parent_id":"education","name":"Early Childhood","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -158,6 +163,7 @@
 {"id":"engineering/mechanical-engineering","parent_id":"engineering","name":"Mechanical Engineering","scheme_code":null,"openalex_id":"subfields/2210","tier":"empirical"}
 {"id":"engineering/mechanics-of-materials","parent_id":"engineering","name":"Mechanics of Materials","scheme_code":null,"openalex_id":"subfields/2211","tier":"empirical"}
 {"id":"engineering/media-technology","parent_id":"engineering","name":"Media Technology","scheme_code":null,"openalex_id":"subfields/2214","tier":"empirical"}
+{"id":"engineering/nanotechnology","parent_id":"engineering","name":"Nanotechnology","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"engineering/ocean-engineering","parent_id":"engineering","name":"Ocean Engineering","scheme_code":null,"openalex_id":"subfields/2212","tier":"empirical"}
 {"id":"engineering/safety-risk-reliability-and-quality","parent_id":"engineering","name":"Safety, Risk, Reliability and Quality","scheme_code":null,"openalex_id":"subfields/2213","tier":"empirical"}
 {"id":"environment","parent_id":null,"name":"Environmental Science","scheme_code":null,"openalex_id":"fields/23","tier":"empirical"}
@@ -177,6 +183,7 @@
 {"id":"hydrology/droughts","parent_id":"hydrology","name":"Droughts","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"hydrology/groundwater","parent_id":"hydrology","name":"Groundwater","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"hydrology/rivers","parent_id":"hydrology","name":"Rivers and Lakes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"hydrology/water-use","parent_id":"hydrology","name":"Water Quality and Use","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
 {"id":"immunology-and-microbiology","parent_id":null,"name":"Immunology and Microbiology","scheme_code":null,"openalex_id":"fields/24","tier":"empirical"}
 {"id":"immunology-and-microbiology/applied-microbiology-and-biotechnology","parent_id":"immunology-and-microbiology","name":"Applied Microbiology and Biotechnology","scheme_code":null,"openalex_id":"subfields/2402","tier":"empirical"}
 {"id":"immunology-and-microbiology/immunology","parent_id":"immunology-and-microbiology","name":"Immunology","scheme_code":null,"openalex_id":"subfields/2403","tier":"empirical"}
@@ -194,6 +201,7 @@
 {"id":"linguistics","parent_id":null,"name":"Linguistics","scheme_code":null,"openalex_id":"subfields/1203","tier":"empirical"}
 {"id":"linguistics/grammar","parent_id":"linguistics","name":"Grammar","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"linguistics/language-families","parent_id":"linguistics","name":"Language Families","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"linguistics/language-use","parent_id":"linguistics","name":"Words and Language Use","scheme_code":null,"openalex_id":"subfields/1203","tier":"empirical"}
 {"id":"linguistics/writing-systems","parent_id":"linguistics","name":"Writing Systems","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"materials","parent_id":null,"name":"Materials Science","scheme_code":null,"openalex_id":"fields/25","tier":"empirical"}
 {"id":"materials/biomaterials","parent_id":"materials","name":"Biomaterials","scheme_code":null,"openalex_id":"subfields/2502","tier":"empirical"}
@@ -375,6 +383,7 @@
 {"id":"social-sciences/urban-studies","parent_id":"social-sciences","name":"Urban Studies","scheme_code":null,"openalex_id":"subfields/3322","tier":"empirical"}
 {"id":"sociology","parent_id":null,"name":"Sociology and Inequality","scheme_code":null,"openalex_id":"subfields/3312","tier":"empirical"}
 {"id":"sociology/gender-studies","parent_id":"sociology","name":"Gender Studies","scheme_code":null,"openalex_id":"subfields/3318","tier":"empirical"}
+{"id":"sociology/society","parent_id":"sociology","name":"Society and Attitudes","scheme_code":null,"openalex_id":"subfields/3312","tier":"empirical"}
 {"id":"software","parent_id":null,"name":"Software Engineering and Verification","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"software/software-engineering","parent_id":"software","name":"Software Engineering","scheme_code":null,"openalex_id":"subfields/1712","tier":"computational"}
 {"id":"software/software-studies","parent_id":"software","name":"Studies of Software Work","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -385,6 +394,7 @@
 {"id":"statistics/statistical-theory","parent_id":"statistics","name":"Statistical Theory","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"transportation","parent_id":null,"name":"Transportation and Mobility","scheme_code":null,"openalex_id":"subfields/3313","tier":"empirical"}
 {"id":"transportation/road-safety","parent_id":"transportation","name":"Road Safety","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"transportation/travel","parent_id":"transportation","name":"Rail, Shipping and City Travel","scheme_code":null,"openalex_id":"subfields/3313","tier":"empirical"}
 {"id":"transportation/vehicles","parent_id":"transportation","name":"Vehicles","scheme_code":null,"openalex_id":"subfields/2203","tier":"empirical"}
 {"id":"weather","parent_id":null,"name":"Weather and Atmosphere","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"weather/atmosphere","parent_id":"weather","name":"Forecasts and the Atmosphere","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
@@ -392,6 +402,7 @@
 {"id":"zoology","parent_id":null,"name":"Animals and Marine Life","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"zoology/animals","parent_id":"zoology","name":"Animal Life and Behavior","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
 {"id":"zoology/birds","parent_id":"zoology","name":"Birds","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"zoology/fisheries","parent_id":"zoology","name":"Fish Stocks","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"zoology/insects","parent_id":"zoology","name":"Insects","scheme_code":null,"openalex_id":"subfields/1109","tier":"empirical"}
 {"id":"zoology/marine-life","parent_id":"zoology","name":"Marine Life","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"zoology/species","parent_id":"zoology","name":"Mammal Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
