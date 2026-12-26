@@ -1430,6 +1430,54 @@
     "usd": 0.015304
    },
    "submitted_at": "2026-12-26T21:36:31.064Z"
+  },
+  {
+   "id": "msgbatch_019wgJ83kDgHqU2T7LPMbh1g",
+   "reserved_usd": 0.2035484,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-26T22:01:01.951Z",
+    "input_tokens": 9435,
+    "output_tokens": 1153,
+    "usd": 0.0304
+   },
+   "submitted_at": "2026-12-26T22:00:00.689Z"
+  },
+  {
+   "id": "msgbatch_01Nu2F3TYv8ydZGrXKyWK9K9",
+   "reserved_usd": 0.20482440000000002,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-26T22:03:05.023Z",
+    "input_tokens": 9123,
+    "output_tokens": 731,
+    "usd": 0.025556
+   },
+   "submitted_at": "2026-12-26T22:01:02.699Z"
+  },
+  {
+   "id": "msgbatch_01GvVaxRfPPAofkC5YsgmrSw",
+   "reserved_usd": 0.20787800000000003,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-26T22:05:07.897Z",
+    "input_tokens": 10784,
+    "output_tokens": 922,
+    "usd": 0.030788
+   },
+   "submitted_at": "2026-12-26T22:03:05.613Z"
+  },
+  {
+   "id": "msgbatch_01W5roR7x1MQzM3osCpbKfzo",
+   "reserved_usd": 0.2048046,
+   "round": "field-texts",
+   "settled": {
+    "at": "2026-12-26T22:07:10.818Z",
+    "input_tokens": 9117,
+    "output_tokens": 515,
+    "usd": 0.023384
+   },
+   "submitted_at": "2026-12-26T22:05:08.624Z"
   }
  ],
  "dropped": [
@@ -37211,6 +37259,31 @@
    "notes": [],
    "pack_sha256": "8d6869a6d0e1ae80ca8738157e046c062055831300bc9659bb4e3d5a8f620457",
    "usd": 0.044624
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "65169ed067d0a8fa77dd1cff95dbdfb5fea23fcfe9ac6313b6c642a28b0b1642",
+     "title": "Wikipedia’s history lists",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392385490",
+     "sha256": "54529fc46f73c7b98889bd18ef7ad7d003553132bc80e1f909f618442f024221",
+     "title": "Wikipedia: Gospel of Mark",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark"
+    }
+   ],
+   "explanation_id": "P65125.en.v2",
+   "notes": [],
+   "pack_sha256": "6b86061a193e0de26c67690093cdcf76a11ba4d77e9fc1c6badc35733df03d03",
+   "usd": 0.110128
   }
  ]
 }
