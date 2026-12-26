@@ -1227,7 +1227,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://vibemathed.com/>
 - **License:** CC-BY-4.0. For its own classifications. The wordings of problems belong to others and are not read. Checked 2026-12-26
 - **Terms:** <https://vibemathed.com/data-license>
-- **Kept here:** title, asked_by, asked_in, checked, erdos, group, model, people, result, settled_on, source
+- **Kept here:** title, asked_by, asked_in, checked, claimed_on, erdos, group, model, people, release, result, settled_on, source
 
 ## VISTA Enhancer Browser
 

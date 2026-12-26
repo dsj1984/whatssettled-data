@@ -1,12 +1,9 @@
 {"id":"agriculture-and-biology","parent_id":null,"name":"Agriculture and Veterinary Science","scheme_code":null,"openalex_id":"fields/11","tier":"empirical"}
 {"id":"agriculture-and-biology/agronomy-and-crop-science","parent_id":"agriculture-and-biology","name":"Agronomy and Crop Science","scheme_code":null,"openalex_id":"subfields/1102","tier":"empirical"}
-{"id":"agriculture-and-biology/animal-science-and-zoology","parent_id":"agriculture-and-biology","name":"Animal Science and Zoology","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
 {"id":"agriculture-and-biology/aquatic-science","parent_id":"agriculture-and-biology","name":"Aquatic Science","scheme_code":null,"openalex_id":"subfields/1104","tier":"empirical"}
-{"id":"agriculture-and-biology/ecology-evolution-behavior-and-systematics","parent_id":"agriculture-and-biology","name":"Ecology, Evolution, Behavior and Systematics","scheme_code":null,"openalex_id":"subfields/1105","tier":"empirical"}
 {"id":"agriculture-and-biology/food-science","parent_id":"agriculture-and-biology","name":"Food Science","scheme_code":null,"openalex_id":"subfields/1106","tier":"empirical"}
 {"id":"agriculture-and-biology/forestry","parent_id":"agriculture-and-biology","name":"Forestry","scheme_code":null,"openalex_id":"subfields/1107","tier":"empirical"}
 {"id":"agriculture-and-biology/horticulture","parent_id":"agriculture-and-biology","name":"Horticulture","scheme_code":null,"openalex_id":"subfields/1108","tier":"empirical"}
-{"id":"agriculture-and-biology/insect-science","parent_id":"agriculture-and-biology","name":"Insect Science","scheme_code":null,"openalex_id":"subfields/1109","tier":"empirical"}
 {"id":"agriculture-and-biology/plant-science","parent_id":"agriculture-and-biology","name":"Plant Science","scheme_code":null,"openalex_id":"subfields/1110","tier":"empirical"}
 {"id":"agriculture-and-biology/soil-science","parent_id":"agriculture-and-biology","name":"Soil Science","scheme_code":null,"openalex_id":"subfields/1111","tier":"empirical"}
 {"id":"agriculture-and-biology/veterinary-medicine","parent_id":"agriculture-and-biology","name":"Veterinary Medicine","scheme_code":null,"openalex_id":"fields/34","tier":"empirical"}
@@ -15,6 +12,7 @@
 {"id":"archaeology/lost-places","parent_id":"archaeology","name":"Lost Places","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"archaeology/periods","parent_id":"archaeology","name":"Periods and Dates","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"archaeology/roman-roads","parent_id":"archaeology","name":"Roman Roads","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
+{"id":"art-history","parent_id":null,"name":"Art History and Provenance","scheme_code":null,"openalex_id":"subfields/1213","tier":"interpretive"}
 {"id":"artificial-intelligence","parent_id":null,"name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
 {"id":"artificial-intelligence/ai-abilities","parent_id":"artificial-intelligence","name":"Abilities and Scaling","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"artificial-intelligence/ai-in-society","parent_id":"artificial-intelligence","name":"AI in Society","scheme_code":null,"openalex_id":null,"tier":"computational"}
@@ -26,18 +24,12 @@
 {"id":"artificial-intelligence/machine-learning","parent_id":"artificial-intelligence","name":"Machine Learning","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"arts","parent_id":null,"name":"Arts and Literature","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"arts-and-humanities","parent_id":null,"name":"Philosophy and Religion","scheme_code":null,"openalex_id":"fields/12","tier":"interpretive"}
-{"id":"arts-and-humanities/archeology-arts-and-humanities","parent_id":"arts-and-humanities","name":"Archeology (arts and humanities)","scheme_code":null,"openalex_id":"subfields/1204","tier":"interpretive"}
-{"id":"arts-and-humanities/history","parent_id":"arts-and-humanities","name":"History","scheme_code":null,"openalex_id":"subfields/1202","tier":"interpretive"}
 {"id":"arts-and-humanities/history-and-philosophy-of-science","parent_id":"arts-and-humanities","name":"History and Philosophy of Science","scheme_code":null,"openalex_id":"subfields/1207","tier":"interpretive"}
-{"id":"arts-and-humanities/language-and-linguistics","parent_id":"arts-and-humanities","name":"Language and Linguistics","scheme_code":null,"openalex_id":"subfields/1203","tier":"interpretive"}
-{"id":"arts-and-humanities/literature-and-literary-theory","parent_id":"arts-and-humanities","name":"Literature and Literary Theory","scheme_code":null,"openalex_id":"subfields/1208","tier":"interpretive"}
-{"id":"arts-and-humanities/music","parent_id":"arts-and-humanities","name":"Music","scheme_code":null,"openalex_id":"subfields/1210","tier":"interpretive"}
 {"id":"arts-and-humanities/philosophy","parent_id":"arts-and-humanities","name":"Philosophy","scheme_code":null,"openalex_id":"subfields/1211","tier":"interpretive"}
 {"id":"arts-and-humanities/religious-studies","parent_id":"arts-and-humanities","name":"Religious Studies","scheme_code":null,"openalex_id":"subfields/1212","tier":"interpretive"}
-{"id":"arts-and-humanities/visual-arts-and-performing-arts","parent_id":"arts-and-humanities","name":"Visual Arts and Performing Arts","scheme_code":null,"openalex_id":"subfields/1213","tier":"interpretive"}
+{"id":"arts/film","parent_id":"arts","name":"Film","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"arts/literature","parent_id":"arts","name":"Literature","scheme_code":null,"openalex_id":"subfields/1208","tier":"interpretive"}
 {"id":"arts/music","parent_id":"arts","name":"Music","scheme_code":null,"openalex_id":"subfields/1210","tier":"interpretive"}
-{"id":"arts/visual-arts","parent_id":"arts","name":"Art and Film","scheme_code":null,"openalex_id":"subfields/1213","tier":"interpretive"}
 {"id":"astronomy","parent_id":null,"name":"Astronomy","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
 {"id":"astronomy/cosmology","parent_id":"astronomy","name":"Cosmology","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"astronomy/exoplanets","parent_id":"astronomy","name":"Planets of Other Stars","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -53,8 +45,6 @@
 {"id":"biology/biological-design","parent_id":"biology","name":"Genome and Protein Design","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"biology/biophysics","parent_id":"biology","name":"Biophysics","scheme_code":null,"openalex_id":"subfields/1304","tier":"empirical"}
 {"id":"biology/cancer-research","parent_id":"biology","name":"Cancer Research","scheme_code":null,"openalex_id":"subfields/1306","tier":"empirical"}
-{"id":"biology/cell-biology","parent_id":"biology","name":"Cell Biology","scheme_code":null,"openalex_id":"subfields/1307","tier":"empirical"}
-{"id":"biology/developmental-biology","parent_id":"biology","name":"Developmental Biology","scheme_code":null,"openalex_id":"subfields/1309","tier":"empirical"}
 {"id":"biology/endocrinology","parent_id":"biology","name":"Endocrinology","scheme_code":null,"openalex_id":"subfields/1310","tier":"empirical"}
 {"id":"biology/gene-regulation","parent_id":"biology","name":"Gene Regulation","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"biology/genetics","parent_id":"biology","name":"Genetics","scheme_code":null,"openalex_id":"subfields/1311","tier":"empirical"}
@@ -63,13 +53,15 @@
 {"id":"business","parent_id":null,"name":"Business and Management","scheme_code":null,"openalex_id":"fields/14","tier":"empirical"}
 {"id":"business/accounting","parent_id":"business","name":"Accounting","scheme_code":null,"openalex_id":"subfields/1402","tier":"empirical"}
 {"id":"business/business-and-international-management","parent_id":"business","name":"Business and International Management","scheme_code":null,"openalex_id":"subfields/1403","tier":"empirical"}
-{"id":"business/industrial-relations","parent_id":"business","name":"Industrial Relations","scheme_code":null,"openalex_id":"subfields/1410","tier":"empirical"}
 {"id":"business/management-information-systems","parent_id":"business","name":"Management Information Systems","scheme_code":null,"openalex_id":"subfields/1404","tier":"empirical"}
 {"id":"business/management-of-technology-and-innovation","parent_id":"business","name":"Management of Technology and Innovation","scheme_code":null,"openalex_id":"subfields/1405","tier":"empirical"}
 {"id":"business/marketing","parent_id":"business","name":"Marketing","scheme_code":null,"openalex_id":"subfields/1406","tier":"empirical"}
 {"id":"business/organizational-behavior-and-human-resource-management","parent_id":"business","name":"Organizational Behavior and Human Resource Management","scheme_code":null,"openalex_id":"subfields/1407","tier":"empirical"}
 {"id":"business/strategy-and-management","parent_id":"business","name":"Strategy and Management","scheme_code":null,"openalex_id":"subfields/1408","tier":"empirical"}
 {"id":"business/tourism-leisure-and-hospitality-management","parent_id":"business","name":"Tourism, Leisure and Hospitality Management","scheme_code":null,"openalex_id":"subfields/1409","tier":"empirical"}
+{"id":"cell-biology","parent_id":null,"name":"Cell and Developmental Biology","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"cell-biology/cells","parent_id":"cell-biology","name":"Cells","scheme_code":null,"openalex_id":"subfields/1307","tier":"empirical"}
+{"id":"cell-biology/development-of-life","parent_id":"cell-biology","name":"How Bodies Develop","scheme_code":null,"openalex_id":"subfields/1309","tier":"empirical"}
 {"id":"chemical-engineering","parent_id":null,"name":"Chemical Engineering","scheme_code":null,"openalex_id":"fields/15","tier":"empirical"}
 {"id":"chemical-engineering/bioengineering","parent_id":"chemical-engineering","name":"Bioengineering","scheme_code":null,"openalex_id":"subfields/1502","tier":"empirical"}
 {"id":"chemical-engineering/catalysis","parent_id":"chemical-engineering","name":"Catalysis","scheme_code":null,"openalex_id":"subfields/1503","tier":"empirical"}
@@ -85,12 +77,8 @@
 {"id":"chemistry/physical-and-theoretical-chemistry","parent_id":"chemistry","name":"Physical and Theoretical Chemistry","scheme_code":null,"openalex_id":"subfields/1606","tier":"empirical"}
 {"id":"chemistry/spectroscopy","parent_id":"chemistry","name":"Spectroscopy","scheme_code":null,"openalex_id":"subfields/1607","tier":"empirical"}
 {"id":"climate","parent_id":null,"name":"Climate Science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"climate/atmosphere","parent_id":"climate","name":"Weather and Atmosphere","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
 {"id":"climate/climate-change","parent_id":"climate","name":"Climate Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
-{"id":"climate/extreme-weather","parent_id":"climate","name":"Extreme Weather and Its Causes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"computer-science","parent_id":null,"name":"Computer Science","scheme_code":null,"openalex_id":"fields/17","tier":"computational"}
-{"id":"computer-science/artificial-intelligence","parent_id":"computer-science","name":"Artificial Intelligence","scheme_code":null,"openalex_id":"subfields/1702","tier":"computational"}
-{"id":"computer-science/computational-theory-and-mathematics","parent_id":"computer-science","name":"Computational Theory and Mathematics","scheme_code":null,"openalex_id":"subfields/1703","tier":"computational"}
 {"id":"computer-science/computer-graphics-and-computer-aided-design","parent_id":"computer-science","name":"Computer Graphics and Computer-Aided Design","scheme_code":null,"openalex_id":"subfields/1704","tier":"computational"}
 {"id":"computer-science/computer-networks-and-communications","parent_id":"computer-science","name":"Computer Networks and Communications","scheme_code":null,"openalex_id":"subfields/1705","tier":"computational"}
 {"id":"computer-science/databases","parent_id":"computer-science","name":"Databases and Search","scheme_code":null,"openalex_id":null,"tier":"computational"}
@@ -103,41 +91,34 @@
 {"id":"computer-science/software-engineering","parent_id":"computer-science","name":"Software Engineering","scheme_code":null,"openalex_id":"subfields/1712","tier":"computational"}
 {"id":"computer-science/systems","parent_id":"computer-science","name":"Computer Systems","scheme_code":null,"openalex_id":null,"tier":"computational"}
 {"id":"computer-science/theory","parent_id":"computer-science","name":"Theory of Computing","scheme_code":null,"openalex_id":null,"tier":"formal"}
+{"id":"conservation","parent_id":null,"name":"Conservation and Biodiversity","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"conservation/lost-species","parent_id":"conservation","name":"Lost and Rediscovered Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"conservation/nature-conservation","parent_id":"conservation","name":"Nature Conservation","scheme_code":null,"openalex_id":"subfields/2309","tier":"empirical"}
+{"id":"criminology","parent_id":null,"name":"Crime and Forensic Science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"criminology/crime","parent_id":"criminology","name":"Crime and Policing","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"criminology/forensic-science","parent_id":"criminology","name":"Forensic Science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"cryptography","parent_id":null,"name":"Cryptography","scheme_code":null,"openalex_id":null,"tier":"security"}
-{"id":"decision-sciences","parent_id":null,"name":"Decision sciences","scheme_code":null,"openalex_id":"fields/18","tier":"empirical"}
-{"id":"decision-sciences/general-decision-sciences","parent_id":"decision-sciences","name":"General Decision Sciences","scheme_code":null,"openalex_id":"subfields/1800","tier":"empirical"}
+{"id":"decision-sciences","parent_id":null,"name":"Decision Science and Operations Research","scheme_code":null,"openalex_id":"fields/18","tier":"empirical"}
+{"id":"decision-sciences/decisions","parent_id":"decision-sciences","name":"Judgment and Decisions","scheme_code":null,"openalex_id":"subfields/1800","tier":"empirical"}
 {"id":"decision-sciences/information-systems-and-management","parent_id":"decision-sciences","name":"Information Systems and Management","scheme_code":null,"openalex_id":"subfields/1802","tier":"empirical"}
 {"id":"decision-sciences/management-science-and-operations-research","parent_id":"decision-sciences","name":"Management Science and Operations Research","scheme_code":null,"openalex_id":"subfields/1803","tier":"empirical"}
-{"id":"decision-sciences/statistics-probability-and-uncertainty","parent_id":"decision-sciences","name":"Statistics, Probability and Uncertainty","scheme_code":null,"openalex_id":"subfields/1804","tier":"empirical"}
-{"id":"dentistry","parent_id":null,"name":"Dentistry","scheme_code":null,"openalex_id":"fields/35","tier":"empirical"}
-{"id":"dentistry/general-dentistry","parent_id":"dentistry","name":"General Dentistry","scheme_code":null,"openalex_id":"subfields/3500","tier":"empirical"}
-{"id":"dentistry/periodontics","parent_id":"dentistry","name":"Periodontics","scheme_code":null,"openalex_id":"subfields/3506","tier":"empirical"}
+{"id":"decision-sciences/optimization","parent_id":"decision-sciences","name":"Optimization and Scheduling","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"earth-science","parent_id":null,"name":"Earth and Planetary Science","scheme_code":null,"openalex_id":"fields/19","tier":"empirical"}
-{"id":"earth-science/atmospheric-science","parent_id":"earth-science","name":"Atmospheric Science","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
 {"id":"earth-science/earth-surface-processes","parent_id":"earth-science","name":"Earth-Surface Processes","scheme_code":null,"openalex_id":"subfields/1904","tier":"empirical"}
-{"id":"earth-science/earthquakes","parent_id":"earth-science","name":"Earthquakes and Faults","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"earth-science/geochemistry-and-petrology","parent_id":"earth-science","name":"Geochemistry and Petrology","scheme_code":null,"openalex_id":"subfields/1906","tier":"empirical"}
 {"id":"earth-science/geology","parent_id":"earth-science","name":"Geology","scheme_code":null,"openalex_id":"subfields/1907","tier":"empirical"}
 {"id":"earth-science/geophysics","parent_id":"earth-science","name":"Geophysics","scheme_code":null,"openalex_id":"subfields/1908","tier":"empirical"}
 {"id":"earth-science/impact-craters","parent_id":"earth-science","name":"Impact Craters","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"earth-science/minerals","parent_id":"earth-science","name":"Minerals","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"earth-science/oceanography","parent_id":"earth-science","name":"Oceanography","scheme_code":null,"openalex_id":"subfields/1910","tier":"empirical"}
-{"id":"earth-science/paleontology","parent_id":"earth-science","name":"Paleontology","scheme_code":null,"openalex_id":"subfields/1911","tier":"empirical"}
-{"id":"earth-science/tsunamis","parent_id":"earth-science","name":"Tsunamis","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology","parent_id":null,"name":"Ecology and Evolution","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology/ancient-life","parent_id":"ecology","name":"Fossils and Ancient Life","scheme_code":null,"openalex_id":"subfields/1911","tier":"empirical"}
-{"id":"ecology/animals","parent_id":"ecology","name":"Animals","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
-{"id":"ecology/birds","parent_id":"ecology","name":"Birds","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"ecology/ecosystems","parent_id":"ecology","name":"Ecosystems","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
 {"id":"ecology/evolution","parent_id":"ecology","name":"Evolution and Behavior","scheme_code":null,"openalex_id":"subfields/1105","tier":"empirical"}
-{"id":"ecology/lost-species","parent_id":"ecology","name":"Lost and Rediscovered Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"ecology/marine-life","parent_id":"ecology","name":"Marine Life","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"ecology/species","parent_id":"ecology","name":"Mammal Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"economics","parent_id":null,"name":"Economics and Finance","scheme_code":null,"openalex_id":"fields/20","tier":"empirical"}
 {"id":"economics/economics-and-econometrics","parent_id":"economics","name":"Economics and Econometrics","scheme_code":null,"openalex_id":"subfields/2002","tier":"empirical"}
 {"id":"economics/finance","parent_id":"economics","name":"Finance","scheme_code":null,"openalex_id":"subfields/2003","tier":"empirical"}
 {"id":"economics/general-economics-econometrics-and-finance","parent_id":"economics","name":"General Economics, Econometrics and Finance","scheme_code":null,"openalex_id":"subfields/2000","tier":"empirical"}
-{"id":"economics/jobs","parent_id":"economics","name":"Jobs and Wages","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"economics/poverty","parent_id":"economics","name":"Poverty and Aid","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"education","parent_id":null,"name":"Education","scheme_code":null,"openalex_id":"subfields/3304","tier":"empirical"}
 {"id":"education/behavior-and-attendance","parent_id":"education","name":"Behavior and Attendance","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -158,7 +139,6 @@
 {"id":"energy/renewable-energy-sustainability-and-the-environment","parent_id":"energy","name":"Renewable Energy, Sustainability and the Environment","scheme_code":null,"openalex_id":"subfields/2105","tier":"empirical"}
 {"id":"engineering","parent_id":null,"name":"Engineering","scheme_code":null,"openalex_id":"fields/22","tier":"empirical"}
 {"id":"engineering/aerospace-engineering","parent_id":"engineering","name":"Aerospace Engineering","scheme_code":null,"openalex_id":"subfields/2202","tier":"empirical"}
-{"id":"engineering/automotive-engineering","parent_id":"engineering","name":"Automotive Engineering","scheme_code":null,"openalex_id":"subfields/2203","tier":"empirical"}
 {"id":"engineering/biomedical-engineering","parent_id":"engineering","name":"Biomedical Engineering","scheme_code":null,"openalex_id":"subfields/2204","tier":"empirical"}
 {"id":"engineering/building-and-construction","parent_id":"engineering","name":"Building and Construction","scheme_code":null,"openalex_id":"subfields/2215","tier":"empirical"}
 {"id":"engineering/civil-and-structural-engineering","parent_id":"engineering","name":"Civil and Structural Engineering","scheme_code":null,"openalex_id":"subfields/2205","tier":"empirical"}
@@ -170,38 +150,29 @@
 {"id":"engineering/mechanics-of-materials","parent_id":"engineering","name":"Mechanics of Materials","scheme_code":null,"openalex_id":"subfields/2211","tier":"empirical"}
 {"id":"engineering/media-technology","parent_id":"engineering","name":"Media Technology","scheme_code":null,"openalex_id":"subfields/2214","tier":"empirical"}
 {"id":"engineering/ocean-engineering","parent_id":"engineering","name":"Ocean Engineering","scheme_code":null,"openalex_id":"subfields/2212","tier":"empirical"}
-{"id":"engineering/road-safety","parent_id":"engineering","name":"Road Safety","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"engineering/safety-risk-reliability-and-quality","parent_id":"engineering","name":"Safety, Risk, Reliability and Quality","scheme_code":null,"openalex_id":"subfields/2213","tier":"empirical"}
 {"id":"environment","parent_id":null,"name":"Environmental Science","scheme_code":null,"openalex_id":"fields/23","tier":"empirical"}
-{"id":"environment/ecology","parent_id":"environment","name":"Ecology","scheme_code":null,"openalex_id":"subfields/2303","tier":"empirical"}
 {"id":"environment/environmental-chemistry","parent_id":"environment","name":"Environmental Chemistry","scheme_code":null,"openalex_id":"subfields/2304","tier":"empirical"}
 {"id":"environment/environmental-engineering","parent_id":"environment","name":"Environmental Engineering","scheme_code":null,"openalex_id":"subfields/2305","tier":"empirical"}
-{"id":"environment/global-and-planetary-change","parent_id":"environment","name":"Global and Planetary Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
 {"id":"environment/management-monitoring-policy-and-law","parent_id":"environment","name":"Management, Monitoring, Policy and Law","scheme_code":null,"openalex_id":"subfields/2308","tier":"empirical"}
-{"id":"environment/nature-and-landscape-conservation","parent_id":"environment","name":"Nature and Landscape Conservation","scheme_code":null,"openalex_id":"subfields/2309","tier":"empirical"}
 {"id":"environment/pollution","parent_id":"environment","name":"Pollution","scheme_code":null,"openalex_id":"subfields/2310","tier":"empirical"}
 {"id":"environment/waste-management-and-disposal","parent_id":"environment","name":"Waste Management and Disposal","scheme_code":null,"openalex_id":"subfields/2311","tier":"empirical"}
-{"id":"environment/water-science-and-technology","parent_id":"environment","name":"Water Science and Technology","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
-{"id":"health-professions","parent_id":null,"name":"Health professions","scheme_code":null,"openalex_id":"fields/36","tier":"empirical"}
-{"id":"health-professions/general-health-professions","parent_id":"health-professions","name":"General Health Professions","scheme_code":null,"openalex_id":"subfields/3600","tier":"empirical"}
-{"id":"health-professions/health-information-management","parent_id":"health-professions","name":"Health Information Management","scheme_code":null,"openalex_id":"subfields/3605","tier":"empirical"}
-{"id":"health-professions/occupational-therapy","parent_id":"health-professions","name":"Occupational Therapy","scheme_code":null,"openalex_id":"subfields/3609","tier":"empirical"}
-{"id":"health-professions/physical-therapy-sports-therapy-and-rehabilitation","parent_id":"health-professions","name":"Physical Therapy, Sports Therapy and Rehabilitation","scheme_code":null,"openalex_id":"subfields/3612","tier":"empirical"}
-{"id":"health-professions/speech-and-hearing","parent_id":"health-professions","name":"Speech and Hearing","scheme_code":null,"openalex_id":"subfields/3616","tier":"empirical"}
 {"id":"history","parent_id":null,"name":"History","scheme_code":null,"openalex_id":"subfields/1202","tier":"interpretive"}
 {"id":"history/authorship","parent_id":"history","name":"Authorship","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"history/coded-documents","parent_id":"history","name":"Coded Documents","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"history/doubtful-finds","parent_id":"history","name":"Doubtful Finds","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"history/lost-things","parent_id":"history","name":"Lost Ships and Treasures","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
+{"id":"hydrology","parent_id":null,"name":"Water Science","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
 {"id":"immunology-and-microbiology","parent_id":null,"name":"Immunology and Microbiology","scheme_code":null,"openalex_id":"fields/24","tier":"empirical"}
 {"id":"immunology-and-microbiology/applied-microbiology-and-biotechnology","parent_id":"immunology-and-microbiology","name":"Applied Microbiology and Biotechnology","scheme_code":null,"openalex_id":"subfields/2402","tier":"empirical"}
 {"id":"immunology-and-microbiology/immunology","parent_id":"immunology-and-microbiology","name":"Immunology","scheme_code":null,"openalex_id":"subfields/2403","tier":"empirical"}
 {"id":"immunology-and-microbiology/microbiology","parent_id":"immunology-and-microbiology","name":"Microbiology","scheme_code":null,"openalex_id":"subfields/2404","tier":"empirical"}
 {"id":"immunology-and-microbiology/parasitology","parent_id":"immunology-and-microbiology","name":"Parasitology","scheme_code":null,"openalex_id":"subfields/2405","tier":"empirical"}
 {"id":"immunology-and-microbiology/virology","parent_id":"immunology-and-microbiology","name":"Virology","scheme_code":null,"openalex_id":"subfields/2406","tier":"empirical"}
+{"id":"labor","parent_id":null,"name":"Jobs and Labor","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"labor/industrial-relations","parent_id":"labor","name":"Industrial Relations","scheme_code":null,"openalex_id":"subfields/1410","tier":"empirical"}
+{"id":"labor/jobs","parent_id":"labor","name":"Jobs and Wages","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"law-and-politics","parent_id":null,"name":"Law and Politics","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"law-and-politics/crime","parent_id":"law-and-politics","name":"Crime and Policing","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"law-and-politics/forensic-science","parent_id":"law-and-politics","name":"Forensic Science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"law-and-politics/law","parent_id":"law-and-politics","name":"Law and Courts","scheme_code":null,"openalex_id":"subfields/3308","tier":"empirical"}
 {"id":"law-and-politics/politics","parent_id":"law-and-politics","name":"Politics","scheme_code":null,"openalex_id":"subfields/3320","tier":"empirical"}
 {"id":"law-and-politics/public-policy","parent_id":"law-and-politics","name":"Public Policy","scheme_code":null,"openalex_id":"subfields/3321","tier":"empirical"}
@@ -288,10 +259,8 @@
 {"id":"medicine/critical-care-and-intensive-care-medicine","parent_id":"medicine","name":"Critical Care and Intensive Care Medicine","scheme_code":null,"openalex_id":"subfields/2706","tier":"empirical"}
 {"id":"medicine/dentistry","parent_id":"medicine","name":"Dentistry","scheme_code":null,"openalex_id":"fields/35","tier":"empirical"}
 {"id":"medicine/dermatology","parent_id":"medicine","name":"Dermatology","scheme_code":null,"openalex_id":"subfields/2708","tier":"empirical"}
-{"id":"medicine/drugs","parent_id":"medicine","name":"Drugs and Toxicology","scheme_code":null,"openalex_id":"fields/30","tier":"empirical"}
 {"id":"medicine/emergency-medicine","parent_id":"medicine","name":"Emergency Medicine","scheme_code":null,"openalex_id":"subfields/2711","tier":"empirical"}
 {"id":"medicine/endocrinology-diabetes-and-metabolism","parent_id":"medicine","name":"Endocrinology, Diabetes and Metabolism","scheme_code":null,"openalex_id":"subfields/2712","tier":"empirical"}
-{"id":"medicine/epidemiology","parent_id":"medicine","name":"Epidemiology","scheme_code":null,"openalex_id":"subfields/2713","tier":"empirical"}
 {"id":"medicine/family-practice","parent_id":"medicine","name":"Family Practice","scheme_code":null,"openalex_id":"subfields/2714","tier":"empirical"}
 {"id":"medicine/gastroenterology","parent_id":"medicine","name":"Gastroenterology","scheme_code":null,"openalex_id":"subfields/2715","tier":"empirical"}
 {"id":"medicine/genetics-clinical","parent_id":"medicine","name":"Genetics (Clinical)","scheme_code":null,"openalex_id":"subfields/2716","tier":"empirical"}
@@ -312,10 +281,7 @@
 {"id":"medicine/otorhinolaryngology","parent_id":"medicine","name":"Otorhinolaryngology","scheme_code":null,"openalex_id":"subfields/2733","tier":"empirical"}
 {"id":"medicine/pathology-and-forensic-medicine","parent_id":"medicine","name":"Pathology and Forensic Medicine","scheme_code":null,"openalex_id":"subfields/2734","tier":"empirical"}
 {"id":"medicine/pediatrics-perinatology-and-child-health","parent_id":"medicine","name":"Pediatrics, Perinatology and Child Health","scheme_code":null,"openalex_id":"subfields/2735","tier":"empirical"}
-{"id":"medicine/pharmacology-medical","parent_id":"medicine","name":"Pharmacology (medical)","scheme_code":null,"openalex_id":"subfields/2736","tier":"empirical"}
 {"id":"medicine/physiology-medical","parent_id":"medicine","name":"Physiology (Medical)","scheme_code":null,"openalex_id":"subfields/2737","tier":"empirical"}
-{"id":"medicine/psychiatry-and-mental-health","parent_id":"medicine","name":"Psychiatry and Mental Health","scheme_code":null,"openalex_id":"subfields/2738","tier":"empirical"}
-{"id":"medicine/public-health-environmental-and-occupational-health","parent_id":"medicine","name":"Public Health, Environmental and Occupational Health","scheme_code":null,"openalex_id":"subfields/2739","tier":"empirical"}
 {"id":"medicine/pulmonary-and-respiratory-medicine","parent_id":"medicine","name":"Pulmonary and Respiratory Medicine","scheme_code":null,"openalex_id":"subfields/2740","tier":"empirical"}
 {"id":"medicine/radiology-nuclear-medicine-and-imaging","parent_id":"medicine","name":"Radiology, Nuclear Medicine and Imaging","scheme_code":null,"openalex_id":"subfields/2741","tier":"empirical"}
 {"id":"medicine/rehabilitation","parent_id":"medicine","name":"Rehabilitation","scheme_code":null,"openalex_id":"subfields/2742","tier":"empirical"}
@@ -324,6 +290,13 @@
 {"id":"medicine/surgery","parent_id":"medicine","name":"Surgery","scheme_code":null,"openalex_id":"subfields/2746","tier":"empirical"}
 {"id":"medicine/transplantation","parent_id":"medicine","name":"Transplantation","scheme_code":null,"openalex_id":"subfields/2747","tier":"empirical"}
 {"id":"medicine/urology","parent_id":"medicine","name":"Urology","scheme_code":null,"openalex_id":"subfields/2748","tier":"empirical"}
+{"id":"mental-health","parent_id":null,"name":"Mental Health","scheme_code":null,"openalex_id":"subfields/2738","tier":"empirical"}
+{"id":"mental-health/clinical-psychology","parent_id":"mental-health","name":"Clinical Psychology","scheme_code":null,"openalex_id":"subfields/3203","tier":"empirical"}
+{"id":"mental-health/psychiatry","parent_id":"mental-health","name":"Psychiatry","scheme_code":null,"openalex_id":"subfields/2738","tier":"empirical"}
+{"id":"natural-hazards","parent_id":null,"name":"Natural Hazards","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"natural-hazards/earthquakes","parent_id":"natural-hazards","name":"Earthquakes and Faults","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"natural-hazards/tsunamis","parent_id":"natural-hazards","name":"Tsunamis","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"natural-hazards/volcanoes","parent_id":"natural-hazards","name":"Volcanoes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"neuroscience","parent_id":null,"name":"Neuroscience","scheme_code":null,"openalex_id":"fields/28","tier":"empirical"}
 {"id":"neuroscience/behavioral-neuroscience","parent_id":"neuroscience","name":"Behavioral Neuroscience","scheme_code":null,"openalex_id":"subfields/2802","tier":"empirical"}
 {"id":"neuroscience/biological-psychiatry","parent_id":"neuroscience","name":"Biological Psychiatry","scheme_code":null,"openalex_id":"subfields/2803","tier":"empirical"}
@@ -333,13 +306,9 @@
 {"id":"neuroscience/endocrine-and-autonomic-systems","parent_id":"neuroscience","name":"Endocrine and Autonomic Systems","scheme_code":null,"openalex_id":"subfields/2807","tier":"empirical"}
 {"id":"neuroscience/neurology","parent_id":"neuroscience","name":"Neurology","scheme_code":null,"openalex_id":"subfields/2808","tier":"empirical"}
 {"id":"neuroscience/sensory-systems","parent_id":"neuroscience","name":"Sensory Systems","scheme_code":null,"openalex_id":"subfields/2809","tier":"empirical"}
-{"id":"nursing","parent_id":null,"name":"Nursing","scheme_code":null,"openalex_id":"fields/29","tier":"empirical"}
-{"id":"nursing/leadership-and-management","parent_id":"nursing","name":"Leadership and Management","scheme_code":null,"openalex_id":"subfields/2911","tier":"empirical"}
-{"id":"nursing/nutrition-and-dietetics","parent_id":"nursing","name":"Nutrition and Dietetics","scheme_code":null,"openalex_id":"subfields/2916","tier":"empirical"}
-{"id":"nursing/research-and-theory","parent_id":"nursing","name":"Research and Theory","scheme_code":null,"openalex_id":"subfields/2922","tier":"empirical"}
-{"id":"pharmacology","parent_id":null,"name":"Pharmacology and toxicology","scheme_code":null,"openalex_id":"fields/30","tier":"empirical"}
-{"id":"pharmacology/drug-discovery","parent_id":"pharmacology","name":"Drug Discovery","scheme_code":null,"openalex_id":"subfields/3002","tier":"empirical"}
-{"id":"pharmacology/pharmacology","parent_id":"pharmacology","name":"Pharmacology","scheme_code":null,"openalex_id":"subfields/3004","tier":"empirical"}
+{"id":"pharmacology","parent_id":null,"name":"Pharmacology and Toxicology","scheme_code":null,"openalex_id":"fields/30","tier":"empirical"}
+{"id":"pharmacology/chemical-hazards","parent_id":"pharmacology","name":"Chemical Hazards","scheme_code":null,"openalex_id":"subfields/2307","tier":"empirical"}
+{"id":"pharmacology/drugs","parent_id":"pharmacology","name":"Medicines","scheme_code":null,"openalex_id":"subfields/3004","tier":"empirical"}
 {"id":"physics","parent_id":null,"name":"Physics","scheme_code":null,"openalex_id":"fields/31","tier":"empirical"}
 {"id":"physics/acoustics-and-ultrasonics","parent_id":"physics","name":"Acoustics and Ultrasonics","scheme_code":null,"openalex_id":"subfields/3102","tier":"empirical"}
 {"id":"physics/astronomy-and-astrophysics","parent_id":"physics","name":"Astronomy and Astrophysics","scheme_code":null,"openalex_id":"subfields/3103","tier":"empirical"}
@@ -358,45 +327,43 @@
 {"id":"psychology/applied-psychology","parent_id":"psychology","name":"Applied Psychology","scheme_code":null,"openalex_id":"subfields/3202","tier":"empirical"}
 {"id":"psychology/clinical-psychology","parent_id":"psychology","name":"Clinical Psychology","scheme_code":null,"openalex_id":"subfields/3203","tier":"empirical"}
 {"id":"psychology/cognitive-neuroscience","parent_id":"psychology","name":"Cognitive Neuroscience","scheme_code":null,"openalex_id":"subfields/2805","tier":"empirical"}
-{"id":"psychology/decisions","parent_id":"psychology","name":"Judgment and Decisions","scheme_code":null,"openalex_id":"fields/18","tier":"empirical"}
 {"id":"psychology/developmental-and-educational-psychology","parent_id":"psychology","name":"Developmental and Educational Psychology","scheme_code":null,"openalex_id":"subfields/3204","tier":"empirical"}
 {"id":"psychology/experimental-and-cognitive-psychology","parent_id":"psychology","name":"Experimental and Cognitive Psychology","scheme_code":null,"openalex_id":"subfields/3205","tier":"empirical"}
 {"id":"psychology/social-psychology","parent_id":"psychology","name":"Social Psychology","scheme_code":null,"openalex_id":"subfields/3207","tier":"empirical"}
 {"id":"public-health","parent_id":null,"name":"Public Health and Nutrition","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"public-health/chemical-hazards","parent_id":"public-health","name":"Chemical Hazards","scheme_code":null,"openalex_id":"subfields/2307","tier":"empirical"}
 {"id":"public-health/epidemiology","parent_id":"public-health","name":"Epidemiology","scheme_code":null,"openalex_id":"subfields/2713","tier":"empirical"}
 {"id":"public-health/nutrition","parent_id":"public-health","name":"Nutrition","scheme_code":null,"openalex_id":"subfields/2916","tier":"empirical"}
 {"id":"public-health/population-health","parent_id":"public-health","name":"Health of the Public","scheme_code":null,"openalex_id":"subfields/2739","tier":"empirical"}
 {"id":"public-health/social-care","parent_id":"public-health","name":"Health and Social Care","scheme_code":null,"openalex_id":"subfields/3306","tier":"empirical"}
 {"id":"social-sciences","parent_id":null,"name":"Social Sciences","scheme_code":null,"openalex_id":"fields/33","tier":"empirical"}
-{"id":"social-sciences/anthropology","parent_id":"social-sciences","name":"Anthropology","scheme_code":null,"openalex_id":"subfields/3314","tier":"empirical"}
-{"id":"social-sciences/archeology","parent_id":"social-sciences","name":"Archeology","scheme_code":null,"openalex_id":"subfields/3302","tier":"empirical"}
 {"id":"social-sciences/communication","parent_id":"social-sciences","name":"Communication","scheme_code":null,"openalex_id":"subfields/3315","tier":"empirical"}
 {"id":"social-sciences/cultural-studies","parent_id":"social-sciences","name":"Cultural Studies","scheme_code":null,"openalex_id":"subfields/3316","tier":"empirical"}
 {"id":"social-sciences/demography","parent_id":"social-sciences","name":"Demography","scheme_code":null,"openalex_id":"subfields/3317","tier":"empirical"}
 {"id":"social-sciences/development","parent_id":"social-sciences","name":"Development","scheme_code":null,"openalex_id":"subfields/3303","tier":"empirical"}
-{"id":"social-sciences/education","parent_id":"social-sciences","name":"Education","scheme_code":null,"openalex_id":"subfields/3304","tier":"empirical"}
 {"id":"social-sciences/families","parent_id":"social-sciences","name":"Families and Child Welfare","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"social-sciences/gender-studies","parent_id":"social-sciences","name":"Gender Studies","scheme_code":null,"openalex_id":"subfields/3318","tier":"empirical"}
 {"id":"social-sciences/geography-planning-and-development","parent_id":"social-sciences","name":"Geography, Planning and Development","scheme_code":null,"openalex_id":"subfields/3305","tier":"empirical"}
-{"id":"social-sciences/health","parent_id":"social-sciences","name":"Health","scheme_code":null,"openalex_id":"subfields/3306","tier":"empirical"}
 {"id":"social-sciences/housing","parent_id":"social-sciences","name":"Housing and Homelessness","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"social-sciences/human-factors-and-ergonomics","parent_id":"social-sciences","name":"Human Factors and Ergonomics","scheme_code":null,"openalex_id":"subfields/3307","tier":"empirical"}
-{"id":"social-sciences/law","parent_id":"social-sciences","name":"Law","scheme_code":null,"openalex_id":"subfields/3308","tier":"empirical"}
 {"id":"social-sciences/library-and-information-sciences","parent_id":"social-sciences","name":"Library and Information Sciences","scheme_code":null,"openalex_id":"subfields/3309","tier":"empirical"}
 {"id":"social-sciences/life-span-and-life-course-studies","parent_id":"social-sciences","name":"Life-Span and Life-Course Studies","scheme_code":null,"openalex_id":"subfields/3319","tier":"empirical"}
-{"id":"social-sciences/linguistics-and-language","parent_id":"social-sciences","name":"Linguistics and Language","scheme_code":null,"openalex_id":"subfields/3310","tier":"empirical"}
-{"id":"social-sciences/political-science-and-international-relations","parent_id":"social-sciences","name":"Political Science and International Relations","scheme_code":null,"openalex_id":"subfields/3320","tier":"empirical"}
-{"id":"social-sciences/public-administration","parent_id":"social-sciences","name":"Public Administration","scheme_code":null,"openalex_id":"subfields/3321","tier":"empirical"}
 {"id":"social-sciences/research-on-research","parent_id":"social-sciences","name":"Research on Research","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"social-sciences/safety-research","parent_id":"social-sciences","name":"Safety Research","scheme_code":null,"openalex_id":"subfields/3311","tier":"empirical"}
-{"id":"social-sciences/sociology-and-political-science","parent_id":"social-sciences","name":"Sociology and Political Science","scheme_code":null,"openalex_id":"subfields/3312","tier":"empirical"}
-{"id":"social-sciences/transportation","parent_id":"social-sciences","name":"Transportation","scheme_code":null,"openalex_id":"subfields/3313","tier":"empirical"}
 {"id":"social-sciences/urban-studies","parent_id":"social-sciences","name":"Urban Studies","scheme_code":null,"openalex_id":"subfields/3322","tier":"empirical"}
+{"id":"sociology","parent_id":null,"name":"Sociology and Inequality","scheme_code":null,"openalex_id":"subfields/3312","tier":"empirical"}
+{"id":"sociology/gender-studies","parent_id":"sociology","name":"Gender Studies","scheme_code":null,"openalex_id":"subfields/3318","tier":"empirical"}
 {"id":"statistics","parent_id":null,"name":"Statistics and Probability","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"statistics/probability","parent_id":"statistics","name":"Probability","scheme_code":null,"openalex_id":null,"tier":"formal"}
 {"id":"statistics/statistical-methods","parent_id":"statistics","name":"Statistical Methods","scheme_code":null,"openalex_id":"subfields/1804","tier":"empirical"}
 {"id":"statistics/statistical-theory","parent_id":"statistics","name":"Statistical Theory","scheme_code":null,"openalex_id":null,"tier":"formal"}
-{"id":"veterinary-medicine","parent_id":null,"name":"Veterinary medicine","scheme_code":null,"openalex_id":"fields/34","tier":"empirical"}
-{"id":"veterinary-medicine/equine","parent_id":"veterinary-medicine","name":"Equine","scheme_code":null,"openalex_id":"subfields/3402","tier":"empirical"}
-{"id":"veterinary-medicine/small-animals","parent_id":"veterinary-medicine","name":"Small Animals","scheme_code":null,"openalex_id":"subfields/3404","tier":"empirical"}
+{"id":"transportation","parent_id":null,"name":"Transportation and Mobility","scheme_code":null,"openalex_id":"subfields/3313","tier":"empirical"}
+{"id":"transportation/road-safety","parent_id":"transportation","name":"Road Safety","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"transportation/vehicles","parent_id":"transportation","name":"Vehicles","scheme_code":null,"openalex_id":"subfields/2203","tier":"empirical"}
+{"id":"weather","parent_id":null,"name":"Weather and Atmosphere","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"weather/atmosphere","parent_id":"weather","name":"Forecasts and the Atmosphere","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
+{"id":"weather/extreme-weather","parent_id":"weather","name":"Extreme Weather and Its Causes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"zoology","parent_id":null,"name":"Animals and Marine Life","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"zoology/animals","parent_id":"zoology","name":"Animal Life and Behavior","scheme_code":null,"openalex_id":"subfields/1103","tier":"empirical"}
+{"id":"zoology/birds","parent_id":"zoology","name":"Birds","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"zoology/insects","parent_id":"zoology","name":"Insects","scheme_code":null,"openalex_id":"subfields/1109","tier":"empirical"}
+{"id":"zoology/marine-life","parent_id":"zoology","name":"Marine Life","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"zoology/species","parent_id":"zoology","name":"Mammal Species","scheme_code":null,"openalex_id":null,"tier":"empirical"}
