@@ -110,6 +110,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://stacks.cdc.gov/collection_community_guide>
 - **Kept here:** title, finding, month, subfield, topic
 
+## Open questions of computing and AI in papers and workshop reports
+
+- **Credit:** The authors of each paper, who are named on its pages
+- **Home:** <https://drops.dagstuhl.de>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets are ours, and so is a subject before a colon. Where a paper only states that something is open, the question is ours and its sentence is quoted. Checked 2026-12-25
+- **Terms:** <https://drops.dagstuhl.de/docs/imprint>
+- **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
+
 ## Wikipedia’s list of unsolved problems in computer science
 
 - **Credit:** Wikipedia contributors, “List of unsolved problems in computer science”
@@ -180,6 +188,38 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
 - **Terms:** <https://www.energy.gov/web-policies>
 - **Kept here:** title, report, subfield, topic, word, year
+
+## Open questions of the Earth and farming in articles
+
+- **Credit:** The authors of each article, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets replace an abbreviation, and a subject before a colon is ours. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
+
+## Engineering questions that US agencies settled
+
+- **Credit:** US General Services Administration, US Nuclear Regulatory Commission and NASA, as each page says
+- **Home:** <https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/emerging-technology-evaluations>
+- **License:** None stated. Public domain, as works of the United States government. The questions are ours, and so are words in square brackets. Checked 2026-12-25
+- **Terms:** <https://www.gsa.gov/website-information/website-policies>
+- **Kept here:** title, agency, agency_id, decided, entry, list, quote, subfield, topic, verdict, word
+
+## Open questions in papers on energy and engineering
+
+- **Credit:** The authors of each paper, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. References are left out of quotes. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, quote, subfield, topic, word, year
+
+## Reviews of studies on farming, nature and climate
+
+- **Credit:** The authors of 51 reviews, each named on its page
+- **Home:** <https://europepmc.org/>
+- **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, effect, finding, published, result, review, studies, subfield, topic, word
 
 ## Epoch AI benchmark runs
 
@@ -378,6 +418,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://stratigraphy.org/chart>
 - **Kept here:** title, rank, starts, is_ratified, status, place
 
+## Wikipedia’s lists of impact craters
+
+- **Credit:** Wikipedia contributors, its lists of confirmed and of possible impact structures
+- **Home:** <https://en.wikipedia.org/wiki/List_of_possible_impact_structures_on_Earth>
+- **License:** CC-BY-SA-4.0. Facts only: names, places, sizes and links. No text is copied. Checked 2026-12-25
+- **Terms:** <https://en.wikipedia.org/robots.txt>
+- **Kept here:** title, list, word, place, country, diameter
+
 ## IPCC risk diagrams ("burning embers")
 
 - **Credit:** Marbaix, P. and others: Climate change risks illustrated by the IPCC "burning embers", doi.org/10.5281/zenodo.12626977. Not an IPCC product
@@ -434,6 +482,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-SA-4.0. Older questions are under version 2.5 or 3.0. Titles, names and links only, with credit, and never the text of a question. Checked 2026-12-24
 - **Terms:** <https://stackoverflow.com/legal/api-terms-of-use>
 - **Kept here:** title, asker, asker_url, asked, votes, areas
+
+## Open questions of medicine in research papers
+
+- **Credit:** The authors of each article, who are named on its pages
+- **Home:** <https://europepmc.org>
+- **License:** CC-BY-4.0. Each file names its paper and the version of the license. Words in square brackets explain or replace what the paper assumes, and a subject before a colon is ours. Checked 2026-12-25
+- **Terms:** <https://europepmc.org/Copyright>
+- **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
 
 ## Breuer et al., the genes of a minimal cell
 
@@ -733,6 +789,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license stated. Titles, the word for the status and links only. Checked 2026-12-24
 - **Kept here:** title, status
 
+## Global Historical Tsunami Database (NOAA)
+
+- **Credit:** National Geophysical Data Center / World Data Service: NCEI/WDS Global Historical Tsunami Database
+- **Home:** <https://doi.org/10.7289/V5PN93H7>
+- **License:** None stated. Work of the United States government, with unrestricted access. Checked 2026-12-25
+- **Terms:** <https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02151>
+- **Kept here:** title, validity, cause, country, year, month, day, height, namesake
+
 ## UK public bodies
 
 - **Credit:** Areas of Research Interest of UK public bodies, collected by Overton. Contains public sector information licensed under the Open Government Licence v3.0
@@ -748,6 +812,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. What proteins do is not read, because much of it is about illness. Checked 2026-12-25
 - **Terms:** <https://www.uniprot.org/help/license>
 - **Kept here:** title, gene, existence, caution, family, chromosome, length
+
+## Faults that move in the United States (USGS)
+
+- **Credit:** U.S. Geological Survey, Quaternary Fault and Fold Database of the United States
+- **Home:** <https://doi.org/10.5066/F7S75FJM>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
+- **Terms:** <https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits>
+- **Kept here:** title, class, places, age, sense, namesake
 
 ## US Preventive Services Task Force
 
