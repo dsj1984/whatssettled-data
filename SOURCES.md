@@ -691,6 +691,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Kept here:** title, author, cites, countries, family, flagged, name, note, order, year
 
+## WoRMS, the marine species register
+
+- **Credit:** WoRMS Editorial Board (2026), World Register of Marine Species, through GBIF
+- **Home:** <https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527>
+- **License:** CC-BY-4.0. The register does not let anyone pass on all of it. Counts and doubtful names only. Checked 2026-12-26
+- **Terms:** <https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527>
+- **Kept here:** title, order, class, phylum, common, accepted, unclear, studied
+
 ## Marine species in WoRMS and ITIS
 
 - **Credit:** WoRMS Editorial Board (2026), World Register of Marine Species, through GBIF; Integrated Taxonomic Information System (ITIS), doi.org/10.5066/F7KH0KBK
@@ -714,6 +722,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0. Names of theorems and links to their proofs. The sentences are ours. Checked 2026-12-26
 - **Terms:** <https://github.com/leanprover-community/mathlib4/blob/master/LICENSE>
 - **Kept here:** title, page, subject, statement, item, file
+
+## Mathlib, the Lean library
+
+- **Credit:** The mathlib community
+- **Home:** <https://github.com/leanprover-community/mathlib4>
+- **License:** Apache-2.0. Names, links and the first sentences of its descriptions. Checked 2026-12-26
+- **Terms:** <https://github.com/leanprover-community/mathlib4/blob/master/LICENSE>
+- **Kept here:** title, folder, subject, about, results
 
 ## MathOverflow
 
