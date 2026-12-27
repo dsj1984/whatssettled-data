@@ -6059,6 +6059,9 @@
 {"id":"S187783","problem_id":"P183524","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S187786","problem_id":"P183527","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S187788","problem_id":"P183529","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S187841","problem_id":"P183579","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S187851","problem_id":"P183589","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S187854","problem_id":"P183592","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18795","problem_id":"P14630","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18837","problem_id":"P14672","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18851","problem_id":"P14686","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -6962,7 +6965,7 @@
 {"id":"S31403","problem_id":"P27238","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S31407","problem_id":"P27242","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S31416","problem_id":"P27251","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S31430","problem_id":"P27265","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S31430","problem_id":"P27265","role":"main","label":"The problem","sort":0,"lifecycle":"merged","successor_id":"S187837"}
 {"id":"S31451","problem_id":"P27286","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S31460","problem_id":"P27295","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S31487","problem_id":"P27322","role":"main","label":"The problem","sort":0,"lifecycle":"active","successor_id":null}

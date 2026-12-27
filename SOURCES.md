@@ -548,7 +548,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Only the descriptions of findings are stored. Checked 2026-12-24
 - **Terms:** <https://zenodo.org/robots.txt>
 - **Copies from:** `flora`
-- **Kept here:** title, descriptions
+- **Kept here:** title, descriptions, more
 
 ## Wurzel and Hsu, a record of fusion experiments
 
@@ -608,9 +608,9 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of what works in health
 
-- **Credit:** The authors of 246 systematic reviews, some of them Cochrane reviews, each named on its page
+- **Credit:** The authors of 249 reviews and guidelines, some of them Cochrane reviews, each named on its page
 - **Home:** <https://europepmc.org/>
-- **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-26
+- **License:** CC-BY-4.0. One, by the World Health Organization, is under CC BY 3.0 IGO. Each page names and links its review. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** authors, certainty, doi, finding, published, result, review, subfield, title, topic, word
 
@@ -1155,7 +1155,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, materials, forensics and measurement
 
-- **Credit:** The authors of 151 papers, each named on its page
+- **Credit:** The authors of 153 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1375,7 +1375,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Debates that papers call settled
 
-- **Credit:** The authors of 63 papers, each named on its page
+- **Credit:** The authors of 73 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1399,7 +1399,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on work, money, cities, media and politics
 
-- **Credit:** The authors of 334 reviews, each named on its page
+- **Credit:** The authors of 336 reviews, each named on its page
 - **Home:** <https://openalex.org>
 - **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Words in square brackets replace an abbreviation. Checked 2026-12-26
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/>
