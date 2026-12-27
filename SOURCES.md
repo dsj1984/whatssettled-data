@@ -1093,7 +1093,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 - **Credit:** OpenAI, openai/math
 - **Home:** <https://github.com/openai/math>
-- **License:** Apache-2.0. Titles, scope notes and links are kept. The manuscripts are not copied. Checked 2026-12-24
+- **License:** Apache-2.0. Titles, abstracts, formal statements, scope notes and links are kept. The manuscripts are not copied. Checked 2026-12-24
 - **Terms:** <https://github.com/openai/math/blob/main/LICENSE>
 - **Kept here:** title, challenges, kind, limits, manuscripts, released, withdrawn_on
 
