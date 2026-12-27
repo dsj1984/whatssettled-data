@@ -2066,6 +2066,42 @@
     "usd": 0.032736
    },
    "submitted_at": "2026-12-27T04:25:33.853Z"
+  },
+  {
+   "id": "msgbatch_01NBPxBF24aWeiz4rtm5tMkX",
+   "reserved_usd": 0.18820340000000002,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-27T11:51:28.829Z",
+    "input_tokens": 4673,
+    "output_tokens": 2186,
+    "usd": 0.031206
+   },
+   "submitted_at": "2026-12-27T11:49:26.346Z"
+  },
+  {
+   "id": "msgbatch_01A8KsfUMZ8D2ujKPnp2L1Fn",
+   "reserved_usd": 0.1928388,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-27T11:53:31.912Z",
+    "input_tokens": 6085,
+    "output_tokens": 2400,
+    "usd": 0.03617
+   },
+   "submitted_at": "2026-12-27T11:51:29.619Z"
+  },
+  {
+   "id": "msgbatch_01NMDeYaXqoT86fWuXdANzsL",
+   "reserved_usd": 0.190575,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-27T11:55:35.255Z",
+    "input_tokens": 4649,
+    "output_tokens": 1682,
+    "usd": 0.026118
+   },
+   "submitted_at": "2026-12-27T11:53:32.639Z"
   }
  ],
  "dropped": [
@@ -68045,6 +68081,33 @@
    "notes": [],
    "pack_sha256": "41c501423d08c006531f5f2c8d7637b8df6fb9d63c57d741856442cfd683a10a",
    "usd": 0.03928
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "826ee928878f2a1bfcae6463e0438751fbbff7a5d64999df024a403a279772fa",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/2610.09474/MonomialCayleyGraphs.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2610.09474v1",
+     "sha256": "67ee3d7976e2f2e69f6a711f3d0624907ac4ec057a09510b4bcb94f4c5c9a4c3",
+     "title": "arXiv: Coloring Monomial Cayley Graphs: The One-Parameter Case",
+     "url": "https://arxiv.org/abs/2610.09474v1"
+    }
+   ],
+   "explanation_id": "P1333.en.v1",
+   "notes": [
+    "reading_level: \"There, the direction is treated as a **complex number**.\" The draft never says which direction is meant. The text so far has a turning angle and many step directions (east, north, west, south), so a lay reader cannot tell what must satisfy the equation. In the formal statement it is α, the direction reached after one turn from east. East itself is the number 1, which satisfies x - 1 = 0 and so could never meet the condition. Say explicitly that the direction after the first turn is written as a complex number, and that this number must satisfy the equation."
+   ],
+   "pack_sha256": "525253da1472d87a8008598d083f8007325a9facdd597868da23677c117a8d44",
+   "usd": 0.09349400000000001
   }
  ]
 }
