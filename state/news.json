@@ -1,0 +1,93 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_01HxE4EmYzi2fzDqcHLjbTTS",
+   "key": "extra",
+   "reserved_usd": 0.75,
+   "round": "news-trial",
+   "settled": {
+    "at": "2026-12-27T19:05:02.100Z",
+    "input_tokens": 217726,
+    "output_tokens": 5918,
+    "usd": 0.397316
+   },
+   "submitted_at": "2026-12-27T19:03:00.643Z"
+  },
+  {
+   "id": "msgbatch_019v25hH3wpVFCVwpTExhnWu",
+   "key": "extra",
+   "reserved_usd": 0.6000000000000001,
+   "round": "news-trial",
+   "settled": {
+    "at": "2026-12-27T19:07:04.997Z",
+    "input_tokens": 70334,
+    "output_tokens": 2121,
+    "usd": 0.16187800000000002
+   },
+   "submitted_at": "2026-12-27T19:05:02.106Z"
+  }
+ ],
+ "items": [],
+ "results": [
+  {
+   "found": null,
+   "problem_id": "P25711",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.085431,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25862",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.072422,
+   "verdict": "none"
+  },
+  {
+   "found": {
+    "dated": "2025-09-10",
+    "source_title": "Nature (Hurowitz et al., 2025), as reported by ScienceDaily",
+    "source_url": "https://sciencedaily.com/releases/2025/09/250916032210.htm",
+    "text": "Perseverance scientists reported that a Martian rock sample, Sapphire Canyon, holds a potential biosignature: minerals and features that ancient microbes may have produced. Non-biological origins remain possible, so past life is not established."
+   },
+   "problem_id": "P25601",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The source reports the peer-reviewed Nature paper's potential biosignature with the same caveats; the paper came out on 10 September 2025, and it is a first sign of long-sought evidence of past Martian life.",
+   "since": "2025-01-01",
+   "usd": 0.122445,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-01",
+    "source_title": "arXiv preprint: Bounded Gaps Between Primes: An Upper Bound of 176 (Song and Yue)",
+    "source_url": "https://arxiv.org/pdf/2612.03693",
+    "text": "Zhao Song and Song Yue report that infinitely many pairs of consecutive primes differ by at most 176, down from 246 before 2026. This preprint follows other 2026 improvements; a gap of exactly 2, the twin prime conjecture, remains unproved."
+   },
+   "problem_id": "P2368",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The preprint, dated 1 December 2026 (arXiv stamp 2 December), claims a proof that infinitely many consecutive primes differ by at most 176, improving 246 and later 2026 bounds: strong partial progress.",
+   "since": "2025-01-01",
+   "usd": 0.176209,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-04-10",
+    "source_title": "NSF NOIRLab (study published in Astronomy & Astrophysics)",
+    "source_url": "https://noirlab.edu/public/news/noirlab2611/",
+    "text": "The H0 Distance Network team combined several ways of gauging nearby distances and got 73.5 km/s/Mpc, to about 1% precision. This is still faster than early-universe predictions, and the cause remains unknown."
+   },
+   "problem_id": "P25825",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The NOIRLab page could not be opened because the fetch was refused, and no other source could be reached, so the 73.5 km/s/Mpc result, its precision and its date remain unchecked.",
+   "since": "2025-01-01",
+   "usd": 0.10268699999999999,
+   "verdict": "unread"
+  }
+ ]
+}
