@@ -89,8 +89,9 @@ jobs:
           pnpm explain run --data ../data --wait 120 ${LIMIT:+--limit "$LIMIT"} |
             tee -a "$GITHUB_STEP_SUMMARY"
       # After the explanations, which come first for the money they share.
+      # format() because a scheduled run has no inputs, and GitHub takes null and '0' as equal.
       - name: Write one-line questions
-        if: env.HAS_KEY == 'true' && !inputs.trial_writers && inputs.questions_limit != '0'
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers && format('{0}', inputs.questions_limit) != '0'
         working-directory: code
         env:
           ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
