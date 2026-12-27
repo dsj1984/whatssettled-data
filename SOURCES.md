@@ -113,7 +113,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on how the body and brain work
 
-- **Credit:** The authors of 24 reviews, each named on its page
+- **Credit:** The authors of 25 reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -608,7 +608,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of what works in health
 
-- **Credit:** The authors of 244 systematic reviews, some of them Cochrane reviews, each named on its page
+- **Credit:** The authors of 246 systematic reviews, some of them Cochrane reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1383,7 +1383,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on work, money, cities, media and politics
 
-- **Credit:** The authors of 320 reviews, each named on its page
+- **Credit:** The authors of 334 reviews, each named on its page
 - **Home:** <https://openalex.org>
 - **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Words in square brackets replace an abbreviation. Checked 2026-12-26
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/>
