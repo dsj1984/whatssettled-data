@@ -23,10 +23,15 @@ jobs:
   ingest:
     name: Ingest
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    # Usually half an hour. Near the start of a month most sources are due at once, and a run
+    # that is cut off saves nothing.
+    timeout-minutes: 150
     permissions:
       contents: write # commits the records
       issues: write # opens and closes alerts
+    env:
+      # Without this, Node uses about 4 GB, and reading all data takes more than 3.
+      NODE_OPTIONS: --max-old-space-size=12000
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -35,21 +40,7 @@ jobs:
           ref: main
           path: data
           persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: dsj1984/whatssettled
-          path: code
-          persist-credentials: false
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-        with:
-          package_json_file: code/package.json
-      # No cache: this job can write to the repository, and a cache can be poisoned.
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version-file: code/.nvmrc
-          package-manager-cache: false
-      - run: pnpm install --frozen-lockfile
-        working-directory: code
+      - uses: ./data/.github/actions/setup
       - name: Ingest
         working-directory: code
         env:
@@ -104,6 +95,8 @@ jobs:
         run: pnpm discover --send --data ../data
       # Once in 30 days, inside the same limit. Proposes repositories in an issue.
       - name: Look for new sources
+        # What the step before sent has been paid for, and has to be saved.
+        continue-on-error: true
         working-directory: code
         env:
           ALERTS_TOKEN: ${{ github.token }}
@@ -111,27 +104,27 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: pnpm scout --data ../data
       - name: Commit
-        working-directory: data
+        uses: ./data/.github/actions/save
+        with:
+          message: run of
+          token: ${{ github.token }}
+
+      # The next run tries again, but only a person can repair what fails each time.
+      - name: Raise an alert
+        if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          git add --all
-          if git diff --cached --quiet; then
-            echo "Nothing changed."
-            exit 0
-          fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --quiet --message "data: run of $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git show --stat --format=%s | tail -n 40
-          gh auth setup-git
-          # Reading takes a while, so something else may have been merged meanwhile.
-          for _ in 1 2 3; do
-            git pull --quiet --rebase origin main && git push origin HEAD:main && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep 10
-          done
-          exit 1
+          GH_REPO: ${{ github.repository }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: >-
+          code/scripts/ci/alert.sh raise "The data update fails"
+          "The last good data stays published. [What failed]($RUN). This issue closes itself after the next good run."
+      - name: Clear the alert
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: code/scripts/ci/alert.sh clear "The data update fails"
 
   # After every run, because the site also shows when each source was last checked.
   deploy:

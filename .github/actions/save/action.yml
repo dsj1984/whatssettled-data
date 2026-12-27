@@ -1,0 +1,57 @@
+# Commits what a job changed in `data` and pushes it to main. Another job may have pushed
+# meanwhile, so it tries a few times. If that does not work, the commit goes to a branch of its
+# own, because hours of paid work and the record of what it cost may be in it.
+name: Save the data
+description: Commits and pushes what a job changed
+
+inputs:
+  message:
+    description: The commit message, without the time
+    required: true
+  shown:
+    description: Folders whose changes show on the site, separated by spaces
+    required: false
+    default: ''
+  token:
+    description: The token of the job
+    required: true
+
+outputs:
+  published:
+    description: Set to true when something that shows on the site changed
+    value: ${{ steps.save.outputs.published }}
+
+runs:
+  using: composite
+  steps:
+    - id: save
+      shell: bash
+      working-directory: data
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        MESSAGE: ${{ inputs.message }}
+        SHOWN: ${{ inputs.shown }}
+      run: |
+        git add --all
+        if git diff --cached --quiet; then
+          echo "Nothing changed."
+          exit 0
+        fi
+        read -ra shown <<< "$SHOWN"
+        if [ "${#shown[@]}" -gt 0 ] && ! git diff --cached --quiet -- "${shown[@]}"; then
+          echo "published=true" >> "$GITHUB_OUTPUT"
+        fi
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git commit --quiet --message "data: $MESSAGE $(date -u +'%Y-%m-%d %H:%M') UTC"
+        git show --stat --format=%s | tail -n 40
+        gh auth setup-git
+        for _ in 1 2 3 4 5; do
+          git pull --quiet --rebase origin main && git push origin HEAD:main && exit 0
+          git rebase --abort 2>/dev/null || true
+          sleep 10
+        done
+        rescue="rescue/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+        git push origin "HEAD:refs/heads/$rescue"
+        echo "::error::Not saved to main. The work is safe on the branch $rescue. Merge it by hand, and keep what both sides wrote in state/."
+        exit 1

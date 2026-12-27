@@ -1,0 +1,44 @@
+# Checks a change made by hand before it reaches main. The scheduled jobs push to main
+# directly: the code they run checks the data itself.
+name: CI
+
+on:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  check:
+    name: Data and workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      NODE_OPTIONS: --max-old-space-size=12000
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: data
+          persist-credentials: false
+      - uses: ./data/.github/actions/setup
+      - name: Install the checkers
+        run: |
+          for tool in gitleaks actionlint zizmor; do code/scripts/ci/install-tool.sh "$tool"; done
+      - name: Secrets (gitleaks)
+        working-directory: data
+        run: gitleaks dir --redact --verbose .github
+      - name: Workflow syntax (actionlint)
+        working-directory: data
+        run: actionlint
+      - name: Workflow security (zizmor)
+        working-directory: data
+        run: zizmor --offline --min-severity medium .github
+      # What every deploy does first. It refuses data that the site can not show.
+      - name: Build the database
+        working-directory: code
+        run: pnpm run build:db ../data "$RUNNER_TEMP/site.sqlite"
