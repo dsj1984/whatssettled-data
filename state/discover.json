@@ -367,8 +367,20 @@
    "id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
    "key": "extra",
    "reserved_usd": 2.1662057999999997,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-27T17:41:50.750Z",
+    "input_tokens": 137348,
+    "output_tokens": 6397,
+    "usd": 0.33866599999999997
+   },
    "submitted_at": "2026-12-27T14:59:21.702Z"
+  },
+  {
+   "id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
+   "key": "extra",
+   "reserved_usd": 2.2300454000000007,
+   "settled": null,
+   "submitted_at": "2026-12-27T17:42:30.473Z"
   }
  ],
  "cursors": {
@@ -857,14 +869,21 @@
   },
   {
    "abstract": "For every dimension d ≥ 3 and every spin $S\\in\\{\\frac12,1,\\frac32,\\ldots\\}$, we prove that the nearest-neighbor isotropic quantum Heisenberg ferromagnet has a translation-invariant, spontaneously magnetized equilibrium state at every sufficiently low positive temperature. The same state satisfies the KMS condition for the zero-field dynamics and has magnetization at least $S/4$. This resolves the low-temperature ordering problem in the spontaneous-magnetization formulation.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Bloch's law, its lattice correction, and the spherical magnetization law",
    "paper_id": "openai-math:f421c19ea8e05610",
    "problem_id": "P7457",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "we prove that the nearest-neighbor isotropic quantum Heisenberg ferromagnet has a translation-invariant, spontaneously magnetized equilibrium state at every sufficiently low positive temperature.",
+    "statement_ids": [
+     "S11622"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Spontaneous magnetization in the quantum Heisenberg ferromagnet"
   },
   {
@@ -881,7 +900,7 @@
   },
   {
    "abstract": "We construct a Smith–Toda complex $V(4)$ at the prime 1009. It is an ordinary finite 1009-local spectrum whose Brown–Peterson homology is $BP_*/(1009,v_1,v_2,v_3,v_4)$, with its canonical comodule structure and generator in degree zero.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Finite Smith–Toda complexes at every height",
    "paper_id": "openai-math:6467487e6c75dd85",
    "problem_id": "P88444",
@@ -893,27 +912,20 @@
   },
   {
    "abstract": "We give a negative answer to Hilbert's tenth problem over the rational numbers: no algorithm decides whether a polynomial with integer coefficients has a rational zero. The number of variables is part of the input.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Hilbert’s tenth problem over ℚ",
    "paper_id": "openai-math:e831408e7a4c7fdb",
    "problem_id": "P64166",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give a negative answer to Hilbert's tenth problem over the rational numbers: no algorithm decides whether a polynomial with integer coefficients has a rational zero.",
+    "statement_ids": [],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Hilbert’s tenth problem over the rational numbers"
-  },
-  {
-   "abstract": "We prove a pointwise 2-converse for elliptic curves over $\\mathbf Q$ with nonzero rational two-torsion: if the $2^\\infty$-Selmer corank is zero or one, then the analytic rank and Mordell–Weil rank equal that corank, and the Shafarevich–Tate group is finite. The result allows arbitrary reduction at 2.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Hilbert’s tenth problem over ℚ",
-   "paper_id": "openai-math:eab71c088daf7852",
-   "problem_id": "P64166",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "A pointwise 2-converse for elliptic curves with rational two-torsion"
   },
   {
    "abstract": "We prove potential Zariski density of integral points on SLr-character varieties of smooth complex curves in every rank. The result allows prescribed quasi-unipotent boundary monodromy, including exact nonsemisimple conjugacy classes, and holds on every component over the full ring of integers of one finite extension. Here integrality is measured in the ambient character variety, while the exact boundary conditions are imposed on the complex representation.",
@@ -928,18 +940,6 @@
    "title": "Integral points on character varieties of curves"
   },
   {
-   "abstract": "We construct a hyperbolic group with a finite classifying space that admits no geometric action on a proper complete CAT(0) space. Consequently, a finite aspherical simplicial complex with a linear combinatorial disk-filling inequality need not have a finite locally CAT(0) homotopy model, and hence need not have a finite locally CAT(−1) model. Here metric models carry geodesic length metrics inducing the given complex topology.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: A hyperbolic group without a geometric CAT(0) action",
-   "paper_id": "openai-math:ab0074e1cf7eb071",
-   "problem_id": "P30896",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "A hyperbolic group with no geometric CAT(0) action"
-  },
-  {
    "abstract": "Let $K/\\mathbb{Q}$ be finite Galois with group G. Given a real $h\\in C_c^\\infty(\\mathbb{R}\\times G)$ and a closed half-line I, we construct a nonnegative smooth function P supported in $I\\times G$. For each irreducible representation of G and each zero of multiplicity m of its completed Artin L-function, the corresponding Fourier matrices of P and h agree through order $m-1$. We may prescribe any exponential rate of decay for P and all its derivatives. We also give another proof of Artin holomorphy and the Riemann hypothesis for finite-image representations over all number fields.",
    "batch_id": null,
    "comments": "Part of: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
@@ -952,25 +952,13 @@
    "title": "Artin holomorphy and positive interpolation"
   },
   {
-   "abstract": "We construct synthetic arithmetic cohomology and prove a Riemann–Roch formula. On two axes the Euler characteristic is the product of the adjusted pole widths minus the energy of the diagonal multiplicity, a sum of squares over Artin zeros. For divisors with either width zero, only $H^1$ can contribute, so its length equals that sum. At each finite Galois level we give a sequence of such divisors, chosen without knowing the zeros. The resulting lengths determine the zero divisor of every completed irreducible Artin L-function at that level. For several axes we form a symmetric matrix with the adjusted widths on the diagonal and the square roots of the pair energies off the diagonal. Its determinant is the Euler characteristic whenever the pairs of positive energy form a forest.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
-   "paper_id": "openai-math:bcbcabd8618590e8",
-   "problem_id": "P1580",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Synthetic arithmetic cohomology I. Construction and Riemann–Roch"
-  },
-  {
    "abstract": "For finite Galois modules over a number field k, Laurent expansion on complexes of synthetic arithmetic sections in two variables recovers the localization maps up to isomorphism in the derived category of diagrams. We use auxiliary finite coefficients and one finite cyclotomic layer per coefficient prime. For an abelian variety $A/k$, we embed $A[p^m]$ in a larger local module so that exactly the classes in the Kummer image become zero. The resulting Selmer comparison gives finite certificates that specified points in $A(k)$ span $A(k)\\otimes_{\\mathbb{Z}}\\mathbb{Q}$. We also prove a product formula for local determinants whose defect is the alternating sum of lengths of cone cohomology.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
    "paper_id": "openai-math:c7393196199f76aa",
    "problem_id": "P1580",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "title",
    "stage": "read",
    "title": "Synthetic arithmetic cohomology II. Comparison to Galois cohomology"
@@ -1001,31 +989,48 @@
   },
   {
    "abstract": "We continue the L-function of every abelian variety A over a number field K from its Euler product to $s=1$. On every branch reaching 1, the order of vanishing is $\\mathrm{rank}\\,A(K)$ and the absolute value of the leading coefficient is given by the Birch and Swinnerton-Dyer formula. Relative volume comparisons determine the logarithm of this absolute value up to one constant per Galois orbit of simple geometric isogeny classes. We realize the Lie coordinates at all places by a single isomorphism in synthetic arithmetic cohomology. The product formula for its change of volume forces each constant to vanish.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
    "paper_id": "openai-math:ec6ac42944e8a69c",
    "problem_id": "P1580",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "On every branch reaching 1, the order of vanishing is $\\mathrm{rank}\\,A(K)$ and the absolute value of the leading coefficient is given by the Birch and Swinnerton-Dyer formula.",
+    "statement_ids": [
+     "S4491"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Synthetic arithmetic cohomology IV. L-functions of abelian varieties"
   },
   {
    "abstract": "We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field. A volume comparison in synthetic arithmetic cohomology gives the central order and the absolute value of the leading coefficient. For Frobenius traces divided by the square root of the norm, we prove a bound $O(X^{1/2+\\varepsilon})$ for smooth sums over good places of norm comparable to X. This gives a holomorphic Euler logarithm on $\\Re s>1$, also for Artin twists. For the untwisted L-function the logarithm is real on $(1,\\infty)$, giving positivity of the leading coefficient.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
    "paper_id": "openai-math:d3688db01f5cf067",
    "problem_id": "P1580",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field.",
+    "statement_ids": [
+     "S4491",
+     "S4492",
+     "S4493",
+     "S4494"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields"
   },
   {
    "abstract": "Let $A/K$ be an abelian variety and $F/K$ a finite Galois extension of number fields. For each irreducible complex representation $\\tau$ of $\\mathrm{Gal}(F/K)$, the order of $L(A/K,\\tau,s)$ at 1 equals the multiplicity of $\\tau$ in $A(F)\\otimes\\mathbb{C}$. Determinants in synthetic arithmetic cohomology give the modulus of the leading coefficient. A general arithmetic formula for its phase remains open. For rational-valued characters, BSD invariants over intermediate fields give the coefficient itself. For a quintic trace kernel, height pairings and Gauss sums give the phases of four derivatives. These characterwise formulas leave the integral equivariant Tamagawa number conjecture open. For each prime p we realize every finite abelian p-group as $\\text{Ш}(Z/\\mathbb{Q})[p^\\infty]$ for some abelian variety $Z/\\mathbb{Q}$. Fix finitely many abelian varieties over number fields and a sufficiently large prime $\\ell$. For a positive density of primes $q\\equiv1\\bmod\\ell$, all their twists by Dirichlet characters of conductor q and $\\ell$-power order have nonzero central values. We also prove Kato’s cyclotomic main conjecture for elliptic curves over ℚ at every height-one prime not containing two.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
    "paper_id": "openai-math:80f77345a135ed91",
    "problem_id": "P1580",
@@ -1061,7 +1066,7 @@
   },
   {
    "abstract": "Every regular language over a finite alphabet has generalized star height at most three, with complement taken in the same free monoid. We express finite-monoid computations using a prefix code of word pieces.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Generalized star height at most three",
    "paper_id": "openai-math:4fb4d22aa508c723",
    "problem_id": "P64146",
@@ -1070,18 +1075,6 @@
    "rule": "title",
    "stage": "read",
    "title": "Generalized Star Height at Most Three"
-  },
-  {
-   "abstract": "For every sufficiently large prime q, we construct a finite intersecting $(q+1)$-partite $(q+1)$-uniform hypergraph with covering number $q+1$ and exactly $q+1$ nonisolated vertices in each part. This disproves Ryser's covering conjecture, even for intersecting hypergraphs with equally sized parts.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Counterexamples to Ryser’s covering conjecture",
-   "paper_id": "openai-math:f76ebc684612a924",
-   "problem_id": "P2143",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Balanced counterexamples to Ryser's conjecture at prime orders"
   },
   {
    "abstract": "We give an explicit colored-graph characterization of the finite nonempty lattices that occur as full congruence lattices of finite algebras, and prove that deciding this representation property is undecidable. In particular, the finite lattice representation problem has a negative answer. We also prove that recognition of full subgroup intervals in finite groups is undecidable.",
@@ -1097,50 +1090,59 @@
   },
   {
    "abstract": "We give a negative solution to the finite lattice representation problem. We prove that there is a finite nonempty lattice that is not the full congruence lattice of any finite nonempty algebra of any finite signature.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Finite lattice representation and undecidability",
    "paper_id": "openai-math:f3e959e23479a80a",
    "problem_id": "P2208",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove that there is a finite nonempty lattice that is not the full congruence lattice of any finite nonempty algebra of any finite signature.",
+    "statement_ids": [
+     "S5966"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A negative solution to the finite lattice representation problem"
   },
   {
    "abstract": "We prove Brennan's conjecture: if a simply connected plane domain admits a conformal bijection φ onto the unit disk, then $|\\varphi'|^s$ is area-integrable for every $4/3\\lt s\\lt 4$. We also prove the sharp inverse-square integral-means exponent $B_{\\mathcal S}(-2)=1$ for the normalized schlicht class $\\mathcal S$.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Brennan's conjecture and the integral-means spectrum",
    "paper_id": "openai-math:f2067cc8e6ded2f8",
    "problem_id": "P2157",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We also prove the sharp inverse-square integral-means exponent $B_{\\mathcal S}(-2)=1$ for the normalized schlicht class $\\mathcal S$.",
+    "statement_ids": [
+     "S5808"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Brennan's conjecture and sharp inverse-square integral means"
   },
   {
-   "abstract": "We prove the simple-undirected form of the Kannan–Tetali–Vempala conjecture: the switch chain on simple undirected graphs mixes in polynomial time for every graphical degree sequence. For a lazy chain that proposes switches uniformly on four vertices, the total-variation mixing time at distance 1/4 is at most $2n^8$. We also give an exactly uniform sampler for every graphical labeled degree vector. It uses unbiased random bits, terminates almost surely, and has expected polynomial bit running time.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Rapid mixing of graph switches for every degree sequence",
-   "paper_id": "openai-math:bf6c63fd53f584fb",
-   "problem_id": "P147630",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Polynomial mixing of the switch chain for every graphical degree sequence"
-  },
-  {
    "abstract": "We give a direct proof of the sharp constant-two numerical-range inequality for matrix-valued polynomials in all finite base and coefficient dimensions. This resolves the complete Crouzeix conjecture in its matrix formulation, including matrices whose numerical ranges are points or line segments.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The complete Crouzeix conjecture",
    "paper_id": "openai-math:9849074553e6f1d8",
    "problem_id": "P2177",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give a direct proof of the sharp constant-two numerical-range inequality for matrix-valued polynomials in all finite base and coefficient dimensions.",
+    "statement_ids": [
+     "S5870"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A direct proof of the complete Crouzeix inequality"
   },
   {
@@ -1156,20 +1158,8 @@
    "title": "The complete Crouzeix theorem: optimal similarity and a common positive boundary representation"
   },
   {
-   "abstract": "We give a negative answer to the embedded Zariski multiplicity conjecture. We construct two reduced hypersurface germs that are ambiently homeomorphic but have multiplicities two and three. Both have isolated singularities and lie in a common complex affine space of dimension divisible by eight. Their defining function germs are also topologically right equivalent, and the same examples answer Arnold's corank problem negatively for ambient topological equivalence.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Counterexamples to Zariski’s multiplicity conjecture",
-   "paper_id": "openai-math:cdfe04163b1d32c0",
-   "problem_id": "P27286",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Ambiently homeomorphic isolated hypersurfaces of multiplicities two and three"
-  },
-  {
    "abstract": "We prove that fourfold ergodic averages along the times $n,2n,3n,4n$ converge almost everywhere to the product of the integrals for every invertible, bimeasurable, mixing probability-preserving transformation and every fixed choice of bounded measurable inputs. Convergence holds along all positive integer averaging lengths. No quantitative mixing rate is assumed, and the probability space need not be standard.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Pointwise multiple ergodic averages for mixing transformations",
    "paper_id": "openai-math:8192d1c7680006bd",
    "problem_id": "P1229",
@@ -1181,7 +1171,7 @@
   },
   {
    "abstract": "We prove pointwise convergence of triple ergodic averages for every invertible mixing probability preserving transformation T of an arbitrary probability space $(X,\\mathcal F,\\mu)$, with measurable inverse. For every triple of bounded measurable functions $f_1,f_2,f_3:X\\to\\mathbb C$, $\\displaystyle \\frac1N\\sum_{n=1}^N f_1(T^nx)f_2(T^{2n}x)f_3(T^{3n}x) \\longrightarrow \\prod_{j=1}^3\\int_X f_j\\,d\\mu$ for μ-almost every x as $N\\to\\infty$ through all positive integers.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Pointwise multiple ergodic averages for mixing transformations",
    "paper_id": "openai-math:61be4cae9ddc4a76",
    "problem_id": "P1229",
@@ -1193,26 +1183,36 @@
   },
   {
    "abstract": "There are absolute constants ε &gt; 0 and C such that every sufficiently large even n-point set in the plane with no three collinear has at most $Cn^{4/3-\\varepsilon}$ unordered halving pairs. This gives a power saving over the classical $O(n^{4/3})$ bound for planar halving lines. The proof is nonquantitative and does not supply explicit constants.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Power savings for planar halving lines and k-sets",
    "paper_id": "openai-math:b3304aff59b3d31e",
    "problem_id": "P2077",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "every sufficiently large even n-point set in the plane with no three collinear has at most $Cn^{4/3-\\varepsilon}$ unordered halving pairs",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "A power saving for planar halving lines"
   },
   {
    "abstract": "We construct an Artin group on 116 generators that admits no proper, cocompact isometric action on a nonempty proper CAT(0) space. This refutes the CAT(0) conjecture for Artin groups.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Classifying spaces and geometric obstructions for Artin groups",
    "paper_id": "openai-math:8553b212b19d6b98",
    "problem_id": "P30896",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We construct an Artin group on 116 generators that admits no proper, cocompact isometric action on a nonempty proper CAT(0) space. This refutes the CAT(0) conjecture for Artin groups.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "An Artin group with no geometric CAT(0) action"
   },
   {
@@ -1229,7 +1229,7 @@
   },
   {
    "abstract": "The compact set of rank-one orthogonal projectors on ℝ4, with the Frobenius metric, cannot be covered by ten sets of strictly smaller diameter. It therefore gives a counterexample to Borsuk's conjecture in dimension nine.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Borsuk's conjecture fails in dimension nine",
    "paper_id": "openai-math:6363b2895d533f2a",
    "problem_id": "P2154",
@@ -1253,26 +1253,40 @@
   },
   {
    "abstract": "We prove the Boone–Higman conjecture. A finitely generated group has decidable word problem if and only if it embeds in a finitely presented simple group.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Boone–Higman embeddings with higher finiteness",
    "paper_id": "openai-math:a19a7ad5a8bce8d4",
    "problem_id": "P2153",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Boone–Higman conjecture. A finitely generated group has decidable word problem if and only if it embeds in a finitely presented simple group.",
+    "statement_ids": [
+     "S5789"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Finite algebraic envelopes and the Boone–Higman conjecture"
   },
   {
    "abstract": "Every finitely generated group with decidable word problem embeds in a simple group of type F∞. This resolves the higher-finiteness strengthening of the Boone–Higman conjecture.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Boone–Higman embeddings with higher finiteness",
    "paper_id": "openai-math:bbbfb6aeb9415359",
    "problem_id": "P2153",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Every finitely generated group with decidable word problem embeds in a simple group of type F∞.",
+    "statement_ids": [
+     "S5789"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Simple F∞ overgroups of groups with decidable word problem"
   },
   {
@@ -1289,7 +1303,7 @@
   },
   {
    "abstract": "We prove the two-primary Birch and Swinnerton-Dyer leading-term formula for every elliptic curve over the rationals whose two-power Selmer group has corank at most one. In this range, the algebraic rank, analytic rank, and Selmer corank are equal, and the Tate–Shafarevich group is finite. Combined with the quadratic-twist Selmer distribution, this gives the exact two-primary formula for a density-one set of signed squarefree twists of each fixed curve, ordered by absolute value; the common rank is zero or one, with each value having density one half.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The full BSD formula from low Selmer corank",
    "paper_id": "openai-math:5d2fd53b11ef83bb",
    "problem_id": "P1580",
@@ -1300,27 +1314,22 @@
    "title": "The two-primary Birch–Swinnerton-Dyer formula in Selmer corank at most one"
   },
   {
-   "abstract": "We prove the weak inhomogeneous Duffin–Schaeffer conjecture. For every fixed γ ∈ ℝ and finite-valued $\\psi:\\mathbb N\\to[0,\\infty)$, divergence of $\\sum_{q\\ge1}\\phi(q)\\psi(q)/q$ implies $\\|qx-\\gamma\\|\\lt \\psi(q)$ for infinitely many q, for almost every x. Here ϕ is Euler's totient and $\\|\\cdot\\|$ is distance to the nearest integer. Numerators need not be reduced, and the shift satisfies no Diophantine restriction.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: The weak inhomogeneous Duffin–Schaeffer conjecture",
-   "paper_id": "openai-math:fb1b35b523d14812",
-   "problem_id": "P999",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Weak Inhomogeneous Duffin–Schaeffer Conjecture"
-  },
-  {
    "abstract": "We construct a three-dimensional complete Noetherian normal local domain containing ℂ, with residue field ℂ, that has no nonzero finitely generated maximal Cohen–Macaulay module. This disproves the domain form of the small Cohen–Macaulay module conjecture.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: A counterexample to the small Cohen–Macaulay module conjecture",
    "paper_id": "openai-math:f3f72811c322b447",
    "problem_id": "P2342",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We construct a three-dimensional complete Noetherian normal local domain containing ℂ, with residue field ℂ, that has no nonzero finitely generated maximal Cohen–Macaulay module.",
+    "statement_ids": [
+     "S6396"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "A Complete Local Domain without a Small Cohen–Macaulay Module"
   },
   {
@@ -1337,43 +1346,62 @@
   },
   {
    "abstract": "We prove a uniform spectral gap for odd open spin-one antiferromagnetic Heisenberg chains with the same fixed magnetic field at both endpoints. The field $h=3/5$ gives a gap greater than $\\log(10)/392$ on every chain of $2L+1$ sites with L ≥ 960. Tasaki's index theorem then gives index −1 for every subsequential local limit of these boundary-selected ground states.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The spin-one Haldane gap",
    "paper_id": "openai-math:f76d84c0fadefb30",
    "problem_id": "P7477",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove a uniform spectral gap for odd open spin-one antiferromagnetic Heisenberg chains with the same fixed magnetic field at both endpoints.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "A boundary-field gap for the spin-one Heisenberg chain"
   },
   {
    "abstract": "We give a positive answer to the constant-error formulation of the Aaronson–Kuperberg unitary synthesis problem. For every n, a quantum oracle circuit generated in polynomial time from n alone can approximate the channel of every n-qubit unitary to full diamond-norm error at most 1/2, after a suitable Boolean oracle is chosen. Using the fixed gates $H,T,T^\\dagger,\\mathrm{CNOT}$, the circuit has polynomially many qubits, elementary gates, and oracle calls, and its oracle queries have polynomial length. The oracle may depend on the target unitary; the theorem does not give an efficient classical procedure for constructing it.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Polynomial-time unitary synthesis from a Boolean oracle",
    "paper_id": "openai-math:86d4e347c71954a7",
    "problem_id": "P7517",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give a positive answer to the constant-error formulation of the Aaronson–Kuperberg unitary synthesis problem.",
+    "statement_ids": [
+     "S11682"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Polynomial-Time Unitary Synthesis from a Boolean Oracle"
   },
   {
    "abstract": "We prove that a circle domain with conformally removable boundary is conformally rigid, with no restriction on the number of complementary components. This establishes the removability-to-rigidity direction of the He–Schramm Conjecture.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Koebe’s circle-domain conjecture",
    "paper_id": "openai-math:b730a8f7c422b4af",
    "problem_id": "P26520",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove that a circle domain with conformally removable boundary is conformally rigid, with no restriction on the number of complementary components.",
+    "statement_ids": [
+     "S30685"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Removable Boundaries and Rigidity of Circle Domains"
   },
   {
    "abstract": "We prove the entropy photon-number inequality for two independent bosonic inputs with finite mean energy, for every finite number of modes. This resolves the entropy photon-number conjecture in this finite-energy setting while allowing arbitrary entanglement among the modes within either input. As a consequence, we determine the exact minimum output entropy at fixed input entropy for every finite tensor power of an identical thermal attenuator, over finite-energy inputs that may be entangled across modes. We also obtain the exact classical capacity region of the degraded two-receiver pure-loss bosonic broadcast channel under a mean photon constraint.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The entropy photon-number inequality",
    "paper_id": "openai-math:5fb495ba20a0f82a",
    "problem_id": "P7643",
@@ -1408,51 +1436,20 @@
    "title": "A positive resolution of De Giorgi's conjecture in dimension eight"
   },
   {
-   "abstract": "Let $P^+(n)$ denote the largest prime factor of n. We prove that $\\log P^+(n)/\\log n$ and $\\log P^+(n+1)/\\log n$ are asymptotically independent in ordinary natural density, with Dickman marginals. This resolves the Erdős–Pomerance joint Dickman conjecture positively and implies that the ordering $P^+(n)\\lt P^+(n+1)$ has natural density 1/2.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Independent largest prime factors of consecutive integers",
-   "paper_id": "openai-math:bb181951d41174b9",
-   "problem_id": "P1775",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The joint Dickman law for consecutive integers"
-  },
-  {
-   "abstract": "Let $P^+(n)$ denote the largest prime factor of n. We prove that $\\log P^+(n)/\\log n$ and $\\log P^+(n+1)/\\log n$ are asymptotically independent in ordinary natural density, with Dickman marginals. This resolves the Erdős–Pomerance joint Dickman conjecture positively and implies that the ordering $P^+(n)\\lt P^+(n+1)$ has natural density 1/2.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Independent largest prime factors of consecutive integers",
-   "paper_id": "openai-math:bb181951d41174b9",
-   "problem_id": "P26962",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The joint Dickman law for consecutive integers"
-  },
-  {
-   "abstract": "We disprove the Hahn–Wilson conjecture at height two. For every sufficiently large prime p, we construct a connective p-complete spectrum X of exact fp-type two outside the ordinary thick subcategory generated by the specified standard form of $\\mathrm{BP}\\langle2\\rangle_p^\\wedge$. The same spectrum satisfies both localization comparisons $L_2^fX\\simeq L_2X$ and $L_{T(2)}X\\simeq L_{K(2)}X$.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Counterexamples to finite generation at chromatic height two",
-   "paper_id": "openai-math:de8c15da0752fe83",
-   "problem_id": "P2381",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Counterexamples to the Hahn-Wilson conjecture at height two"
-  },
-  {
    "abstract": "We prove the strict hot spots conjecture for smooth bounded simply connected planar domains. More precisely, every nonzero eigenfunction for the first positive Neumann eigenvalue has nonvanishing gradient in the interior, so all its global maxima and minima lie on the boundary. This holds even when the eigenvalue is multiple.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The hot spots conjecture for simply connected planar domains",
    "paper_id": "openai-math:da392fdd105182f0",
    "problem_id": "P2080",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the strict hot spots conjecture for smooth bounded simply connected planar domains.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Strict hot spots and absence of interior critical points on smooth simply connected planar domains"
   },
   {
@@ -1540,20 +1537,8 @@
    "title": "Absolutely Continuous Spectrum for Weak-Disorder Anderson Models in Dimensions at Least Three"
   },
   {
-   "abstract": "For each fixed positive disorder strength, we prove that the nearest-neighbor Anderson operator on the square lattice with independent uniform site potentials almost surely has pure-point spectral type throughout its spectrum. This resolves the pure-point assertion of the two-dimensional Anderson localization conjecture for the uniform single-site law.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Localization and delocalization in the Anderson model",
-   "paper_id": "openai-math:d83fb3f55dc18978",
-   "problem_id": "P7509",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Pure-Point Spectrum for the Two-Dimensional Anderson Model at Every Positive Disorder"
-  },
-  {
    "abstract": "There are absolute constants $\\eta,c_1\\gt 0$ such that, for every sufficiently large integer n, one can choose n points in the unit square so that every triangle they determine has area at least $c_1n^{-2+\\eta}$. Thus the almost n−2 upper-bound formulation of Heilbronn's triangle problem is false. The exponent η is fixed but extremely small.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: A power improvement in the Heilbronn triangle lower bound",
    "paper_id": "openai-math:57e1afb6dba20334",
    "problem_id": "P507",
@@ -1565,7 +1550,7 @@
   },
   {
    "abstract": "We prove Serre's positivity conjecture, including ramified mixed characteristic. If two nonzero finitely generated modules over a regular local ring have tensor product of finite length and complementary dimensions, then their intersection multiplicity is strictly positive.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Serre’s intersection-multiplicity conjecture",
    "paper_id": "openai-math:5521efedaa30d6f9",
    "problem_id": "P2333",
@@ -1586,18 +1571,6 @@
    "rule": "title",
    "stage": "read",
    "title": "Infinitely many closed geodesic images on every Riemannian sphere"
-  },
-  {
-   "abstract": "We prove the modularity conjecture for elliptic curves over imaginary quadratic fields: every such curve is modular, with matching local parameters at every place.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: Modularity of elliptic curves over imaginary quadratic fields",
-   "paper_id": "openai-math:84f47309c052aca0",
-   "problem_id": "P2279",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Modularity of elliptic curves over imaginary quadratic fields"
   },
   {
    "abstract": "We prove the Unique Games Conjecture. For every fixed $\\varepsilon,\\delta\\in(0,1/2)$, we give a deterministic polynomial-time reduction from 3SAT to Unique Games over a fixed finite alphabet, with completeness at least $1-\\varepsilon$ and soundness at most δ.",
@@ -1624,30 +1597,6 @@
    "title": "A Direct Proof of Optimal Max-Cut Hardness"
   },
   {
-   "abstract": "We prove that minimum Vertex Cover is NP-hard to approximate within every fixed factor below two, even on simple unweighted graphs.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
-   "paper_id": "openai-math:f2c59295d90994da",
-   "problem_id": "P64174",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The Factor-Two Hardness Threshold for Vertex Cover"
-  },
-  {
-   "abstract": "For every fixed C &gt; 1, approximating Min-UnCut within factor C is NP-hard, even on simple undirected unweighted graphs.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
-   "paper_id": "openai-math:9052cd3cd3db752e",
-   "problem_id": "P64174",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Constant-factor hardness of Min-UnCut"
-  },
-  {
    "abstract": "Approximating minimum directed feedback vertex set within any fixed constant factor is NP-hard, even on unweighted digraphs.",
    "batch_id": null,
    "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
@@ -1661,31 +1610,41 @@
   },
   {
    "abstract": "We prove the Eisenbud–Green–Harris and lex-plus-powers conjectures over every characteristic-zero field for homogeneous regular sequences of any positive length, with degrees at least two. For every homogeneous ideal containing such a sequence, the corresponding lex-plus-powers ideal has the same Hilbert function and at least as large a graded Betti number in every homological and internal degree.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Eisenbud–Green–Harris and lex-plus-powers",
    "paper_id": "openai-math:c40cf2b1b8e786cb",
    "problem_id": "P2065",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Eisenbud–Green–Harris and lex-plus-powers conjectures over every characteristic-zero field for homogeneous regular sequences of any positive length, with degrees at least two.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "The Artinian Lex-Plus-Powers Betti Theorem"
   },
   {
    "abstract": "We prove the Eisenbud–Green–Harris conjecture over every characteristic-zero field for homogeneous regular sequences of any positive length, with degrees at least two. Thus every homogeneous ideal containing such a sequence has the Hilbert function of a monomial ideal containing the corresponding pure powers.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Eisenbud–Green–Harris and lex-plus-powers",
    "paper_id": "openai-math:eb84fe3554ee2b4d",
    "problem_id": "P2065",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Eisenbud–Green–Harris conjecture over every characteristic-zero field for homogeneous regular sequences of any positive length, with degrees at least two.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Commuting Division-Coefficient Forms and the Artinian Eisenbud--Green--Harris Conjecture"
   },
   {
    "abstract": "We prove that every weakly β-normalizing pure type system is strongly β-normalizing. Both properties quantify over all legal expressions in all valid contexts, and reduction acts inside type annotations. No functionality hypothesis is required. This resolves the β-Barendregt–Geuvers–Klop conjecture.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Weak normalization implies strong normalization in pure type systems",
    "paper_id": "openai-math:5d5d9c1b245525de",
    "problem_id": "P64172",
@@ -1709,31 +1668,41 @@
   },
   {
    "abstract": "We prove the full scaled Bogoliubov momentum distribution for the depleted particles in the three-dimensional hard-sphere Bose gas at zero temperature. The thermodynamic limit is taken at each fixed density before the dilute limit, uniformly over all pure and mixed ground states. All thermodynamic accumulation values have the same dilute asymptotic: the limiting nonzero-momentum occupation measure has total mass $8/(3\\sqrt\\pi)$, giving the depletion fraction $\\frac{8}{3\\sqrt\\pi}\\sqrt{\\rho a^3}+o(\\sqrt{\\rho a^3})$ for density ρ and hard-sphere exclusion distance a.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Positive-temperature Bose–Einstein condensation and exact quantum depletion",
    "paper_id": "openai-math:f94febc7aa932651",
    "problem_id": "P7505",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the full scaled Bogoliubov momentum distribution for the depleted particles in the three-dimensional hard-sphere Bose gas at zero temperature. The thermodynamic limit is taken at each fixed density before the dilute limit",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Quantum Depletion and Momentum Distribution in the Dilute Hard-Sphere Bose Gas"
   },
   {
    "abstract": "We prove the Bogoliubov quantum-depletion asymptotic for the ground state of a three-dimensional Bose gas with a fixed bounded, nonnegative, radial interaction of finite range and positive scattering length a. The thermodynamic limit is taken at each fixed density ρ before the dilute limit. Every thermodynamic accumulation value of the fraction outside the constant mode is $\\frac{8}{3\\sqrt\\pi}\\sqrt{\\rho a^3}+o(\\sqrt{\\rho a^3})$ as $\\rho\\downarrow0$. The assertion is uniform over ground-state density matrices and does not require the occupation to have a unique thermodynamic limit.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Positive-temperature Bose–Einstein condensation and exact quantum depletion",
    "paper_id": "openai-math:b9d95426162032c2",
    "problem_id": "P7505",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Bogoliubov quantum-depletion asymptotic for the ground state of a three-dimensional Bose gas with a fixed bounded, nonnegative, radial interaction of finite range and positive scattering length a.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Quantum Depletion for Fixed Bounded Repulsive Potentials"
   },
   {
    "abstract": "For each fixed bounded measurable, nonnegative, radial interaction of finite range in three dimensions that is not zero almost everywhere, we prove a positive lower bound on the constant-orbital condensate fraction that is uniform over all sufficiently small densities and all temperatures between zero and the square of the density. The interaction and density remain fixed in the thermodynamic limit.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Positive-temperature Bose–Einstein condensation and exact quantum depletion",
    "paper_id": "openai-math:5194cb69989281c8",
    "problem_id": "P7505",
@@ -1745,43 +1714,62 @@
   },
   {
    "abstract": "We prove the weak pinned Erdős distinct-distance conjecture. For every fixed ε &gt; 0, all but $o(n)$ points of any n-point planar set determine at least $n^{1-\\varepsilon}$ distinct nonzero distances.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Planar distinct distances and unit-distance bounds",
    "paper_id": "openai-math:ef66cc18cb744bf7",
    "problem_id": "P604",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the weak pinned Erdős distinct-distance conjecture. For every fixed ε &gt; 0, all but $o(n)$ points of any n-point planar set determine at least $n^{1-\\varepsilon}$ distinct nonzero distances.",
+    "statement_ids": [
+     "S1742"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "The weak pinned planar distance theorem"
   },
   {
    "abstract": "We prove a power saving for the planar unit-distance problem: for some absolute $\\beta\\lt 4/3$, every set of n points in the Euclidean plane determines $O(n^\\beta)$ unordered pairs at unit distance.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Planar distinct distances and unit-distance bounds",
    "paper_id": "openai-math:ab1faa6d321b2518",
    "problem_id": "P90",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "for some absolute $\\beta\\lt 4/3$, every set of n points in the Euclidean plane determines $O(n^\\beta)$ unordered pairs at unit distance.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A power saving for planar unit distances"
   },
   {
    "abstract": "We prove that for every elliptic curve $E/\\mathbb Q$ the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
    "paper_id": "openai-math:e83062298849369a",
    "problem_id": "P1580",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove that for every elliptic curve $E/\\mathbb Q$ the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at 1.",
+    "statement_ids": [
+     "S4491"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ"
   },
   {
    "abstract": "We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
    "paper_id": "openai-math:5efe8518e48da10b",
    "problem_id": "P1580",
@@ -1793,7 +1781,7 @@
   },
   {
    "abstract": "For every elliptic curve E over ℚ and every integer $m\\ge1$, we prove that all zeros of the completed L-function of $\\mathop{\\mathrm{Sym}}\\nolimits ^m E$ have real part $(m+1)/2$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
    "paper_id": "openai-math:6029dcae6aefe4a3",
    "problem_id": "P1580",
@@ -1817,7 +1805,7 @@
   },
   {
    "abstract": "We prove Ostmann's inverse Goldbach conjecture: no set differing from the primes by finitely many elements can be written as $A+B$, where A and B are sets of nonnegative integers with at least two elements each.",
-   "batch_id": null,
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: Ostmann’s inverse Goldbach conjecture",
    "paper_id": "openai-math:6f08c825f7899762",
    "problem_id": "P2218",
@@ -1829,14 +1817,21 @@
   },
   {
    "abstract": "We prove that a molecule with M fixed nuclei of real charges at least one and total nuclear charge Z strictly binds at most $Z+CM$ electrons, where C is universal. The result holds for the full nonrelativistic Coulomb Hamiltonian with two spin states and arbitrary distinct nuclear positions. For neutral atoms with integer nuclear charge Z ≥ 1, the first ionization energy and, for every ground state, the radius outside which one half of an electron remains are each bounded above and below by positive universal constants.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
+   "batch_id": "msgbatch_019xD4yR5nxtUrD1H7TD8z4X",
    "comments": "Part of: The ionization and generalized ionization conjectures",
    "paper_id": "openai-math:c69289bbb11e9c4b",
    "problem_id": "P7528",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove that a molecule with M fixed nuclei of real charges at least one and total nuclear charge Z strictly binds at most $Z+CM$ electrons, where C is universal.",
+    "statement_ids": [
+     "S11693"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Uniform excess charge for Coulomb molecules and the outer radius of neutral atoms"
   },
   {
@@ -1850,18 +1845,6 @@
    "rule": "name",
    "stage": "read",
    "title": "Generalized ionization energies for full Coulomb atoms"
-  },
-  {
-   "abstract": "We prove the radius part of the generalized ionization conjecture for neutral nonrelativistic Coulomb atoms with two spin states. For every choice of ground states, the upper and lower large-nuclear-charge limits of the radius defined by an expected exterior electron mass m are both asymptotic to $(81\\pi^2/2)^{1/3}m^{-1/3}$ as m tends to infinity.",
-   "batch_id": "msgbatch_01HbDAC8rPE8y8mC9KWUZDau",
-   "comments": "Part of: The ionization and generalized ionization conjectures",
-   "paper_id": "openai-math:c193b67285163c59",
-   "problem_id": "P7528",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Generalized outer-electron radii of neutral Coulomb atoms"
   }
  ],
  "seen": {
