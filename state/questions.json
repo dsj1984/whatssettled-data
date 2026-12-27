@@ -3922,8 +3922,137 @@
    "key": "extra",
    "reserved_usd": 0.0787336,
    "round": "mathoverflow",
-   "settled": null,
+   "settled": {
+    "at": "2026-12-27T15:31:20.000Z",
+    "input_tokens": 3476,
+    "output_tokens": 63,
+    "usd": 0.007582
+   },
    "submitted_at": "2026-12-26T20:52:31.143Z"
+  },
+  {
+   "id": "msgbatch_01BpKXkk2VdzDD9eKDiFvLGN",
+   "key": "extra",
+   "reserved_usd": 6.606463600000002,
+   "settled": {
+    "at": "2026-12-27T15:34:08.671Z",
+    "input_tokens": 278396,
+    "output_tokens": 17074,
+    "usd": 0.7275319999999996
+   },
+   "submitted_at": "2026-12-27T15:31:59.299Z"
+  },
+  {
+   "id": "msgbatch_01M7CsDpDgDSJqsYEeowvZW4",
+   "key": "extra",
+   "reserved_usd": 0.3728186,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-27T15:34:09.302Z",
+    "input_tokens": 11452,
+    "output_tokens": 1139,
+    "usd": 0.034294
+   },
+   "submitted_at": "2026-12-27T15:32:04.476Z"
+  },
+  {
+   "id": "msgbatch_01CAqh3rwqupmJsAumVPUmGm",
+   "key": "extra",
+   "reserved_usd": 6.485428400000004,
+   "settled": {
+    "at": "2026-12-27T15:36:13.839Z",
+    "input_tokens": 256255,
+    "output_tokens": 28541,
+    "usd": 0.7979200000000002
+   },
+   "submitted_at": "2026-12-27T15:34:10.721Z"
+  },
+  {
+   "id": "msgbatch_01BioHFzsqpGqHMgsnPN8YJE",
+   "key": "extra",
+   "reserved_usd": 0.29205220000000004,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-27T15:36:14.486Z",
+    "input_tokens": 7657,
+    "output_tokens": 1086,
+    "usd": 0.026174
+   },
+   "submitted_at": "2026-12-27T15:34:11.365Z"
+  },
+  {
+   "id": "msgbatch_01Ey2RPyemXRr77pE6JKwdnX",
+   "key": "extra",
+   "reserved_usd": 3.0594762000000015,
+   "settled": {
+    "at": "2026-12-27T15:38:18.691Z",
+    "input_tokens": 134595,
+    "output_tokens": 19202,
+    "usd": 0.46121
+   },
+   "submitted_at": "2026-12-27T15:36:15.285Z"
+  },
+  {
+   "id": "msgbatch_01HH7uDAXDqrMKeLWwYcAPoC",
+   "key": "extra",
+   "reserved_usd": 0.07415540000000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-27T15:38:19.332Z",
+    "input_tokens": 2099,
+    "output_tokens": 57,
+    "usd": 0.004768
+   },
+   "submitted_at": "2026-12-27T15:36:15.882Z"
+  },
+  {
+   "id": "msgbatch_01SSiemw3MtcziPjW6kkRfgP",
+   "key": "extra",
+   "reserved_usd": 2.9113942,
+   "settled": {
+    "at": "2026-12-27T15:40:24.985Z",
+    "input_tokens": 115264,
+    "output_tokens": 18290,
+    "usd": 0.413428
+   },
+   "submitted_at": "2026-12-27T15:38:20.554Z"
+  },
+  {
+   "id": "msgbatch_011erUWbMHu8v24iWRMJsptT",
+   "key": "extra",
+   "reserved_usd": 0.07187400000000001,
+   "round": "mathoverflow",
+   "settled": {
+    "at": "2026-12-27T15:39:22.601Z",
+    "input_tokens": 1588,
+    "output_tokens": 357,
+    "usd": 0.006746
+   },
+   "submitted_at": "2026-12-27T15:38:21.124Z"
+  },
+  {
+   "id": "msgbatch_01Cb7dzaEu6EZAACJoNV11wc",
+   "key": "extra",
+   "reserved_usd": 1.7444680000000001,
+   "settled": {
+    "at": "2026-12-27T15:42:28.687Z",
+    "input_tokens": 72410,
+    "output_tokens": 18448,
+    "usd": 0.32930000000000004
+   },
+   "submitted_at": "2026-12-27T15:40:25.945Z"
+  },
+  {
+   "id": "msgbatch_01LzpPj62JeTeTGH3cGMMyGn",
+   "key": "extra",
+   "reserved_usd": 1.3355342000000001,
+   "settled": {
+    "at": "2026-12-27T15:44:32.083Z",
+    "input_tokens": 50859,
+    "output_tokens": 9472,
+    "usd": 0.19643799999999997
+   },
+   "submitted_at": "2026-12-27T15:42:29.364Z"
   }
  ],
  "dropped": [
@@ -26003,1204 +26132,233 @@
    "reasons": [
     "unclear_question: A reader with school maths would not know what a 'basis', a 'deformed algebra' or 'a space it acts on' is, and 'connect them' does not say what the formulas would compute. Describe the bases as sets of building blocks, one of operations and one of the objects they act on, and ask whether there are explicit formulas for what each basic operation does to each basic object."
    ]
-  }
- ],
- "items": [
-  {
-   "attempt": 1,
-   "based_on": [
-    "S1833.v2"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P638",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:34:09.304Z",
    "based_on": [
-    "S3366.v2"
+    "S35349.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P1153",
+   "problem_id": "P31184",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The key property, being a simple group, is given only as \"have no simpler version\", which a lay reader cannot interpret: it could mean no smaller subcollection, no shorter description or no easier equivalent. Say instead that the collection cannot be collapsed to a smaller, nontrivial system that still respects multiplication."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:36:14.487Z",
    "based_on": [
-    "S67887.v1"
+    "S35352.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P63717",
+   "problem_id": "P31187",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "stopped with refusal"
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S67888.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P63718",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S67889.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P63719",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:42:28.688Z",
    "based_on": [
     "S67890.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P63720",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: A reader seeing this once could not tell what is going on: it never says that each guest picks a seat at random, and \"odds at least half evened out\", \"no-clash chance\" and \"both extremes\" are unexplained. Set the scene first (n guests each randomly pick one of n seats, with every seat equally popular overall), then say that their odds are blended at least halfway toward uniform, and ask whether the chance that all pick different seats is at most the same blend of the chances under the original and the uniform odds."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:42:28.690Z",
    "based_on": [
-    "S67891.v1"
+    "S92636.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P63721",
+   "problem_id": "P88433",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The property being counted is hidden behind \"a certain special unit\", and \"unit\" and \"generating number systems\" are unexplained jargon, so a reader cannot tell what is asked about each prime. Say in plain words what is special: in the number system built from the prime's cube root and the complex cube roots of 1, some integer-like element whose reciprocal is also integer-like has a product with its conjugates (its norm) equal to a complex cube root of 1."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.084Z",
    "based_on": [
-    "S69194.v1"
+    "S3366.v2"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P65024",
+   "problem_id": "P1153",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The problem asks whether the error amplification in every fixed interval is at least about (2/π) times log n for n points, but the question only asks whether errors can \"grow substantially\", a vague and much weaker claim. Say that the growth factor reaches at least about (2/π) log n, or a specific amount tied to the logarithm of the number of points.",
+    "wrong_statement: The statement is about the single lowest-degree polynomial through the points, but \"a smooth curve fitted through them\" allows other curves, such as splines, for which errors need not grow with the number of points. Say \"polynomial\" and make clear that the errors are in the values at the chosen points."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.085Z",
+   "based_on": [
+    "S67887.v1"
+   ],
+   "problem_id": "P63717",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school maths could not tell what \"blending\" shuffled copies means, how it could \"multiply\" a list by a complex number, or which region and edge are meant. Say that shuffled copies of a list of fixed length are averaged with weights, that the result is sometimes the original list times a single number, and that these possible multipliers form a region; then ask whether every multiplier on its edge can be obtained from just two shuffles."
+   ]
+  },
+  {
+   "at": "2026-12-27T15:44:32.086Z",
+   "based_on": [
+    "S67889.v1"
+   ],
+   "problem_id": "P63719",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that entries, and so the products, can be negative or complex. A reader who pictures ordinary positive numbers will think shrinking, negating or dropping terms obviously cannot raise the total, so the answer looks like a trivial yes. Say that the grids may contain negative numbers and hint at the special condition on them (positive semidefinite), instead of only \"certain number grids\".",
+    "unclear_question: \"Symmetry-based shrinking, negating or dropping them\" is too compressed: a lay reader cannot tell what symmetry is meant or how it decides what happens to each product. Say plainly that each product is multiplied by a weight that comes from a group of rearrangements of the columns, and ask whether the plain unweighted sum is always at least as large."
+   ]
+  },
+  {
+   "at": "2026-12-27T15:44:32.087Z",
    "based_on": [
     "S85699.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P81526",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: A reader with school maths cannot tell how a grid of numbers \"stretches directions by factors\", what \"range-limited\" means, or over which grids the \"largest gap\" is taken. Say that symmetric n-by-n number grids act as transformations of space, that all entries lie between two fixed numbers, and that the gap between the largest and smallest stretch factors is maximised over all such grids of that size."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S86280.v1",
-    "S86281.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82105",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S86284.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82106",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S86288.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82107",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.087Z",
    "based_on": [
     "S86290.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P82108",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what the rules do to the set or what 'almost evenly spread' means: spread over what, and compared with what? Say that only strings obeying the rules are kept, and that adding one more such rule should then barely change the fraction of remaining strings that lie in the set."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.087Z",
    "based_on": [
     "S86293.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P82109",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The problem asks for a cutoff K such that one half-size set is barely changed by every map x -> ax+b with a and b up to K in size, but the question never says that all multipliers and shifts up to a limit must work. Read literally, a few chosen large ones suffice (e.g. multiplier 1 with shift p-1 barely changes a block of consecutive hours), so the answer is trivial; fix it by asking up to what limit every multiplication and shift of the hours can leave some half-size set nearly unchanged."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.088Z",
    "based_on": [
     "S86296.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P82110",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"basic models of shuffles as motions of space\", \"adding all of one type\" or \"identified by one\" mean, so the question cannot be understood in one reading. Say plainly that the shuffles of n cards can act as motions of space in several basic ways, that adding up the motions for all shuffles with the same cycle pattern just rescales space by a number, and ask whether each basic way has some pattern whose number differs from that of every other way."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S86297.v1",
-    "S86298.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82111",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S86299.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82112",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S86304.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82113",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S86307.v1",
-    "S86308.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P82114",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.088Z",
    "based_on": [
     "S92151.v1",
     "S92152.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P87953",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The question drops the profinite (compact, limit-of-finite-groups) setting and does not say that the part is itself a closed subgroup. For ordinary groups the answer is a known yes: there are infinite finitely generated groups in which every element has finite order, so the part can be just the identity. Fix it by saying that the system is built as a limit of finite symmetry systems, with generation meant up to approximation, and that the part is a smaller closed system of the same kind.",
+    "unclear_question: \"Infinitely thin part\" of a \"system\" has no clear meaning for a lay reader, who could not tell that it means a subgroup whose shifted copies are needed infinitely many times to cover the whole. Fix it by saying something like \"a smaller symmetry system inside it, so small that no finite number of shifted copies fills the whole\"."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S92153.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P87954",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.089Z",
    "based_on": [
     "S92627.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P88428",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The question hinges on \"a certain known test\" but never says what is tested, so a reader cannot tell what is supposed to guarantee the conclusion; \"repeating and combining an operation\" and \"disguised one-place shift\" are also hard to picture on one reading. Fix it by saying what the test assumes in plain words, e.g. that the operation can be translated into the shift that moves every entry of a list one place along, by a translation that loses no information but may not be stably reversible, and that passes a size check, and then asking whether a stably reversible translation must exist."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.089Z",
    "based_on": [
     "S92628.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P88429",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: A lay reader could not say after one reading what \"no adjustable formula picks out every subset of ever-larger collections\" or \"unrepeated equation solutions with 'small' errors\" means, and the quoted \"small\" is never explained. Say plainly that the number systems have a built-in notion of small elements (those with no reciprocal), that formulas in them cannot single out arbitrary subsets of large finite collections, and ask whether an approximate, non-repeated root of a polynomial can always be adjusted slightly to a true root."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S92629.v1",
-    "S92630.v1",
-    "S92631.v1",
-    "S92632.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88430",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92634.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88431",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92635.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88432",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92636.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88433",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92637.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88434",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.089Z",
    "based_on": [
     "S92642.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P88435",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The question turns on \"a proposed formula\" but never says what it is or what it depends on, so a reader cannot tell what claim a \"yes\" would confirm; some formula always caps the number of lines. Say what the cap is, e.g. that the lines number at most about 5/12 of the square of the number of dots, plus a small specific correction depending on the allowed size of line-free groups."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S92643.v1",
-    "S92644.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88436",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92645.v1",
-    "S92646.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88437",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92647.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88438",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.090Z",
    "based_on": [
     "S92648.v1",
     "S92649.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P88439",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The sentence packs too much in for one reading: \"club-within-club pattern\" never says that clubs are groups of residents and that the pattern is about which clubs' memberships contain others, and \"which any extra club creates\" and \"stay capped\" are hard to parse. Fix it by saying plainly that clubs are sets of residents, that the list avoids a given pattern of containment but adding any other club would create it, and by asking whether the smallest such list's size either stays below a fixed limit or always exceeds the number of residents."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S92650.v1",
-    "S92651.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88440",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92652.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88441",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92653.v1",
-    "S92654.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88442",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92655.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88443",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92656.v1",
-    "S92657.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88444",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S92658.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P88445",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93308.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89095",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.090Z",
    "based_on": [
     "S93309.v1",
     "S93310.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P89096",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The question omits the rule that every move must light at least one new dot, so a \"stalling\" opponent could simply re-light lit dots. The answer is then plainly no: on many separate triangles you would need about 2n/3 turns. Adding that each turn must light something new, e.g. \"each turn lighting a dot and its neighbors, at least one of them newly lit\", would fix it."
+   ]
   },
   {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.091Z",
    "based_on": [
     "S93311.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P89097",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: \"The total value\" appears without any hint that each team has its own given value, earned in proportion to the time spent on it, and it is not said that the full-time teams are chosen from the original ones. A lay reader cannot tell what is being matched or what \"counting a team $k-1+1/k$ times\" means. Fix it by saying that each possible team has a value, that part-time work earns that fraction of it, and that we pick non-overlapping teams from the same list with each value multiplied by $k-1+1/k$."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S93312.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89098",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93313.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89099",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93314.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89100",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93315.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89101",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93316.v1",
-    "S93317.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89102",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.091Z",
    "based_on": [
     "S93318.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P89103",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "wrong_statement: The question leaves out the exception for the network of just two points joined by one line. Doubling that line always gives both ends equal counts of each color, so the answer as asked is plainly no for a trivial reason; say \"a connected network with more than two points\" or similar."
+   ]
   },
   {
-   "attempt": 1,
-   "based_on": [
-    "S93319.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89104",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93320.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89105",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93321.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89106",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93322.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89107",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93323.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89108",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S93324.v1",
-    "S93325.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P89109",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
+   "at": "2026-12-27T15:44:32.092Z",
    "based_on": [
     "S93326.v1"
    ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
    "problem_id": "P89110",
    "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S2256.v1",
-    "S2257.v2"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P782",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S2576.v2"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P885",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S2793.v2"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P956",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S103243.v1",
-    "S103244.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P293",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95550.v1",
-    "S95551.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P631",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95555.v1",
-    "S95556.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P91329",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95557.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P91330",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95559.v1",
-    "S95560.v1",
-    "S95561.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P91331",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95564.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P91332",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95565.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P91333",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S95566.v1",
-    "S95567.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P91334",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S103246.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P99004",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S103247.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P99005",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S103248.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P99006",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S104751.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P100509",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S104752.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P100510",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S114062.v1",
-    "S114063.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P109820",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158465.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154221",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158468.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154222",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158472.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154223",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158473.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154224",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158474.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154225",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158475.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154226",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158501.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154244",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158502.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154245",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158505.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154246",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158506.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154247",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158507.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154248",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S158508.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P154249",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 3,
-   "based_on": [
-    "S35349.v1"
-   ],
-   "batch_id": "msgbatch_01Tj7NxbQiE6Bg4onsumn6Sh",
-   "draft": "Can number grids that never crowd together form a multiplication system that no finite set generates and cannot be partly collapsed to something simpler?",
-   "issues": [
-    "unclear_question: The question stacks vague metaphors: \"number grids that never crowd together\", \"multiplication system\" and \"partly collapsed to something simpler\", plus the unexplained \"no finite set generates\". A lay reader could not say what is being asked after one reading. Say plainly that it concerns an infinite collection of square matrices closed under multiplying and undoing, spaced apart from each other, not all obtainable by combining finitely many of them, and explain in concrete words what having no simpler version means."
-   ],
-   "problem_id": "P31184",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S35350.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P31185",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S35351.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P31186",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S35352.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P31187",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S35353.v1"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P31188",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
-  },
-  {
-   "attempt": 1,
-   "based_on": [
-    "S209.v2"
-   ],
-   "batch_id": null,
-   "draft": null,
-   "issues": [],
-   "problem_id": "P69",
-   "prompt_version": "question-498a0ae9",
-   "retried": false,
-   "stage": "question"
+   "reasons": [
+    "unclear_question: The question never says that the estimates are of the number of colors needed, nor what the \"basic low and high estimates\" are based on, so a reader cannot tell what is claimed to be enough. Say that it is about the number of colors, and briefly name the two estimates: the low one is the size of the largest group of dots with arrows both ways between every pair, and the high one comes from how many arrows enter and leave a dot."
+   ]
   }
- ]
+ ],
+ "items": []
 }
