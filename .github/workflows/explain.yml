@@ -1,7 +1,7 @@
 # Writes plain-language explanations and one-line questions for problems that
 # should have one. It ends at once, and costs nothing, when there is none to write. The code and its
-# spending cap are in packages/explain of dsj1984/whatssettled. The second key pays for a few
-# rounds of its own, up to $550 in all.
+# spending limits are in packages/explain of dsj1984/whatssettled. All scheduled jobs are described
+# in docs/scheduled-jobs.md there.
 name: Explain
 
 on:
@@ -26,7 +26,7 @@ on:
         default: '30'
         type: string
 
-# One at a time, or two runs could each spend the last of the month's money.
+# With every other job that writes, or two could each spend the last of the month's money.
 concurrency:
   group: explain
   cancel-in-progress: false
@@ -42,14 +42,15 @@ jobs:
     timeout-minutes: 330
     permissions:
       contents: write # commits the explanations
+      issues: write # says when a spending limit is reached
     outputs:
       published: ${{ steps.commit.outputs.published }}
     env:
-      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' || secrets.ANTHROPIC_API_KEY_DAN_ORG != '' }}
     steps:
       - name: Say so when there is no key
         if: env.HAS_KEY != 'true'
-        run: echo "::notice::ANTHROPIC_API_KEY is not set, so no explanations are written."
+        run: echo "::notice::No API key is set, so no explanations are written."
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: env.HAS_KEY == 'true'
         with:
@@ -79,8 +80,9 @@ jobs:
         if: env.HAS_KEY == 'true' && !inputs.trial_writers
         working-directory: code
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALERTS_TOKEN: ${{ github.token }}
           LIMIT: ${{ inputs.limit }}
         run: |
           set -o pipefail
@@ -91,8 +93,9 @@ jobs:
         if: env.HAS_KEY == 'true' && !inputs.trial_writers && inputs.questions_limit != '0'
         working-directory: code
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALERTS_TOKEN: ${{ github.token }}
           LIMIT: ${{ inputs.questions_limit }}
         run: |
           set -o pipefail
@@ -102,8 +105,9 @@ jobs:
         if: env.HAS_KEY == 'true' && inputs.trial_writers
         working-directory: code
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALERTS_TOKEN: ${{ github.token }}
           WRITERS: ${{ inputs.trial_writers }}
           PROBLEMS: ${{ inputs.trial_problems }}
         run: |

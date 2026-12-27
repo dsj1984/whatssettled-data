@@ -1,6 +1,5 @@
 # Looks for papers that answer open questions outside mathematics. The code and its spending
-# cap are in packages/explain of dsj1984/whatssettled. No page shows the results. It can run
-# next to Explain: each has files of its own, and money of its own on the second key.
+# cap are in packages/explain of dsj1984/whatssettled. No page shows the results.
 name: Look for answers
 
 on:
@@ -11,8 +10,9 @@ on:
         required: true
         type: string
 
+# With every other job that writes, which share the money and must see what each has spent.
 concurrency:
-  group: look-for-answers
+  group: explain
   cancel-in-progress: false
 
 permissions: {}
@@ -49,6 +49,7 @@ jobs:
         working-directory: code
         env:
           ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LIMIT: ${{ inputs.limit }}
         run: |
           set -o pipefail

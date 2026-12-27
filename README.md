@@ -2,7 +2,9 @@
 
 The public record behind [What's Settled](https://github.com/dsj1984/whatssettled),
 a registry of problems, claims and their verification status.
-It is updated four times a day. Explanations are written once a day, when one is due.
+It is updated four times a day. Explanations are written every day and
+every week, when one is due. All jobs and their times are in
+[Scheduled jobs](https://github.com/dsj1984/whatssettled/blob/main/docs/scheduled-jobs.md).
 
 ## Layout
 
