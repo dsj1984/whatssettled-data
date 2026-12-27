@@ -46,6 +46,7 @@ jobs:
     outputs:
       published: ${{ steps.commit.outputs.published }}
     env:
+      NODE_OPTIONS: --max-old-space-size=12000
       HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' || secrets.ANTHROPIC_API_KEY_DAN_ORG != '' }}
     steps:
       - name: Say so when there is no key
@@ -57,25 +58,8 @@ jobs:
           ref: main
           path: data
           persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./data/.github/actions/setup
         if: env.HAS_KEY == 'true'
-        with:
-          repository: dsj1984/whatssettled
-          path: code
-          persist-credentials: false
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-        if: env.HAS_KEY == 'true'
-        with:
-          package_json_file: code/package.json
-      # No cache: this job can write to the repository, and a cache can be poisoned.
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        if: env.HAS_KEY == 'true'
-        with:
-          node-version-file: code/.nvmrc
-          package-manager-cache: false
-      - if: env.HAS_KEY == 'true'
-        run: pnpm install --frozen-lockfile
-        working-directory: code
       - name: Explain
         if: env.HAS_KEY == 'true' && !inputs.trial_writers
         working-directory: code
@@ -119,29 +103,11 @@ jobs:
       - name: Commit
         id: commit
         if: always() && env.HAS_KEY == 'true'
-        working-directory: data
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git add --all
-          if git diff --cached --quiet; then
-            echo "Nothing changed."
-            exit 0
-          fi
-          if ! git diff --cached --quiet -- records/explanations records/questions; then
-            echo "published=true" >> "$GITHUB_OUTPUT"
-          fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --quiet --message "data: explanations of $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git show --stat --format=%s | tail -n 40
-          gh auth setup-git
-          # An ingestion run may have committed meanwhile. It never touches these files.
-          for _ in 1 2 3 4 5; do
-            git pull --quiet --rebase origin main && git push origin HEAD:main && exit 0
-            sleep 10
-          done
-          exit 1
+        uses: ./data/.github/actions/save
+        with:
+          message: explanations of
+          shown: records/explanations records/questions
+          token: ${{ github.token }}
 
   deploy:
     name: Deploy
