@@ -1,0 +1,88 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_01WEsYrJG6WtcFePYH7maote",
+   "reserved_usd": 1.7826841999999996,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T00:25:52.984Z",
+    "input_tokens": 142789,
+    "output_tokens": 7466,
+    "usd": 0.36023799999999995
+   },
+   "submitted_at": "2026-12-27T00:23:51.455Z"
+  },
+  {
+   "id": "msgbatch_01MqjWVVjAd3C4gePHU9YZuL",
+   "reserved_usd": 1.5461468000000003,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T00:26:54.148Z",
+    "input_tokens": 63211,
+    "output_tokens": 5274,
+    "usd": 0.17916199999999996
+   },
+   "submitted_at": "2026-12-27T00:25:53.101Z"
+  },
+  {
+   "id": "msgbatch_01UmtDPX9rUQfDgctg8bLkHT",
+   "reserved_usd": 0.31993720000000003,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T00:28:55.626Z",
+    "input_tokens": 38059,
+    "output_tokens": 1589,
+    "usd": 0.092008
+   },
+   "submitted_at": "2026-12-27T00:26:54.200Z"
+  },
+  {
+   "id": "msgbatch_012sa2HNkjV4NS44JtEhZqMb",
+   "reserved_usd": 0.2379564,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T00:30:57.050Z",
+    "input_tokens": 10978,
+    "output_tokens": 1264,
+    "usd": 0.034596
+   },
+   "submitted_at": "2026-12-27T00:28:55.679Z"
+  },
+  {
+   "id": "msgbatch_01EZhxvbmMHXJ16N7pdG7vm6",
+   "reserved_usd": 0.11130680000000001,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T00:31:58.204Z",
+    "input_tokens": 13063,
+    "output_tokens": 381,
+    "usd": 0.029936
+   },
+   "submitted_at": "2026-12-27T00:30:57.089Z"
+  },
+  {
+   "id": "msgbatch_01BqhiHezukRfT1cDBhwMiZn",
+   "reserved_usd": 0.079266,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T00:33:59.594Z",
+    "input_tokens": 3557,
+    "output_tokens": 853,
+    "usd": 0.015644
+   },
+   "submitted_at": "2026-12-27T00:31:58.248Z"
+  }
+ ],
+ "dropped": [
+  {
+   "explanation_id": "P24594.en.v1",
+   "problem_id": "P24594",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "overclaim: The draft gives Galileo's conclusion that \"without friction, all bodies fall at the same rate\" as a plain refutation. The cited text says this is \"also not true\" as stated, because the density of the medium relative to the bodies must also be negligible. It adds that Aristotle correctly noticed that the medium matters. Say that all bodies fall at the same rate in a vacuum, or where the effect of the air is negligible.",
+    "overclaim: \"Einstein's general relativity later replaced his theory\" is cited to Wikipedia, but the passages shown do not mention Einstein or general relativity. \"Replaced\" also suggests that Newton's theory was thrown out like Aristotle's, although it is still used as a very good approximation in most everyday cases. Say that general relativity gives a more accurate account and that Newton's law still works well for most purposes, and cite a passage that supports this, or drop the sentence."
+   ]
+  }
+ ],
+ "items": []
+}
