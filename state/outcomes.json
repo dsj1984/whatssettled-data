@@ -71,6 +71,78 @@
     "usd": 0.015644
    },
    "submitted_at": "2026-12-27T00:31:58.248Z"
+  },
+  {
+   "id": "msgbatch_017b42mALuDK5vFPYg8L9VCL",
+   "reserved_usd": 50.0641042,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T01:14:16.168Z",
+    "input_tokens": 4161629,
+    "output_tokens": 210787,
+    "usd": 10.431127999999992
+   },
+   "submitted_at": "2026-12-27T01:12:14.275Z"
+  },
+  {
+   "id": "msgbatch_01Sa32YaimWRu2cSUz8diEGJ",
+   "reserved_usd": 42.881255999999965,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T01:17:19.695Z",
+    "input_tokens": 1896907,
+    "output_tokens": 167466,
+    "usd": 5.468473999999995
+   },
+   "submitted_at": "2026-12-27T01:14:17.991Z"
+  },
+  {
+   "id": "msgbatch_01PkVVYcWzpHPxe1FByptsR2",
+   "reserved_usd": 7.850273200000004,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T01:19:21.217Z",
+    "input_tokens": 690384,
+    "output_tokens": 37949,
+    "usd": 1.7602580000000005
+   },
+   "submitted_at": "2026-12-27T01:17:19.922Z"
+  },
+  {
+   "id": "msgbatch_01FRdeFeCExu54pXN4mnqqzq",
+   "reserved_usd": 5.6525458,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T01:22:22.938Z",
+    "input_tokens": 269120,
+    "output_tokens": 27055,
+    "usd": 0.80879
+   },
+   "submitted_at": "2026-12-27T01:19:21.474Z"
+  },
+  {
+   "id": "msgbatch_01FtkBAAycuE8ppjM9NLhetW",
+   "reserved_usd": 1.2746668000000003,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T01:24:24.322Z",
+    "input_tokens": 114217,
+    "output_tokens": 8186,
+    "usd": 0.310294
+   },
+   "submitted_at": "2026-12-27T01:22:23.008Z"
+  },
+  {
+   "id": "msgbatch_01Y1T6QEHCaDDni76z2x5HKc",
+   "reserved_usd": 0.707047,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T01:26:25.682Z",
+    "input_tokens": 33024,
+    "output_tokens": 4064,
+    "usd": 0.106688
+   },
+   "submitted_at": "2026-12-27T01:24:24.401Z"
   }
  ],
  "dropped": [
@@ -81,6 +153,151 @@
    "reasons": [
     "overclaim: The draft gives Galileo's conclusion that \"without friction, all bodies fall at the same rate\" as a plain refutation. The cited text says this is \"also not true\" as stated, because the density of the medium relative to the bodies must also be negligible. It adds that Aristotle correctly noticed that the medium matters. Say that all bodies fall at the same rate in a vacuum, or where the effect of the air is negligible.",
     "overclaim: \"Einstein's general relativity later replaced his theory\" is cited to Wikipedia, but the passages shown do not mention Einstein or general relativity. \"Replaced\" also suggests that Newton's theory was thrown out like Aristotle's, although it is still used as a very good approximation in most everyday cases. Say that general relativity gives a more accurate account and that Newton's law still works well for most purposes, and cite a passage that supports this, or drop the sentence."
+   ]
+  },
+  {
+   "explanation_id": "P24679.en.v1",
+   "problem_id": "P24679",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P25381.en.v1",
+   "problem_id": "P25381",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P89124.en.v1",
+   "problem_id": "P89124",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P25448.en.v1",
+   "problem_id": "P25448",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24666.en.v1",
+   "problem_id": "P24666",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24696.en.v1",
+   "problem_id": "P24696",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24630.en.v1",
+   "problem_id": "P24630",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P93011.en.v1",
+   "problem_id": "P93011",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P91302.en.v1",
+   "problem_id": "P91302",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24600.en.v1",
+   "problem_id": "P24600",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24650.en.v1",
+   "problem_id": "P24650",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24568.en.v1",
+   "problem_id": "P24568",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P92926.en.v1",
+   "problem_id": "P92926",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P25403.en.v1",
+   "problem_id": "P25403",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P25328.en.v1",
+   "problem_id": "P25328",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P54155.en.v1",
+   "problem_id": "P54155",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "unclear: The first sentence does not answer the question in plain terms. It says the average energy of motion equals minus half the average of 'a sum called the virial sum', a term the explanation never introduces, and it does not mention forces or positions. A lay reader learns only from the second sentence that the sum is built from the forces. The evidence states the link directly: averaged over a long time, total kinetic energy equals minus one half of the sum of each force times position (F·r). Say in the first sentence that the long-run average energy of motion is fixed by the forces and the positions where they act, then give the minus-half rule and the name."
+   ]
+  },
+  {
+   "explanation_id": "P143.en.v1",
+   "problem_id": "P143",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "It has 96 words. Cut it to 80 or fewer."
+   ]
+  },
+  {
+   "explanation_id": "P24622.en.v1",
+   "problem_id": "P24622",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "wrong_answer: The first sentence says the game is a draw, but the page's explanation defines the basic game as one where a hand reaching five or more is knocked out, with carrying over extra points only a variation. That is the cutoff rule, and the Wikipedia evidence says: \"In the cutoff variation, the first player can force a win\" (starting by reaching 1211). The endless loop fits the rollover rules, which the article contrasts with cutoff (\"as opposed to rollover, described in the official rules\"). The article is itself inconsistent, since its gameplay section also gives five or more as basic play and then says \"using the rules above\" play loops, but its explicit statement about cutoff contradicts the draft's headline for the game described on the page. The answer should lead with the first player winning under the five-or-more rule, and give the draw as the result when extra points roll over. The line about beginners avoiding loss by looking one move ahead should likewise be tied to the rollover game.",
+    "unclear: The draft presents \"cutoff\" (a hand above five is dead, no points carry over) as a different version from the one it calls a draw, but the explanation gives that same rule as the basic game. A reader is therefore told that the same rules lead both to a draw and to a first-player win. The draft never says that its draw applies to the version where only exactly five knocks out a hand and extra points carry over. It needs to state which rules go with which result."
    ]
   }
  ],
