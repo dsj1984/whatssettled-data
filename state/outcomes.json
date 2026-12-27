@@ -143,6 +143,78 @@
     "usd": 0.106688
    },
    "submitted_at": "2026-12-27T01:24:24.401Z"
+  },
+  {
+   "id": "msgbatch_01D9nLmKkeWiRK1vzhTJcmcc",
+   "reserved_usd": 22.14144680000001,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T02:42:30.039Z",
+    "input_tokens": 2327765,
+    "output_tokens": 75223,
+    "usd": 5.407760000000001
+   },
+   "submitted_at": "2026-12-27T02:40:28.235Z"
+  },
+  {
+   "id": "msgbatch_01GvoTW3tvGv7Td8aNxa9LrV",
+   "reserved_usd": 17.151378199999993,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T02:45:32.563Z",
+    "input_tokens": 765367,
+    "output_tokens": 67259,
+    "usd": 2.2033240000000007
+   },
+   "submitted_at": "2026-12-27T02:42:30.704Z"
+  },
+  {
+   "id": "msgbatch_01M2JQoywyHtUuwNBsKAY7CT",
+   "reserved_usd": 3.8563096000000003,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T02:47:34.097Z",
+    "input_tokens": 409968,
+    "output_tokens": 15496,
+    "usd": 0.974896
+   },
+   "submitted_at": "2026-12-27T02:45:32.685Z"
+  },
+  {
+   "id": "msgbatch_01RLkYe9qV26NLubS16K6day",
+   "reserved_usd": 2.7620582,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T02:49:35.713Z",
+    "input_tokens": 129293,
+    "output_tokens": 11744,
+    "usd": 0.3760259999999999
+   },
+   "submitted_at": "2026-12-27T02:47:34.249Z"
+  },
+  {
+   "id": "msgbatch_01KTTx4mfD3Xq2ywFeNpdmh8",
+   "reserved_usd": 0.38833300000000004,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T02:51:37.297Z",
+    "input_tokens": 37288,
+    "output_tokens": 1600,
+    "usd": 0.090576
+   },
+   "submitted_at": "2026-12-27T02:49:35.762Z"
+  },
+  {
+   "id": "msgbatch_019pba2P3vVd1ZVHS68F4ez4",
+   "reserved_usd": 0.23059740000000004,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T02:53:38.870Z",
+    "input_tokens": 9567,
+    "output_tokens": 512,
+    "usd": 0.024254
+   },
+   "submitted_at": "2026-12-27T02:51:37.348Z"
   }
  ],
  "dropped": [
@@ -298,6 +370,14 @@
    "reasons": [
     "wrong_answer: The first sentence says the game is a draw, but the page's explanation defines the basic game as one where a hand reaching five or more is knocked out, with carrying over extra points only a variation. That is the cutoff rule, and the Wikipedia evidence says: \"In the cutoff variation, the first player can force a win\" (starting by reaching 1211). The endless loop fits the rollover rules, which the article contrasts with cutoff (\"as opposed to rollover, described in the official rules\"). The article is itself inconsistent, since its gameplay section also gives five or more as basic play and then says \"using the rules above\" play loops, but its explicit statement about cutoff contradicts the draft's headline for the game described on the page. The answer should lead with the first player winning under the five-or-more rule, and give the draw as the result when extra points roll over. The line about beginners avoiding loss by looking one move ahead should likewise be tied to the rollover game.",
     "unclear: The draft presents \"cutoff\" (a hand above five is dead, no points carry over) as a different version from the one it calls a draw, but the explanation gives that same rule as the basic game. A reader is therefore told that the same rules lead both to a draw and to a first-player win. The draft never says that its draw applies to the version where only exactly five knocks out a hand and extra points carry over. It needs to state which rules go with which result."
+   ]
+  },
+  {
+   "explanation_id": "P175975.en.v1",
+   "problem_id": "P175975",
+   "prompt_version": "outcome-7ff81c9b",
+   "reasons": [
+    "the texts do not give the answer"
    ]
   }
  ],
