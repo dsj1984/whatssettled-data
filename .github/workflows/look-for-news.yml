@@ -1,0 +1,85 @@
+# Looks for major news on well-known questions. The code and its spending cap are in
+# packages/explain of dsj1984/whatssettled. No page shows the results.
+name: Look for news
+
+on:
+  workflow_dispatch:
+    inputs:
+      problems:
+        description: The problems to look at, such as P1,P2
+        required: true
+        type: string
+      since:
+        description: The first day that counts, such as 2026-12-01
+        required: true
+        type: string
+
+# With every other job that writes, which share the money and must see what each has spent.
+concurrency:
+  group: explain
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  look:
+    name: Look
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    permissions:
+      contents: write # commits the results
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: data
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dsj1984/whatssettled
+          path: code
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: code/package.json
+      # No cache: this job can write to the repository, and a cache can be poisoned.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: code/.nvmrc
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+        working-directory: code
+      - name: Look for news
+        working-directory: code
+        env:
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PROBLEMS: ${{ inputs.problems }}
+          SINCE: ${{ inputs.since }}
+        run: |
+          set -o pipefail
+          pnpm explain news run --data ../data --wait 300 --problems "$PROBLEMS" --since "$SINCE" |
+            tee -a "$GITHUB_STEP_SUMMARY"
+      # Also after a failure: the record of what was spent must not be lost.
+      - name: Commit
+        if: always()
+        working-directory: data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet --message "data: news on well-known questions, $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git show --stat --format=%s | tail -n 40
+          gh auth setup-git
+          # An ingestion run may have committed meanwhile. It never touches these files.
+          for _ in 1 2 3 4 5; do
+            git pull --quiet --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
