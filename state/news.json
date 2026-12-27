@@ -25,6 +25,45 @@
     "usd": 0.16187800000000002
    },
    "submitted_at": "2026-12-27T19:05:02.106Z"
+  },
+  {
+   "id": "msgbatch_01DQidyyrUpzMdEMTsSxATUd",
+   "key": "extra",
+   "reserved_usd": 3.7499999999999987,
+   "round": "news-trial",
+   "settled": {
+    "at": "2026-12-27T19:20:32.516Z",
+    "input_tokens": 1385109,
+    "output_tokens": 35174,
+    "usd": 2.310979
+   },
+   "submitted_at": "2026-12-27T19:17:30.973Z"
+  },
+  {
+   "id": "msgbatch_016uNwBXCVSvQ3Eh78dY8VWW",
+   "key": "extra",
+   "reserved_usd": 1.9999999999999998,
+   "round": "news-trial",
+   "settled": {
+    "at": "2026-12-27T19:22:33.673Z",
+    "input_tokens": 321185,
+    "output_tokens": 6147,
+    "usd": 0.70384
+   },
+   "submitted_at": "2026-12-27T19:20:32.521Z"
+  },
+  {
+   "id": "msgbatch_01F2GcwXUbk4NXypfYc4sBPZ",
+   "key": "extra",
+   "reserved_usd": 1.2,
+   "round": "news-trial",
+   "settled": {
+    "at": "2026-12-27T19:25:35.169Z",
+    "input_tokens": 211783,
+    "output_tokens": 5941,
+    "usd": 0.48297599999999996
+   },
+   "submitted_at": "2026-12-27T19:22:33.676Z"
   }
  ],
  "items": [],
@@ -88,6 +127,311 @@
    "since": "2025-01-01",
    "usd": 0.10268699999999999,
    "verdict": "unread"
+  },
+  {
+   "found": null,
+   "problem_id": "P25609",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060716,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25637",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.099243,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P178844",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.081832,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25776",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.088868,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25877",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.061235,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P81631",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.062069,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25632",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060998,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25853",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.078763,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25659",
+   "prompt_version": "news-d292e9a6",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.063401,
+   "verdict": "none"
+  },
+  {
+   "found": {
+    "dated": "2026-10-22",
+    "source_title": "NewsLantern, report on the 2,884-supernova analysis (with DESI's 30 July 2026 post for the contrary result)",
+    "source_url": "https://newslantern.com/news/20210/2026-10-22/analysis-of-nearly-3-000-exploding-stars-suggests-dark-energy-may-be",
+    "text": "Astronomers pooling 2,884 exploding stars, the largest such collection yet, reported more evidence that dark energy may change over time. This is a hint, not a settled answer: DESI's July 2026 hydrogen-gas measurements agreed with unchanging dark energy."
+   },
+   "problem_id": "P68338",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The date fails: the 2,884-supernova analysis was posted on arXiv on 4 September 2026, so 22 October is only later news coverage; the cited article also never mentions DESI's July hydrogen-gas result.",
+   "since": "2025-01-01",
+   "usd": 0.230261,
+   "verdict": "wrong"
+  },
+  {
+   "found": {
+    "dated": "2026-09-01",
+    "source_title": "Berkeley Lab (LUX-ZEPLIN collaboration)",
+    "source_url": "https://newscenter.lbl.gov/2026/09/01/lz-sees-surprising-result-in-search-for-dark-matter/",
+    "text": "LUX-ZEPLIN physicists reported one particle interaction that known backgrounds struggle to explain and that a heavy dark matter particle (WIMP) could have caused. It is only a hint, not a discovery; more data are needed."
+   },
+   "problem_id": "P25767",
+   "prompt_version": "news-d292e9a6",
+   "reason": "Berkeley Lab's 1 September 2026 release reports one event that known backgrounds struggle to explain, possibly a heavy WIMP, at 2.6 sigma: a first hint of long-sought direct detection, properly hedged in the line.",
+   "since": "2025-01-01",
+   "usd": 0.09576799999999999,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-03-25",
+    "source_title": "LHCb collaboration, CERN",
+    "source_url": "https://lhcb-outreach.web.cern.ch/2025/03/25/observation-of-the-different-behaviour-of-baryonic-matter-and-antimatter/",
+    "text": "CERN's LHCb experiment reported the first observation of matter and antimatter behaving differently in decays of baryons, the particle family that includes protons and neutrons. This does not by itself explain the universe's matter excess."
+   },
+   "problem_id": "P25619",
+   "prompt_version": "news-d292e9a6",
+   "reason": "LHCb's page, published 25 March 2025, reports the first observation of CP violation in baryon decays at 5.2 standard deviations, a long-sought effect and key ingredient in explaining the matter excess.",
+   "since": "2025-01-01",
+   "usd": 0.13810899999999998,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-16",
+    "source_title": "The Watchers, reporting a study in Nature",
+    "source_url": "https://watchers.news/epicenter/amoc-weakening-numerical-mixing-climate-models/",
+    "text": "A Nature study traced 60–80% of this century's simulated Atlantic overturning slowdown in two climate models to numerical mixing, not physical mixing. This exposes major uncertainty in projections; it does not settle whether collapse could come by mid-century."
+   },
+   "problem_id": "P174354",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The article supports the line and its 16 December date, but the study diagnoses why two models simulate gradual weakening; it neither tests collapse nor makes a mid-century collapse more or less likely.",
+   "since": "2025-01-01",
+   "usd": 0.22687399999999996,
+   "verdict": "minor"
+  },
+  {
+   "found": {
+    "dated": "2026-12-16",
+    "source_title": "GreekReporter",
+    "source_url": "https://greekreporter.com/2026/12/16/ai-claims-decode-ancient-indus-script/",
+    "text": "Siva Raj, working with Anthropic's Claude AI, proposed Tamil-linked readings for 150 signs, not yet peer-reviewed. In independent tests of his program, Japanese beat Tamil in four of ten early trials. No reading is widely accepted."
+   },
+   "problem_id": "P25844",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The article supports the content, but the date fails: Raj's readings were published on Zenodo on November 19, 2026 and announced by November 24; December 16 is only the date of GreekReporter's coverage.",
+   "since": "2025-01-01",
+   "usd": 0.178336,
+   "verdict": "wrong"
+  },
+  {
+   "found": {
+    "dated": "2026-12-16",
+    "source_title": "Interesting Engineering, reporting three studies in Nature",
+    "source_url": "https://interestingengineering.com/science/room-temperature-superconductivity-breakthrough",
+    "text": "Three teams reported superconductivity near 270 K (−3°C) in lanthanum-scandium-hydrogen compounds, but only at about two million atmospheres of pressure. Superconductivity at room temperature and ordinary pressure remains unshown."
+   },
+   "problem_id": "P25744",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The article reports three Nature papers of December 16 showing superconductivity near 270 K, a record with independent confirmation; it says only \"millions\" of atmospheres, so the line's \"about two million\" is compatible but not stated.",
+   "since": "2025-01-01",
+   "usd": 0.19007200000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-03-05",
+    "source_title": "Nature",
+    "source_url": "https://www.nature.com/articles/s41586-025-08640-9",
+    "text": "An MIT-led team reported in Nature that Antarctic ozone is recovering, with 95% confidence that the pattern stands out from natural climate variability, mainly thanks to cuts in ozone-depleting chemicals. Full recovery has not yet happened."
+   },
+   "problem_id": "P178877",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The Nature page could not be opened (URL not allowed), and an attempt at an alternative page hit the tool limit, so the line's claims and date could not be checked.",
+   "since": "2025-01-01",
+   "usd": 0.121091,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-10-06",
+    "source_title": "DataCamp, on OpenAI's paper \"The Rational Hodge Conjecture for CM Abelian Varieties\"",
+    "source_url": "https://www.datacamp.com/blog/ai-and-the-hodge-conjecture",
+    "text": "OpenAI released a paper claiming a proof of the rational Hodge conjecture for all CM abelian varieties, a special family. The general conjecture remains open."
+   },
+   "problem_id": "P27265",
+   "prompt_version": "news-d292e9a6",
+   "reason": "DataCamp says OpenAI released the paper on October 6, 2026, claiming the conjecture for every CM abelian variety, a significant new special case, while the general conjecture stays open.",
+   "since": "2025-01-01",
+   "usd": 0.19268600000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-26",
+    "source_title": "OpenAI",
+    "source_url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+    "text": "OpenAI released an AI-produced, Lean-formalized proof claiming the Kakeya conjecture, reportedly for all dimensions from four up. The manuscript is unrefereed. Wang and Zahl had already proved dimension three in 2025."
+   },
+   "problem_id": "P2244",
+   "prompt_version": "news-d292e9a6",
+   "reason": "OpenAI's page, dated October 26, 2026, announces an AI-produced proof resolving Kakeya in all dimensions, and its Lean documentation covers full Hausdorff dimension; this is a new claimed answer beyond Wang and Zahl's three-dimensional case.",
+   "since": "2025-01-01",
+   "usd": 0.24877300000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-01-16",
+    "source_title": "Phys.org (University of Hong Kong research, published in Science)",
+    "source_url": "https://phys.org/news/2026-01-astronomer-china-sky-eye-reveal.html",
+    "text": "Astronomers using China's FAST and Australia's Parkes telescopes reported strong evidence that at least one repeating burst source, likely a magnetar, has a companion star. What powers fast radio bursts in general remains open."
+   },
+   "problem_id": "P25789",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The Phys.org page could not be opened, and an attempt to reach another page on the same work also failed, so the line's claim and date could not be checked.",
+   "since": "2025-01-01",
+   "usd": 0.125141,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-12-17",
+    "source_title": "Future Timeline, reporting Energy Singularity's announcement",
+    "source_url": "https://www.futuretimeline.net/blog/2026/12/17-china-nuclear-fusion-reactor-plasma-world-record.htm",
+    "text": "Chinese company Energy Singularity says its HH70 tokamak held a plasma for 19,835 seconds, about five and a half hours, a tokamak duration record. Independent confirmation was not found, and long duration alone does not show power-plant conditions."
+   },
+   "problem_id": "P25792",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The source claims a record only for conventional tokamaks, and its linked chart excludes spherical ones, but the line claims a record for all tokamaks; 17 December is also the blog's date, not clearly the company's announcement.",
+   "since": "2025-01-01",
+   "usd": 0.164269,
+   "verdict": "wrong"
+  },
+  {
+   "found": {
+    "dated": "2026-05-20",
+    "source_title": "OpenAI",
+    "source_url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+    "text": "OpenAI reported that an internal model disproved Erdős's conjecture: some arrangements beat square grids by a polynomial factor, and outside mathematicians checked the proof. The true maximum growth rate remains open."
+   },
+   "problem_id": "P90",
+   "prompt_version": "news-d292e9a6",
+   "reason": "OpenAI's May 20, 2026 announcement says an internal model disproved this exact conjecture with a polynomial improvement over square grids, checked by external mathematicians; I did not see the open-growth-rate remark in the part read.",
+   "since": "2025-01-01",
+   "usd": 0.117418,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-08-31",
+    "source_title": "Scientific American (Philip Ball, reprinted by Portside), on a study in Science Advances",
+    "source_url": "https://portside.org/2026-08-31/lifes-last-universal-common-ancestor-may-predate-life-itself",
+    "text": "Bill Martin's team reported evidence that the last universal ancestor had unfinished metabolism and was perhaps only half alive, part organic and part mineral, at hydrothermal vents. This remains a hypothesis with many aspects still untested."
+   },
+   "problem_id": "P25691",
+   "prompt_version": "news-d292e9a6",
+   "reason": "August 31 is only Portside's reprint date; the reprint's Scientific American link carries a Nature Briefing tag dated August 25, 2026, so the article and the Science Advances study were already out before then.",
+   "since": "2025-01-01",
+   "usd": 0.186307,
+   "verdict": "wrong"
+  },
+  {
+   "found": {
+    "dated": "2026-07-02",
+    "source_title": "Proceedings of ACL 2026 (Association for Computational Linguistics)",
+    "source_url": "https://aclanthology.org/2026.acl-long.2217.pdf",
+    "text": "Zaman and Srivastava found that leaving a hint unmentioned need not mean the written reasoning played no part: it can still carry the hint's influence. Some apparent unfaithfulness reflects tight length limits. This does not explain all cases."
+   },
+   "problem_id": "P64229",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The ACL 2026 paper, dated July 2-7, reports that unmentioned hints can still act through the written reasoning, links much apparent unfaithfulness to tight token limits, and disclaims universal faithfulness, qualifying key evidence.",
+   "since": "2025-01-01",
+   "usd": 0.277898,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-06-30",
+    "source_title": "LINGUIST List 37.2220: contents of Language in Africa 7/1 (2026), \"Mande and Bantu in the Niger-Congo context\"",
+    "source_url": "https://linguistlist.org/issues/37/2220/",
+    "text": "A study in Language in Africa argues from basic vocabulary that Mande, a disputed branch, is related to Bantu and belongs in Niger-Congo. This is the authors' lexical case; it does not by itself settle the whole family's unity."
+   },
+   "problem_id": "P64306",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The 30 June 2026 announcement says basic vocabulary and regular sound correspondences suffice to relate Mande to Bantu and include it in Niger-Congo, which is new evidence on a disputed branch central to this question.",
+   "since": "2025-01-01",
+   "usd": 0.202112,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-06-17",
+    "source_title": "Lawrence Berkeley National Laboratory, on a study in Physical Review Letters",
+    "source_url": "https://physicalsciences.lbl.gov/2026/06/17/machine-learning-reopens-the-case-for-dark-matter-at-the-galactic-center/",
+    "text": "Using machine learning that includes photon energies, Vienna and Berkeley Lab researchers found that point sources would need to be very faint and numerous, about 35,000, to explain the glow. Dark matter remains possible but unconfirmed."
+   },
+   "problem_id": "P25688",
+   "prompt_version": "news-d292e9a6",
+   "reason": "The source says at least 35,000 point sources would be needed, a lower limit, but the line gives \"about 35,000\" as an estimate; its date, topic and significance otherwise hold up.",
+   "since": "2025-01-01",
+   "usd": 0.145555,
+   "verdict": "wrong"
   }
  ]
 }
