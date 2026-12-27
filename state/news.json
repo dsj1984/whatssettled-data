@@ -64,6 +64,32 @@
     "usd": 0.48297599999999996
    },
    "submitted_at": "2026-12-27T19:22:33.676Z"
+  },
+  {
+   "id": "msgbatch_01NSwZJdX1gwUSD5FctQnM9z",
+   "key": "extra",
+   "reserved_usd": 1.2,
+   "round": "news-round",
+   "settled": {
+    "at": "2026-12-27T20:06:37.915Z",
+    "input_tokens": 596424,
+    "output_tokens": 14987,
+    "usd": 0.911359
+   },
+   "submitted_at": "2026-12-27T20:04:36.690Z"
+  },
+  {
+   "id": "msgbatch_01Td3JcNHu3VSv5wrTYnf1Wx",
+   "key": "extra",
+   "reserved_usd": 1.75,
+   "round": "news-round",
+   "settled": {
+    "at": "2026-12-27T20:08:48.366Z",
+    "input_tokens": 503689,
+    "output_tokens": 11761,
+    "usd": 1.194988
+   },
+   "submitted_at": "2026-12-27T20:06:37.920Z"
   }
  ],
  "items": [],
@@ -113,20 +139,6 @@
    "since": "2025-01-01",
    "usd": 0.176209,
    "verdict": "confirmed"
-  },
-  {
-   "found": {
-    "dated": "2026-04-10",
-    "source_title": "NSF NOIRLab (study published in Astronomy & Astrophysics)",
-    "source_url": "https://noirlab.edu/public/news/noirlab2611/",
-    "text": "The H0 Distance Network team combined several ways of gauging nearby distances and got 73.5 km/s/Mpc, to about 1% precision. This is still faster than early-universe predictions, and the cause remains unknown."
-   },
-   "problem_id": "P25825",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The NOIRLab page could not be opened because the fetch was refused, and no other source could be reached, so the 73.5 km/s/Mpc result, its precision and its date remain unchecked.",
-   "since": "2025-01-01",
-   "usd": 0.10268699999999999,
-   "verdict": "unread"
   },
   {
    "found": null,
@@ -211,20 +223,6 @@
   },
   {
    "found": {
-    "dated": "2026-10-22",
-    "source_title": "NewsLantern, report on the 2,884-supernova analysis (with DESI's 30 July 2026 post for the contrary result)",
-    "source_url": "https://newslantern.com/news/20210/2026-10-22/analysis-of-nearly-3-000-exploding-stars-suggests-dark-energy-may-be",
-    "text": "Astronomers pooling 2,884 exploding stars, the largest such collection yet, reported more evidence that dark energy may change over time. This is a hint, not a settled answer: DESI's July 2026 hydrogen-gas measurements agreed with unchanging dark energy."
-   },
-   "problem_id": "P68338",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The date fails: the 2,884-supernova analysis was posted on arXiv on 4 September 2026, so 22 October is only later news coverage; the cited article also never mentions DESI's July hydrogen-gas result.",
-   "since": "2025-01-01",
-   "usd": 0.230261,
-   "verdict": "wrong"
-  },
-  {
-   "found": {
     "dated": "2026-09-01",
     "source_title": "Berkeley Lab (LUX-ZEPLIN collaboration)",
     "source_url": "https://newscenter.lbl.gov/2026/09/01/lz-sees-surprising-result-in-search-for-dark-matter/",
@@ -268,20 +266,6 @@
   {
    "found": {
     "dated": "2026-12-16",
-    "source_title": "GreekReporter",
-    "source_url": "https://greekreporter.com/2026/12/16/ai-claims-decode-ancient-indus-script/",
-    "text": "Siva Raj, working with Anthropic's Claude AI, proposed Tamil-linked readings for 150 signs, not yet peer-reviewed. In independent tests of his program, Japanese beat Tamil in four of ten early trials. No reading is widely accepted."
-   },
-   "problem_id": "P25844",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The article supports the content, but the date fails: Raj's readings were published on Zenodo on November 19, 2026 and announced by November 24; December 16 is only the date of GreekReporter's coverage.",
-   "since": "2025-01-01",
-   "usd": 0.178336,
-   "verdict": "wrong"
-  },
-  {
-   "found": {
-    "dated": "2026-12-16",
     "source_title": "Interesting Engineering, reporting three studies in Nature",
     "source_url": "https://interestingengineering.com/science/room-temperature-superconductivity-breakthrough",
     "text": "Three teams reported superconductivity near 270 K (−3°C) in lanthanum-scandium-hydrogen compounds, but only at about two million atmospheres of pressure. Superconductivity at room temperature and ordinary pressure remains unshown."
@@ -292,20 +276,6 @@
    "since": "2025-01-01",
    "usd": 0.19007200000000002,
    "verdict": "confirmed"
-  },
-  {
-   "found": {
-    "dated": "2025-03-05",
-    "source_title": "Nature",
-    "source_url": "https://www.nature.com/articles/s41586-025-08640-9",
-    "text": "An MIT-led team reported in Nature that Antarctic ozone is recovering, with 95% confidence that the pattern stands out from natural climate variability, mainly thanks to cuts in ozone-depleting chemicals. Full recovery has not yet happened."
-   },
-   "problem_id": "P178877",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The Nature page could not be opened (URL not allowed), and an attempt at an alternative page hit the tool limit, so the line's claims and date could not be checked.",
-   "since": "2025-01-01",
-   "usd": 0.121091,
-   "verdict": "unread"
   },
   {
    "found": {
@@ -337,34 +307,6 @@
   },
   {
    "found": {
-    "dated": "2026-01-16",
-    "source_title": "Phys.org (University of Hong Kong research, published in Science)",
-    "source_url": "https://phys.org/news/2026-01-astronomer-china-sky-eye-reveal.html",
-    "text": "Astronomers using China's FAST and Australia's Parkes telescopes reported strong evidence that at least one repeating burst source, likely a magnetar, has a companion star. What powers fast radio bursts in general remains open."
-   },
-   "problem_id": "P25789",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The Phys.org page could not be opened, and an attempt to reach another page on the same work also failed, so the line's claim and date could not be checked.",
-   "since": "2025-01-01",
-   "usd": 0.125141,
-   "verdict": "unread"
-  },
-  {
-   "found": {
-    "dated": "2026-12-17",
-    "source_title": "Future Timeline, reporting Energy Singularity's announcement",
-    "source_url": "https://www.futuretimeline.net/blog/2026/12/17-china-nuclear-fusion-reactor-plasma-world-record.htm",
-    "text": "Chinese company Energy Singularity says its HH70 tokamak held a plasma for 19,835 seconds, about five and a half hours, a tokamak duration record. Independent confirmation was not found, and long duration alone does not show power-plant conditions."
-   },
-   "problem_id": "P25792",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The source claims a record only for conventional tokamaks, and its linked chart excludes spherical ones, but the line claims a record for all tokamaks; 17 December is also the blog's date, not clearly the company's announcement.",
-   "since": "2025-01-01",
-   "usd": 0.164269,
-   "verdict": "wrong"
-  },
-  {
-   "found": {
     "dated": "2026-05-20",
     "source_title": "OpenAI",
     "source_url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
@@ -376,20 +318,6 @@
    "since": "2025-01-01",
    "usd": 0.117418,
    "verdict": "confirmed"
-  },
-  {
-   "found": {
-    "dated": "2026-08-31",
-    "source_title": "Scientific American (Philip Ball, reprinted by Portside), on a study in Science Advances",
-    "source_url": "https://portside.org/2026-08-31/lifes-last-universal-common-ancestor-may-predate-life-itself",
-    "text": "Bill Martin's team reported evidence that the last universal ancestor had unfinished metabolism and was perhaps only half alive, part organic and part mineral, at hydrothermal vents. This remains a hypothesis with many aspects still untested."
-   },
-   "problem_id": "P25691",
-   "prompt_version": "news-d292e9a6",
-   "reason": "August 31 is only Portside's reprint date; the reprint's Scientific American link carries a Nature Briefing tag dated August 25, 2026, so the article and the Science Advances study were already out before then.",
-   "since": "2025-01-01",
-   "usd": 0.186307,
-   "verdict": "wrong"
   },
   {
    "found": {
@@ -420,18 +348,111 @@
    "verdict": "confirmed"
   },
   {
+   "found": null,
+   "problem_id": "P25691",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.084708,
+   "verdict": "none"
+  },
+  {
+   "found": {
+    "dated": "2026-09-04",
+    "source_title": "Supernovae Unite: Combining Pantheon+ and DES-SN5YR",
+    "source_url": "https://arxiv.org/abs/2609.05053",
+    "text": "An analysis of nearly 3,000 exploding stars, the most comprehensive such collection yet, combined with other cosmic measurements, added evidence that dark energy's strength may have changed over cosmic history. Whether it really does remains open."
+   },
+   "problem_id": "P68338",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "The paper supports it and checks a leading claim with a unified supernova sample; I corrected the date to its arXiv submission, the source, \"largest\" to \"most comprehensive\", and noted the added data.",
+   "since": "2025-01-01",
+   "usd": 0.381679,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-27",
+    "source_title": "Siva Raj Claims AI Deciphers Indus Script, Links It to Early Tamil; Researchers Challenge Findings",
+    "source_url": "https://www.archyde.com/siva-raj-claims-ai-deciphers-indus-script-links-it-to-early-tamil-researchers-challenge-findings/",
+    "text": "Siva Raj, working with the AI Claude, claimed in an unreviewed preprint to read 150 signs, linking them to early Tamil. A critic got Japanese readings from the same code, and no decipherment is generally accepted."
+   },
+   "problem_id": "P25844",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "Archyde supports this claimed answer and its challenge; I narrowed \"similar results\" to Japanese readings and merged sentences. Its October 27 date stands, though the author's announcement was November 24 and the preprint was unopened.",
+   "since": "2025-01-01",
+   "usd": 0.36109,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-10-27",
+    "source_title": "The Local Distance Network: a community consensus report on the measurement of the Hubble constant at ∼1% precision (H0DN Collaboration, arXiv:2510.23823)",
+    "source_url": "https://arxiv.org/pdf/2510.23823",
+    "text": "The H0 Distance Network collaboration combined many distance methods and measured a local expansion rate of 73.50 ± 0.81 km/s/Mpc. This puts the gap with early-universe predictions at about 5–7 standard deviations. Its cause remains unexplained."
+   },
+   "problem_id": "P25825",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "The paper gives 73.50 ± 0.81 and gaps of 5.0 and 7.1 sigma, a landmark consensus result; I corrected the date to its first release on arXiv and made that paper the source.",
+   "since": "2025-01-01",
+   "usd": 0.240344,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-03-05",
+    "source_title": "Study: The ozone hole is healing, thanks to global reduction of CFCs (Massachusetts Institute of Technology news release, EurekAlert!)",
+    "source_url": "https://www.eurekalert.org/news-releases/1075610",
+    "text": "An MIT-led team reported, with 95% confidence, that Antarctica's ozone is rebounding mainly because of cuts in ozone-depleting chemicals, separating this signal from natural variability and greenhouse gas effects."
+   },
+   "problem_id": "P178877",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "MIT's own release of 5 March 2025 supports the claim and date, and it is the first quantified attribution; I replaced the source because the Nature page could not be opened.",
+   "since": "2025-01-01",
+   "usd": 0.19016,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-01-15",
+    "source_title": "The University of Hong Kong (study published in Science)",
+    "source_url": "https://www.hku.hk/press/press-releases/detail/28885.html",
+    "text": "A team using China's FAST telescope found evidence that one repeating burst source has a companion star, suggesting that at least some sources sit in two-star systems. What produces fast radio bursts in general remains open."
+   },
+   "problem_id": "P25789",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "The university page supports a companion star, the first such strong evidence; I corrected the date to Science's 15 January publication and softened \"so at least some sources sit\", because the companion is inferred, not seen.",
+   "since": "2025-01-01",
+   "usd": 0.24100100000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-06-03",
+    "source_title": "Wendelstein 7-X sets new performance records in fusion research [UPDATE]",
+    "source_url": "https://www.ipp.mpg.de/5532945/w7x",
+    "text": "Germany's Wendelstein 7-X stellarator kept a key measure of fusion performance at a record level for 43 seconds, topping published tokamak results for long plasmas. Its institute later said unpublished results from the JET tokamak were comparable. Power plants need long-lasting plasmas."
+   },
+   "problem_id": "P25792",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "The institute's page supports the record and date, but its 30 June update says JET's then-unpublished results were comparable, so I corrected \"beating earlier tokamak marks\" and softened the power-plant sentence to match the page.",
+   "since": "2025-01-01",
+   "usd": 0.259012,
+   "verdict": "confirmed"
+  },
+  {
    "found": {
     "dated": "2026-06-17",
-    "source_title": "Lawrence Berkeley National Laboratory, on a study in Physical Review Letters",
-    "source_url": "https://physicalsciences.lbl.gov/2026/06/17/machine-learning-reopens-the-case-for-dark-matter-at-the-galactic-center/",
-    "text": "Using machine learning that includes photon energies, Vienna and Berkeley Lab researchers found that point sources would need to be very faint and numerous, about 35,000, to explain the glow. Dark matter remains possible but unconfirmed."
+    "source_title": "Dark Matter in the Center of the Milky Way Not Ruled Out (University of Vienna)",
+    "source_url": "https://www.univie.ac.at/en/news/detail/dark-matter-in-the-center-of-the-milky-way-not-ruled-out",
+    "text": "A University of Vienna and Berkeley Lab team, using machine learning, found that at least 35,000 millisecond pulsars would be needed to explain the glow. This weakens a key argument against dark matter, but the origin remains unknown."
    },
    "problem_id": "P25688",
-   "prompt_version": "news-d292e9a6",
-   "reason": "The source says at least 35,000 point sources would be needed, a lower limit, but the line gives \"about 35,000\" as an estimate; its date, topic and significance otherwise hold up.",
+   "prompt_version": "news-dd5a43fb",
+   "reason": "The university's release supports the 35,000-pulsar figure, a strong constraint on the leading pulsar explanation; I corrected the date to its 17 June release and replaced ScienceDaily with that release as source.",
    "since": "2025-01-01",
-   "usd": 0.145555,
-   "verdict": "wrong"
+   "usd": 0.348353,
+   "verdict": "confirmed"
   }
  ]
 }
