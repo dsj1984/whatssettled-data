@@ -270,7 +270,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://github.com/quacktheplanet/crypto-status/blob/main/LICENSE>
 - **Kept here:** title, algorithm, aliases, use, publisher, positions, quantum_vulnerable
 
-## Research papers on history, museums and conservation
+## Research papers on history, culture and philosophy
 
 - **Credit:** The authors of each article, who are named on its pages
 - **Home:** <https://doi.org>
@@ -359,7 +359,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, oceans, weather, hazards and fossils
 
-- **Credit:** The authors of 152 papers, each named on its page
+- **Credit:** The authors of 160 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -391,7 +391,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of engineering, buildings and transport
 
-- **Credit:** The authors of 119 papers, each named on its page
+- **Credit:** The authors of 131 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -882,6 +882,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.marinespecies.org/about.php>
 - **Kept here:** title, authority, family, key, kind, name, order, reason, status, updated
 
+## Mathematical Components
+
+- **Credit:** The Mathematical Components team
+- **Home:** <https://math-comp.github.io/>
+- **License:** CECILL-B. We store names and links only. Checked 2026-12-27
+- **Terms:** <https://github.com/math-comp/math-comp/blob/master/LICENCE>
+- **Kept here:** title, page, subject, statement, item, file
+
 ## Mathlib
 
 - **Credit:** The mathlib community
@@ -1147,7 +1155,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, materials, forensics and measurement
 
-- **Credit:** The authors of 142 papers, each named on its page
+- **Credit:** The authors of 151 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1326,6 +1334,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** Apache-2.0 OR MIT. Names, dates, prizes and who solved them. No text is copied. Checked 2026-12-26
 - **Kept here:** title, status, started_on, reward, solved_by
 
+## Safer Chemical Ingredients List (US EPA)
+
+- **Credit:** US Environmental Protection Agency
+- **Home:** <https://www.epa.gov/saferchoice/safer-ingredients>
+- **License:** None stated. Public domain, as works of the United States government. The caveats are shortened. Checked 2026-12-27
+- **Terms:** <https://www.epa.gov/web-policies-and-procedures/epa-disclaimers>
+- **Kept here:** title, base, decided, details, group, heading, list, lists, note, subfield, word
+
 ## Traveling Salesman Problem at Waterloo
 
 - **Credit:** William Cook, University of Waterloo, math.uwaterloo.ca/tsp
@@ -1359,7 +1375,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Debates that papers call settled
 
-- **Credit:** The authors of 56 papers, each named on its page
+- **Credit:** The authors of 63 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
