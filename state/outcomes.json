@@ -215,22 +215,85 @@
     "usd": 0.024254
    },
    "submitted_at": "2026-12-27T02:51:37.348Z"
+  },
+  {
+   "id": "msgbatch_01GVEiWyMmke9UVzTAVQAA4X",
+   "reserved_usd": 22.3911006,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T05:16:34.489Z",
+    "input_tokens": 1630957,
+    "output_tokens": 91585,
+    "usd": 4.177764000000001
+   },
+   "submitted_at": "2026-12-27T05:14:32.551Z"
+  },
+  {
+   "id": "msgbatch_01NK9cKi5CDjz3n8uo8RPfsP",
+   "reserved_usd": 18.776333399999995,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T05:18:36.997Z",
+    "input_tokens": 750563,
+    "output_tokens": 74435,
+    "usd": 2.245476000000001
+   },
+   "submitted_at": "2026-12-27T05:16:35.438Z"
+  },
+  {
+   "id": "msgbatch_01NHBYj9QWqhL7jTL8tn5eLD",
+   "reserved_usd": 3.6002604000000002,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T05:20:38.624Z",
+    "input_tokens": 271881,
+    "output_tokens": 19360,
+    "usd": 0.7373620000000001
+   },
+   "submitted_at": "2026-12-27T05:18:37.243Z"
+  },
+  {
+   "id": "msgbatch_01XmKeboV5Kss9twTV1m3yAY",
+   "reserved_usd": 2.9361244,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T05:22:40.262Z",
+    "input_tokens": 120706,
+    "output_tokens": 15329,
+    "usd": 0.39470199999999994
+   },
+   "submitted_at": "2026-12-27T05:20:38.838Z"
+  },
+  {
+   "id": "msgbatch_01UD9nyYgyhTWTxGSGygRNZF",
+   "reserved_usd": 0.7053727999999999,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T05:24:42.033Z",
+    "input_tokens": 53546,
+    "output_tokens": 4990,
+    "usd": 0.156992
+   },
+   "submitted_at": "2026-12-27T05:22:40.347Z"
+  },
+  {
+   "id": "msgbatch_01N8P4aghr7YWNkCvUgd6Zwd",
+   "reserved_usd": 0.46863080000000007,
+   "round": "outcomes",
+   "settled": {
+    "at": "2026-12-27T05:26:43.430Z",
+    "input_tokens": 20124,
+    "output_tokens": 4151,
+    "usd": 0.08175799999999998
+   },
+   "submitted_at": "2026-12-27T05:24:42.130Z"
   }
  ],
  "dropped": [
   {
-   "explanation_id": "P24594.en.v1",
-   "problem_id": "P24594",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "overclaim: The draft gives Galileo's conclusion that \"without friction, all bodies fall at the same rate\" as a plain refutation. The cited text says this is \"also not true\" as stated, because the density of the medium relative to the bodies must also be negligible. It adds that Aristotle correctly noticed that the medium matters. Say that all bodies fall at the same rate in a vacuum, or where the effect of the air is negligible.",
-    "overclaim: \"Einstein's general relativity later replaced his theory\" is cited to Wikipedia, but the passages shown do not mention Einstein or general relativity. \"Replaced\" also suggests that Newton's theory was thrown out like Aristotle's, although it is still used as a very good approximation in most everyday cases. Say that general relativity gives a more accurate account and that Newton's law still works well for most purposes, and cite a passage that supports this, or drop the sentence."
-   ]
-  },
-  {
    "explanation_id": "P24679.en.v1",
    "problem_id": "P24679",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
    ]
@@ -238,7 +301,7 @@
   {
    "explanation_id": "P25381.en.v1",
    "problem_id": "P25381",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
    ]
@@ -246,7 +309,7 @@
   {
    "explanation_id": "P89124.en.v1",
    "problem_id": "P89124",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
    ]
@@ -254,7 +317,7 @@
   {
    "explanation_id": "P25448.en.v1",
    "problem_id": "P25448",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
    ]
@@ -262,63 +325,7 @@
   {
    "explanation_id": "P24666.en.v1",
    "problem_id": "P24666",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P24696.en.v1",
-   "problem_id": "P24696",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P24630.en.v1",
-   "problem_id": "P24630",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P93011.en.v1",
-   "problem_id": "P93011",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P91302.en.v1",
-   "problem_id": "P91302",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P24600.en.v1",
-   "problem_id": "P24600",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P24650.en.v1",
-   "problem_id": "P24650",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P24568.en.v1",
-   "problem_id": "P24568",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
    ]
@@ -326,7 +333,71 @@
   {
    "explanation_id": "P92926.en.v1",
    "problem_id": "P92926",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24696.en.v1",
+   "problem_id": "P24696",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24630.en.v1",
+   "problem_id": "P24630",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P93011.en.v1",
+   "problem_id": "P93011",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P91302.en.v1",
+   "problem_id": "P91302",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24600.en.v1",
+   "problem_id": "P24600",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24650.en.v1",
+   "problem_id": "P24650",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24628.en.v1",
+   "problem_id": "P24628",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24568.en.v1",
+   "problem_id": "P24568",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
    ]
@@ -334,50 +405,54 @@
   {
    "explanation_id": "P25403.en.v1",
    "problem_id": "P25403",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
     "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P25328.en.v1",
-   "problem_id": "P25328",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
-   ]
-  },
-  {
-   "explanation_id": "P54155.en.v1",
-   "problem_id": "P54155",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "unclear: The first sentence does not answer the question in plain terms. It says the average energy of motion equals minus half the average of 'a sum called the virial sum', a term the explanation never introduces, and it does not mention forces or positions. A lay reader learns only from the second sentence that the sum is built from the forces. The evidence states the link directly: averaged over a long time, total kinetic energy equals minus one half of the sum of each force times position (F·r). Say in the first sentence that the long-run average energy of motion is fixed by the forces and the positions where they act, then give the minus-half rule and the name."
    ]
   },
   {
    "explanation_id": "P143.en.v1",
    "problem_id": "P143",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
-    "It has 96 words. Cut it to 80 or fewer."
+    "unclear: The open part cannot be understood from the page. The draft says 'the third measure's sum' may or may not stay finite, but neither the draft nor the explanation says what is being added. The evidence (Part ii) gives it as the sum of 1/(x log x) over all entries x. State this sum, or describe it in plain words, e.g. 'adding 1 divided by (x times the logarithm of x) for every entry x'.",
+    "unclear: The two proved results are hard to follow for a reader who left school at 16. 'The share of entries up to a limit' does not say what it is a share of; the evidence (Part i) means the number of entries up to x divided by x. 'Grows more slowly than the logarithm of the limit' uses 'logarithm' with no explanation in the draft or the explanation, and does not say why this means the list is thin. Say 'the number of entries up to a limit, divided by that limit', and add a short plain gloss for the logarithm comparison, e.g. that the sum of 1/x over all whole numbers up to a limit grows about as fast as the logarithm, so this list's sum becomes a vanishing fraction of that."
+   ]
+  },
+  {
+   "explanation_id": "P23865.en.v1",
+   "problem_id": "P23865",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "unclear: The answer never says that the bending is a signed value: positive when the cut curves to one side of the surface, negative when it curves to the other. The question asks about the 'amount of bending', so a reader will take it as a size that is never below zero. Read that way, the first sentence and the formula fail on saddle-shaped surfaces. For example, with k_1 = 1 and k_2 = -1, the cut at 45 degrees has zero bending, while the cut at 90 degrees bends as strongly as the first, but the opposite way. The evidence speaks of κ_X being 'as large as possible' and 'as small as possible', which only fits the theorem if κ_X is signed. Add a short sentence saying that bending towards one side counts as positive and towards the other as negative, so the 'smallest' value can be negative."
+   ]
+  },
+  {
+   "explanation_id": "P24672.en.v1",
+   "problem_id": "P24672",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "overclaim: The answer presents the problem as fully settled by Hasse and does not say which kind of equivalence his result covers. Hasse's local-global result classifies forms when the variables may be changed using any numbers of the number field, fractions included. The explanation's example and its 'whole numbers put into either one' suggest whole-number changes, where passing all the local tests does not in general guarantee equivalence. The evidence quotes Hilbert asking about solutions in 'integral or fractional numbers' and mentions 'more recent work' on when an integer can be represented by a form. Say that Hasse settled the version over the number field itself, and that whole-number questions are harder and were studied further later.",
+    "overclaim: The first sentence says that testing in the p-adic systems and combining the results is enough. The Hasse–Minkowski theorem, which the evidence names, also needs a test in the real numbers (for a number field, in each of its real versions). For example, the sum of eight squares and its negative match in every p-adic system but are not equivalent over the fractions, because one takes only positive values and the other only negative values for nonzero inputs. The evidence's short summary mentions only p-adic systems, but the method as stated is incomplete. Add the real-number test."
+   ]
+  },
+  {
+   "explanation_id": "P177165.en.v1",
+   "problem_id": "P177165",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "unsupported_fact: The answer says \"Power then circled through the east, and automatic load cuts meant to save the northern grid failed.\" The visible evidence contains neither claim. It says only that the grid could not survive losing the Bina–Gwalior–Agra link, that islanding schemes appeared nonfunctional, and that generators had not properly implemented droop speed control on their governors. The answer relies on this sentence to explain how the failure spread, and the second paragraph credits it to the committee. Quote a passage that supports it, or replace it with the backup failures the evidence does name.",
+    "unsupported_fact: \"That line could have carried more without damage\" is not in the evidence shown. The passage says only that the link was highly loaded and that its protection system \"mistakenly removed it from service\". It says nothing about spare capacity or a damage limit. Remove the sentence or cite a passage that states it."
    ]
   },
   {
    "explanation_id": "P24622.en.v1",
    "problem_id": "P24622",
-   "prompt_version": "outcome-7ff81c9b",
+   "prompt_version": "outcome-311cbff0",
    "reasons": [
-    "wrong_answer: The first sentence says the game is a draw, but the page's explanation defines the basic game as one where a hand reaching five or more is knocked out, with carrying over extra points only a variation. That is the cutoff rule, and the Wikipedia evidence says: \"In the cutoff variation, the first player can force a win\" (starting by reaching 1211). The endless loop fits the rollover rules, which the article contrasts with cutoff (\"as opposed to rollover, described in the official rules\"). The article is itself inconsistent, since its gameplay section also gives five or more as basic play and then says \"using the rules above\" play loops, but its explicit statement about cutoff contradicts the draft's headline for the game described on the page. The answer should lead with the first player winning under the five-or-more rule, and give the draw as the result when extra points roll over. The line about beginners avoiding loss by looking one move ahead should likewise be tied to the rollover game.",
-    "unclear: The draft presents \"cutoff\" (a hand above five is dead, no points carry over) as a different version from the one it calls a draw, but the explanation gives that same rule as the basic game. A reader is therefore told that the same rules lead both to a draw and to a first-player win. The draft never says that its draw applies to the version where only exactly five knocks out a hand and extra points carry over. It needs to state which rules go with which result."
-   ]
-  },
-  {
-   "explanation_id": "P175975.en.v1",
-   "problem_id": "P175975",
-   "prompt_version": "outcome-7ff81c9b",
-   "reasons": [
-    "the texts do not give the answer"
+    "wrong_answer: The page defines the basic game as one where a hand reaching five or more is knocked out. That is the rule Wikipedia calls 'cutoff' (above five is dead, as opposed to rollover), and it says there: 'In the cutoff variation, the first player can force a win.' The draft instead leads with a draw as the usual result and presents the first-player win as an exception in a variation. A reader using the page's rules would wrongly conclude that the basic game is a draw. The answer should say that the first player can force a win under the page's basic rule, and that the endless loop appears to belong to the rollover rule. Wikipedia's 'using the rules above' is ambiguous, because its own gameplay section also gives five or more as the basic rule, so that conflict should be stated openly.",
+    "unclear: The first sentence, 'It depends on the rule for knocking out a hand', names no result. The draft then never says which knockout rule gives the draw, and does not link 'cutoff' to the explanation's 'five or more' rule. A reader cannot tell which result applies to the game described on the page. State the result for each rule: five or more knocks out, versus exactly five with extra points carried over.",
+    "unsupported_fact: 'The usual result given is a draw' is not supported. The only text cited is one Wikipedia article, which says that 'using the rules above' perfect players loop forever. It does not say that this is the usual or most commonly reported result, and the solved-games list only says 'strongly solved' without giving an outcome. Attribute the draw to that article and its rule set instead."
    ]
   }
  ],
