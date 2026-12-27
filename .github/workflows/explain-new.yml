@@ -1,25 +1,25 @@
-# Says what the answer is on pages of settled questions that have an explanation. The code and
-# its spending cap are in packages/explain of dsj1984/whatssettled. It can run next to Explain:
-# each has files of its own, and money of its own on the second key.
-name: Settled answers
+# Explains notable new problems and newly settled ones, then says what the answers are on pages
+# of settled questions that have an explanation. The choice and the spending cap, $20 a month on
+# the second key, are in packages/explain of dsj1984/whatssettled. When there is nothing new, it
+# ends at once and costs nothing.
+name: Explain new problems
 
 on:
+  schedule:
+    - cron: '23 13 1,15 * *'
   workflow_dispatch:
-    inputs:
-      limit:
-        description: How many more pages this run may answer. Empty means all of them
-        required: false
-        type: string
 
+# Together with Explain, which keeps the same books: side by side, each could spend the last of
+# the money, and one could lose what the other saved.
 concurrency:
-  group: settled-answers
+  group: explain
   cancel-in-progress: false
 
 permissions: {}
 
 jobs:
-  answer:
-    name: Answer
+  explain:
+    name: Explain
     runs-on: ubuntu-24.04
     timeout-minutes: 330
     permissions:
@@ -47,15 +47,22 @@ jobs:
           package-manager-cache: false
       - run: pnpm install --frozen-lockfile
         working-directory: code
-      - name: Write answers
+      - name: Explain
+        working-directory: code
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+        run: |
+          set -o pipefail
+          pnpm explain run --recent --data ../data --wait 180 | tee -a "$GITHUB_STEP_SUMMARY"
+      # After the explanations, because an answer is written for the question that they ask.
+      - name: Say what the answers are
         working-directory: code
         env:
           ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
-          LIMIT: ${{ inputs.limit }}
         run: |
           set -o pipefail
-          pnpm explain outcomes run --data ../data --wait 300 ${LIMIT:+--limit "$LIMIT"} |
-            tee -a "$GITHUB_STEP_SUMMARY"
+          pnpm explain outcomes run --data ../data --wait 120 | tee -a "$GITHUB_STEP_SUMMARY"
       # Also after a failure: the record of what was spent must not be lost.
       - name: Commit
         id: commit
@@ -69,12 +76,12 @@ jobs:
             echo "Nothing changed."
             exit 0
           fi
-          if ! git diff --cached --quiet -- records/outcomes; then
+          if ! git diff --cached --quiet -- records/explanations records/outcomes; then
             echo "published=true" >> "$GITHUB_OUTPUT"
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --quiet --message "data: answers to settled questions, $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git commit --quiet --message "data: explanations of new problems, $(date -u +'%Y-%m-%d %H:%M') UTC"
           git show --stat --format=%s | tail -n 40
           gh auth setup-git
           # An ingestion run may have committed meanwhile. It never touches these files.
@@ -86,9 +93,9 @@ jobs:
 
   deploy:
     name: Deploy
-    needs: answer
+    needs: explain
     # Also after a failure partway: what was saved belongs on the site.
-    if: ${{ !cancelled() && needs.answer.outputs.published == 'true' }}
+    if: ${{ !cancelled() && needs.explain.outputs.published == 'true' }}
     permissions:
       contents: read
     # The workflow belongs to the same owner, and must match the code just used.
