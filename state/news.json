@@ -90,6 +90,45 @@
     "usd": 1.194988
    },
    "submitted_at": "2026-12-27T20:06:37.920Z"
+  },
+  {
+   "id": "msgbatch_012a9jVGc51hudYk6xEecAD7",
+   "key": "extra",
+   "reserved_usd": 20.249999999999986,
+   "round": "news-round",
+   "settled": {
+    "at": "2026-12-27T20:21:52.045Z",
+    "input_tokens": 6966056,
+    "output_tokens": 179775,
+    "usd": 11.914931
+   },
+   "submitted_at": "2026-12-27T20:18:49.845Z"
+  },
+  {
+   "id": "msgbatch_01EGesHvvGdbASpwbEKHDayY",
+   "key": "extra",
+   "reserved_usd": 19,
+   "round": "news-round",
+   "settled": {
+    "at": "2026-12-27T20:26:01.889Z",
+    "input_tokens": 4640244,
+    "output_tokens": 120130,
+    "usd": 10.988826999999993
+   },
+   "submitted_at": "2026-12-27T20:21:52.069Z"
+  },
+  {
+   "id": "msgbatch_013tiaZ2RdVoeFNVfaPHcVzD",
+   "key": "extra",
+   "reserved_usd": 0.25,
+   "round": "news-round",
+   "settled": {
+    "at": "2026-12-27T20:29:03.673Z",
+    "input_tokens": 97258,
+    "output_tokens": 2493,
+    "usd": 0.229446
+   },
+   "submitted_at": "2026-12-27T20:26:01.898Z"
   }
  ],
  "items": [],
@@ -452,6 +491,1591 @@
    "reason": "The university's release supports the 35,000-pulsar figure, a strong constraint on the leading pulsar explanation; I corrected the date to its 17 June release and replaced ScienceDaily with that release as source.",
    "since": "2025-01-01",
    "usd": 0.348353,
+   "verdict": "confirmed"
+  },
+  {
+   "found": null,
+   "problem_id": "P1583",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.095705,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2313",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.091191,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2295",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060884,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2236",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.063494,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2253",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.059931,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2353",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.156006,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2288",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.096556,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2369",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.09635,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2198",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.058947,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2268",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.09462,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2274",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.061287,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2205",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.08193,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2160",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.078085,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2179",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.074504,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2158",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.076334,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2140",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.063196,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2209",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.074228,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2290",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060835,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2138",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.10962,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2267",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.059508,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2360",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.093236,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2175",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.0785,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2233",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060357999999999995,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P139",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.084619,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P219",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.076904,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2139",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.13700299999999999,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2155",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.064833,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2280",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.085205,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2341",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.069274,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2254",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.071452,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2255",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.062426999999999996,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2163",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.07061200000000001,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2339",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.061129,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2312",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.06443,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2314",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.061461999999999996,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2338",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060897999999999994,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P1609",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.105037,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2101",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.059188,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P1251",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.07238,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2207",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.077397,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2249",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.08071400000000001,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P2231",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.062425,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25886",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.073696,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P64304",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.071633,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25634",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.07366600000000001,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P68346",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.07469,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25737",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060557,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25595",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.08305399999999999,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P68335",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.06156,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25701",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.074265,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25740",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.060421,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25783",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.062113999999999996,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25627",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.09079999999999999,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P68331",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.08096300000000001,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25880",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.062723,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25855",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.081283,
+   "verdict": "none"
+  },
+  {
+   "found": null,
+   "problem_id": "P25662",
+   "prompt_version": "news-401fc8c9",
+   "reason": "",
+   "since": "2025-01-01",
+   "usd": 0.061419999999999995,
+   "verdict": "none"
+  },
+  {
+   "found": {
+    "dated": "2026-07-19",
+    "source_title": "Wolfram MathWorld",
+    "source_url": "https://mathworld.wolfram.com/JacobianConjecture.html",
+    "text": "Levent Alpöge announced an explicit counterexample, credited to Anthropic's Claude, showing the Jacobian conjecture is false in three dimensions and therefore in higher ones. The two-variable case remains open."
+   },
+   "problem_id": "P2241",
+   "prompt_version": "news-401fc8c9",
+   "reason": "MathWorld states every claim, my own calculation confirmed the counterexample, and several papers in the search results date the announcement to 19 July 2026; nothing needed correcting.",
+   "since": "2025-01-01",
+   "usd": 0.306303,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-12",
+    "source_title": "OpenAI, \"The abc conjecture\" (preprint)",
+    "source_url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "text": "OpenAI released an AI-written claimed proof of the abc conjecture, formalized in the Lean proof checker. It is not peer reviewed, and confirmation that the formal statement matches the conjecture was still awaited."
+   },
+   "problem_id": "P2130",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The GitHub page opened but showed only the file name, not the paper; Nature and the repository front page failed. Search excerpts support the claim and date, but no opened page states it.",
+   "since": "2025-01-01",
+   "usd": 0.33297699999999997,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-12-19",
+    "source_title": "OpenAI (preprint in openai/math repository)",
+    "source_url": "https://raw.githubusercontent.com/openai/math/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+    "text": "OpenAI released a claimed proof, produced by its AI model, that for every elliptic curve over the rationals, the rank equals the L-function's order of vanishing. Specialists have yet to work through it in detail, and this paper does not settle the refined formula."
+   },
+   "problem_id": "P1580",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper states this rank theorem; I replaced \"stays open\", since a December 25 preprint reportedly claims the refined formula, and dropped \"internal\" and \"peer review is pending\", which neither opened page says.",
+   "since": "2025-01-01",
+   "usd": 0.357694,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-08",
+    "source_title": "OpenAI",
+    "source_url": "https://openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+    "text": "OpenAI reported an AI-produced, Lean-checked proof that a smooth outside force can make smooth 3D flow break down. The Clay Institute's evaluation is unfinished and no prize is awarded; the unforced case remains open."
+   },
+   "problem_id": "P1581",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The OpenAI PDF would not open, and neither did its CDN copy or an arXiv paper discussing it; search excerpts broadly match the line, but no page was opened to confirm it.",
+   "since": "2025-01-01",
+   "usd": 0.270425,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-12-15",
+    "source_title": "Phys.org",
+    "source_url": "https://phys.org/news/2026-12-openai-million-dollar-math-problem.html",
+    "text": "OpenAI released a claimed proof of the Beal conjecture, written by an unreleased AI model, with a separate Lean computer-checked proof that uses a different argument. Independent researchers had not yet verified the claim."
+   },
+   "problem_id": "P2145",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The Phys.org page would not open, and neither did OpenAI's repository or a second report; search excerpts broadly support the line and the 15 December date, but I opened no page that confirms it.",
+   "since": "2025-01-01",
+   "usd": 0.237282,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-09-10",
+    "source_title": "arXiv: Guo, Fang and Lu, Vector Balancing via Directional Total Variation",
+    "source_url": "https://arxiv.org/abs/2609.11189",
+    "text": "Guo, Fang and Lu announced a proof of the Komlós conjecture, which implies Beck–Fiala: the imbalance need only grow like the square root of the membership limit. Later authors have simplified the proof; the original is an arXiv preprint."
+   },
+   "problem_id": "P2146",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The September 10 arXiv abstract claims the Komlós bound and square-root Beck–Fiala result, and a later paper simplifies the proof; I replaced the unsupported first-person remark about journals with its preprint status.",
+   "since": "2025-01-01",
+   "usd": 0.230477,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-11",
+    "source_title": "arXiv preprint 2610.15559 (Pintz and Althöfer)",
+    "source_url": "https://arxiv.org/abs/2610.15559",
+    "text": "János Pintz and Ingo Althöfer report in a preprint that, up to X, at most roughly X^(7/12) even numbers can fail Goldbach. The proof relies on a zero-free region for L-functions reported by OpenAI. The conjecture remains open."
+   },
+   "problem_id": "P2218",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint, submitted 11 October 2026, states this bound and its reliance on OpenAI's reported theorem; it cites 0.709 as the previous published exponent, so this is a major advance. No corrections needed.",
+   "since": "2025-01-01",
+   "usd": 0.221896,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-11-20",
+    "source_title": "The Conversation (via ScienceDaily)",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+    "text": "Anthropic mathematician Levent Alpöge announced an AI-assisted proof of the Riemann hypothesis, written as computer-checkable Lean code. Experts consider it highly likely to be correct, but no human fully understands it yet."
+   },
+   "problem_id": "P1584",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Alpöge's own four-page note, dated 20 November 2026, backs the claim, and the ScienceDaily article supports the caveats about correctness and understanding; a machine-checked proof claim is major news here. Nothing corrected.",
+   "since": "2025-01-01",
+   "usd": 0.262551,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-04",
+    "source_title": "DataCamp, reporting on OpenAI's manuscripts",
+    "source_url": "https://www.datacamp.com/blog/4d-poincare-ai",
+    "text": "OpenAI claimed its AI disproved the smooth four-dimensional Poincaré conjecture by finding exotic four-spheres. Formal Lean checks of the core result reportedly pass, but experts had only begun reviewing the manuscripts; the three-dimensional question was already settled."
+   },
+   "problem_id": "P1582",
+   "prompt_version": "news-401fc8c9",
+   "reason": "DataCamp dates the manuscripts to December 4, 2026 and supports the claim, the passing Lean checks and the unfinished review; I only joined the last two sentences to fit the length rule.",
+   "since": "2025-01-01",
+   "usd": 0.25739500000000004,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-06",
+    "source_title": "ProofAtlas: Explicit Positive-Density Collatz Convergence in Logarithmic Time",
+    "source_url": "https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/",
+    "text": "Lech Mazur announced an AI-developed, Lean-checked proof that at least some fixed share of all positive integers eventually reach 1. It is not yet peer reviewed, and the full conjecture remains open."
+   },
+   "problem_id": "P2170",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The author's release page supports the claim and the September 6 date, and earlier counting bounds did not reach a fixed share; I replaced the secondary news source with that page.",
+   "since": "2025-01-01",
+   "usd": 0.24851300000000004,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-23",
+    "source_title": "GitHub: RuifengCao/sofa-formal",
+    "source_url": "https://github.com/RuifengCao/sofa-formal",
+    "text": "A public GitHub project reports a Lean computer-checked proof that Gerver's sofa has the largest possible area, confirming Jineon Baek's 2024 result. I found no report that Baek's paper has passed journal peer review."
+   },
+   "problem_id": "P2282",
+   "prompt_version": "news-401fc8c9",
+   "reason": "GitHub fetches failed (rate limit), so I opened no page; search excerpts appear to support the claim and the 23 September release, but show Dean Cureton's similar Lean proof released on 20 September.",
+   "since": "2025-01-01",
+   "usd": 0.213806,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-10-06",
+    "source_title": "OpenAI preprint: The Euclidean plane is not five-colorable",
+    "source_url": "https://github.com/openai/math/blob/main/preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/paper.pdf",
+    "text": "OpenAI released a preprint claiming a proof that five colors are not enough, which would leave 6 or 7 as the answer. Which of the two is correct remains open."
+   },
+   "problem_id": "P508",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Date corrected to 6 October 2026, the release day; 23 September is only the manuscript's own date. OpenAI's page showed just the title, but Papex's page supports the claim, a major advance.",
+   "since": "2025-01-01",
+   "usd": 0.24013400000000001,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-08-09",
+    "source_title": "arXiv: The Mathieu group M23 is a Galois group over Q (Huang et al.)",
+    "source_url": "https://arxiv.org/abs/2608.08538",
+    "text": "Huang, Jackson, Lee, Poonen, Pries and Zhang reported a proof that the Mathieu group M23, the last unrealized sporadic group, is a Galois group over the rationals. The problem for all finite groups remains open."
+   },
+   "problem_id": "P2239",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv abstract, submitted 2026-08-09, supports the M23 claim and gives an explicit degree 23 polynomial; settling the last sporadic group is major news on this question. No corrections were needed.",
+   "since": "2025-01-01",
+   "usd": 0.139896,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-08-29",
+    "source_title": "arXiv (Mihnea and Dumitru, preprint 2509.00128)",
+    "source_url": "https://arxiv.org/abs/2509.00128",
+    "text": "Mihnea and Dumitru reported in a preprint that computer checks of the Erdős–Straus conjecture now reach 10^18, up from 10^17. This finite check does not prove it for all numbers."
+   },
+   "problem_id": "P242",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint, submitted 29 August 2025, states the extension from 10^17 to 10^18; it is the first record since 2014, and standard references on this problem now cite it. No corrections needed.",
+   "since": "2025-01-01",
+   "usd": 0.158988,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-23",
+    "source_title": "arXiv preprint 2612.39483, Deterministic Graph Isomorphism in n^{o(log n)} Time",
+    "source_url": "https://arxiv.org/abs/2612.39483",
+    "text": "MohammadTaghi Hajiaghayi and Mahdi JafariRaviz report a deterministic algorithm testing any two n-vertex graphs in n^(o(log n)) time, improving their earlier n^(O(log n)) bound. This unreviewed preprint does not reach polynomial time, so the question stays open."
+   },
+   "problem_id": "P2222",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv page never opened: one fetch was rate-limited and retries hit the tool limit. Search excerpts of the preprint appear to match the line and date, but I opened no page.",
+   "since": "2025-01-01",
+   "usd": 0.182613,
+   "verdict": "unread"
+  },
+  {
+   "found": null,
+   "problem_id": "P2237",
+   "prompt_version": "news-401fc8c9",
+   "reason": "stopped with refusal",
+   "since": "2025-01-01",
+   "usd": 0.065934,
+   "verdict": "failed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-12",
+    "source_title": "DataCamp, reporting OpenAI's manuscript and Andrew Sutherland's Lean check",
+    "source_url": "https://www.datacamp.com/blog/OpenAI-claimed-proof-schanuels-conjecture",
+    "text": "OpenAI posted an AI-written claimed proof of Schanuel's conjecture, which would mean π + e can never be a fraction. A check of its computer-verified (Lean) version passed where it finished, but the paper is not peer reviewed."
+   },
+   "problem_id": "P2240",
+   "prompt_version": "news-401fc8c9",
+   "reason": "DataCamp's article supports the claim, the 12 December posting date and the partly finished Lean check; a claimed proof covering π + e is major news. The OpenAI repository page I opened did not mention it.",
+   "since": "2025-01-01",
+   "usd": 0.25192000000000003,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-09-17",
+    "source_title": "arXiv: Rosenfeld, The lonely runner conjecture holds for eight runners",
+    "source_url": "https://arxiv.org/abs/2509.14111",
+    "text": "Matthieu Rosenfeld gave a computer-assisted proof for eight runners, beyond the previous limit of seven. Later work building on his method reports proofs for up to at least 13 runners. The general conjecture remains open."
+   },
+   "problem_id": "P2264",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Rosenfeld's abstract, submitted 2025-09-17, proves eight runners by computer after known cases up to seven, and a later opened paper refining the method reports eleven to thirteen; no corrections needed.",
+   "since": "2025-01-01",
+   "usd": 0.199023,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-11-24",
+    "source_title": "Wolfram MathWorld, citing OpenAI, \"An Exponential Bound for Sunflowers\"",
+    "source_url": "https://mathworld.wolfram.com/SunflowerConjecture.html",
+    "text": "OpenAI reports that an internal model proved the sunflower conjecture: for three matching teams, the number needed grows at most exponentially with team size. A Lean formal proof covers this growth bound; I found no report of peer review."
+   },
+   "problem_id": "P20",
+   "prompt_version": "news-401fc8c9",
+   "reason": "MathWorld says OpenAI reported this proof, credits an internal model and describes the Lean bound; its link to the preprint carries the November 24 date. The preprint itself would not open. No corrections.",
+   "since": "2025-01-01",
+   "usd": 0.29847500000000005,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-22",
+    "source_title": "arXiv preprint 2612.37321 (Hu, Shao and Shen)",
+    "source_url": "https://arxiv.org/html/2612.37321",
+    "text": "Yifan Hu, Guokuan Shao and Guozhen Shen report in a preprint that the number of points needed is at most a polynomial factor above the conjectured 2^(n-2)+1. The exact conjecture remains open."
+   },
+   "problem_id": "P107",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv source returned a too-many-requests error each time, and the tool limit then blocked further fetches and the search, so no page was opened and the line is untested.",
+   "since": "2025-01-01",
+   "usd": 0.162037,
+   "verdict": "unread"
+  },
+  {
+   "found": null,
+   "problem_id": "P2176",
+   "prompt_version": "news-401fc8c9",
+   "reason": "the wrong shape",
+   "since": "2025-01-01",
+   "usd": 0.287029,
+   "verdict": "failed"
+  },
+  {
+   "found": {
+    "dated": "2026-08-31",
+    "source_title": "Julia Stadlmann, Bounded gaps between primes, arXiv 2608.31126",
+    "source_url": "https://arxiv.org/abs/2608.31126",
+    "text": "Julia Stadlmann's preprint claims to lower the proven-gap record from 246 to 240: infinitely many prime pairs differ by at most that. A gap of exactly 2 remains unproved."
+   },
+   "problem_id": "P2328",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv abstract supports 240 and the date; I made it the source, softened \"lowered\" to a claim, and cut the \"later manuscripts\" sentence because OpenAI's is reportedly dated 30 August, a day earlier.",
+   "since": "2025-01-01",
+   "usd": 0.26878900000000006,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-12",
+    "source_title": "DataCamp, reporting OpenAI's release",
+    "source_url": "https://www.datacamp.com/blog/OpenAI-claimed-proof-schanuels-conjecture",
+    "text": "OpenAI says an unreleased AI model proved Schanuel's conjecture. MIT mathematician Andrew Sutherland checked the accompanying computer-verifiable Lean proof, and every completed check passed. Review of the written argument by mathematicians remains open."
+   },
+   "problem_id": "P2327",
+   "prompt_version": "news-401fc8c9",
+   "reason": "DataCamp supports every statement and the 12 December posting date; OpenAI's repository page opened but does not mention Schanuel, so the source stays. A claimed, machine-checked proof is major news; no corrections needed.",
+   "since": "2025-01-01",
+   "usd": 0.227613,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-03-13",
+    "source_title": "arXiv: Disproof of the uniform Littlewood conjecture (J. Schleischitz)",
+    "source_url": "https://arxiv.org/abs/2603.12611",
+    "text": "Johannes Schleischitz reported in a preprint that the uniform Littlewood conjecture, a recent stricter variant posed by Bandi, Fregoli and Kleinbock, is false. The classical Littlewood conjecture is still open."
+   },
+   "problem_id": "P2261",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint, submitted 13 March 2026, proves the uniform conjecture false, and later papers build on it; no corrections, though its text only implies, rather than states, that the classical conjecture remains open.",
+   "since": "2025-01-01",
+   "usd": 0.251921,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-02",
+    "source_title": "The AI Avalanche Continues to Sweep Over Math | Quanta Magazine",
+    "source_url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "text": "Anthropic reported a Hilbert space operator with no invariant subspace except the trivial ones, answering the question \"no\"."
+   },
+   "problem_id": "P2238",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Quanta supports Anthropic's 2 December counterexample, which settles this question; I removed the Claude, Lean and peer-review details because the only page I could open does not state them for this result.",
+   "since": "2025-01-01",
+   "usd": 0.31108199999999997,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-06-25",
+    "source_title": "arXiv preprint 2606.27272, \"MLC for parabolically bounded primitive renormalization\" (viewed on alphaXiv)",
+    "source_url": "https://www.alphaxiv.org/abs/2606.27272",
+    "text": "Kahn, Kapiamba and Lyubich reported a proof that the Mandelbrot set is locally connected, a form of orderliness, at a class of infinitely nested points. The preprint claims this for that class only, not for the whole set."
+   },
+   "problem_id": "P2270",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The abstract supports the claim and date, and it is strong partial progress on the central conjecture; I changed \"further class\" to \"class\" and replaced the unsupported \"remains open\" sentence with the result's stated scope.",
+   "since": "2025-01-01",
+   "usd": 0.15664,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-18",
+    "source_title": "arXiv preprint 2609.21968 (Ethan Keller)",
+    "source_url": "https://arxiv.org/abs/2609.21968v1",
+    "text": "In a preprint, Ethan Keller reports that the smallest convex cover, with flipping allowed, has area between 0.239 and 0.24634, closing over three quarters of the gap between earlier peer-reviewed limits. The exact minimum remains unknown."
+   },
+   "problem_id": "P2281",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Keller's preprint proves both bounds, a major narrowing of the range; I added that flipped copies count and rounded the upper limit up to 0.24634, since its value is 0.246332….",
+   "since": "2025-01-01",
+   "usd": 0.19200799999999998,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-01",
+    "source_title": "arXiv preprint 2608.30538 (Ujjwal Mishra)",
+    "source_url": "https://arxiv.org/html/2608.30538",
+    "text": "In an unrefereed preprint, Ujjwal Mishra reports a computer-assisted proof that any convex lid needs at least 0.8344 square inches, up from 0.832 in 2005. The smallest possible area, known to be at most about 0.8441, remains open."
+   },
+   "problem_id": "P2252",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint supports 0.8344, but it is one small step among several in 2026: it follows 0.833, which the line omits, and was soon passed by 0.8366. The date matches version 2, not the original.",
+   "since": "2025-01-01",
+   "usd": 0.285818,
+   "verdict": "minor"
+  },
+  {
+   "found": {
+    "dated": "2026-09-08",
+    "source_title": "Finite Configurations Cannot Generate a Constant Trace in Rule 30",
+    "source_url": "https://arxiv.org/html/2609.09431",
+    "text": "A preprint by D. L. Condrey reports a proof that Rule 30, started from finitely many black cells, never leaves any column permanently one color. Longer repeating cycles in the middle column remain open."
+   },
+   "problem_id": "P2030",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint states this partial result on the first prize problem, dated 8 September 2026; I replaced the GitHub source with arXiv and dropped the color-balance remark, which the paper does not address.",
+   "since": "2025-01-01",
+   "usd": 0.217411,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-17",
+    "source_title": "Hexagon: B. Gundersen, \"Langton's ant need not build a highway\"",
+    "source_url": "https://hexagonmath.org/2612.04270v1",
+    "text": "Benjamin Gundersen reported that the answer is no: from a start with 741 black squares, the ant traces an expanding square spiral and never settles into a repeating pattern. The proof is formalized in Lean; the all-white start is a separate case."
+   },
+   "problem_id": "P2251",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The Hexagon paper supports the claimed counterexample and Lean formalization, which would settle the highway conjecture; I corrected the date to 17 December, when a search result shows the manuscript's first public GitHub release.",
+   "since": "2025-01-01",
+   "usd": 0.25020000000000003,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-21",
+    "source_title": "John Pearson, preprint on Zenodo (listing at Global Research Space)",
+    "source_url": "https://globalresearchspace.com/space?star=W7253899900",
+    "text": "John Pearson reported the first known sixth power that equals a sum of six positive sixth powers, meeting Euler's proposed minimum. This preprint does not settle whether five or fewer could ever suffice."
+   },
+   "problem_id": "P2199",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The date fails: 21 December appears to be a later version, since MathWorld, apparently updated around 5 December, already cites an earlier Zenodo record. I couldn't open that record for the true date; the result itself looks genuine.",
+   "since": "2025-01-01",
+   "usd": 0.300466,
+   "verdict": "wrong"
+  },
+  {
+   "found": {
+    "dated": "2026-12-12",
+    "source_title": "Wikipedia, \"Szpiro's conjecture\"",
+    "source_url": "https://en.wikipedia.org/wiki/Szpiro%27s_conjecture",
+    "text": "OpenAI released a claimed proof of the abc conjecture, which would imply that coprime solutions of this kind do run out. Its computer-checkable version compiled, but mathematicians had not yet verified the proof."
+   },
+   "problem_id": "P2206",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Wikipedia supports the claim, date and link to this question; I removed the unsupported remark about listing solutions and made the verification status precise. OpenAI's GitHub page opened without the paper's text.",
+   "since": "2025-01-01",
+   "usd": 0.25582499999999997,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-16",
+    "source_title": "arXiv 2612.26449: A Lean Proof of the Brocard-Ramanujan Conjecture",
+    "source_url": "https://arxiv.org/abs/2612.26449",
+    "text": "Florent Tariolle posted a Lean-checked proof claiming that only 4, 5 and 7 work. It relies on a recently formalized height inequality; I found no human peer review of the result."
+   },
+   "problem_id": "P398",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv page, submitted 16 December 2026, claims a full Lean-checked answer to this exact question; I removed \"AI-assisted\" and \"by OpenAI\", which the page I opened does not state.",
+   "since": "2025-01-01",
+   "usd": 0.246053,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-07-09",
+    "source_title": "arXiv: Chase, Hunter and Tao, \"Gilbreath's conjecture: a Cramér random model and a deterministic analysis\"",
+    "source_url": "https://arxiv.org/abs/2607.08712",
+    "text": "Zachary Chase, Zach Hunter and Terence Tao posted a preprint proving that an analogue of the conjecture holds almost surely, after finitely many rows, when prime gaps are replaced by random ones. Support is only heuristic; the conjecture remains unproven for the actual primes."
+   },
+   "problem_id": "P2217",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint, submitted 2026-07-09, proves this for random gaps of realistic size, a strong result favoring the conjecture; I added \"after finitely many rows\" and made the support \"only heuristic\", as the paper does.",
+   "since": "2025-01-01",
+   "usd": 0.167116,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-19",
+    "source_title": "OpenAI, \"On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q\" (preprint)",
+    "source_url": "https://raw.githubusercontent.com/openai/math/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+    "text": "OpenAI says its AI model proved the Birch and Swinnerton-Dyer rank conjecture, which would make Tunnell's counting test decide every case. The claimed proof still awaits peer review."
+   },
+   "problem_id": "P2174",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The December 19 preprint claims rank equality for every elliptic curve over Q and derives Tunnell's test for congruent numbers in both directions; a second page confirms the AI model and lack of peer review.",
+   "since": "2025-01-01",
+   "usd": 0.275886,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-11-14",
+    "source_title": "arXiv: Letzter, Pokrovskiy and Williams, \"On the gracesize of trees\"",
+    "source_url": "https://arxiv.org/abs/2511.11331",
+    "text": "Letzter, Pokrovskiy and Williams showed in a preprint that in every sufficiently large tree, dots can be numbered so that nearly all connection differences are distinct. The full conjecture, requiring all to differ, remains open."
+   },
+   "problem_id": "P2221",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv abstract, submitted 2025-11-14, supports the line, and an approximate result covering all large trees is major progress on this exact conjecture; no corrections were needed.",
+   "since": "2025-01-01",
+   "usd": 0.132129,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-11-25",
+    "source_title": "Wolfram MathWorld, citing Cogentic, \"Unconditional Edge Reconstruction of Simple Graphs of Linear Density\"",
+    "source_url": "https://mathworld.wolfram.com/GraphReconstructionConjecture.html",
+    "text": "Cogentic reports a proof that any simple network with n ≥ 4 dots and at least 1000n lines can be rebuilt from its copies each missing one line. The full conjectures remain open."
+   },
+   "problem_id": "P2315",
+   "prompt_version": "news-401fc8c9",
+   "reason": "MathWorld states the 1000n edge result and dates the paper November 25, 2026; it would improve Müller's 1977 density bound. No corrections; I could not open the AI-generated paper itself.",
+   "since": "2025-01-01",
+   "usd": 0.22135100000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-08-12",
+    "source_title": "arXiv: Recent progress in the construction of Hadamard matrices",
+    "source_url": "https://arxiv.org/pdf/2610.27175",
+    "text": "Alpöge, Voinov and Reynolds-Haertle announced Hadamard matrices for all twelve unsolved sizes below 2000, including the long-sought 668. The conjecture for every multiple of four remains open."
+   },
+   "problem_id": "P2227",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The opened paper gives the 12 August 2026 announcement and checks the matrices; I removed \"working with Claude\", which neither opened page states, and linked the PDF, which gives the exact day.",
+   "since": "2025-01-01",
+   "usd": 0.23913800000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-14",
+    "source_title": "Total Coloring of Multigraphs (arXiv preprint 2612.22204, seen on the arcxiv.org mirror)",
+    "source_url": "https://arcxiv.org/abs/2612.22204",
+    "text": "A new arXiv preprint claims a proof of the conjecture whenever the maximum number of lines per dot exceeds some large, fixed threshold. It does not show that 10 is enough, and no independent check turned up."
+   },
+   "problem_id": "P2365",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The opened abstract page claims a proof for all simple graphs of large enough maximum degree, a major advance; I corrected the date to 14 December and updated the paper's title.",
+   "since": "2025-01-01",
+   "usd": 0.271296,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-09",
+    "source_title": "arXiv preprint 2607.01109, \"A 2/3 Bound for Vizing's Conjecture\" (Aliabadi and Krop)",
+    "source_url": "https://arxiv.org/pdf/2607.01109",
+    "text": "In a preprint, Aliabadi and Krop report proving that every pair of finite graphs satisfies the conjectured inequality with a factor of 2/3, raising the best known universal constant. The full conjecture, with factor 1, remains open."
+   },
+   "problem_id": "P2372",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper states the 2/3 bound for all finite graphs. Date corrected: 26 August is only the manuscript's date; arXiv lists this version on 9 September, after a July version was withdrawn.",
+   "since": "2025-01-01",
+   "usd": 0.339144,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-06",
+    "source_title": "Sidorenko's Conjecture -- from Wolfram MathWorld",
+    "source_url": "https://mathworld.wolfram.com/SidorenkosConjecture.html",
+    "text": "OpenAI claimed to disprove the conjecture with a two-group pattern of 35 points and 66 links that can be rarer than chance predicts. Independent groups report that computer checks of the formalized theorem succeeded."
+   },
+   "problem_id": "P2336",
+   "prompt_version": "news-401fc8c9",
+   "reason": "MathWorld supports the claim and both independent checks; I replaced the Wikipedia link, whose opened copy lacked the news. No opened page states 6 October, though MathWorld's entry was created 7 October; the preprint title says 23 September.",
+   "since": "2025-01-01",
+   "usd": 0.321367,
+   "verdict": "confirmed"
+  },
+  {
+   "found": null,
+   "problem_id": "P507",
+   "prompt_version": "news-401fc8c9",
+   "reason": "the wrong shape",
+   "since": "2025-01-01",
+   "usd": 0.32526,
+   "verdict": "failed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-01",
+    "source_title": "Linear circumference in vertex-transitive graphs",
+    "source_url": "https://arxiv.org/html/2610.02053v1",
+    "text": "Ma and Zhao posted a preprint proving that every connected symmetric network of this kind, with at least three points, has a loop through at least a fixed fraction of them. Whether one route can always visit every point remains open."
+   },
+   "problem_id": "P2265",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint proves this and calls it the first linear bound towards the conjecture, which stays open; I corrected the date to 1 October 2026, the date stamped on the paper.",
+   "since": "2025-01-01",
+   "usd": 0.25505500000000003,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-06",
+    "source_title": "arXiv: N. Mghirbi and S. Douglas, Kaplansky's conjectures fail for torsion-free hyperbolic groups in positive characteristic",
+    "source_url": "https://arxiv.org/pdf/2611.04599",
+    "text": "OpenAI manuscripts report counterexamples to Kaplansky's zero-divisor and direct-finiteness conjectures in characteristic two. Later preprints extend failures to odd characteristics. The zero-divisor conjecture in characteristic zero remains open."
+   },
+   "problem_id": "P2245",
+   "prompt_version": "news-401fc8c9",
+   "reason": "All claims hold and overturn long-standing conjectures; I corrected the date from the manuscripts' internal date to their 6 October public release, and replaced the source with one covering zero divisors and characteristic zero.",
+   "since": "2025-01-01",
+   "usd": 0.319008,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-06",
+    "source_title": "Bhargav Bhatt and János Kollár, \"Resolutions\" (Institute for Advanced Study web page)",
+    "source_url": "https://www.math.ias.edu/~bhatt/resolutions/",
+    "text": "Bhargav Bhatt and János Kollár posted an anonymous sender's Lean computer code claiming to prove resolution of singularities in positive and mixed characteristic, beyond Hironaka's characteristic-zero theorem. It compiled on their computer; this is not peer review."
+   },
+   "problem_id": "P2320",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The posters' own page supports the claim, compilation and date, and a claimed proof of the open cases is major news; I corrected \"author\" to \"sender\", since authorship is not stated.",
+   "since": "2025-01-01",
+   "usd": 0.176006,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-17",
+    "source_title": "Many more odd zeta values are irrational (Fischler, Lai, Sprang, Zudilin), arXiv:2611.16156",
+    "source_url": "https://arxiv.org/pdf/2611.16156",
+    "text": "A. Fauzan posted a proof that the fifth-power sum, ζ(5), is not a fraction. The cube sum was already known not to be one (Apéry)."
+   },
+   "problem_id": "P2321",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The opened paper, by specialists, dates Fauzan's ζ(5) proof to September 17, 2026 and builds on its method; I removed \"machine-checked\", which that page does not say, and corrected the source title.",
+   "since": "2025-01-01",
+   "usd": 0.27017900000000006,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-12",
+    "source_title": "DataCamp, reporting on OpenAI's paper",
+    "source_url": "https://www.datacamp.com/blog/OpenAI-claimed-proof-schanuels-conjecture",
+    "text": "OpenAI claimed an AI-produced proof of Schanuel's conjecture, which would mean π + e solves no whole-number polynomial equation. Early computer checks were reported, but the paper had not been peer reviewed."
+   },
+   "problem_id": "P2366",
+   "prompt_version": "news-401fc8c9",
+   "reason": "DataCamp's page supports the claim, the 12 December posting date, the passed checks and the missing review; it bears directly on π + e. OpenAI's own paper could not be opened. Nothing corrected.",
+   "since": "2025-01-01",
+   "usd": 0.270996,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-15",
+    "source_title": "arXiv: A New Bound for the Gauss Circle Problem (2610.21730)",
+    "source_url": "https://arxiv.org/html/2610.21730",
+    "text": "Xi Cen, Xitao Gao, Cheng Zhang and Junyong Zhang claim a better error bound, exponent 209/670, beating Li and Yang's 0.31448. This preprint leaves the conjectured 1/4 open."
+   },
+   "problem_id": "P2215",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint, dated 15 October 2026, proves exponent 209/670 (about 0.31194), improving Li and Yang's 0.31448 record on this exact problem, with 1/4 still conjectural; no corrections were needed.",
+   "since": "2025-01-01",
+   "usd": 0.195313,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-04",
+    "source_title": "Size and counting bounds for Giuga's primality conjecture (arXiv preprint 2612.08266, Grau and Sánchez Galán)",
+    "source_url": "https://arxiv.org/abs/2612.08266",
+    "text": "José María Grau and Raúl Sánchez Galán report in a preprint that any number breaking the conjecture must be larger than 5×10^65319, up from 43,751 digits in an earlier preprint and 19,908 digits in 2013. The conjecture remains open."
+   },
+   "problem_id": "P2131",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint states this bound, dated 4 December 2026, the largest general one it lists; I corrected the comparison, which skipped a 43,751-digit bound from an earlier preprint.",
+   "since": "2025-01-01",
+   "usd": 0.24224600000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-14",
+    "source_title": "William Y. Chen, \"Almost all Markoff numbers are unique\" (preprint)",
+    "source_url": "https://hexagonmath.org/pdf/2610.00281v2",
+    "text": "William Y. Chen posted a preprint claiming a proof that almost all Markov numbers determine their other two numbers. The conjecture that every one does remains open."
+   },
+   "problem_id": "P2271",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The opened preprint, dated October 14, 2026, claims that exceptions have proportion tending to zero, a major partial result leaving the full conjecture open; I could not check the first version's posting date.",
+   "since": "2025-01-01",
+   "usd": 0.283984,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-08-05",
+    "source_title": "A digestion of the proof of Sendov's conjecture (Terence Tao, What's new)",
+    "source_url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/",
+    "text": "A proof that Lech Mazur developed with an AI tool covers Sendov's conjecture in every degree from 2 up, and Lean has checked the theorem. Terence Tao's later reworking also settles the stronger Phelps–Rodriguez conjecture."
+   },
+   "problem_id": "P2332",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Tao's post and Mazur's paper support the claim. I corrected the date to Mazur's 5 August paper, since 12 August was Tao's write-up, and reworded because Lean checked the theorem separately, not the written proof.",
+   "since": "2025-01-01",
+   "usd": 0.22890200000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-06",
+    "source_title": "arXiv: Falconer's conjecture through descent and chaining (Burstein, Iosevich, Yavicoli)",
+    "source_url": "https://arxiv.org/html/2611.14867v1",
+    "text": "A manuscript from OpenAI claims a proof of Falconer's conjecture in all dimensions. Alex Iosevich and two co-authors have since posted a preprint presenting a full proof built on its approach; it mentions no journal peer review."
+   },
+   "problem_id": "P2203",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The Iosevich paper confirms the 6 October 2026 release and credits OpenAI with the proof; I narrowed \"preprints\" to the one I opened, reworded the review caveat, and linked the full text, which gives the date.",
+   "since": "2025-01-01",
+   "usd": 0.21919100000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-23",
+    "source_title": "OpenAI preprint: A nine-dimensional counterexample to Borsuk's covering assertion",
+    "source_url": "https://github.com/openai/math/blob/main/preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/paper.pdf",
+    "text": "OpenAI reported a nine-dimensional shape that cannot be cut into ten pieces of smaller diameter, with a formal Lean proof, so the conjecture fails from dimension nine upward. Dimensions four to eight remain open."
+   },
+   "problem_id": "P2154",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The GitHub page loaded without the paper's text and no second page could be opened; search extracts, including MathWorld's, support the nine-dimensional counterexample, Lean proof and date, but I opened no page stating them.",
+   "since": "2025-01-01",
+   "usd": 0.286478,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2025-08-25",
+    "source_title": "arXiv (Steininger and Yurkevich, \"A convex polyhedron without Rupert's property\")",
+    "source_url": "https://arxiv.org/pdf/2508.18475v2",
+    "text": "Jakob Steininger and Sergey Yurkevich constructed a 90-vertex convex polyhedron, the Noperthedron, and proved with computer assistance that it cannot pass through itself. So the answer is no. Others have worked on formalizing the proof in Lean."
+   },
+   "problem_id": "P2114",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper proves this counterexample, settling the question, and was submitted on 2025-08-25; I softened the Lean sentence to what the paper says and linked the full text, which gives the 90 vertices.",
+   "since": "2025-01-01",
+   "usd": 0.20027099999999998,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-13",
+    "source_title": "arXiv: On Rational Distance Sets in Euclidean Space (2612.20755)",
+    "source_url": "https://arxiv.org/abs/2612.20755",
+    "text": "An arXiv preprint claims to prove that points with all distances rational cannot be dense in the plane, which would answer the question with no. The search found no peer review or independent check of this proof."
+   },
+   "problem_id": "P2194",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv page refused both attempts with a rate-limit error and no other page was opened; search excerpts matched the claim and the 13 December date, but I did not read the source itself.",
+   "since": "2025-01-01",
+   "usd": 0.21171299999999998,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2026-10-12",
+    "source_title": "The Squares Project (GitHub, jlevy/squares)",
+    "source_url": "https://github.com/jlevy/squares",
+    "text": "Computer-assisted proofs now claim the best known packings of 11 squares (29 September) and 17 squares (12 October) in a square are unbeatable. The Squares Project audited the 11-square proof but lists 17 as reported proved, with checks unfinished."
+   },
+   "problem_id": "P2348",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The project page supports both claims and dates the 17-square proofs to 12 October; I dated the earlier 11-square proof separately and removed the peer-review remark, which the page does not support.",
+   "since": "2025-01-01",
+   "usd": 0.316529,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-06",
+    "source_title": "Wolfram MathWorld, \"Gaussian Moat Problem\"",
+    "source_url": "https://mathworld.wolfram.com/GaussianMoatProblem.html",
+    "text": "OpenAI released a proof, formalized in Lean, that the answer is no: with any fixed jump limit, you cannot get endlessly far on Gaussian primes. MathWorld reports independent checks of the formal proof."
+   },
+   "problem_id": "P952",
+   "prompt_version": "news-401fc8c9",
+   "reason": "MathWorld states the negative answer, Lean proof and independent checks; I made it the source because the paper's text did not load. The preprint is dated 26 September, but a catalog supports release on 6 October.",
+   "since": "2025-01-01",
+   "usd": 0.287285,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-14",
+    "source_title": "OfficeChai, reporting the Hexagon preprint \"Vaught's conjecture is false\"",
+    "source_url": "https://officechai.com/ai/logicians-say-chatgpt-has-disproved-vaughts-conjecture-a-65-year-old-problem-about-how-many-ways-math-can-be-true/",
+    "text": "Conant, Freitag, Harrison-Trainor and Terry posted a ChatGPT-produced argument that Vaught's conjecture is false, building on Ackerman, Freer and Knight's October counterexample in a broader logic. This preprint still awaits peer review."
+   },
+   "problem_id": "P2371",
+   "prompt_version": "news-401fc8c9",
+   "reason": "OfficeChai, the only page I could open, supports the line and its December 14 posting date; a claimed first-order counterexample to Vaught's conjecture is major news. No corrections made.",
+   "since": "2025-01-01",
+   "usd": 0.21480100000000002,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-11-23",
+    "source_title": "Medium (Santhosraj), for the release date; Computational Complexity blog's 2026 year in review credits both models",
+    "source_url": "https://medium.com/@santhosraj14/p-vs-np-did-openai-and-anthropic-just-change-the-future-of-computer-science-a3361593a9a7",
+    "text": "AI models from Anthropic (Claude) and OpenAI (ChatGPT) are credited with proving VP ≠ VNP over every field, separating two central algebraic complexity classes. Anthropic released its work on November 23. P versus NP remains open."
+   },
+   "problem_id": "P2172",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The Medium page would not open and my tool limit stopped me opening another; search extracts support the claim and date of November 23, but I opened no source.",
+   "since": "2025-01-01",
+   "usd": 0.287288,
+   "verdict": "unread"
+  },
+  {
+   "found": null,
+   "problem_id": "P2187",
+   "prompt_version": "news-401fc8c9",
+   "reason": "stopped with refusal",
+   "since": "2025-01-01",
+   "usd": 0.10394799999999998,
+   "verdict": "failed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-06",
+    "source_title": "arXiv: Halava and Salo, The Post Correspondence Problem with Four Pairs",
+    "source_url": "https://arxiv.org/abs/2612.09469",
+    "text": "Vesa Halava and Ville Salo posted a preprint proving that no algorithm can decide the problem for four word pairs, and released a Lean formalization. The case of three pairs remains open."
+   },
+   "problem_id": "P2302",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv paper states undecidability for exactly four pairs with a Lean formalization, first submitted 6 December 2026; it lowers the known bound from five pairs, leaving three open. No corrections needed.",
+   "since": "2025-01-01",
+   "usd": 0.183944,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-09-17",
+    "source_title": "arXiv: Karingula and Lovett, An elementary proof of the Komlós conjecture",
+    "source_url": "https://arxiv.org/abs/2609.20979",
+    "text": "Karingula and Lovett posted an elementary proof of the conjecture, simplifying one by Guo, Fang and Lu from the same month, who credit an AI agent with discovering it. The answer is yes: every total can stay within a fixed limit."
+   },
+   "problem_id": "P2248",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv abstract and paper support every part, including the AI credit and the 17 September posting date; a second, simpler proof checks the claimed answer. No corrections were needed.",
+   "since": "2025-01-01",
+   "usd": 0.226284,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-12-14",
+    "source_title": "Zenodo preprint: Reset thresholds of synchronizing automata are at most (1/8−δ)n³",
+    "source_url": "https://zenodo.org/records/25230473",
+    "text": "A Zenodo preprint claims that, for large machines with n states, fewer than n³/8 presses always suffice when a reset sequence exists, improving the general cubic limit. I found no independent check; the conjectured (n−1)² remains unproven."
+   },
+   "problem_id": "P2165",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The preprint states this bound, a marked drop from about 0.1654n³; I corrected the date to 14 December, when version 5 already claimed it, though I could not open version 1, which may be earlier.",
+   "since": "2025-01-01",
+   "usd": 0.294805,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-08-07",
+    "source_title": "Asymptotically-tight packing and covering with transversal bases in Rota's basis conjecture",
+    "source_url": "https://arxiv.org/abs/2508.05601",
+    "text": "Richard Montgomery and Lisa Sauermann posted a proof that (1−o(1))n disjoint transversal bases always exist, up from about half that. This is asymptotically tight, but the full conjecture, requiring all n, remains open."
+   },
+   "problem_id": "P2322",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The arXiv abstract, submitted 2025-08-07, states the (1−o(1))n result for Rota's conjecture, improving on (1/2−o(1))n; this is a major asymptotic advance, and no corrections were needed.",
+   "since": "2025-01-01",
+   "usd": 0.114164,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-09-17",
+    "source_title": "Nature",
+    "source_url": "https://www.nature.com/articles/s41586-025-09422-z",
+    "text": "DeepSeek researchers reported in a peer-reviewed paper that rewarding a language model for correct answers (reinforcement learning) can elicit reasoning abilities without human-written demonstrations. The starting model was already pretrained, so that stage's contribution remains open."
+   },
+   "problem_id": "P64212",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Every attempt to open the Nature paper or a RePEc copy was refused; search excerpts seem to match the claim and date, but I opened no page that confirms them.",
+   "since": "2025-01-01",
+   "usd": 0.25732900000000003,
+   "verdict": "unread"
+  },
+  {
+   "found": {
+    "dated": "2025-08-27",
+    "source_title": "Nature study, UCL news release on EurekAlert",
+    "source_url": "https://www.eurekalert.org/news-releases/1095656",
+    "text": "UCL chemists reported joining amino acids to RNA in neutral water under plausible early-Earth conditions, a possible first step towards protein synthesis. How life itself began remains open."
+   },
+   "problem_id": "P25849",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The UCL release, dated 27 August 2025, supports every claim; attaching amino acids to RNA in water had been sought since the 1970s, so this is a notable first, and no corrections were needed.",
+   "since": "2025-01-01",
+   "usd": 0.120505,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-01-20",
+    "source_title": "'Lost Colony' of Roanoke may have assimilated into Indigenous society, archaeologist claims — but not everyone is convinced",
+    "source_url": "https://www.livescience.com/archaeology/lost-colony-of-roanoke-may-have-assimilated-into-indigenous-society-archaeologist-claims-but-not-everyone-is-convinced",
+    "text": "Archaeologists reported piles of hammerscale, a blacksmithing waste, on Hatteras Island, and argue that colonists lived among the Croatoan. As of June 2025 the claim was not peer-reviewed, and archaeologist Charles Ewen doubted it without better context."
+   },
+   "problem_id": "P25671",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Both opened pages support the find; I moved to Live Science, which carries the caveats, credited the archaeologists, and cut the doubters to the one named. January 20 is the earliest report I found.",
+   "since": "2025-01-01",
+   "usd": 0.319701,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-08-14",
+    "source_title": "arXiv preprint: Arecibo Wow! II (Méndez et al.)",
+    "source_url": "https://arxiv.org/abs/2508.10657",
+    "text": "Méndez's team reanalysed old Ohio records, revised the signal's strength, frequency and sky position, and found added support for a natural cosmic source over radio interference. This preprint leaves the cause unsettled."
+   },
+   "problem_id": "P25870",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper supports every claim and is the first major revision of the signal's properties since the 1990s; I corrected the date to arXiv's 14 August stamp and linked the abstract address I opened.",
+   "since": "2025-01-01",
+   "usd": 0.184875,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-02-25",
+    "source_title": "ECMWF Newsletter 187: Forecast performance 2025",
+    "source_url": "https://www.ecmwf.int/en/newsletter/187/news/forecast-performance-2025",
+    "text": "ECMWF put its AI model, AIFS, into operation and later reported that it beats the centre's physics-based model on temperature two metres above ground, especially over Europe."
+   },
+   "problem_id": "P81531",
+   "prompt_version": "news-401fc8c9",
+   "reason": "ECMWF's newsletter supports the launch date and AIFS's lead over IFS on two-metre temperature, especially over Europe; I removed the sentence on record-breaking extremes, which the page does not state.",
+   "since": "2025-01-01",
+   "usd": 0.244591,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-03-19",
+    "source_title": "NOIRLab (DESI Collaboration announcement)",
+    "source_url": "https://noirlab.edu/public/news/noirlab2512/",
+    "text": "The DESI collaboration reported that its three-year map of galaxies and quasars, combined with other data, strengthens hints that dark energy is weakening over time. The evidence reaches at most 4.2 sigma, short of the 5 sigma needed to claim a discovery."
+   },
+   "problem_id": "P25652",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The NOIRLab release, dated 19 March 2025, supports every part of the line, including the 4.2 sigma ceiling, and this is major evidence against a constant dark energy; nothing needed correcting.",
+   "since": "2025-01-01",
+   "usd": 0.10793900000000001,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-04-24",
+    "source_title": "Publications of the Astronomical Society of Australia (preprint on arXiv)",
+    "source_url": "https://arxiv.org/abs/2504.17288",
+    "text": "Terry Long Phan and colleagues reported one candidate for an unseen distant planet in two infrared sky surveys taken 23 years apart. It remains unconfirmed: follow-up observations are needed to determine its orbit."
+   },
+   "problem_id": "P25667",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper supports the line and date, but one candidate resting on two unlinked detections, with no orbit, is a weak lead like the 2021 IRAS candidate and leaves the question unchanged.",
+   "since": "2025-01-01",
+   "usd": 0.19443,
+   "verdict": "minor"
+  },
+  {
+   "found": {
+    "dated": "2025-03-19",
+    "source_title": "New DESI Results Strengthen Hints That Dark Energy May Evolve",
+    "source_url": "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/",
+    "text": "The case for a changing dark energy, which speeds up cosmic expansion, grew stronger when the DESI collaboration added its first three years of data to other measurements. This is not yet confirmed, and how the universe will end remains open."
+   },
+   "problem_id": "P25753",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Berkeley Lab's announcement supports the line and date; I swapped in that source, noted that the hint needs other datasets alongside DESI's, and corrected dark energy's role to speeding up expansion.",
+   "since": "2025-01-01",
+   "usd": 0.25285199999999997,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-07-06",
+    "source_title": "Monthly Notices of the Royal Astronomical Society",
+    "source_url": "https://doi.org/10.1093/mnras/stag1273",
+    "text": "Madurga-Favieres and colleagues found a symmetric 21-hour dip in TESS data, suggesting a giant planet or brown dwarf orbits Tabby's Star and might disturb comets that cause the irregular dimming. The companion is unconfirmed and the dust's origin uncertain."
+   },
+   "problem_id": "P25717",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper and its arXiv copy support every part of the line, the journal published it on 6 July 2026, and it gives a first sign of the long-suspected comet-disturbing companion; nothing needed correcting.",
+   "since": "2025-01-01",
+   "usd": 0.281333,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2025-10-24",
+    "source_title": "Evidence for small-scale torsional Alfvén waves in the solar corona (Nature Astronomy, via PubMed Central)",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12827048/",
+    "text": "Richard Morton and colleagues reported evidence of small twisting Alfvén waves, long sought as a possible heat carrier, in the Sun's corona using the Inouye Solar Telescope. Exactly how the corona's gas gains its energy is still unsettled."
+   },
+   "problem_id": "P25874",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The opened paper supports the finding and date; I dropped \"first direct\", since it cites earlier sporadic detections, matched the last sentence to its wording on energy transfer, and linked the readable full text.",
+   "since": "2025-01-01",
+   "usd": 0.29876400000000003,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-05-27",
+    "source_title": "Black Hole Found that Formed Before Its Galaxy – The McDonald Observatory",
+    "source_url": "https://mcdonaldobservatory.org/news/releases/20260527",
+    "text": "Astronomers using JWST directly weighed a black hole of about 50 million Suns in the early universe, holding about two-thirds of its system's mass, indicating a massive seed. Whether it began by direct gas collapse, primordially or otherwise remains open."
+   },
+   "problem_id": "P25881",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The observatory's release supports the mass, date and massive-seed reading, a strong result on this question; I replaced \"far outweighing any surrounding stars\" with its two-thirds figure and swapped the unopenable Nature link.",
+   "since": "2025-01-01",
+   "usd": 0.306232,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-08-12",
+    "source_title": "Astronomers discover a brand-new type of astrophysical object: A black hole star",
+    "source_url": "https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812",
+    "text": "An MIT-led team reported a likely \"black hole star\", a black hole and enormous star-like mashup that appears as a little red dot. It could explain many of these objects, but whether it accounts for them all remains open."
+   },
+   "problem_id": "P25639",
+   "prompt_version": "news-401fc8c9",
+   "reason": "MIT's page and its same-day Nature paper support the date and claim, a leading answer to what these dots are; I added \"likely\" because the team calls this only the most likely explanation.",
+   "since": "2025-01-01",
+   "usd": 0.166379,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-01-21",
+    "source_title": "A magnetic avalanche as the central engine powering a solar flare",
+    "source_url": "https://www.aanda.org/articles/aa/full_html/2026/01/aa57253-25/aa57253-25.html",
+    "text": "Chitta and colleagues, using Solar Orbiter observations of one large flare, found that small magnetic reconnection events cascaded like an avalanche into the flare. Whether all flares start this way remains open."
+   },
+   "problem_id": "P25781",
+   "prompt_version": "news-401fc8c9",
+   "reason": "The paper, published online 21 January 2026, reports weak, rapid reconnection events building avalanche-like into one flare, rare direct evidence on the trigger; I corrected \"the eruption\" to \"the flare\".",
+   "since": "2025-01-01",
+   "usd": 0.241781,
+   "verdict": "confirmed"
+  },
+  {
+   "found": {
+    "dated": "2026-10-04",
+    "source_title": "Bogdan Grechuk, on OpenAI's preprint",
+    "source_url": "https://functor.network/user/3333/entry/2012/pdf",
+    "text": "OpenAI released a preprint claiming an unconditional proof that 2, among other numbers, works for infinitely many primes. It does not establish the share of primes, and the proof had not been independently verified at release."
+   },
+   "problem_id": "P2141",
+   "prompt_version": "news-401fc8c9",
+   "reason": "Grechuk's page supports the claim, the 4 October release date and the unproved share; I removed \"AI-written\", which it does not say, and changed \"reviewed\" to its wording, \"independent verification\". The preprint itself could not be opened.",
+   "since": "2025-01-01",
+   "usd": 0.44068300000000005,
    "verdict": "confirmed"
   }
  ]
