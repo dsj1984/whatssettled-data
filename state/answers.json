@@ -220,216 +220,28 @@
    "id": "msgbatch_01WiJxTokxAYVniC5QjLHYAV",
    "reserved_usd": 0.0793232,
    "round": "answers",
-   "settled": null,
+   "settled": {
+    "at": "2026-12-26T23:22:49.484Z",
+    "input_tokens": 10766,
+    "output_tokens": 25,
+    "usd": 0.021782
+   },
    "submitted_at": "2026-12-26T23:16:18.520Z"
+  },
+  {
+   "id": "msgbatch_019YdhSMPRW1AtV3Y1hLXnVx",
+   "reserved_usd": 0.08625980000000001,
+   "round": "answers",
+   "settled": {
+    "at": "2026-12-26T23:35:51.821Z",
+    "input_tokens": 12268,
+    "output_tokens": 25,
+    "usd": 0.024786
+   },
+   "submitted_at": "2026-12-26T23:29:13.432Z"
   }
  ],
  "items": [
-  {
-   "batch_id": "msgbatch_01WiJxTokxAYVniC5QjLHYAV",
-   "finding": "",
-   "offered": [
-    {
-     "doi": "10.1364/optica.4.001344",
-     "id": "W2766864703",
-     "quote": "",
-     "title": "Efficient picosecond x-ray pulse generation from plasmas in the radiation dominated regime",
-     "year": 2017
-    },
-    {
-     "doi": "10.1103/physrevx.10.011061",
-     "id": "W2972403940",
-     "quote": "",
-     "title": "Hard X Rays from Laser-Wakefield Accelerators in Density Tailored Plasmas",
-     "year": 2020
-    },
-    {
-     "doi": "10.1063/5.0142033",
-     "id": "W4376256492",
-     "quote": "",
-     "title": "Principles and applications of x-ray light sources driven by laser wakefield acceleration",
-     "year": 2023
-    },
-    {
-     "doi": "10.1063/1.5048288",
-     "id": "W2894990091",
-     "quote": "",
-     "title": "Conversion efficiency of a laser-plasma source based on a Xe jet in the vicinity of a wavelength of 11 nm",
-     "year": 2018
-    },
-    {
-     "doi": "10.1063/1.5115785",
-     "id": "W2973043755",
-     "quote": "",
-     "title": "Xe laser-plasma EUV radiation source with a wavelength near 11 nm—Optimization and conversion efficiency",
-     "year": 2019
-    },
-    {
-     "doi": "10.1088/0741-3335/58/3/034005",
-     "id": "W2272831554",
-     "quote": "",
-     "title": "An all-optical Compton source for single-exposure x-ray imaging",
-     "year": 2016
-    },
-    {
-     "doi": "10.1063/1.5091798",
-     "id": "W2969732381",
-     "quote": "",
-     "title": "X-ray sources using a picosecond laser driven plasma accelerator",
-     "year": 2019
-    },
-    {
-     "doi": "10.1063/1.5015927",
-     "id": "W2790678416",
-     "quote": "",
-     "title": "Development of high intensity X-ray sources at the National Ignition Facility",
-     "year": 2018
-    },
-    {
-     "doi": "10.3367/ufne.2018.06.038447",
-     "id": "W2947002546",
-     "quote": "",
-     "title": "Plasma-based sources of extreme ultraviolet radiation for lithography and mask inspection (50th anniversary of the Institute of Spectroscopy, Russian Academy of Sciences)",
-     "year": 2018
-    },
-    {
-     "doi": "10.1117/12.2530976",
-     "id": "W2972730282",
-     "quote": "",
-     "title": "Plasma accelerator-based ultrabright x-ray beams from ultrabright electron beams",
-     "year": 2019
-    },
-    {
-     "doi": "10.1103/physrevapplied.22.044004",
-     "id": "W4403065381",
-     "quote": "",
-     "title": "Plasma-guided Compton source",
-     "year": 2024
-    },
-    {
-     "doi": "10.1088/1361-6587/ac0fcf",
-     "id": "W3175510683",
-     "quote": "",
-     "title": "Characterisation of a laser plasma betatron source for high resolution x-ray imaging",
-     "year": 2021
-    },
-    {
-     "doi": "10.1088/1361-6587/adcf4d",
-     "id": "W4409671524",
-     "quote": "",
-     "title": "Optimization of 1.6–4.0 keV broadband x-ray backlighting source from high-Z mixture plasmas irradiated by intense nanosecond laser",
-     "year": 2025
-    },
-    {
-     "doi": "10.1364/ol.480553",
-     "id": "W4313590384",
-     "quote": "",
-     "title": "High-flux and bright betatron X-ray source generated from femtosecond laser pulse interaction with sub-critical density plasma",
-     "year": 2023
-    },
-    {
-     "doi": "10.1117/12.2520952",
-     "id": "W2940925549",
-     "quote": "",
-     "title": "Commissioning of a laser-plasma x-ray micro-focus source for phase contrast imaging.",
-     "year": 2019
-    },
-    {
-     "doi": "10.1103/physreve.97.063203",
-     "id": "W2804708251",
-     "quote": "",
-     "title": "Production of photoionized plasmas in the laboratory with x-ray line radiation",
-     "year": 2018
-    },
-    {
-     "doi": "10.1063/5.0025646",
-     "id": "W3107106830",
-     "quote": "",
-     "title": "Optimization of a laser plasma-based x-ray source according to WDM absorption spectroscopy requirements",
-     "year": 2020
-    },
-    {
-     "doi": "10.1103/physrevresearch.6.l032022",
-     "id": "W4401024283",
-     "quote": "",
-     "title": "Ultrabroad-band x-ray source using a picosecond, laser-driven plasma accelerator",
-     "year": 2024
-    },
-    {
-     "doi": "10.1134/s0021364017010131",
-     "id": "W2605992153",
-     "quote": "",
-     "title": "Formation of a plasma with the determining role of radiative processes in thin foils irradiated by a pulse of the PEARL subpetawatt laser",
-     "year": 2017
-    },
-    {
-     "doi": "10.3390/app122312471",
-     "id": "W4311716398",
-     "quote": "",
-     "title": "Performance Study on a Soft X-ray Betatron Radiation Source Realized in the Self-Injection Regime of Laser-Plasma Wakefield Acceleration",
-     "year": 2022
-    },
-    {
-     "doi": "10.1080/23746149.2017.1420424",
-     "id": "W2789515857",
-     "quote": "",
-     "title": "Helicon high-density plasma sources: physics and applications",
-     "year": 2018
-    },
-    {
-     "doi": "10.1007/s41614-024-00158-3",
-     "id": "W4399264230",
-     "quote": "",
-     "title": "Bright X/$$\\gamma$$-ray emission and lepton pair production by strong laser fields: a review",
-     "year": 2024
-    },
-    {
-     "doi": "10.1016/j.sab.2020.105978",
-     "id": "W3088069367",
-     "quote": "",
-     "title": "Tabletop Beams for Short Wavelength Spectrochemistry",
-     "year": 2020
-    },
-    {
-     "doi": "10.3390/met11122032",
-     "id": "W4200054475",
-     "quote": "",
-     "title": "Review on Laser Interaction in Confined Regime: Discussion about the Plasma Source Term for Laser Shock Applications and Simulations",
-     "year": 2021
-    },
-    {
-     "doi": "10.1080/23746149.2017.1383185",
-     "id": "W2762651661",
-     "quote": "",
-     "title": "Radiation emission processes and properties: synchrotron, undulator and betatron radiation",
-     "year": 2017
-    },
-    {
-     "doi": "10.1016/j.pup.2026.100024",
-     "id": "W7211986777",
-     "quote": "",
-     "title": "Research status of discharge-produced plasma EUV light sources",
-     "year": 2026
-    }
-   ],
-   "papers": [],
-   "problem_id": "P90713",
-   "prompt_version": "answers-1aac8ca0",
-   "retried": false,
-   "stage": "answers",
-   "verdict": null
-  },
-  {
-   "batch_id": null,
-   "finding": "",
-   "offered": [],
-   "papers": [],
-   "problem_id": "P92008",
-   "prompt_version": "answers-1aac8ca0",
-   "retried": false,
-   "stage": "answers",
-   "verdict": null
-  },
   {
    "batch_id": null,
    "finding": "",
@@ -1662,6 +1474,22 @@
    "prompt_version": "answers-1aac8ca0",
    "reason": "Abstracts report high connectivity for small Apollo butterflies in three Swiss valleys and weak genetic structure in French mountain hares, answering single-species cases, but none assesses severity across alpine species generally.",
    "verdict": "partly"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P90713",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
+  },
+  {
+   "finding": "",
+   "papers": [],
+   "problem_id": "P92008",
+   "prompt_version": "answers-1aac8ca0",
+   "reason": "",
+   "verdict": "not_answered"
   }
  ]
 }
