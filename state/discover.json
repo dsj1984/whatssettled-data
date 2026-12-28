@@ -415,8 +415,20 @@
    "id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
    "key": "extra",
    "reserved_usd": 1.981573,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-28T05:26:34.931Z",
+    "input_tokens": 137861,
+    "output_tokens": 6075,
+    "usd": 0.336472
+   },
    "submitted_at": "2026-12-27T23:23:57.962Z"
+  },
+  {
+   "id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
+   "key": "extra",
+   "reserved_usd": 0.3372908,
+   "settled": null,
+   "submitted_at": "2026-12-28T05:27:13.186Z"
   }
  ],
  "cursors": {
@@ -425,518 +437,107 @@
  "leads": [
   {
    "abstract": "We prove new cases of the Auslander-Reiten conjecture under the assumption that the base ring satisfies the totally acyclic condition $(\\mathbf{tac})$. A consequence of our work is that Auslander-Reiten conjecture holds in the graded setting whenever $R$ is Gorenstein and reduced. We also give an example of a local ring $R$ which does not satisfy $(\\mathbf{tac})$ but for which the condition $\\operatorname{Ext}^{i>0}_R(M,R)=0$ implies $M$ is totally reflexive for any finitely generated $R$-module $M$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
+   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "comments": "6 pages",
    "paper_id": "arxiv:2610.00022",
    "problem_id": "P2045",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove new cases of the Auslander-Reiten conjecture under the assumption that the base ring satisfies the totally acyclic condition $(\\mathbf{tac})$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "On the totally acyclic condition and the Auslander-Reiten Conjecture"
   },
   {
-   "abstract": "The linear arboricity $\\la(G)$ of a graph $G$ is the least cardinality of linear forests, that is, forests of maximum degree at most $2$, into which its edge set $E(G)$ can be decomposed. The Linear Arboricity Conjecture asserts that $\\la(G)\\leq\\lceil(Δ(G)+1)/2\\rceil$ for every finite graph $G$, where $Δ(G)$ denotes the maximum degree of $G$. We extend this conjecture to infinite graphs of finite maximum degree and prove that its finite and infinite versions are equivalent. We introduce topological linear arboricity $\\latop (G)$ by requiring the linear forests to contain no topological circle, and show that it differs from linear arboricity by at most one. Finally, we prove that every $2k$-regular graph of girth at least $2k$ has topological linear arboricity at most $k+1$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "arxiv:2610.02065",
-   "problem_id": "P2259",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Linear arboricity conjecture for infinite graphs"
-  },
-  {
-   "abstract": "We generalize Serre's conditions for coherent sheaves to triangulated categories equipped with a $t$-structure and duality, which we call Verdier-type categories. We present examples of such categories and their associated Serre conditions, then focus on constructible sheaves, where we refer to these conditions as geometric Serre conditions. We investigate their relationship with perversity and illustrate the theory through a range of examples. Finally, we prove a geometric version of the Auslander-Reiten conjecture.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "14 pages",
-   "paper_id": "arxiv:2610.01146",
-   "problem_id": "P2045",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Verdier-Type Category, Geometric Serre's conditions and perversity"
-  },
-  {
-   "abstract": "We prove Fuglede's conjecture for finite cyclic groups of square-free order. Specifically, if \\(N\\) is square-free and \\(A\\subseteq \\mathbb Z_N\\) is nonempty with \\(|A|=m\\), then \\(A\\) is spectral if and only if it tiles \\(\\mathbb Z_N\\); moreover, these conditions hold precisely when \\(m\\mid N\\) and \\(A\\) is a complete set of representatives modulo \\(m\\). This gives a complete structural description of spectral and tiling sets in \\(\\mathbb Z_N\\). The key new ingredient is a prime-coordinate elimination theorem: if \\(P\\nmid nm\\) is an odd prime, then every \\(m\\)-point spectral pair in \\(\\mathbb Z_n\\times\\mathbb Z_P\\) projects injectively to a spectral pair in \\(\\mathbb Z_n\\). Its proof combines character-matrix orthogonality, cyclotomic coefficient comparison, and a \\(P\\)-adic divisibility argument for associated Gram matrices. Iterating this reduction yields the result for arbitrary square-free \\(N\\), with no restriction on the number or relative sizes of its prime factors.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "12 pages",
-   "paper_id": "arxiv:2610.02218",
-   "problem_id": "P2213",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Fuglede's Conjecture for Cyclic Groups of Square-free Order"
-  },
-  {
    "abstract": "The union-closed sets conjecture asks whether every finite union-closed family containing a nonempty set has an element contained in at least half of its members. Let $c_{\\mathrm{UC}}$ denote the largest universal lower bound on this proportion. The best previously proved lower bound is due to Liu and is above $0.3823455$; his own numerical optimization suggested a stronger threshold $c_{\\mathrm L}>0.382709087918735$. The main argument of this paper is to use different protocols (suitable families of probability measures) within Liu's framework. In particular, we combine the independent protocol with Liu's Example 5 to prove the conjectured bound $c_{\\mathrm{UC}}\\ge c_{\\mathrm L}$. We then vary the parameter in Example 5 and optimize the choice of the two coefficients in the combination to obtain $c_{\\mathrm{UC}}\\ge 0.3828852549667978$. We also show that the inequality used in this proof cannot give a threshold larger than $0.3828852599667\\ldots$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
+   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "comments": "The first version of this paper was made publicly available on Zenodo on September 7, 2026. The computational supplement and ancillary material are available at https://doi.org/10.5281/zenodo.22727713",
    "paper_id": "arxiv:2610.02295",
    "problem_id": "P2369",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We then vary the parameter in Example 5 and optimize the choice of the two coefficients in the combination to obtain $c_{\\mathrm{UC}}\\ge 0.3828852549667978$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Beyond Liu's 0.382709 threshold for the union-closed sets conjecture"
   },
   {
-   "abstract": "Lyapunov functions have been a cornerstone of dynamical systems theory ever since the early 1900s. Moreover and akin to Morse theory, Lyapunov functions have been the key in linking topology to dynamical systems theory. In this note we continue along these lines. Suppose that some vector field on Euclidean space has a unique equilibrium point that is globally asymptotically stable (GAS). Under these conditions, it is known that there is always a smooth Lyapunov function to certify stability. One may wonder if this function can always be chosen to be Morse. We show that if the equilibrium point is hyperbolic, this is indeed true. Moreover, we show that if this would be true in general, then the generalized 4-dimensional smooth Poincaré conjecture (SPC4) must be true. Even so, we provide an example that is GAS, but does not admit a Morse Lyapunov function, closing this route of proving SPC4.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "15 pages, 2 figures",
-   "paper_id": "arxiv:2610.05626",
-   "problem_id": "P1582",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "On global Lyapunov functions being Morse"
-  },
-  {
-   "abstract": "In this paper we give an analytic proof of the Two-point Chowla conjecture for the truncated Möbius function $μ_M$ for the function field case in the fixed $q$ setting. We reformulate the problem into studying the distribution of $(ω_M,ω_M\\circ T_a)$. Thus we develop a uniform bivariate Erdős-Kac theorem in terms of the characteristic function for small pair of real numbers $(u,v)$ via the Kubilius model. For this purpose we also develop and employ the pure Brun sieve for polynomials in this paper.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "arxiv:2610.06471",
-   "problem_id": "P2167",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Chowla Conjecture for the truncated Möbius function over $\\mathbb{F}_q[t]$"
-  },
-  {
-   "abstract": "Let $p$ be an odd prime and $H$ a finite $p$-group. Hertweck and Soriano parametrize the central Frattini extensions of $H$ by subspaces of a relation module $V$, matching isomorphism classes of extensions with orbits of $\\mathrm{Out}(H)$ and isomorphism classes of the associated small group rings with orbits of $\\mathrm{Out}(\\mathbb{F}_p H)$. The discrepancy between the two is measured by the group $U(H)\\leq GL(V)$ of displacements induced by the normalized unipotent automorphisms of $\\mathbb{F}_p H$; it is the mechanism behind the counterexamples to the modular isomorphism problem in characteristic $2$. We prove that for $H$ of exponent $p$ and class at most $p-2$ every such automorphism acts on $V$ exactly as an automorphism of $H$ does, and that $U(H)=\\expΩ\\bigl(\\mathrm{Der}_{>0}(\\mathfrak{l}(H))\\bigr)$, where $\\mathfrak{l}(H)$ is the Lazard Lie algebra of $H$, $\\mathrm{Der}_{>0}$ its derivations raising the lower central filtration, and $Ω$ the natural action of derivations on $H_2(\\mathfrak{l}(H))$. Hence $U(H)=1$ precisely when every derivation of positive degree acts trivially on $H_2(\\mathfrak{l}(H))$. We compute $U(H)$ for all groups of class $2$ and exponent $p$, obtaining $p^{2n(n-1)}$ for the Heisenberg groups $\\mathrm{Heis}(p^n)$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Submitted to Bull. London Math. Soc, 2026. Under Review",
-   "paper_id": "arxiv:2610.06909",
-   "problem_id": "P2096",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Unipotent automorphisms of modular group algebras and the homology of the Lazard Lie algebra"
-  },
-  {
    "abstract": "Kuperberg conjectured in 1983 that every convex body $K$ in the plane is contained in a quadrilateral of area at most $\\frac{3}{\\sqrt5}\\,|K|$, the extremal bodies being the affine-regular pentagons. On the basis of numerical experiments we propose a stronger conjecture of a purely polygonal nature: every convex polygon $P$ is contained in a quadrilateral of area at most $\\frac{3}{\\sqrt5}\\,|P|$ whose sides are parallel to sides or diagonals of $P$. This \\emph{chord conjecture} implies the inequality conjectured by Kuperberg. For pentagons it is a theorem of Hong, Ismailescu, Kwak and Park, of which we give a short proof by area identities. We also show that the classical bound $\\sqrt2$ remains valid for quadrilaterals with sides parallel to chords; the proof is similar to Ismailescu's proof of this bound, but it starts from an inscribed quadrilateral of maximal area instead of a circumscribed quadrilateral of minimal area. We close with a discussion of the difficulties in reaching the constant $\\frac{3}{\\sqrt5}$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
+   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "comments": "",
    "paper_id": "arxiv:2610.08168",
    "problem_id": "P1331",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We also show that the classical bound $\\sqrt2$ remains valid for quadrilaterals with sides parallel to chords",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A note on Kuperberg's quadrilateral conjecture"
   },
   {
-   "abstract": "We present an AI-assisted Lean 4 formalization of the Poincaré conjecture. The project began with limited reusable formal infrastructure for the geometric analysis behind the proof. To organize this work, we combined a proof blueprint prepared by mathematicians with explicit milestone statements. These milestones enabled parallel agent work and gave mathematicians clear points to locate blockers and provide effective mathematical guidance. Our analysis identifies the human interventions and organizational choices behind this workflow. The project provides a starting point toward reusable infrastructure for future formalization projects; such infrastructure, once developed, could eventually reduce the cost of verifying mathematical results in geometric analysis.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "15 pages, 2 figures. Code: https://github.com/frenzymath/PoincareConjecture",
-   "paper_id": "arxiv:2610.08329",
-   "problem_id": "P1582",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "An AI-Assisted Formalization of the Poincaré Conjecture"
-  },
-  {
-   "abstract": "We propose a new variant of Vaught's conjecture, based on Martin's (model-theoretic) conjecture and the $ω$-Vaught's conjecture of Gonzalez and Montalbán. For $ω$-stable theories, we prove the conjecture by analyzing in detail Bouscaren's and Shelah-Harrington-Makkai's proofs of Martin's conjecture and Vaught's conjecture, respectively, for $ω$-stable theories. In particular, when there are countably many countable models, we improve the required number of quantifiers for a Scott sentence from $ω+ω$ to $ω+5$, and we obtain a similar bound of $ω+6$ for the uncountable case.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "15 pages",
-   "paper_id": "arxiv:2610.09314",
-   "problem_id": "P2371",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Type $ω$-Vaught's Conjecture for $ω$-stable Theories"
-  },
-  {
    "abstract": "Let $\\mathcal{K}_n$ be the simplex of nonnegative $n \\times n$ matrices whose entries sum to $n$. For $A$ in $\\mathcal{K}_n$, with row sums $r_1,\\ldots,r_n$ and column sums $c_1,\\ldots,c_n$, define $Φ(A)=\\prod_{i=1}^n r_i+\\prod_{j=1}^n c_j-\\mathrm{per}(A)$. Dittert conjectured that $Φ$ is uniquely maximized by the uniform matrix $U_n=J_n/n$, with maximum $2-n!/n^n$. We prove the conjecture for every $n \\geq 2$. Hwang's theorem already determines every positive maximizer, so the essential problem is to exclude maximizers on the boundary of $\\mathcal{K}_n$. A reduction of Cheon and Wanless supplies two zero entries in distinct rows and columns. In order four, we classify all admissible support strata and exclude them by exact Karush-Kuhn-Tucker identities together with a Bernstein-form positivity certificate. For all $n \\geq 5$, an attained-stratum averaging argument compresses a hypothetical boundary maximizer to a seven-parameter matrix with one multiplicity $m=n-2$. A symbolic odd-variable expansion, a cofactor identity at the two missing entries, and uniform coefficient inequalities then contradict the one-sided multiplier conditions. This argument is uniform in $m$ and uses no finite enumeration. We also give independent spectral proofs in dimensions 7 through 13 and prescribed-zero proofs in dimensions 14 and 15. Every dimension-dependent calculation is certified over the rationals and recorded explicitly in the appendices.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
+   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "comments": "",
    "paper_id": "arxiv:2610.10545",
    "problem_id": "P1267",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Dittert conjectured that $Φ$ is uniquely maximized by the uniform matrix $U_n=J_n/n$, with maximum $2-n!/n^n$. We prove the conjecture for every $n \\geq 2$.",
+    "statement_ids": [
+     "S3671"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A Proof of the Dittert Conjecture via Boundary Rigidity"
   },
   {
-   "abstract": "Let $p_n$ be the $n$th prime and $g_n=p_{n+1}-p_n$. Following Gafni and Tao, an integer $m$ with $p_n<m<p_{n+1}$ is rough for the gap if its least prime factor is at least $g_n$; let $M_n$ be the number of such integers. Gafni and Tao proved that the number of $n$ with $X\\le p_n\\le 2X$ and $M_n=0$ is $O(X/\\log^2 X)$, and that it is asymptotic to $cX/\\log^2 X$ under a form of the Dickson-Hardy-Littlewood prime tuples conjecture. We study $N_r(X)$, the number of $n$ with $X\\le p_n\\le 2X$ and $M_n<r$. For every $r\\ge 1$ we define a constant $c_r$ by an endpoint-conditioned local sieve model, with $c_1=c$, and we prove unconditionally that $c_r=h_r^*+O_\\varepsilon(r^{1/2}(\\log r)^{1+\\varepsilon})$ for $r\\ge 3$, where $h_r^*$ is the least even $h\\ge 2$ with $h\\prod_{p<h}(1-1/p)\\ge r$. Consequently $c_r=H_r(1+O(e^{-κ\\sqrt{\\log r}}))$ for an absolute constant $κ>0$, where $H_r>e$ solves $e^{-γ}H_r/\\log H_r=r$ ($γ$ is Euler's constant), and $c_r=e^γr(\\log r+\\log\\log r+γ+(\\log\\log r+γ)/\\log r+O((\\log\\log r)^2/(\\log r)^2))$. The proof combines the Montgomery-Vaughan moment bounds for reduced residues in short intervals with an exact removal of the endpoint conditioning. For each fixed $r$, the argument of Gafni and Tao extends to give $N_r(X)\\ll_r X/\\log^2 X$ unconditionally, and $N_r(X)\\sim c_rX/\\log^2 X$ under their conjecture. Exact enumeration of the local model gives $c\\ge 2.7413$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "13 pages, 2 tables",
-   "paper_id": "arxiv:2610.10582",
-   "problem_id": "P2107",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Multiplicity Constants for Rough Numbers in Prime Gaps"
-  },
-  {
-   "abstract": "We give two explicit reformulations of a Balazard--Saias--Yor type criterion for the Riemann hypothesis. First, Jensen's formula is applied to $u(s)=(s-1)ζ(s)$ after mapping the unit disk onto $Re s<1/2$. For the normalization whose center corresponds to $s=-1/2$, the images $z_n=(4n-1)/(4n+3)$ of the trivial zeros yield a telescoping Jensen product. This isolates, at finite radius, the complete divergent contribution of the trivial zeros; the remaining defect is a nonnegative integrated count of mapped nontrivial zeros off the critical line. A one-parameter version gives a gamma-quotient product and an explicit finite part. Second, after passing through the established boundary identity, we combine two Poisson weights to obtain an absolutely convergent logarithmic integral of the Riemann $Ξ$-function. From the random variable $Z=|Ξ(T)/Ξ(0)|^2$ we define its law $μ$ and the size-biased law $ν(\\,\\mathrm d z)=zμ(\\,\\mathrm d z)/M$. The data-processing inequality is lossless for this statistic, and the Riemann hypothesis is equivalent to saturation of an explicit upper bound for $D_{\\rm KL}(μ\\|ν)$. We also record the associated Donsker--Varadhan and moment forms and express the target constant through Riemann's positive Fourier kernel. The analytic boundary criterion and Jensen--Hardy mechanism used here are known. The purpose of the paper is an explicit finite-radius treatment of the trivial zeros and an information-theoretic reformulation, not a new proof of the Riemann hypothesis or an independent boundary-integral criterion.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "arxiv:2610.10584",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Finite-radius Jensen and relative-entropy formulations of the Balazard--Saias--Yor criterion"
-  },
-  {
-   "abstract": "We study the $(n-2)$-plane Kakeya problem in $\\mathbb{R}^n$ ($n\\geq4$) subject to convex Wolff axioms. In other words, we study finite families of $δ$-neighborhoods of $(n-2)$-plane segments ($δ$-flakes) in $\\mathbb{R}^n$, with the property that not too many of them can be contained inside a common convex set. Our main result is that the union of $δ$-flakes from such a set must have almost maximal volume. This can be viewed as a higher-dimensional generalization of Wang and Zahl's work for $δ$-tubes in $\\mathbb{R}^3$. The latter implies the Kakeya set conjecture in $\\mathbb{R}^3$. As a consequence, we resolve Rogers' $2$-plane Kakeya problem in $\\mathbb{R}^4$ subject to certain curvature conditions on two-dimensional families of direction subspaces in the Grassmannian $\\mathrm{Gr}(4,2)$.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "156 pages, 3 figures",
-   "paper_id": "arxiv:2610.10603",
-   "problem_id": "P2244",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Kakeya problem for codimension-two planes in $\\mathbb{R}^n$"
-  },
-  {
-   "abstract": "Let $\\mathcal{H}$ be the separable, infinite-dimensional complex Hilbert space. In the first paper of this series, we introduced, by means of the Rosenblum operators, the shift representation operators $K_x=\\sum_{n=0}^{\\infty}T^nx\\otimes e_n$, which relate an operator $T$ with $r(T)<1$ to the unilateral shift $S$ and reveal its hidden analytic structure. In this paper we replace the pair $(H^2,S)$ by the Sobolev disk algebra $R(\\mathbb{D})$ and the multiplication operator $M_z$, whose canonical left inverse $B$ plays the role of $S^*$, and study the two-parameter family $K_{x,y}=\\sum_{n=0}^{\\infty}T^nx\\otimes B^{*n}y$. We prove that $T\\in B(R(\\mathbb{D}))$ with $r(T)<1$ is intransitive whenever there exist a nonzero vector $g$ and a nontrivial $M_z$-invariant manifold $\\mathcal{M}$ such that $f(T)g$ has a zero in the closed unit disk for every $f\\in\\mathcal{M}$; the proof explicitly constructs a nontrivial invariant subspace of $T$. We further introduce the ideal property and show that every intransitive operator on $\\mathcal{H}$ is unitarily equivalent to an operator on $R(\\mathbb{D})$ with this property, so that the Invariant Subspace Problem for arbitrary operators reduces to a problem about a concrete function algebra. Applications include a characterization of intransitivity through the rationality of the generating function $\\sum_{n=0}^{\\infty}\\langle T^nξ,η\\rangle z^n$ and new results on Pearcy's problem. Our main application is Halmos's third problem, which has remained open for more than fifty years: we reduce it to invertible operators with conjugate bi-geometric form, and we prove that $T^{-1}$ is intransitive for every invertible $T$ admitting a nontrivial projection $P$ with $PTP=TP$ and $PT(I-P)$ of rank one. Finally, we exhibit tridiagonal operators that are intransitive and admit infinite decreasing chains of invariant subspaces.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "The paper \"The Invariant Subspace Problem and Rosenblum Operators I\" is available at https://arxiv.org/abs/2506.15270",
-   "paper_id": "arxiv:2610.11202",
-   "problem_id": "P2238",
-   "reading": {
-    "conditional": false,
-    "quote": "the proof explicitly constructs a nontrivial invariant subspace of $T$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The invariant subspace problem and Rosenblum operators II"
-  },
-  {
-   "abstract": "Let $(a_n)$ be a positive null sequence with $\\liminf_{n\\to\\infty}a_{n+1}/a_n>0$. For every $η>0$, we construct a compact set $E\\subset[0,1]$ with Lebesgue measure greater than $1-η$ containing no nontrivial affine copy of $\\{a_n:n\\ge1\\}$. No monotonicity is assumed. The proof adapts a finite-tree construction for geometric sequences to grids chosen from a subsequence with two-sided ratio bounds. We also obtain one such set for any prescribed countable family of sequences, with infinitely many distinct points omitted from every affine copy.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "10 pages",
-   "paper_id": "arxiv:2610.11449",
-   "problem_id": "P120",
-   "reading": {
-    "conditional": false,
-    "quote": "For every $η>0$, we construct a compact set $E\\subset[0,1]$ with Lebesgue measure greater than $1-η$ containing no nontrivial affine copy of $\\{a_n:n\\ge1\\}$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The Erdős similarity problem for null sequences with adjacent ratios bounded below"
-  },
-  {
-   "abstract": "Let $p$ be a complex polynomial of degree $n\\ge2$, and let $σ_2(p)$ be the root mean square distance of its zeros from their centroid, including multiplicities. We prove that every zero of $p$ lies within distance $σ_2(p)$ of a critical point. This proves Borcea's quadratic conjecture and, in particular, gives a new proof of Sendov's conjecture. Two polynomial integration identities prove the result analytically for $n\\ge2048$. For the remaining degrees, we derive explicit necessary inequalities, including a variable integration endpoint and an exact centered coefficient identity. Directed integer arithmetic certifies a finite covering of the resulting parameter domains. Degrees $4$--$26$ use $150\\,845$ certified three-dimensional regions; degrees $27$--$2047$ use a further $27\\,429$ regions, with degree intervals allowed. The cases of degree 2 and 3 were already covered by Khavinson--Pereira--Putinar--Saff--Shimorin.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "22 pages, 2 tables. Verifier and certificates: https://github.com/LudovickBouthat/borcea-verifier, archived at https://doi.org/10.5281/zenodo.23025895",
-   "paper_id": "arxiv:2610.12499",
-   "problem_id": "P2332",
-   "reading": {
-    "conditional": false,
-    "quote": "This proves Borcea's quadratic conjecture and, in particular, gives a new proof of Sendov's conjecture.",
-    "statement_ids": [
-     "S6348"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A proof of Borcea's quadratic variance conjecture"
-  },
-  {
    "abstract": "Jin, Milojević, Tomon and Zhang established a powerful recursive estimate relating the positive eigenvalues of a graph whose least eigenvalue is small in absolute value. We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem. Recent results of Janzer, Tomon and Yip allow us to directly transfer least eigenvalue estimates to the corresponding surplus estimates. Using these tools, we fully resolve a conjecture of Räty, Sudakov and Tomon. We show that, for an $n$-vertex graph $G$ with least eigenvalue $λ_n$ and surplus $\\operatorname{sp}(G)$, if $G$ is $ε$-far from all disjoint unions of cliques, then $|λ_n|\\geq Ω_ε(n^{1/4})$ and $\\operatorname{sp}(G)\\geq Ω_ε(n^{5/4})$. Furthermore, we show that when $G$ is $n^{-o(1)}$-far from all disjoint unions of cliques, we have $|λ_n|\\geq n^{1/4 - o(1)}$ and $\\operatorname{sp}(G)\\geq n^{5/4 - o(1)}$. Finally, we show that the surplus of a $K_t$-free graph with $m$ edges is at least $m^{0.614 - o(1)}$ as $m$ tends to infinity.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
+   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "comments": "42 pages; v2: Correction to the proof of Proposition 1.11 and other minor corrections",
    "paper_id": "arxiv:2610.01657",
    "problem_id": "P510",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Lower bounds for the magnitude of the minimum eigenvalue of graphs with applications to MaxCut and Chowla's cosine problem"
   },
   {
-   "abstract": "We prove that for every choice of five positive masses the planar five-body problem has finitely many central configurations up to similarity. This settles Smale's sixth problem for five bodies in the plane. Albouy and Kaloshin proved it for masses outside a closed algebraic subset of codimension two. We follow their method. Infinitely many central configurations would give an algebraic curve of complex solutions. At the places at infinity of the curve the valuations of the mutual distances must balance. We determine the possible valuation vectors at all positive masses, together with the mass conditions under which each can occur. We treat limits in which four bodies form a cluster of zero potential energy by expanding the potential, which is constant along the curve, at a place. This excludes, at every positive mass, one of the two diagrams in which such clusters occur, and part of the other. The same expansion excludes one further diagram at every positive mass. What remains is an exact analysis, by computer algebra, of the sets of mass conditions that can hold together at positive masses. Exact rational certificates show that the balance fails under each of them, except on a few one-parameter families of masses, which we treat separately. On the rays through $(1,4,4,4,4)$ and $(1,1,4,4,4)$ the certificates do not apply. On the first ray they cannot apply: there the complex equations have a continuum of solutions, as Albouy and Kaloshin observed. On these rays we count the real central configurations: there are 306 and 294 up to orientation-preserving similarity. The certificates, the programs that check them and a proof of the theorem in the Lean proof assistant are available.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "v2: new title; note added on arXiv:2610.16107. 92 pages. Certificates, programs, and a Lean 4 formalization that proves the main theorem: https://doi.org/10.5281/zenodo.23202861",
-   "paper_id": "arxiv:2610.13100",
-   "problem_id": "P2121",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove that for every choice of five positive masses the planar five-body problem has finitely many central configurations up to similarity.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean"
-  },
-  {
-   "abstract": "This article analyzes the idempotence of Giuga numbers and Carmichael numbers. The first sections will lead us to define an arithmetic function through which we will find a new characterization of Giuga numbers. The following sections will lead us to generalize Carmichael numbers, finding numbers that are Fermat pseudoprimes in certain specific cases, and to formulate various statements and open questions regarding their properties. Finally, we will find a new alternative condition, based on idempotence, that a number must satisfy to be a counterexample to the Agoh-Giuga conjecture and which, therefore, presumably, no number will ever satisfy. We will almost always work under the premise that n is square-free, since both numbers always have that property, but in certain situations we will extend some of the results to the general case.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "arxiv:2610.09129",
-   "problem_id": "P2131",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Idempotence in Carmichael and Giuga numbers and its application to the Agoh-Giuga conjecture"
-  },
-  {
-   "abstract": "We prove that any counter-example to the two dimensional Jacobian Conjecture with integral coefficients and determinant of its Jacobian matrix equals one, has only paths of asymptotic values that can contain only finitely many points of the planar integral lattice. The second part of our paper gives some nontrivial applications of the theory of certain Theta functions to the two dimensional Jacobian Conjecture over the real field, and over the complex field.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "arxiv:2610.02961",
-   "problem_id": "P2241",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Some arithmetical aspects of the two dimensional Jacobian Conjecture"
-  },
-  {
    "abstract": "We obtain improved Fourier restriction and Kakeya maximal estimates in $\\mathbb R^4$. More precisely, by proving the two-ends incidence estimates $\\mathbf{TE}\\left(\\frac{269}{89},\\frac{179}{89},\\frac{493}{534}\\right)$ and $\\mathbf{TE}(3.06\\ldots,3.06\\ldots,0.94\\ldots)$, we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$. The implications to the known lower-bounds for the Hausdorff dimension of Kakeya sets in $\\mathbb{R}^4$ and the Bochner--Riesz conjecture are also studied.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
+   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "comments": "34 pages. v2: The result stated in Lemma 1 was wrongly deduced from the literature. The author thanks Xiangyu Wang for pointing out this issue. This version presents its correct statement and deduces its proof with addition of auxiliar results. Further inconsistencies were also solved. The new argument leads to weaker results but they are nonetheless considered as improvements",
    "paper_id": "arxiv:2610.06181",
    "problem_id": "P2244",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Refinements on the Restriction and Kakeya problems range in $\\mathbb{R}^4$"
-  },
-  {
-   "abstract": "We develop a computer-assisted approach to Krzyż's conjecture based on validated elimination of the masses in an extremal Herglotz representation. The entropy theorem of Lei and Zhang, together with the Agler--McCarthy reduction, leaves only extremals with fewer than $n$ atoms to exclude. In the critical stratum with $n-1$ atoms, the first-order conditions are linear in the masses. Validated local inversion reduces the regular search to $n$ outer parameters, with a rank-free fallback at singular configurations. This gives a proof of the sixth-coefficient conjecture, including its equality statement; the critical-stratum computation takes 8.2 minutes on an M4 Pro. We also obtain an independent proof for the seventh coefficient, recently established by Xie. The computational exclusions use explicit rounding-error bounds, and the equality cases follow analytically.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "18 pages",
-   "paper_id": "arxiv:2610.15206",
-   "problem_id": "P1340",
-   "reading": {
-    "conditional": false,
-    "quote": "This gives a proof of the sixth-coefficient conjecture, including its equality statement; the critical-stratum computation takes 8.2 minutes on an M4 Pro.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A computer-assisted proof of Krzyż's conjecture for the sixth coefficient"
-  },
-  {
-   "abstract": "We study the extent to which the invariants appearing in the Birch and Swinnerton-Dyer conjecture remember the elliptic curve, and we give several affirmative answers to this question. For example, the real period $Ω_E =\\frac{Γ(1/4)^2}{2\\sqrtπ\\,17^{1/4}}$ and the Tate--Shafarevich group $ \\Sha(E/\\mathbb{Q})\\cong \\mathbb{Z}/2\\mathbb{Z}\\times \\mathbb{Z}/2\\mathbb{Z}$ remember the elliptic curve $E: y^2=x^3+17x$. We also prove that the number of isomorphism classes of elliptic curves over $\\mathbb{Q}$ having the same BSD real period is at most $6$. Our result can be viewed as an analogue of Kenku's theorem for real periods: while Kenku's theorem states that a $\\mathbb{Q}$-isogeny class contains at most eight elliptic curves up to isomorphism, at most six elliptic curves over $\\mathbb{Q}$, up to isomorphism, can have the same BSD real period. In this sense, the BSD real period has greater reconstruction power than the $L$-function. We then prove that an elliptic curve $E$ over $\\mathbb{Q}$ is determined up to isomorphism over $\\mathbb{Q}$ by its real period, the number of connected components of $E(\\mathbb{R})$, and the real period of the quadratic twist $E^{D}$ by a negative square-free integer $D\\equiv 1 \\bmod 4$ coprime to the minimal discriminant of $E$. Moreover, over $\\mathbb{Q}$, both statements already hold when the real periods are known only to sufficiently many decimal places, where the required precision depends on $E$ (and $D$).",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "15 pages. Theorem 3.11 added",
-   "paper_id": "arxiv:2610.06015",
-   "problem_id": "P1580",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "When the BSD Real Period Remembers Elliptic Curves over $\\mathbb{Q}$"
-  },
-  {
-   "abstract": "We completely solved the ionization conjecture for molecular Thomas--Fermi--Dirac--von Weizsäcker (TFDW) model. More precisely, if a minimizer of mass $N$ exists for a system of $K$ nuclei with arbitrary positive charges $Z_i$ and distinct positions $R_i\\in\\mathbb R^3$, then \\[ N<Z+CK,\\qquad Z=\\sum_{i=1}^K Z_i, \\] where $C$ depends only on the coefficients of the functional and is independent of $K$, the nuclear charges $Z_i$, and the nuclear positions $R_i$. We introduce a geometric length scale $s(x)=(\\sum_{i=1}^K|x-R_i|^{-1})^{-1}$, which incorporates the contributions of all nuclear positions. Based on this scale, we establish a lower bound and a upper bound for a weighted interaction functional. Combining the two estimates with a localization argument yields the claimed linear ionization bound.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "31 pages",
-   "paper_id": "arxiv:2610.09997",
-   "problem_id": "P7528",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A Complete Resolution of the Ionization Conjecture in Molecular Thomas--Fermi--Dirac--von Weizsäcker Theory"
-  },
-  {
-   "abstract": "We prove the strong and inverse Littlewood conjectures as stated by Green. The former is: for $A\\subset\\mathbb{Z}$ of size $N$, $\\lVert \\widehat{1_A} \\rVert_1\\geq \\Bigl( \\frac{4}{π^2}-o(1)\\Bigr) \\log N$, which improves the asymptotic $c$ in $\\lVert \\widehat{1_A} \\rVert_1\\geq c\\log N$ from its current literature bound of $0.1709\\dots$ to $4/π^2\\approx0.405$. The latter is: if $\\lVert \\widehat{1_A} \\rVert_1\\leq K\\log N$, then $1_A$ is a signed combination of $O_{K}(1)$ indicators of progressions outside $o_K(N)$ points. In fact we prove stronger forms of both statements; in particular, for the former, we show that $\\lVert \\widehat{1_A} \\rVert_1\\geq \\lVert \\widehat{1_{[N]}} \\rVert_1$ for large $N$. We show that our inverse theorem is qualitatively best possible, with Petridis's stronger form of the conjecture proved false, and address a question of Wooley on exponential sums over Beatty sequences. The paper is fully formalised in Lean.`",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "45 pages. Added Lean formalisation and made notation more consistent. Comments welcome",
-   "paper_id": "arxiv:2612.03970",
-   "problem_id": "P512",
-   "reading": {
-    "conditional": false,
-    "quote": "which improves the asymptotic $c$ in $\\lVert \\widehat{1_A} \\rVert_1\\geq c\\log N$ from its current literature bound of $0.1709\\dots$ to $4/π^2\\approx0.405$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A Proof of the Inverse and Strong Littlewood Conjectures"
-  },
-  {
-   "abstract": "Number theory\nIt appears that both Anthropic (mainly Levent Alpöge with an anonymous collaborator) and OpenAI have succeeded in proving several further very famous conjectures in number theory (arithmetic algebraic geometry). Surprisingly, the OpenAI work appears to be related to their theory of Euclidean geometry in the asymptotic spectrum of tensors. (An attempt by Michael Rubinshtein to describe Alpöge’s work is here.) Among other major advances OpenAI announced the solution of Schanuel’s conjecture (Dec. 12) in transcendence number theory and the solution of the Birch and Swinnerton-Dyer conjecture (Dec. 20).\nMy two number theory challenges",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "gil-kalai:860855007cf8ec38",
-   "problem_id": "P2327",
-   "reading": {
-    "conditional": false,
-    "quote": "Among other major advances OpenAI announced the solution of Schanuel’s conjecture (Dec. 12) in transcendence number theory",
-    "statement_ids": [
-     "S6334"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Updates: December 9–23, 2026."
-  },
-  {
-   "abstract": "Number theory\nIt appears that both Anthropic (mainly Levent Alpöge with an anonymous collaborator) and OpenAI have succeeded in proving several further very famous conjectures in number theory (arithmetic algebraic geometry). Surprisingly, the OpenAI work appears to be related to their theory of Euclidean geometry in the asymptotic spectrum of tensors. (An attempt by Michael Rubinshtein to describe Alpöge’s work is here.) Among other major advances OpenAI announced the solution of Schanuel’s conjecture (Dec. 12) in transcendence number theory and the solution of the Birch and Swinnerton-Dyer conjecture (Dec. 20).\nMy two number theory challenges",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "",
-   "paper_id": "gil-kalai:860855007cf8ec38",
-   "problem_id": "P1580",
-   "reading": {
-    "conditional": false,
-    "quote": "Among other major advances OpenAI announced the solution of Schanuel’s conjecture (Dec. 12) in transcendence number theory and the solution of the Birch and Swinnerton-Dyer conjecture (Dec. 20).",
-    "statement_ids": [],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Updates: December 9–23, 2026."
-  },
-  {
-   "abstract": "Every regular language over a finite alphabet has generalized star height at most four over that same alphabet. We give a complete construction using an affine correction that hides one interval product, a finite clock, and several scales for moving boundaries through periodic words.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: Generalized star height at most three",
-   "paper_id": "openai-math:0b0d10ed132cf31f",
-   "problem_id": "P64146",
-   "reading": {
-    "conditional": false,
-    "quote": "Every regular language over a finite alphabet has generalized star height at most four over that same alphabet.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "title",
-   "stage": "check",
-   "title": "Generalized Star Height at Most Four"
-  },
-  {
-   "abstract": "We give an explicit colored-graph characterization of the finite nonempty lattices that occur as full congruence lattices of finite algebras, and prove that deciding this representation property is undecidable. In particular, the finite lattice representation problem has a negative answer. We also prove that recognition of full subgroup intervals in finite groups is undecidable.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: Finite lattice representation and undecidability",
-   "paper_id": "openai-math:01f17afc3d7f068b",
-   "problem_id": "P2208",
-   "reading": {
-    "conditional": false,
-    "quote": "In particular, the finite lattice representation problem has a negative answer.",
-    "statement_ids": [
-     "S5966"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Finite congruence lattices: characterization and undecidability"
-  },
-  {
-   "abstract": "We prove that, for all integers n ≥ 3 and k ≥ 1 and all positive real capacities $R_1,\\ldots,R_k$, the closed standard symplectic $2n$-balls of these capacities embed disjointly into the interior of a ball of capacity R &gt; 0 if and only if $\\displaystyle \\sum_{i=1}^k R_i^n\\lt R^n, \\qquad R_i+R_j\\lt R\\quad(i\\ne j).$ Capacity is π times the squared Euclidean radius, and each embedding is defined on a neighborhood of its closed source ball. This proves Siegel and Yao's Conjecture A.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: Symplectic ball packing in higher dimensions",
-   "paper_id": "openai-math:3594fe70b0f9eae0",
-   "problem_id": "P28238",
-   "reading": {
-    "conditional": false,
-    "quote": "This proves Siegel and Yao's Conjecture A.",
-    "statement_ids": [
-     "S32403"
-    ],
-    "verdict": "settles"
-   },
-   "retried": true,
-   "rule": "title",
-   "stage": "check",
-   "title": "Symplectic Ball Packings in Higher Dimensions"
-  },
-  {
-   "abstract": "We prove the rational Hodge conjecture for complex abelian varieties with complex multiplication: every rational Hodge class on such a variety is a rational linear combination of algebraic cycle classes. As consequences, we obtain the generalized Hodge conjecture for CM abelian varieties, the Tate conjecture for abelian varieties over finite fields, and the Hodge standard conjecture for abelian varieties in arbitrary characteristic.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: The rational Hodge conjecture for CM abelian varieties",
-   "paper_id": "openai-math:80ac73334c276170",
-   "problem_id": "P183575",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the rational Hodge conjecture for complex abelian varieties with complex multiplication: every rational Hodge class on such a variety is a rational linear combination of algebraic cycle classes.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The rational Hodge conjecture for CM abelian varieties"
-  },
-  {
-   "abstract": "We prove the rational Hodge and generalized Hodge conjectures in every cohomological degree of every self-power of a projective complex K3 surface whose transcendental quadratic space, with its cup-product form, admits a rational isometric embedding in $\\mathbb U_{\\mathbb Q}^{\\oplus2}\\perp\\langle-1\\rangle^4$. This includes every ample P-polarized K3 surface, including all Picard jumps, for $P=\\mathbb U\\oplus D_8(-1)\\oplus D_4(-1)$. On this locus we construct algebraic correspondences inducing every prescribed standard even-Clifford Kuga–Satake tensor. More generally, for any projective complex K3 surface, algebraicity of one exact standard even-Clifford Kuga–Satake tensor implies both conjectures for every self-power.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: The rational Hodge conjecture for CM abelian varieties",
-   "paper_id": "openai-math:42d9533301b01b2f",
-   "problem_id": "P183575",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the rational Hodge and generalized Hodge conjectures in every cohomological degree of every self-power of a projective complex K3 surface whose transcendental quadratic space, with its cup-product form, admits a rational isometric embedding",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Algebraic Kuga–Satake correspondences and Hodge conjectures on a K3 quadratic locus"
-  },
-  {
-   "abstract": "We prove the rational Hodge conjecture in every codimension on every self-power of a complex abelian sixfold with an imaginary-quadratic action and a compatible polarization whose rational homological Hermitian form is hyperbolic of signature $(3,3)$. We also prove it in every codimension on every self-power of a complex abelian variety of dimension at most five admitting an imaginary-quadratic action. Both results include nonsimple varieties and special periods with additional endomorphisms. The proof uses the companion theorem on the rational Hodge conjecture for CM abelian varieties.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: The rational Hodge conjecture for CM abelian varieties",
-   "paper_id": "openai-math:b5d2b41b3ec8ef5f",
-   "problem_id": "P183575",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the rational Hodge conjecture in every codimension on every self-power of a complex abelian sixfold with an imaginary-quadratic action and a compatible polarization whose rational homological Hermitian form is hyperbolic of signature $(3,3)$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Weil classes and Hodge classes on abelian powers"
-  },
-  {
-   "abstract": "We prove the rational Hodge conjecture on every self-power of the Jacobian at each tensor Hodge-generic point of the full marked variation of a connected abelian cover of curves. This holds in every base genus and for every compatible branching pattern. For any CM abelian variety, the conclusion also holds for every self-power of its product with the Jacobian, on the same Hodge-generic locus. We also prove the conjecture on every self-power of a very general member of the full smooth labelled family of diagonal complete intersections cut out by at most two equations of a common degree, in every dimension and every degree at least two.",
-   "batch_id": "msgbatch_012f9QmkPh1Ne3ftW1Wqimao",
-   "comments": "Part of: The rational Hodge conjecture for CM abelian varieties",
-   "paper_id": "openai-math:54818757bb4754fb",
-   "problem_id": "P183575",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove the rational Hodge conjecture on every self-power of the Jacobian at each tensor Hodge-generic point of the full marked variation of a connected abelian cover of curves.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Abelian covers, Gale correspondences, and the Hodge conjecture for powers"
   }
  ],
  "seen": {
