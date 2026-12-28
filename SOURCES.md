@@ -803,7 +803,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Copies from:** `formal-conjectures`
 - **Kept here:** title, claimed, collection, kind, pending, prize, solved, subjects
 
-## Left to Solve, physics and biology
+## Left to Solve (sciences)
 
 - **Credit:** Left to Solve
 - **Home:** <https://lefttosolve.com/physics>

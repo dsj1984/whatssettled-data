@@ -439,8 +439,20 @@
    "id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
    "key": "extra",
    "reserved_usd": 0.7598426000000001,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-28T14:33:40.166Z",
+    "input_tokens": 27205,
+    "output_tokens": 1467,
+    "usd": 0.06908
+   },
    "submitted_at": "2026-12-28T13:29:10.015Z"
+  },
+  {
+   "id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
+   "key": "extra",
+   "reserved_usd": 0.7103558000000001,
+   "settled": null,
+   "submitted_at": "2026-12-28T14:34:20.264Z"
   }
  ],
  "cursors": {
@@ -449,183 +461,232 @@
  "leads": [
   {
    "abstract": "We give a negative answer to Hilbert's tenth problem over the rational numbers: no algorithm decides whether a polynomial with integer coefficients has a rational zero. The number of variables is part of the input.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Hilbert’s tenth problem over ℚ",
    "paper_id": "openai-math:e831408e7a4c7fdb",
    "problem_id": "P64166",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We give a negative answer to Hilbert's tenth problem over the rational numbers: no algorithm decides whether a polynomial with integer coefficients has a rational zero.",
+    "statement_ids": [
+     "S68336"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Hilbert’s tenth problem over the rational numbers"
   },
   {
-   "abstract": "We prove a pointwise 2-converse for elliptic curves over $\\mathbf Q$ with nonzero rational two-torsion: if the $2^\\infty$-Selmer corank is zero or one, then the analytic rank and Mordell–Weil rank equal that corank, and the Shafarevich–Tate group is finite. The result allows arbitrary reduction at 2.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
-   "comments": "Part of: Hilbert’s tenth problem over ℚ",
-   "paper_id": "openai-math:eab71c088daf7852",
-   "problem_id": "P64166",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "A pointwise 2-converse for elliptic curves with rational two-torsion"
-  },
-  {
    "abstract": "Every regular language over a finite alphabet has a generalized regular expression of star height at most thirteen over that same alphabet. We prove this uniform bound by representing finite monoid computations as affine updates and recovering them through twelve successive split constructions.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Generalized star height at most three",
    "paper_id": "openai-math:20f5c7289a4ad291",
    "problem_id": "P64146",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Every regular language over a finite alphabet has a generalized regular expression of star height at most thirteen over that same alphabet.",
+    "statement_ids": [
+     "S68316"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Finite Monoid Computations and a Uniform Generalized Star-Height Bound"
   },
   {
    "abstract": "Every regular language over a finite alphabet has generalized star height at most four over that same alphabet. We give a complete construction using an affine correction that hides one interval product, a finite clock, and several scales for moving boundaries through periodic words.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Generalized star height at most three",
    "paper_id": "openai-math:0b0d10ed132cf31f",
    "problem_id": "P64146",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Every regular language over a finite alphabet has generalized star height at most four over that same alphabet.",
+    "statement_ids": [
+     "S68316"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Generalized Star Height at Most Four"
   },
   {
    "abstract": "Every regular language over a finite alphabet has generalized star height at most three, with complement taken in the same free monoid. We express finite-monoid computations using a prefix code of word pieces.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Generalized star height at most three",
    "paper_id": "openai-math:4fb4d22aa508c723",
    "problem_id": "P64146",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Every regular language over a finite alphabet has generalized star height at most three, with complement taken in the same free monoid.",
+    "statement_ids": [
+     "S68316"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Generalized Star Height at Most Three"
   },
   {
    "abstract": "There are absolute constants ε > 0 and C such that every sufficiently large even n-point set in the plane with no three collinear has at most $Cn^{4/3-\\varepsilon}$ unordered halving pairs. This gives a power saving over the classical $O(n^{4/3})$ bound for planar halving lines. The proof is nonquantitative and does not supply explicit constants.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Power savings for planar halving lines and k-sets",
    "paper_id": "openai-math:b3304aff59b3d31e",
    "problem_id": "P2077",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "every sufficiently large even n-point set in the plane with no three collinear has at most $Cn^{4/3-\\varepsilon}$ unordered halving pairs",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "A power saving for planar halving lines"
   },
   {
-   "abstract": "We disprove the Gopalan–Servedio square-root conjecture, even up to an arbitrary constant factor. For every real C > 0, there is a nonconstant Boolean function $f:\\{-1,1\\}^n\\to\\{-1,1\\}$ on a finite sign cube such that $\\displaystyle \\sum_{i=1}^n \\widehat f(\\{i\\})\\gt C\\sqrt{\\deg(f)}.$ Here $\\widehat f(\\{i\\})$ is the linear Fourier coefficient associated with the ith input, and $\\deg(f)$ is the degree of the real multilinear polynomial representing f.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
-   "comments": "Part of: Boolean functions violate the square-root degree bound by arbitrary factors",
-   "paper_id": "openai-math:01b9c2f18dc5b683",
-   "problem_id": "P7842",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Unbounded Violations of the Square-Root Degree Bound"
-  },
-  {
    "abstract": "We prove that, for all integers n ≥ 3 and k ≥ 1 and all positive real capacities $R_1,\\ldots,R_k$, the closed standard symplectic $2n$-balls of these capacities embed disjointly into the interior of a ball of capacity R > 0 if and only if $\\displaystyle \\sum_{i=1}^k R_i^n\\lt R^n, \\qquad R_i+R_j\\lt R\\quad(i\\ne j).$ Capacity is π times the squared Euclidean radius, and each embedding is defined on a neighborhood of its closed source ball. This proves Siegel and Yao's Conjecture A.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Symplectic ball packing in higher dimensions",
    "paper_id": "openai-math:3594fe70b0f9eae0",
    "problem_id": "P28238",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "embed disjointly into the interior of a ball of capacity R > 0 if and only if $\\displaystyle \\sum_{i=1}^k R_i^n\\lt R^n, \\qquad R_i+R_j\\lt R\\quad(i\\ne j).$",
+    "statement_ids": [
+     "S32403"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Symplectic Ball Packings in Higher Dimensions"
   },
   {
    "abstract": "We prove the Unique Games Conjecture. For every fixed $\\varepsilon,\\delta\\in(0,1/2)$, we give a deterministic polynomial-time reduction from 3SAT to Unique Games over a fixed finite alphabet, with completeness at least $1-\\varepsilon$ and soundness at most δ.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
    "paper_id": "openai-math:13e01b060dadbe74",
    "problem_id": "P64174",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Unique Games Conjecture.",
+    "statement_ids": [
+     "S68344"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The Unique Games Theorem"
   },
   {
    "abstract": "We prove that approximating Max-Cut on simple unweighted graphs within any fixed factor greater than the Goemans–Williamson constant is NP-hard.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
    "paper_id": "openai-math:2fcf1762e36dfdcd",
    "problem_id": "P64174",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "title",
    "stage": "read",
    "title": "A Direct Proof of Optimal Max-Cut Hardness"
   },
   {
-   "abstract": "We prove that minimum Vertex Cover is NP-hard to approximate within every fixed factor below two, even on simple unweighted graphs.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
-   "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
-   "paper_id": "openai-math:f2c59295d90994da",
-   "problem_id": "P64174",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The Factor-Two Hardness Threshold for Vertex Cover"
-  },
-  {
    "abstract": "For every fixed C > 1, approximating Min-UnCut within factor C is NP-hard, even on simple undirected unweighted graphs.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
    "paper_id": "openai-math:9052cd3cd3db752e",
    "problem_id": "P64174",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "title",
    "stage": "read",
    "title": "Constant-factor hardness of Min-UnCut"
   },
   {
    "abstract": "Approximating minimum directed feedback vertex set within any fixed constant factor is NP-hard, even on unweighted digraphs.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: The Unique Games Conjecture and optimal approximation thresholds",
    "paper_id": "openai-math:1aef20d5448c7beb",
    "problem_id": "P64174",
    "reading": null,
-   "retried": false,
+   "retried": true,
    "rule": "title",
    "stage": "read",
    "title": "Constant-factor hardness of directed feedback vertex set"
   },
   {
    "abstract": "We prove that every weakly β-normalizing pure type system is strongly β-normalizing. Both properties quantify over all legal expressions in all valid contexts, and reduction acts inside type annotations. No functionality hypothesis is required. This resolves the β-Barendregt–Geuvers–Klop conjecture.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Weak normalization implies strong normalization in pure type systems",
    "paper_id": "openai-math:5d5d9c1b245525de",
    "problem_id": "P64172",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove that every weakly β-normalizing pure type system is strongly β-normalizing.",
+    "statement_ids": [
+     "S68342"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Weak and strong normalization in pure type systems"
   },
   {
    "abstract": "We prove the weak pinned Erdős distinct-distance conjecture. For every fixed ε > 0, all but $o(n)$ points of any n-point planar set determine at least $n^{1-\\varepsilon}$ distinct nonzero distances.",
-   "batch_id": "msgbatch_01DtBWHHWZGKpnsCqQfREggQ",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
    "comments": "Part of: Planar distinct distances and unit-distance bounds",
    "paper_id": "openai-math:ef66cc18cb744bf7",
    "problem_id": "P604",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the weak pinned Erdős distinct-distance conjecture. For every fixed ε > 0, all but $o(n)$ points of any n-point planar set determine at least $n^{1-\\varepsilon}$ distinct nonzero distances.",
+    "statement_ids": [
+     "S1742"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "The weak pinned planar distance theorem"
+  },
+  {
+   "abstract": "Every finitely generated group with decidable word problem embeds in a simple group of type F∞. This resolves the higher-finiteness strengthening of the Boone–Higman conjecture.",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
+   "comments": "Part of: Boone–Higman embeddings with higher finiteness",
+   "paper_id": "openai-math:bbbfb6aeb9415359",
+   "problem_id": "P92345",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Simple F∞ overgroups of groups with decidable word problem"
+  },
+  {
+   "abstract": "Every finitely generated group with decidable word problem embeds in a simple group of type F∞. This resolves the higher-finiteness strengthening of the Boone–Higman conjecture.",
+   "batch_id": "msgbatch_01KXxefeEtpQxLS3WuuEJKzv",
+   "comments": "Part of: Boone–Higman embeddings with higher finiteness",
+   "paper_id": "openai-math:bbbfb6aeb9415359",
+   "problem_id": "P87979",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Simple F∞ overgroups of groups with decidable word problem"
   }
  ],
  "seen": {
@@ -1008,6 +1069,8 @@
   "openai-math:bb181951d41174b9 P1775": "a7f84ac5a8995717",
   "openai-math:bb181951d41174b9 P26962": "a7f84ac5a8995717",
   "openai-math:bbbfb6aeb9415359 P2153": "0b6317bf5abbe206",
+  "openai-math:bbbfb6aeb9415359 P87979": "0b6317bf5abbe206",
+  "openai-math:bbbfb6aeb9415359 P92345": "0b6317bf5abbe206",
   "openai-math:bcbcabd8618590e8 P1580": "0aa36b5da8e5f482",
   "openai-math:bf6c63fd53f584fb P147630": "fa3d008ba7195ee6",
   "openai-math:c193b67285163c59 P7528": "affeaf725877c6bf",
