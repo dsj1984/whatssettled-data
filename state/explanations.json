@@ -2791,6 +2791,136 @@
     "usd": 0.027388
    },
    "submitted_at": "2026-12-27T15:04:20.655Z"
+  },
+  {
+   "id": "msgbatch_0165h6B7XQwDAeimTxaL7Rza",
+   "key": "extra",
+   "reserved_usd": 0.1855722,
+   "round": "held-back",
+   "settled": {
+    "at": "2026-12-28T12:55:11.653Z",
+    "input_tokens": 3702,
+    "output_tokens": 2261,
+    "usd": 0.030014
+   },
+   "submitted_at": "2026-12-28T12:53:02.459Z"
+  },
+  {
+   "id": "msgbatch_01Lkqq3fHQeSoTMfqy9qy7nm",
+   "key": "extra",
+   "reserved_usd": 0.5930958000000001,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T12:55:12.219Z",
+    "input_tokens": 20510,
+    "output_tokens": 3106,
+    "usd": 0.07208
+   },
+   "submitted_at": "2026-12-28T12:53:08.621Z"
+  },
+  {
+   "id": "msgbatch_01ELqjcFWEL2VVEDu9w2XrqY",
+   "key": "extra",
+   "reserved_usd": 0.187462,
+   "round": "held-back",
+   "settled": {
+    "at": "2026-12-28T12:57:15.991Z",
+    "input_tokens": 3604,
+    "output_tokens": 1224,
+    "usd": 0.019448
+   },
+   "submitted_at": "2026-12-28T12:55:12.885Z"
+  },
+  {
+   "id": "msgbatch_0165APWLHT7z3VBqKGj4D9vx",
+   "key": "extra",
+   "reserved_usd": 0.5975112,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T12:57:16.595Z",
+    "input_tokens": 19626,
+    "output_tokens": 2214,
+    "usd": 0.061392
+   },
+   "submitted_at": "2026-12-28T12:55:13.656Z"
+  },
+  {
+   "id": "msgbatch_0121vhGPNnwCpeqihEXhMTUi",
+   "key": "extra",
+   "reserved_usd": 0.19041000000000002,
+   "round": "held-back",
+   "settled": {
+    "at": "2026-12-28T12:59:21.894Z",
+    "input_tokens": 5300,
+    "output_tokens": 2251,
+    "usd": 0.03311
+   },
+   "submitted_at": "2026-12-28T12:57:17.314Z"
+  },
+  {
+   "id": "msgbatch_01LqZKRPDhC9Kcz8T8864QrJ",
+   "key": "extra",
+   "reserved_usd": 0.19043200000000002,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T12:58:19.716Z",
+    "input_tokens": 5103,
+    "output_tokens": 2029,
+    "usd": 0.030496
+   },
+   "submitted_at": "2026-12-28T12:57:17.980Z"
+  },
+  {
+   "id": "msgbatch_012ygaB4xRGfwPTCn8xxn99j",
+   "key": "extra",
+   "reserved_usd": 0.1872772,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:00:24.265Z",
+    "input_tokens": 3391,
+    "output_tokens": 984,
+    "usd": 0.016622
+   },
+   "submitted_at": "2026-12-28T12:58:20.406Z"
+  },
+  {
+   "id": "msgbatch_01WSkYY5QnoCWBRuxyjzB6Sn",
+   "key": "extra",
+   "reserved_usd": 0.187539,
+   "round": "held-back",
+   "settled": {
+    "at": "2026-12-28T13:00:24.866Z",
+    "input_tokens": 3630,
+    "output_tokens": 903,
+    "usd": 0.01629
+   },
+   "submitted_at": "2026-12-28T12:59:22.986Z"
+  },
+  {
+   "id": "msgbatch_01PAefL6vN5ZsJFymfiCvsoG",
+   "key": "extra",
+   "reserved_usd": 0.1904892,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:01:27.022Z",
+    "input_tokens": 5123,
+    "output_tokens": 2204,
+    "usd": 0.032286
+   },
+   "submitted_at": "2026-12-28T13:00:25.501Z"
+  },
+  {
+   "id": "msgbatch_01VqdDHseBvdATjwsEE8ni3j",
+   "key": "extra",
+   "reserved_usd": 0.187286,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:03:30.066Z",
+    "input_tokens": 3391,
+    "output_tokens": 921,
+    "usd": 0.015992
+   },
+   "submitted_at": "2026-12-28T13:01:27.791Z"
   }
  ],
  "dropped": [
@@ -77637,6 +77767,92 @@
    ],
    "pack_sha256": "6de233a5ae4a4d2c4c768ccc28c95c468afdb05e45adbdf032a079bb606f63d9",
    "usd": 0.066244
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "999e362218d8febfc95972760f44a06fa0ea3cb1408658275eddea65a57f5a8e",
+     "title": "Wikipedia’s list of solved games",
+     "url": "https://en.wikipedia.org/wiki/Chess"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393513728",
+     "sha256": "e8c5324b2ea847ec195c12b84b136ca80c62c791517345a73c383177649a0a97",
+     "title": "Wikipedia: Chess",
+     "url": "https://en.wikipedia.org/wiki/Chess"
+    }
+   ],
+   "explanation_id": "P183576.en.v1",
+   "notes": [],
+   "pack_sha256": "23cb6c8155cb9b60105525ccdd3b1e7306544a5e5514ac8aa45315bb22638344",
+   "usd": 0.048822000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "14a6e53517c8103c07a33f2d55d8a47d6a5eb4cbe2644e3cbcf9f601c743c4e0",
+     "title": "Wikipedia’s list of solved games",
+     "url": "https://en.wikipedia.org/wiki/Go_(game)"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391980824",
+     "sha256": "887c1865e84eb30b271dd945e8227c5b6a92beb8cc796bf367e53115b9abc13e",
+     "title": "Wikipedia: Go (game)",
+     "url": "https://en.wikipedia.org/wiki/Go_(game)"
+    }
+   ],
+   "explanation_id": "P183577.en.v1",
+   "notes": [],
+   "pack_sha256": "8d59da97b32f8287d1bc4d5f84b2045f18a85a3abe653a07d47fce3e1570fc19",
+   "usd": 0.05051
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "13e3449e1e2993940966f500d2baf1f41d979aa095b3d82ad7f2dce6bec5c089",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/75.lean"
+    }
+   ],
+   "explanation_id": "P75.en.v1",
+   "notes": [],
+   "pack_sha256": "5214d874c2988bd0ad8c77b474d2efcba5020da3d4261d6b6aa52a7b6e8f20f5",
+   "usd": 0.098862
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "a685a55cf4b84368228a29bc443e073437a240537bf4eea324621bd087cbe68f",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/738.lean"
+    }
+   ],
+   "explanation_id": "P738.en.v1",
+   "notes": [
+    "reading_level: \"A **tree** is a connected graph with no closed loops, such as a path or a star.\" \"Connected\" and \"star\" are used in their technical graph sense without explanation, here or in `terms`. A lay reader will picture a drawn five-pointed star, which does contain closed loops and so contradicts the definition. Say that connected means you can get from any dot to any other along the lines, and describe the star as one central dot joined to several others that are not joined to each other."
+   ],
+   "pack_sha256": "0273da6c335bbe5aa8bad0d6554f4f368c5bc28782e31a63bf9df0b2551b77c1",
+   "usd": 0.129536
   }
  ]
 }

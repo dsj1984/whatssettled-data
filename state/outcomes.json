@@ -287,6 +287,84 @@
     "usd": 0.08175799999999998
    },
    "submitted_at": "2026-12-27T05:24:42.130Z"
+  },
+  {
+   "id": "msgbatch_01TeasuwwFDEspxGgVwJ255W",
+   "key": "extra",
+   "reserved_usd": 5.893206,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:09:43.170Z",
+    "input_tokens": 321455,
+    "output_tokens": 24695,
+    "usd": 0.8898600000000002
+   },
+   "submitted_at": "2026-12-28T13:07:41.714Z"
+  },
+  {
+   "id": "msgbatch_01YKRnHj9rF1Hj1LXKLGZ71D",
+   "key": "extra",
+   "reserved_usd": 5.3402492000000015,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:11:44.783Z",
+    "input_tokens": 229925,
+    "output_tokens": 25975,
+    "usd": 0.7195999999999998
+   },
+   "submitted_at": "2026-12-28T13:09:43.436Z"
+  },
+  {
+   "id": "msgbatch_014ksDuz8ECWy2nu6KYyEitP",
+   "key": "extra",
+   "reserved_usd": 1.0244739999999999,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:12:45.894Z",
+    "input_tokens": 54228,
+    "output_tokens": 6157,
+    "usd": 0.170026
+   },
+   "submitted_at": "2026-12-28T13:11:44.895Z"
+  },
+  {
+   "id": "msgbatch_01UaGRjAwZndqRboXou6iMy5",
+   "key": "extra",
+   "reserved_usd": 0.9302370000000001,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:14:47.274Z",
+    "input_tokens": 44144,
+    "output_tokens": 4535,
+    "usd": 0.133638
+   },
+   "submitted_at": "2026-12-28T13:12:45.968Z"
+  },
+  {
+   "id": "msgbatch_01VbnKbgz1dkCvDPLjU3Uo8D",
+   "key": "extra",
+   "reserved_usd": 0.2371754,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:16:48.670Z",
+    "input_tokens": 12687,
+    "output_tokens": 1583,
+    "usd": 0.041204
+   },
+   "submitted_at": "2026-12-28T13:14:47.370Z"
+  },
+  {
+   "id": "msgbatch_01Q3213hk1LhbxAk5r8dtgw5",
+   "key": "extra",
+   "reserved_usd": 0.07701540000000001,
+   "round": "recent",
+   "settled": {
+    "at": "2026-12-28T13:18:49.937Z",
+    "input_tokens": 2847,
+    "output_tokens": 406,
+    "usd": 0.009754
+   },
+   "submitted_at": "2026-12-28T13:16:48.714Z"
   }
  ],
  "dropped": [
@@ -453,6 +531,62 @@
     "wrong_answer: The page defines the basic game as one where a hand reaching five or more is knocked out. That is the rule Wikipedia calls 'cutoff' (above five is dead, as opposed to rollover), and it says there: 'In the cutoff variation, the first player can force a win.' The draft instead leads with a draw as the usual result and presents the first-player win as an exception in a variation. A reader using the page's rules would wrongly conclude that the basic game is a draw. The answer should say that the first player can force a win under the page's basic rule, and that the endless loop appears to belong to the rollover rule. Wikipedia's 'using the rules above' is ambiguous, because its own gameplay section also gives five or more as the basic rule, so that conflict should be stated openly.",
     "unclear: The first sentence, 'It depends on the rule for knocking out a hand', names no result. The draft then never says which knockout rule gives the draw, and does not link 'cutoff' to the explanation's 'five or more' rule. A reader cannot tell which result applies to the game described on the page. State the result for each rule: five or more knocks out, versus exactly five with extra points carried over.",
     "unsupported_fact: 'The usual result given is a draw' is not supported. The only text cited is one Wikipedia article, which says that 'using the rules above' perfect players loop forever. It does not say that this is the usual or most commonly reported result, and the solved-games list only says 'strongly solved' without giving an outcome. Attribute the draw to that article and its rule set instead."
+   ]
+  },
+  {
+   "explanation_id": "P633.en.v1",
+   "problem_id": "P633",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P25485.en.v1",
+   "problem_id": "P25485",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P92914.en.v1",
+   "problem_id": "P92914",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P910.en.v1",
+   "problem_id": "P910",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24620.en.v1",
+   "problem_id": "P24620",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "the texts do not give the answer"
+   ]
+  },
+  {
+   "explanation_id": "P24644.en.v1",
+   "problem_id": "P24644",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "It has 104 words. Cut it to 80 or fewer."
+   ]
+  },
+  {
+   "explanation_id": "P1042.en.v1",
+   "problem_id": "P1042",
+   "prompt_version": "outcome-311cbff0",
+   "reasons": [
+    "unclear: The sentence on the segment from -2 to 2 says \"certain polynomials with all their zeros there give exactly n patches\". The explanation speaks only of chosen points and products of distances; it never mentions polynomials or zeros, or says that the zeros are the chosen points. A reader who left school at 16 cannot connect this to the question. The evidence (Example 2.7, Chebyshev polynomials with all roots in [-2,2]) supports saying it in the page's own terms: for every n, one can choose n points on the segment from -2 to 2 so that the shading has exactly n patches."
    ]
   }
  ],
