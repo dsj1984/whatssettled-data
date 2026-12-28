@@ -801,7 +801,15 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Descriptions belong to their authors and are not stored. Facts and links only. Checked 2026-12-23
 - **Terms:** <https://lefttosolve.com/robots.txt>
 - **Copies from:** `formal-conjectures`
-- **Kept here:** title, claimed, collection, kind, prize, solved, subjects
+- **Kept here:** title, claimed, collection, kind, pending, prize, solved, subjects
+
+## Left to Solve, physics and biology
+
+- **Credit:** Left to Solve
+- **Home:** <https://lefttosolve.com/physics>
+- **License:** None stated. Descriptions belong to their authors and are not stored. Facts and links only. Checked 2026-12-28
+- **Terms:** <https://lefttosolve.com/robots.txt>
+- **Kept here:** title, authors, check, references, results, status, subjects, year
 
 ## Reviews of studies on animals, plants and conservation
 
