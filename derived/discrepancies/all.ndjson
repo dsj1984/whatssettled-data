@@ -1778,6 +1778,7 @@
 {"id":"d_459fcabeaac4e98a","statement_id":"S153407","type":"position_conflict","left_position":"o_310ed9bea8bccdbb","right_ref":"o_4563215956b03e40","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_45c052cc3105d648","statement_id":"S122230","type":"position_conflict","left_position":"o_e5b15f3368b4d761","right_ref":"o_9054d5c0e3ad44a5","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_45cb5bc8e0fe6f03","statement_id":"S125859","type":"position_conflict","left_position":"o_028b42ca43522556","right_ref":"o_b35c61728935afa0","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_45cc376e162d98ad","statement_id":"S1287","type":"stale_copy","left_position":"o_441db7b44578faf7","right_ref":"o_4089bd9194c24459","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_45d1de5d7a29998d","statement_id":"S126787","type":"position_conflict","left_position":"o_eb1130371a32cdbc","right_ref":"o_ceb54180d3931e62","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_45e2a5ab099e1ad8","statement_id":"S15822","type":"position_conflict","left_position":"o_25da2bed56ed1f6e","right_ref":"o_a24408c50dcf186e","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_45e9e159fbecbfa6","statement_id":"S16217","type":"position_conflict","left_position":"o_340d6e96a46d53e3","right_ref":"o_5229dc9106b4ee70","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
@@ -1995,6 +1996,7 @@
 {"id":"d_4d2f1580fd01408e","statement_id":"S123365","type":"position_conflict","left_position":"o_cb8f8faf018ce63e","right_ref":"o_87d6849c6472171c","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_4d398ff8c0b1bd10","statement_id":"S14894","type":"position_conflict","left_position":"o_68eef7f653d7229b","right_ref":"o_621da94c6ecd884d","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_4d42f3dc085d30af","statement_id":"S124213","type":"position_conflict","left_position":"o_f4eb73f462501403","right_ref":"o_88163722559b2f32","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_4d4b6920cf056089","statement_id":"S1148","type":"position_conflict","left_position":"o_3d39775cad62875e","right_ref":"o_8a84df2da8850f59","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_4d5e5478379224fd","statement_id":"S122660","type":"position_conflict","left_position":"o_7d94cc52ec8b085c","right_ref":"o_f9081a6459902408","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_4d6fdc25733caad3","statement_id":"S24106","type":"position_conflict","left_position":"o_ea5d14c7a150a1cb","right_ref":"o_f3dd3323fef731f3","first_seen":"2026-12-24T16:08:08.025Z","closed_at":null,"rule_version":4}
 {"id":"d_4d7183b31a7c9920","statement_id":"S15329","type":"position_conflict","left_position":"o_021f16319b969217","right_ref":"o_f6791810774ba353","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
@@ -2073,6 +2075,7 @@
 {"id":"d_4ffd37df4a9b3418","statement_id":"S127149","type":"position_conflict","left_position":"o_538bc250506e1dcd","right_ref":"o_2b7f7bd82549a1b1","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_5000536b82329031","statement_id":"S125066","type":"position_conflict","left_position":"o_e606a6e8da4dc001","right_ref":"o_ca75f5bd34e1cdfe","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_501a22ab2966796e","statement_id":"S16051","type":"position_conflict","left_position":"o_ba1ed95dfd1074ff","right_ref":"o_a53a97eef4b2713c","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
+{"id":"d_501cefb7e115f41f","statement_id":"S1172","type":"evidence_ahead","left_position":"o_a7c3423564ce3563","right_ref":"C5271","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_501f328d6c378b73","statement_id":"S63807","type":"position_conflict","left_position":"o_908b89c9aa55ebf8","right_ref":"o_c7b73379aa0d6dce","first_seen":"2026-12-25T01:53:08.975Z","closed_at":null,"rule_version":4}
 {"id":"d_50265bf4f6eefc94","statement_id":"S124435","type":"position_conflict","left_position":"o_e65317c710e81c75","right_ref":"o_feeef0d9e2497553","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_5026b9380a144b7a","statement_id":"S154612","type":"position_conflict","left_position":"o_2255a80e448371bd","right_ref":"o_b1e1cced5c56c980","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
@@ -2129,7 +2132,7 @@
 {"id":"d_523bde600f0d22a4","statement_id":"S15375","type":"position_conflict","left_position":"o_573ee715ef34a3a4","right_ref":"o_43fe7155c0fab92a","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_52431a28ee0f26b2","statement_id":"S16711","type":"position_conflict","left_position":"o_05d474ff056948a5","right_ref":"o_d876a832f28cf492","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_524b270223959127","statement_id":"S154544","type":"position_conflict","left_position":"o_fd03746ea0dfc5a4","right_ref":"o_f79342220c3f3307","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
-{"id":"d_5258cc2070e16daa","statement_id":"S2113","type":"position_conflict","left_position":"o_926b3e4234f4605b","right_ref":"o_f48cca302d4e72e1","first_seen":"2026-12-24T01:06:21.772Z","closed_at":null,"rule_version":4}
+{"id":"d_5258cc2070e16daa","statement_id":"S2113","type":"position_conflict","left_position":"o_926b3e4234f4605b","right_ref":"o_f48cca302d4e72e1","first_seen":"2026-12-24T01:06:21.772Z","closed_at":"2026-12-28T23:30:52.816Z","rule_version":4}
 {"id":"d_525fcf0a2aed9468","statement_id":"S18755","type":"position_conflict","left_position":"o_76ca85c751bf5df8","right_ref":"o_b79ce6e057b761ab","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_526644120788537f","statement_id":"S153446","type":"position_conflict","left_position":"o_6d338035ea6a0f28","right_ref":"o_68ce8f9a12ee7978","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_526a042abd11e089","statement_id":"S3878","type":"stale_copy","left_position":"o_a53cab5be9375c0c","right_ref":"o_8c06461fe39e56eb","first_seen":"2026-12-24T01:06:21.772Z","closed_at":null,"rule_version":4}
@@ -2174,6 +2177,7 @@
 {"id":"d_546379e78cea1040","statement_id":"S120921","type":"position_conflict","left_position":"o_1509a1fd6479bf5b","right_ref":"o_a35f7dab0fd1249a","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_5464bb1f292b7028","statement_id":"S124847","type":"position_conflict","left_position":"o_4d79c592b1efe6e3","right_ref":"o_21cdbe045839d3ed","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_546c7227f16e527e","statement_id":"S18120","type":"position_conflict","left_position":"o_e220c1ebeaea495b","right_ref":"o_22a9e4aac217a35f","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
+{"id":"d_547de69ce8193404","statement_id":"S1172","type":"stale_copy","left_position":"o_5361aa75e18f2170","right_ref":"o_695de05807a71ef8","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_548318f6453565cc","statement_id":"S152550","type":"position_conflict","left_position":"o_fa738afc6c79d0ed","right_ref":"o_29ece70cdded74c2","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_548aec7fedb8d3a6","statement_id":"S179876","type":"position_conflict","left_position":"o_74a62283bd4b8e1d","right_ref":"o_1fd496e02abb8656","first_seen":"2026-12-26T18:00:03.645Z","closed_at":null,"rule_version":4}
 {"id":"d_54a17e9b75e1ba3b","statement_id":"S126017","type":"position_conflict","left_position":"o_15a2532207aa47de","right_ref":"o_609db6f091d20cf4","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
@@ -2535,6 +2539,7 @@
 {"id":"d_62344cddffad018f","statement_id":"S15878","type":"position_conflict","left_position":"o_994abf2749106c15","right_ref":"o_70efc3fa7167a4e4","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_623e74d8bad578df","statement_id":"S123248","type":"position_conflict","left_position":"o_5d33eab112a95128","right_ref":"o_71da5d40814373b3","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_623f5a7448cbf4cf","statement_id":"S125358","type":"position_conflict","left_position":"o_52b6fe7401514293","right_ref":"o_cd0f3b2fe8805fb2","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_62523cac7f3bf443","statement_id":"S5852","type":"stale_copy","left_position":"o_2339a457cec20e9b","right_ref":"o_acd1e47140b9b6b8","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_625e67d8d757c7cc","statement_id":"S13200","type":"position_conflict","left_position":"o_b4db3085da0a5790","right_ref":"o_522c7e37087e416b","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_6266aa564041634d","statement_id":"S13399","type":"position_conflict","left_position":"o_67a11efc9af54b41","right_ref":"o_474099e43d295ef3","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_627a092d9aacf73a","statement_id":"S15358","type":"position_conflict","left_position":"o_4b9b97384da4b8a0","right_ref":"o_14d099324b8b0ac8","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
@@ -3283,6 +3288,7 @@
 {"id":"d_7f2fec0454e13cea","statement_id":"S13732","type":"position_conflict","left_position":"o_016b3bbe5e3f6b82","right_ref":"o_62b4244870d5ee1f","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_7f34aa2b02e6a0cd","statement_id":"S17233","type":"position_conflict","left_position":"o_dab4b0b363f0f4f1","right_ref":"o_3975d2a53e912025","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_7f3bf7703f3c644a","statement_id":"S123791","type":"position_conflict","left_position":"o_c51cc43a4d1ec2dc","right_ref":"o_be07c763de3a2c55","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_7f411d2e058487b6","statement_id":"S1148","type":"evidence_ahead","left_position":"o_3d39775cad62875e","right_ref":"C5271","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_7f4c9663d712c750","statement_id":"S16780","type":"position_conflict","left_position":"o_924667e073c6d27c","right_ref":"o_27df67d94b37740b","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_7f574f22cb4ca3df","statement_id":"S124794","type":"position_conflict","left_position":"o_f7a60cd616d36fea","right_ref":"o_246f5168dfff6550","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_7f5aa1f559685c97","statement_id":"S125860","type":"position_conflict","left_position":"o_ec14cddd38ee3218","right_ref":"o_5c8154e42e319c8c","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
@@ -3295,6 +3301,7 @@
 {"id":"d_7fb27cf2b41f4f94","statement_id":"S124631","type":"position_conflict","left_position":"o_0cc6e644aa2f2fde","right_ref":"o_9da2ae73dacc3e9a","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_7fb33c32d4069ce8","statement_id":"S13273","type":"position_conflict","left_position":"o_ebb525c395f44f21","right_ref":"o_caf6a6148664ee66","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_7fb54a9839b1d4bc","statement_id":"S127566","type":"position_conflict","left_position":"o_cce8d1ca2c777190","right_ref":"o_78ac5d7850c97df4","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_7fba06bf34c9c469","statement_id":"S2110","type":"stale_copy","left_position":"o_a2751413a6437279","right_ref":"o_99d9e1bfbafecc34","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_7fbd1acbd570c203","statement_id":"S9687","type":"position_conflict","left_position":"o_3e63439504432808","right_ref":"o_4ef695c0d94342ac","first_seen":"2026-12-24T14:45:20.673Z","closed_at":null,"rule_version":4}
 {"id":"d_7fd03d7fb3e84b52","statement_id":"S12064","type":"position_conflict","left_position":"o_f08a288c2aa01acb","right_ref":"o_5fd454c8fdbe2453","first_seen":"2026-12-24T15:38:47.555Z","closed_at":null,"rule_version":4}
 {"id":"d_7fec00a7c27de224","statement_id":"S153449","type":"position_conflict","left_position":"o_2bf6a4cacc8ebf52","right_ref":"o_6379e6a1ebe7b4fb","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
@@ -3460,6 +3467,7 @@
 {"id":"d_8789ac63ab9f6bfe","statement_id":"S2933","type":"review_pending","left_position":"o_abc7438d39c812e9","right_ref":"o_384b992bd610eb73","first_seen":"2026-12-26T18:00:03.645Z","closed_at":null,"rule_version":4}
 {"id":"d_879a57f5f4326fa6","statement_id":"S156342","type":"position_conflict","left_position":"o_4ef015a6af8ce93c","right_ref":"o_bbf2fcdee81f0333","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_87b4b9618589444c","statement_id":"S15422","type":"position_conflict","left_position":"o_e146e258763ca8df","right_ref":"o_9d4356a109f36671","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
+{"id":"d_87b556a64a71a0ea","statement_id":"S5823","type":"stale_copy","left_position":"o_9a39fdb4a700ff5a","right_ref":"o_5cfd069eb3014f7f","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_87cb9187643bd047","statement_id":"S153049","type":"position_conflict","left_position":"o_719c1c551797b12b","right_ref":"o_2d927f92cfde2b3e","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_87d36a9b69fe9247","statement_id":"S153006","type":"position_conflict","left_position":"o_5da9786d7acc9eda","right_ref":"o_c5fb63943b9e50e7","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_87f4d1284aa820f1","statement_id":"S3514","type":"evidence_ahead","left_position":"o_0273abe00ab2df24","right_ref":"C484","first_seen":"2026-12-24T01:24:21.809Z","closed_at":null,"rule_version":4}
@@ -3528,6 +3536,7 @@
 {"id":"d_8a4ca6c4408cce86","statement_id":"S127511","type":"position_conflict","left_position":"o_aa0f93daeaf11cfd","right_ref":"o_244d5ddc058d45ac","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_8a70b87ecb280c84","statement_id":"S9442","type":"position_conflict","left_position":"o_a548cfbb2d539ec4","right_ref":"o_12c49ffbe45c6d6b","first_seen":"2026-12-24T14:45:20.673Z","closed_at":null,"rule_version":4}
 {"id":"d_8a7337af3411a853","statement_id":"S122997","type":"position_conflict","left_position":"o_fa6a47207fc4c98d","right_ref":"o_d9fba25dd856e164","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_8a7a89056491652a","statement_id":"S1172","type":"position_conflict","left_position":"o_a7c3423564ce3563","right_ref":"o_695de05807a71ef8","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_8a80ea2cf6524edb","statement_id":"S124257","type":"position_conflict","left_position":"o_2bd3f74d45e34c05","right_ref":"o_ba66b4e5951ba161","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_8a935d63d755d2ba","statement_id":"S120965","type":"position_conflict","left_position":"o_22e9fe2a2a04cf4a","right_ref":"o_26c77bde2d8e278e","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_8aa481a400ab62eb","statement_id":"S121100","type":"position_conflict","left_position":"o_a7e7502ee23c17ac","right_ref":"o_c492327728c2521a","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
@@ -3618,6 +3627,7 @@
 {"id":"d_8e849fb2d305a60d","statement_id":"S126320","type":"position_conflict","left_position":"o_e8d49f95613149e9","right_ref":"o_04fb69e6620624fe","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_8e882186b7f12bcf","statement_id":"S127164","type":"position_conflict","left_position":"o_c34fcc2ba432a1d4","right_ref":"o_9e8228ff2297a7c8","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_8e93652901328eca","statement_id":"S152476","type":"position_conflict","left_position":"o_861954d1bc9d6253","right_ref":"o_de0cc21ad1176a0d","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
+{"id":"d_8e95d37b8157eeb3","statement_id":"S1080","type":"stale_copy","left_position":"o_fb9ce27ec3d704f4","right_ref":"o_7c2e52769a99b470","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_8e99d12341b748f5","statement_id":"S154786","type":"position_conflict","left_position":"o_02c1ab82dfabf5cf","right_ref":"o_5198147c7adbc9e3","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_8ea25f654561c5dc","statement_id":"S15252","type":"position_conflict","left_position":"o_6af9db1721cfaca8","right_ref":"o_548a896a98a594a8","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_8ebee4ea8c93b0d9","statement_id":"S154411","type":"position_conflict","left_position":"o_5da09f2187f67df9","right_ref":"o_4a750abd83ae8b83","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
@@ -3816,6 +3826,7 @@
 {"id":"d_96bf879ce4025fc6","statement_id":"S122100","type":"position_conflict","left_position":"o_b4dc079633cf4cf1","right_ref":"o_26feac66b0f8b134","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_96ce5042171715f3","statement_id":"S125802","type":"position_conflict","left_position":"o_f0baa5503d8f7fb0","right_ref":"o_4330f0ce97aef039","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_96d32a64533aea26","statement_id":"S14293","type":"position_conflict","left_position":"o_26c0a4a3b45fc449","right_ref":"o_f71b2d55caef25f1","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
+{"id":"d_96d6749aa017b325","statement_id":"S1148","type":"stale_copy","left_position":"o_1f44478a40cb3ad1","right_ref":"o_8a84df2da8850f59","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_96d7b07964f0c81d","statement_id":"S126729","type":"position_conflict","left_position":"o_60210a60ee4fdd58","right_ref":"o_c8872ff94d2c09b6","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_96e0f20b587dec19","statement_id":"S16469","type":"position_conflict","left_position":"o_80f2ec1343cfd35b","right_ref":"o_2abbf5939b3eb4db","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_96e489eb9161ceb1","statement_id":"S121475","type":"position_conflict","left_position":"o_c553ee1b0ec31622","right_ref":"o_89da5ab9592ccb6c","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
@@ -4245,6 +4256,7 @@
 {"id":"d_a74af7134e04c3ea","statement_id":"S153710","type":"position_conflict","left_position":"o_3a0613c74d36c6c9","right_ref":"o_3cf856afac3dd998","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_a759869aec0295cb","statement_id":"S122431","type":"position_conflict","left_position":"o_b472c0189c49eea3","right_ref":"o_94b353d2f765b74d","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_a7599e4e70b06161","statement_id":"S1514","type":"evidence_ahead","left_position":"o_257d2c8fba3213d7","right_ref":"C213","first_seen":"2026-12-24T01:24:21.809Z","closed_at":null,"rule_version":4}
+{"id":"d_a75cf3e198fae8ce","statement_id":"S1105","type":"stale_copy","left_position":"o_e0c983138457ae33","right_ref":"o_49fe948c19b0c9a0","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_a760f9721e6213e8","statement_id":"S124663","type":"position_conflict","left_position":"o_9e5d5ec210c989c5","right_ref":"o_ad1cd7ee1c6112aa","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_a7745a363bfde11c","statement_id":"S179712","type":"position_conflict","left_position":"o_116ce47a8f300a96","right_ref":"o_f478b7389c7c0df7","first_seen":"2026-12-26T18:00:03.645Z","closed_at":null,"rule_version":4}
 {"id":"d_a77a107bf94001dd","statement_id":"S2915","type":"evidence_ahead","left_position":"o_995b8b5086e629b5","right_ref":"C426","first_seen":"2026-12-24T01:24:21.809Z","closed_at":null,"rule_version":4}
@@ -4439,6 +4451,7 @@
 {"id":"d_aecc3047060e1de0","statement_id":"S122863","type":"position_conflict","left_position":"o_0272846a2b104251","right_ref":"o_bec74d0e2ab79335","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_aedd8b0560250fa4","statement_id":"S18177","type":"position_conflict","left_position":"o_17d4739111aacdfc","right_ref":"o_213028f5a4d6db99","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_aee006b95311c55a","statement_id":"S16988","type":"position_conflict","left_position":"o_fdea0ee382e78fd0","right_ref":"o_c00be55fcbda84c7","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
+{"id":"d_aee190ed475bb4d9","statement_id":"S607","type":"stale_copy","left_position":"o_cdaf6e1576ec9282","right_ref":"o_fbb7fc414adbef52","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_aef3f2d936d9936c","statement_id":"S9391","type":"position_conflict","left_position":"o_fe6d62ab15798194","right_ref":"o_581371371640f079","first_seen":"2026-12-24T14:45:20.673Z","closed_at":null,"rule_version":4}
 {"id":"d_aef60b41e25c79e9","statement_id":"S154128","type":"position_conflict","left_position":"o_7691afb2b717b022","right_ref":"o_bf55f44701d15c3b","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_af08a5ebb690d550","statement_id":"S152974","type":"position_conflict","left_position":"o_b0ddf84c23284728","right_ref":"o_c140079b94a35548","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
@@ -5197,6 +5210,7 @@
 {"id":"d_cef8383cb4f9fe9a","statement_id":"S153837","type":"position_conflict","left_position":"o_22ddbf9c515392df","right_ref":"o_1dd56ec1445e770a","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_cf0632006c36e9a4","statement_id":"S127882","type":"position_conflict","left_position":"o_b5c238f7a6e7d616","right_ref":"o_0377b1416485636c","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_cf078beb230385bc","statement_id":"S21155","type":"position_conflict","left_position":"o_7af8368e4a8dfadd","right_ref":"o_1c9c4f236b0651db","first_seen":"2026-12-24T16:08:08.025Z","closed_at":null,"rule_version":4}
+{"id":"d_cf2648eb0a50df64","statement_id":"S2110","type":"evidence_ahead","left_position":"o_06fcc586db3a6fd7","right_ref":"C5271","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_cf495ea7ee13bf3d","statement_id":"S12086","type":"position_conflict","left_position":"o_5ba8c036645a2d43","right_ref":"o_af0b96707932162c","first_seen":"2026-12-24T15:38:47.555Z","closed_at":null,"rule_version":4}
 {"id":"d_cf563490b682c4cf","statement_id":"S3473","type":"review_pending","left_position":"o_6e2f067f8d43a018","right_ref":"o_1433d75069906a40","first_seen":"2026-12-24T01:06:21.772Z","closed_at":null,"rule_version":4}
 {"id":"d_cf5e4af86c699252","statement_id":"S18352","type":"position_conflict","left_position":"o_e9f2b7ac113621a2","right_ref":"o_4c2ea75f1a147e79","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
@@ -5575,6 +5589,7 @@
 {"id":"d_de15d5906c081f27","statement_id":"S9691","type":"position_conflict","left_position":"o_2fa6077fe1f6a0b7","right_ref":"o_4e44b41b10e485f5","first_seen":"2026-12-24T14:45:20.673Z","closed_at":null,"rule_version":4}
 {"id":"d_de1f67da22eb652e","statement_id":"S123379","type":"position_conflict","left_position":"o_20cb27080fac2aab","right_ref":"o_f2e40a2239a1a332","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_de23e4c3f625acbf","statement_id":"S123137","type":"position_conflict","left_position":"o_281a10b3e3284a67","right_ref":"o_276181b64e61e8d4","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_de24087a0f4e5471","statement_id":"S2110","type":"position_conflict","left_position":"o_06fcc586db3a6fd7","right_ref":"o_99d9e1bfbafecc34","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_de271c8257aabcc6","statement_id":"S18447","type":"position_conflict","left_position":"o_50921bf4ebe11b4c","right_ref":"o_44aa56ad8bf36044","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}
 {"id":"d_de2a917733b55485","statement_id":"S2052","type":"position_conflict","left_position":"o_daa1d326af6202e7","right_ref":"o_c1b74594078add0b","first_seen":"2026-12-24T01:06:21.772Z","closed_at":null,"rule_version":4}
 {"id":"d_de2bde5981b7e5a3","statement_id":"S121217","type":"position_conflict","left_position":"o_a5e93e75f8470beb","right_ref":"o_62f255bd621cdce1","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
@@ -6125,6 +6140,7 @@
 {"id":"d_f4c4e6e8dc963747","statement_id":"S124694","type":"position_conflict","left_position":"o_f6049cb1188206f3","right_ref":"o_5220fceb45cc085c","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
 {"id":"d_f4d020d252a317d1","statement_id":"S3039","type":"position_conflict","left_position":"o_fff0c5bd148bc7a6","right_ref":"o_573eb0ec1166bf14","first_seen":"2026-12-24T01:06:21.772Z","closed_at":null,"rule_version":4}
 {"id":"d_f4d7626e0e7be391","statement_id":"S122769","type":"position_conflict","left_position":"o_e813ed6fdca75504","right_ref":"o_bcebe50909d795ce","first_seen":"2026-12-26T02:46:12.505Z","closed_at":null,"rule_version":4}
+{"id":"d_f4dc2d808078b785","statement_id":"S1101","type":"stale_copy","left_position":"o_daa5d0b430705919","right_ref":"o_a087dbcdd983be6b","first_seen":"2026-12-28T23:30:52.816Z","closed_at":null,"rule_version":4}
 {"id":"d_f4e326271fd197c8","statement_id":"S155169","type":"position_conflict","left_position":"o_5712528829fffe43","right_ref":"o_ba791d92187f47e1","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_f4e5938897868749","statement_id":"S155302","type":"position_conflict","left_position":"o_639d14d58aeb846d","right_ref":"o_62d58102e0e9c24b","first_seen":"2026-12-26T03:17:24.345Z","closed_at":null,"rule_version":4}
 {"id":"d_f4ebd94ef0ffc176","statement_id":"S14493","type":"position_conflict","left_position":"o_23be2dde48a254d6","right_ref":"o_a0867b31f06e9622","first_seen":"2026-12-24T15:57:50.077Z","closed_at":null,"rule_version":4}

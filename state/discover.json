@@ -458,12 +458,44 @@
     "usd": 0.06134600000000001
    },
    "submitted_at": "2026-12-28T14:34:20.264Z"
+  },
+  {
+   "id": "msgbatch_01XHfwu22BG2Ggf7ronHpQWh",
+   "key": "extra",
+   "reserved_usd": 0.10497740000000003,
+   "settled": null,
+   "submitted_at": "2026-12-28T23:31:21.464Z"
   }
  ],
  "cursors": {
-  "arxiv": "2026-12-25"
+  "arxiv": "2026-12-28"
  },
- "leads": [],
+ "leads": [
+  {
+   "abstract": "We prove Schanuel’s conjecture. If m complex numbers are linearly independent over the rationals, then among these numbers and their exponentials at least m are algebraically independent over ℚ. In particular, e, π, log π, eπ, πe are jointly algebraically independent. We also prove the four exponentials conjecture and its strong form. By a theorem of Macintyre and Wilkie, Schanuel’s conjecture implies that the first-order theory of the real exponential field is decidable. The proof treats z as an integral of du/u along a path from 1 to ez and uses arithmetic estimates for periods.",
+   "batch_id": "msgbatch_01XHfwu22BG2Ggf7ronHpQWh",
+   "comments": "Part of: Arithmetic tensor geometry, periods and transcendence",
+   "paper_id": "openai-math:a261c29253131081",
+   "problem_id": "P2201",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Schanuel’s conjecture"
+  },
+  {
+   "abstract": "Fix a prime p and normalize the p-adic logarithm by logp p = 0. Let L1, …, Ls be p-adic logarithms of nonzero algebraic numbers. We prove that if the Li are linearly independent over ℚ, then they are algebraically independent over the algebraic numbers. For an arbitrary list, the rational linear relations among the Li generate the ideal of polynomial relations over the algebraic numbers. We deduce the regulator rank formulas conjectured by Leopoldt and Gross–Kuz’min for every number field and every prime. For totally odd Artin representations over totally real fields, we also prove Gross’s formulas for the order of vanishing and the leading term at zero of the associated p-adic L-functions. We prove the p-adic four exponentials conjecture on the disc of convergence of the exponential.",
+   "batch_id": "msgbatch_01XHfwu22BG2Ggf7ronHpQWh",
+   "comments": "Part of: Arithmetic tensor geometry, periods and transcendence",
+   "paper_id": "openai-math:0f52ccb0021aff44",
+   "problem_id": "P2201",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The conjectures of Leopoldt and Gross–Kuz’min"
+  }
+ ],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
@@ -786,6 +818,7 @@
   "openai-math:0b0d10ed132cf31f P64146": "6ce8f8d4abd91a43",
   "openai-math:0e9a52fc50d4d7e5 P2177": "64f6c02e9eab8dd5",
   "openai-math:0f33c81e76f0c830 P2167": "f8326c508832e45d",
+  "openai-math:0f52ccb0021aff44 P2201": "dc18a5aefe7d3e0d",
   "openai-math:11c8a3d778f11384 P1580": "eab84d1e62c4970f",
   "openai-math:13e01b060dadbe74 P64174": "ab44cb6ae0102ecb",
   "openai-math:152659081a007206 P1582": "ed1a80d3f382cb09",
@@ -835,6 +868,7 @@
   "openai-math:9052cd3cd3db752e P64174": "bf7a12d62c0e3902",
   "openai-math:9849074553e6f1d8 P2177": "790cbb07c41cf5e6",
   "openai-math:a19a7ad5a8bce8d4 P2153": "d1604b5ae56ca95e",
+  "openai-math:a261c29253131081 P2201": "49043ef12c134641",
   "openai-math:ab0074e1cf7eb071 P30896": "cba648b4968b4d72",
   "openai-math:ab1faa6d321b2518 P90": "0d57f60e0e83a98d",
   "openai-math:b3304aff59b3d31e P2077": "00898c84062dbe97",

@@ -61,7 +61,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Home:** <https://arxiv.org>
 - **License:** CC0-1.0. Covers titles, authors and abstracts. Each paper has a license of its own, and we link to it. Checked 2026-12-24
 - **Terms:** <https://support.datacite.org/docs/datacite-data-file-use-policy>
-- **Kept here:** title, authors, posted, area, says
+- **Kept here:** title, authors, posted, area, says, abstract
 
 ## Open questions of astronomy in research papers
 
@@ -537,9 +537,9 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 - **Credit:** The Formal Conjectures Authors
 - **Home:** <https://github.com/google-deepmind/formal-conjectures>
-- **License:** Apache-2.0. Lean code is Apache-2.0. Docstrings are CC BY 4.0, some CC BY-SA 4.0, and are not stored. Checked 2026-12-23
+- **License:** Apache-2.0. Lean code is Apache-2.0. Docstrings are CC BY 4.0. Those from Wikipedia, MathOverflow, OEIS or arXiv have other licenses and are not stored. Checked 2026-12-23
 - **Terms:** <https://github.com/google-deepmind/formal-conjectures/blob/main/README.md#licensing>
-- **Kept here:** title, category, collection, file, independent, lean_name, negated, proofs, question, references, statement, subjects, variables
+- **Kept here:** title, category, collection, file, independent, lean_name, negated, proofs, question, references, statement, subjects, variables, words
 
 ## FORRT replication database
 
@@ -807,9 +807,9 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 - **Credit:** Left to Solve
 - **Home:** <https://lefttosolve.com/physics>
-- **License:** None stated. Descriptions belong to their authors and are not stored. Facts and links only. Checked 2026-12-28
+- **License:** None stated. Descriptions belong to their authors and are not stored. Statements in Lean are Apache-2.0, by the NOTICE of the repository. Otherwise facts and links only. Checked 2026-12-28
 - **Terms:** <https://lefttosolve.com/robots.txt>
-- **Kept here:** title, authors, check, references, results, status, subjects, year
+- **Kept here:** title, authors, check, lean, references, results, status, subjects, year
 
 ## Reviews of studies on animals, plants and conservation
 
