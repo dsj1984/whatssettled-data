@@ -427,119 +427,19 @@
    "id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
    "key": "extra",
    "reserved_usd": 0.3372908,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-28T11:27:11.794Z",
+    "input_tokens": 26306,
+    "output_tokens": 1132,
+    "usd": 0.06393199999999999
+   },
    "submitted_at": "2026-12-28T05:27:13.186Z"
   }
  ],
  "cursors": {
   "arxiv": "2026-12-25"
  },
- "leads": [
-  {
-   "abstract": "We prove new cases of the Auslander-Reiten conjecture under the assumption that the base ring satisfies the totally acyclic condition $(\\mathbf{tac})$. A consequence of our work is that Auslander-Reiten conjecture holds in the graded setting whenever $R$ is Gorenstein and reduced. We also give an example of a local ring $R$ which does not satisfy $(\\mathbf{tac})$ but for which the condition $\\operatorname{Ext}^{i>0}_R(M,R)=0$ implies $M$ is totally reflexive for any finitely generated $R$-module $M$.",
-   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
-   "comments": "6 pages",
-   "paper_id": "arxiv:2610.00022",
-   "problem_id": "P2045",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove new cases of the Auslander-Reiten conjecture under the assumption that the base ring satisfies the totally acyclic condition $(\\mathbf{tac})$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "On the totally acyclic condition and the Auslander-Reiten Conjecture"
-  },
-  {
-   "abstract": "The union-closed sets conjecture asks whether every finite union-closed family containing a nonempty set has an element contained in at least half of its members. Let $c_{\\mathrm{UC}}$ denote the largest universal lower bound on this proportion. The best previously proved lower bound is due to Liu and is above $0.3823455$; his own numerical optimization suggested a stronger threshold $c_{\\mathrm L}>0.382709087918735$. The main argument of this paper is to use different protocols (suitable families of probability measures) within Liu's framework. In particular, we combine the independent protocol with Liu's Example 5 to prove the conjectured bound $c_{\\mathrm{UC}}\\ge c_{\\mathrm L}$. We then vary the parameter in Example 5 and optimize the choice of the two coefficients in the combination to obtain $c_{\\mathrm{UC}}\\ge 0.3828852549667978$. We also show that the inequality used in this proof cannot give a threshold larger than $0.3828852599667\\ldots$.",
-   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
-   "comments": "The first version of this paper was made publicly available on Zenodo on September 7, 2026. The computational supplement and ancillary material are available at https://doi.org/10.5281/zenodo.22727713",
-   "paper_id": "arxiv:2610.02295",
-   "problem_id": "P2369",
-   "reading": {
-    "conditional": false,
-    "quote": "We then vary the parameter in Example 5 and optimize the choice of the two coefficients in the combination to obtain $c_{\\mathrm{UC}}\\ge 0.3828852549667978$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Beyond Liu's 0.382709 threshold for the union-closed sets conjecture"
-  },
-  {
-   "abstract": "Kuperberg conjectured in 1983 that every convex body $K$ in the plane is contained in a quadrilateral of area at most $\\frac{3}{\\sqrt5}\\,|K|$, the extremal bodies being the affine-regular pentagons. On the basis of numerical experiments we propose a stronger conjecture of a purely polygonal nature: every convex polygon $P$ is contained in a quadrilateral of area at most $\\frac{3}{\\sqrt5}\\,|P|$ whose sides are parallel to sides or diagonals of $P$. This \\emph{chord conjecture} implies the inequality conjectured by Kuperberg. For pentagons it is a theorem of Hong, Ismailescu, Kwak and Park, of which we give a short proof by area identities. We also show that the classical bound $\\sqrt2$ remains valid for quadrilaterals with sides parallel to chords; the proof is similar to Ismailescu's proof of this bound, but it starts from an inscribed quadrilateral of maximal area instead of a circumscribed quadrilateral of minimal area. We close with a discussion of the difficulties in reaching the constant $\\frac{3}{\\sqrt5}$.",
-   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
-   "comments": "",
-   "paper_id": "arxiv:2610.08168",
-   "problem_id": "P1331",
-   "reading": {
-    "conditional": false,
-    "quote": "We also show that the classical bound $\\sqrt2$ remains valid for quadrilaterals with sides parallel to chords",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A note on Kuperberg's quadrilateral conjecture"
-  },
-  {
-   "abstract": "Let $\\mathcal{K}_n$ be the simplex of nonnegative $n \\times n$ matrices whose entries sum to $n$. For $A$ in $\\mathcal{K}_n$, with row sums $r_1,\\ldots,r_n$ and column sums $c_1,\\ldots,c_n$, define $Φ(A)=\\prod_{i=1}^n r_i+\\prod_{j=1}^n c_j-\\mathrm{per}(A)$. Dittert conjectured that $Φ$ is uniquely maximized by the uniform matrix $U_n=J_n/n$, with maximum $2-n!/n^n$. We prove the conjecture for every $n \\geq 2$. Hwang's theorem already determines every positive maximizer, so the essential problem is to exclude maximizers on the boundary of $\\mathcal{K}_n$. A reduction of Cheon and Wanless supplies two zero entries in distinct rows and columns. In order four, we classify all admissible support strata and exclude them by exact Karush-Kuhn-Tucker identities together with a Bernstein-form positivity certificate. For all $n \\geq 5$, an attained-stratum averaging argument compresses a hypothetical boundary maximizer to a seven-parameter matrix with one multiplicity $m=n-2$. A symbolic odd-variable expansion, a cofactor identity at the two missing entries, and uniform coefficient inequalities then contradict the one-sided multiplier conditions. This argument is uniform in $m$ and uses no finite enumeration. We also give independent spectral proofs in dimensions 7 through 13 and prescribed-zero proofs in dimensions 14 and 15. Every dimension-dependent calculation is certified over the rationals and recorded explicitly in the appendices.",
-   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
-   "comments": "",
-   "paper_id": "arxiv:2610.10545",
-   "problem_id": "P1267",
-   "reading": {
-    "conditional": false,
-    "quote": "Dittert conjectured that $Φ$ is uniquely maximized by the uniform matrix $U_n=J_n/n$, with maximum $2-n!/n^n$. We prove the conjecture for every $n \\geq 2$.",
-    "statement_ids": [
-     "S3671"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A Proof of the Dittert Conjecture via Boundary Rigidity"
-  },
-  {
-   "abstract": "Jin, Milojević, Tomon and Zhang established a powerful recursive estimate relating the positive eigenvalues of a graph whose least eigenvalue is small in absolute value. We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem. Recent results of Janzer, Tomon and Yip allow us to directly transfer least eigenvalue estimates to the corresponding surplus estimates. Using these tools, we fully resolve a conjecture of Räty, Sudakov and Tomon. We show that, for an $n$-vertex graph $G$ with least eigenvalue $λ_n$ and surplus $\\operatorname{sp}(G)$, if $G$ is $ε$-far from all disjoint unions of cliques, then $|λ_n|\\geq Ω_ε(n^{1/4})$ and $\\operatorname{sp}(G)\\geq Ω_ε(n^{5/4})$. Furthermore, we show that when $G$ is $n^{-o(1)}$-far from all disjoint unions of cliques, we have $|λ_n|\\geq n^{1/4 - o(1)}$ and $\\operatorname{sp}(G)\\geq n^{5/4 - o(1)}$. Finally, we show that the surplus of a $K_t$-free graph with $m$ edges is at least $m^{0.614 - o(1)}$ as $m$ tends to infinity.",
-   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
-   "comments": "42 pages; v2: Correction to the proof of Proposition 1.11 and other minor corrections",
-   "paper_id": "arxiv:2610.01657",
-   "problem_id": "P510",
-   "reading": {
-    "conditional": false,
-    "quote": "We establish a refinement of this result, yielding improved estimates across spectral graph theory and discrepancy theory, and for Chowla's cosine problem.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Lower bounds for the magnitude of the minimum eigenvalue of graphs with applications to MaxCut and Chowla's cosine problem"
-  },
-  {
-   "abstract": "We obtain improved Fourier restriction and Kakeya maximal estimates in $\\mathbb R^4$. More precisely, by proving the two-ends incidence estimates $\\mathbf{TE}\\left(\\frac{269}{89},\\frac{179}{89},\\frac{493}{534}\\right)$ and $\\mathbf{TE}(3.06\\ldots,3.06\\ldots,0.94\\ldots)$, we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$. The implications to the known lower-bounds for the Hausdorff dimension of Kakeya sets in $\\mathbb{R}^4$ and the Bochner--Riesz conjecture are also studied.",
-   "batch_id": "msgbatch_01Vc3Q3sSNmwZMq3grQmsLva",
-   "comments": "34 pages. v2: The result stated in Lemma 1 was wrongly deduced from the literature. The author thanks Xiangyu Wang for pointing out this issue. This version presents its correct statement and deduces its proof with addition of auxiliar results. Further inconsistencies were also solved. The new argument leads to weaker results but they are nonetheless considered as improvements",
-   "paper_id": "arxiv:2610.06181",
-   "problem_id": "P2244",
-   "reading": {
-    "conditional": false,
-    "quote": "we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Refinements on the Restriction and Kakeya problems range in $\\mathbb{R}^4$"
-  }
- ],
+ "leads": [],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
