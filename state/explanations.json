@@ -2921,6 +2921,84 @@
     "usd": 0.015992
    },
    "submitted_at": "2026-12-28T13:01:27.791Z"
+  },
+  {
+   "id": "msgbatch_01VmfwNjwsD2nmgJGNGpP5NR",
+   "key": "extra",
+   "reserved_usd": 4.813443800000001,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-28T23:00:13.200Z",
+    "input_tokens": 154955,
+    "output_tokens": 65367,
+    "usd": 0.9635800000000001
+   },
+   "submitted_at": "2026-12-28T22:58:10.095Z"
+  },
+  {
+   "id": "msgbatch_01RUyQujUniDD64ouXnH1aSW",
+   "key": "extra",
+   "reserved_usd": 4.893493000000001,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-28T23:02:17.383Z",
+    "input_tokens": 172672,
+    "output_tokens": 42426,
+    "usd": 0.7696040000000001
+   },
+   "submitted_at": "2026-12-28T23:00:14.471Z"
+  },
+  {
+   "id": "msgbatch_017c72RvRhkNDggb7Kyc1MML",
+   "key": "extra",
+   "reserved_usd": 4.1333314,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-28T23:04:20.962Z",
+    "input_tokens": 153963,
+    "output_tokens": 37396,
+    "usd": 0.6818860000000001
+   },
+   "submitted_at": "2026-12-28T23:02:18.242Z"
+  },
+  {
+   "id": "msgbatch_01Hb8NSjgnKwFi9a9chzxMP5",
+   "key": "extra",
+   "reserved_usd": 2.9128022,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-28T23:06:25.138Z",
+    "input_tokens": 94268,
+    "output_tokens": 19368,
+    "usd": 0.38221599999999994
+   },
+   "submitted_at": "2026-12-28T23:04:22.256Z"
+  },
+  {
+   "id": "msgbatch_01Rw6oP7K71sPBpaPcK2Z2X7",
+   "key": "extra",
+   "reserved_usd": 1.3676696000000002,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-28T23:08:28.980Z",
+    "input_tokens": 49307,
+    "output_tokens": 12164,
+    "usd": 0.220254
+   },
+   "submitted_at": "2026-12-28T23:06:25.986Z"
+  },
+  {
+   "id": "msgbatch_01NXFi5BU5PwR4pak93y8YTb",
+   "key": "extra",
+   "reserved_usd": 0.774169,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-28T23:09:31.504Z",
+    "input_tokens": 24405,
+    "output_tokens": 3157,
+    "usd": 0.08038000000000001
+   },
+   "submitted_at": "2026-12-28T23:08:29.764Z"
   }
  ],
  "dropped": [
@@ -4400,6 +4478,18 @@
     "unsupported_fact: \"Programs that use random choices run quickly on real computers.\" This is stated for all programs that use random choices, which the source does not say and which is false in general, since a randomized program can be slow. The Wikipedia entry says only that \"most problems of interest in BPP have efficient probabilistic algorithms that can be run quickly on real modern machines\". Limit the claim, for example: \"Many yes/no problems have programs that use random choices and run quickly on real computers.\""
    ],
    "usd": 0.28905200000000003
+  },
+  {
+   "at": "2026-12-28T23:06:25.141Z",
+   "based_on": [
+    "S187882.v1"
+   ],
+   "problem_id": "P183618",
+   "prompt_version": "posed-118158f1",
+   "reasons": [
+    "parts S187882 has a sentence that is too long: \"Determine the smallest charge of a fixed nucleus that can hold two electrons, by proving a range that starts above 0.5 or ends below 0.9111, with the goal of fixing several digits.\""
+   ],
+   "usd": 0.156534
   }
  ],
  "items": [],
@@ -77853,6 +77943,600 @@
    ],
    "pack_sha256": "0273da6c335bbe5aa8bad0d6554f4f368c5bc28782e31a63bf9df0b2551b77c1",
    "usd": 0.129536
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "636af32cffbd109c4462ace4d04a87fa9bd3b9eeccc29b563446303cb7b7ff37",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/henon-map-topological-entropy"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2312.03907v1",
+     "sha256": "d2dacb3a890e0a67c633d296e316f7f04b2dd7afdd7288e97967ebdd9afef448",
+     "title": "arXiv: Hénon maps: a list of open problems",
+     "url": "https://arxiv.org/abs/2312.03907v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2503.11150v1",
+     "sha256": "c10550f180fac5ac36d9b2c7ab9e4f6eb1e4ab8fb6af6ed2c314a3fb0cfa9719",
+     "title": "arXiv: Robust upper estimates for topological entropy via nonlinear constrained optimization over adapted metrics",
+     "url": "https://arxiv.org/abs/2503.11150v1"
+    }
+   ],
+   "explanation_id": "P183661.en.v1",
+   "notes": [
+    "reading_level: \"It also equals the upper limit of the rates at which the map can produce new information, over all the ways of averaging along its paths.\" This compresses the variational principle (h is the supremum of the Kolmogorov–Sinai entropies over all H-invariant probability measures) into phrases that are not explained: 'produce new information' and 'all the ways of averaging along its paths'. A reader who left school at 16 could not work out what is being averaged or what information is meant. 'Upper limit' is also used elsewhere in the draft for a proven bound, which adds confusion. Drop the sentence, since the exact statement already covers this, or replace it with a plain explanation."
+   ],
+   "pack_sha256": "014a52b4b8bc645f56072325e418c5894b4007599713751841af8b57abe8815f",
+   "usd": 0.063172
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fb243d672a776bb460e45fcef130ab7a3b35bfd52f931ec96aaa8dfb660681f7",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/binarycode-a-21-10"
+    }
+   ],
+   "explanation_id": "P184050.en.v1",
+   "notes": [],
+   "pack_sha256": "3700a67f55635eebd5807a49a655723ee944465e7e609ae40ff60b3cf56c3b95",
+   "usd": 0.041438
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a0ce06ac5912f7171983b614c023f3dffa327bf4080d59408afcd836dcf07ada",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/c2-interpolant-existence-decidable"
+    }
+   ],
+   "explanation_id": "P183919.en.v1",
+   "notes": [],
+   "pack_sha256": "2701f3ed49f6a44c3de04b0f6570d6ee5cde409f48c33bc6a506104edc93444e",
+   "usd": 0.075376
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ba6c01b3e8b02d5d89b9a6ae81bbba41bbe1b90a6e3e752f92a042ed528957e8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/chem-chaos-six-terms-few-quadratic"
+    }
+   ],
+   "explanation_id": "P183809.en.v1",
+   "notes": [],
+   "pack_sha256": "facd2af4f4197712e20780029e97da453b5107bb42f58a011f72e2a53a46492d",
+   "usd": 0.06014
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "bd42329b763c680f54a6e61bb4a6a4f0b05e7c3a971c8fd3f5ffd6fbc8c10ca0",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1006.4480v3",
+     "sha256": "f908270f6930c106a4f3f664a6b9d83fa784d38f3775114be9cc025c509e57df",
+     "title": "arXiv: Ground-state properties of the spin-1/2 antiferromagnetic Heisenberg model on the triangular lattice: A variational study based on entangled-plaquette states",
+     "url": "https://arxiv.org/abs/1006.4480v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2604.01555v3",
+     "sha256": "63338c9657c0c999e7729d06947ae2e51e42944649591f957f137468a17fa257",
+     "title": "arXiv: Scalable Ground-State Certification of Quantum Spin Systems via Structured Noncommutative Polynomial Optimization",
+     "url": "https://arxiv.org/abs/2604.01555v3"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2310.05844v5",
+     "sha256": "2f8e39de7ee2f74e2f8027a18e8b2fc195c7bd3082ef813fee7bc81b5489e602",
+     "title": "arXiv: Certifying ground-state properties of quantum many-body systems",
+     "url": "https://arxiv.org/abs/2310.05844v5"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "2212.03014v3",
+     "sha256": "c0d939a09840a383e2843c705a9e7d3f143890dff2a7ed008c2a9d2c0f9473c5",
+     "title": "arXiv: Lower Bounding Ground-State Energies of Local Hamiltonians Through the Renormalization Group",
+     "url": "https://arxiv.org/abs/2212.03014v3"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "cond-mat/0608008v1",
+     "sha256": "2371db3c3a5fe9a22a9dc80c400789635840fb6fd644d83b416fd37f8ff817dd",
+     "title": "arXiv: Excitation spectra of the spin-1/2 triangular-lattice Heisenberg antiferromagnet",
+     "url": "https://arxiv.org/abs/cond-mat/0608008v1"
+    }
+   ],
+   "explanation_id": "P183696.en.v1",
+   "notes": [],
+   "pack_sha256": "a46caecdbfbc0ed47fd8340fbddec194e1594a577673384d9eacc9da686d3f5d",
+   "usd": 0.11155200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ae78181877cafd85f170655adec908a39a0296852c94a485b49ca726d0ad0561",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/one-cell-foam-body-centred-cubic-optimal"
+    }
+   ],
+   "explanation_id": "P184067.en.v1",
+   "notes": [],
+   "pack_sha256": "70d9a3768fa80296626183e57644aedcca4ca9255be3373c938d14936cbb8305",
+   "usd": 0.096414
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "388d73a3468e95faad75dfbe112e69a9b3a1a2af92a398637022fc395c98c228",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/three-qubit-magic-purity-threshold"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2512.16777v2",
+     "sha256": "a4b3aca817de9e93691716c459ca46673a29bd2c47799ce4cc880ee0621d48da",
+     "title": "arXiv: Triangle Criterion: a mixed-state magic criterion with applications in distillation and detection",
+     "url": "https://arxiv.org/abs/2512.16777v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2609.03944v3",
+     "sha256": "dde304f170159affca8dcc49e5fe95b0bcb9ee5605cc5596270b9be524820550",
+     "title": "arXiv: On the geometry, typicality, and detectability of quantum magic",
+     "url": "https://arxiv.org/abs/2609.03944v3"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2602.22336v2",
+     "sha256": "184ce69ba6e49130f9aed3da5cc6e6e268a94df41d97774e4c924a121a895feb",
+     "title": "arXiv: Basis-independent stabilizerness and maximally noisy magic states",
+     "url": "https://arxiv.org/abs/2602.22336v2"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "1807.10296v3",
+     "sha256": "e9c36171901a9af95c83891d6871cccd67009cdf877f165f48db2a358ebccf0a",
+     "title": "arXiv: Robustness of Magic and Symmetries of the Stabiliser Polytope",
+     "url": "https://arxiv.org/abs/1807.10296v3"
+    }
+   ],
+   "explanation_id": "P183712.en.v1",
+   "notes": [],
+   "pack_sha256": "09db08c99ee00ab881d3d201b331f0af46dc5a766f41d927cc12686af26cef03",
+   "usd": 0.13886800000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4b9989c506821e4feb9f20588b02ab97446c1a551cc75b485169f53b036d4f52",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/quantum-zhang-yeung-inequality-von-neumann-entropy"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2612.03820v1",
+     "sha256": "34d6990ae20dc65b41eb00360d2788e54ba74af5592ddb03d599818e9e971857",
+     "title": "arXiv: Which Classical Entropy Inequalities Hold for Quantum States? A Five-Party Counterexample and the Pure Gaussian Cone",
+     "url": "https://arxiv.org/abs/2612.03820v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2612.06097v1",
+     "sha256": "fd61d49626cb35659acbc3012f091f7a4d22bd8961bfd5410242fde14a2b272c",
+     "title": "arXiv: Quantum entropies violate classical entropy inequalities without entanglement",
+     "url": "https://arxiv.org/abs/2612.06097v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "1107.0624v1",
+     "sha256": "1a50b5e048e033aa89e349bd845385db0eec75bed2232e2f5278f53dea1796aa",
+     "title": "arXiv: Infinitely many constrained inequalities for the von Neumann entropy",
+     "url": "https://arxiv.org/abs/1107.0624v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "1507.05650v2",
+     "sha256": "e387b3e02d9a6b7b73e78d656befd7587a955a4c45c92731aa837454ded9fdd2",
+     "title": "arXiv: Holographic entropy inequalities and gapped phases of matter",
+     "url": "https://arxiv.org/abs/1507.05650v2"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "quant-ph/0406162v1",
+     "sha256": "cf9fb4b016f2c0939c86c19ec857072362ad916e36fb068307c3204b0ead81c9",
+     "title": "arXiv: A new inequality for the von Neumann entropy",
+     "url": "https://arxiv.org/abs/quant-ph/0406162v1"
+    }
+   ],
+   "explanation_id": "P183679.en.v1",
+   "notes": [],
+   "pack_sha256": "dad588004c5ad23f7fec50345c5a951bf730ae9fce4b06aa1c02904fa93d7e07",
+   "usd": 0.113254
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a3ab60e7a864b5d5ecff6591136a9d9c5e8d15eb0b6b7acbd708cfbf6aa3226b",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-mms-universal-constant"
+    }
+   ],
+   "explanation_id": "P184030.en.v1",
+   "notes": [],
+   "pack_sha256": "a0ea49b8623bd3ecfda0dcd65a05067e72fb28ddb8cc9affac4aa80eaa3686c7",
+   "usd": 0.074554
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "46eb4c246c47a977f6496cfe89846e62857356b3a4e41b49aeb095f00b5d9bfa",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/planar-xy-model-bkt-temperature"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2110.09465v2",
+     "sha256": "58773ab91d2343484720616194e074039004689378e0785c913b11eef0ccadb7",
+     "title": "arXiv: An elementary proof of phase transition in the planar XY model",
+     "url": "https://arxiv.org/abs/2110.09465v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2301.06905v3",
+     "sha256": "1f43606319418414beed7152a2cd43ae682c434c061c6ca1d6d9d5e005dbe9df",
+     "title": "arXiv: Bijecting the BKT transition",
+     "url": "https://arxiv.org/abs/2301.06905v3"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2605.28473v1",
+     "sha256": "dbc929d707948432119590bcb6f31307304a4f6e1231b289f5a64d24180e8431",
+     "title": "arXiv: The BKT transition and surface tension differentiability",
+     "url": "https://arxiv.org/abs/2605.28473v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "cond-mat/0502556v2",
+     "sha256": "2f2ee40e55db3568a5660a1829928a780ad37d0e13de25f12b7fd88c6646afa7",
+     "title": "arXiv: The two dimensional XY model at the transition temperature: A high precision Monte Carlo study",
+     "url": "https://arxiv.org/abs/cond-mat/0502556v2"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "2004.06314v2",
+     "sha256": "83666548c96e120c29301539486563c95cdabb0dc2cc749160f4a6cd72a6fe0e",
+     "title": "arXiv: Critical analysis of two-dimensional classical XY model",
+     "url": "https://arxiv.org/abs/2004.06314v2"
+    }
+   ],
+   "explanation_id": "P183697.en.v1",
+   "notes": [],
+   "pack_sha256": "7ba87c8baaf06ed49513091eb53aa4789a9ef46208d3a89b79b4dc8e1ea57a78",
+   "usd": 0.11161800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "520d3c9ebc6fd4109097ba9b72e7aac9aa90bb1a5fe509ef85622d7c372a3651",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-tree-edit-distance-quadratic"
+    }
+   ],
+   "explanation_id": "P183996.en.v1",
+   "notes": [],
+   "pack_sha256": "35300a381424785bdf85699b9e2064f6d3a3da4ae7bed673c645f6046a21125e",
+   "usd": 0.103892
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0b8963ab636304e1e14ac23b3684da82088f6ede9c9ff1957441709183d7ac9e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/cdcl-no-restarts-vs-resolution"
+    }
+   ],
+   "explanation_id": "P183887.en.v1",
+   "notes": [],
+   "pack_sha256": "9ba9b03256a44e3b6f59f556a36a082422c5b3c5377fabc9eb49ce5765099766",
+   "usd": 0.13924000000000003
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "510075dc610d7c216b2def386a191bedaa16a01f53a3f933f59f943aede6e0cf",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/sortnet-size-17"
+    }
+   ],
+   "explanation_id": "P183758.en.v1",
+   "notes": [],
+   "pack_sha256": "8ca9709cd71cdfb39ce3baafe8d0d02468dd531c50dabe6ffc39a08fdc3332ba",
+   "usd": 0.085156
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d321a1be86be68935a45c822de97ec0ed998804d0e43f2ed9927f5acbe5740b1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/mix-not-indexed"
+    }
+   ],
+   "explanation_id": "P184247.en.v1",
+   "notes": [],
+   "pack_sha256": "e8de578d96b94056e2ac8fdb7b252d1e085a0af5ef80769ebb4fad95f592444e",
+   "usd": 0.13025199999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9e6e715237733c63d0590913fbe8c61f4f39d5f1349083d742c6e5dbde86450c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/intermediate-vpl-l12-ac0"
+    }
+   ],
+   "explanation_id": "P184175.en.v1",
+   "notes": [],
+   "pack_sha256": "60536e4c73e81be9f5fdc50e6d53af24fa1dd18b66fcde2c0bacac8485b8e4f5",
+   "usd": 0.14
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2ea91d8da2952b73fd9730f25ecfcf9171d7200699bdcde05875e4f3e9869d60",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/biology/p/leslie-holling-iii-limit-cycles"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1806.04401v1",
+     "sha256": "e5d8799198475532b413fb3fdd649d3e52c1238b0603dc31104daa6836ae3bf0",
+     "title": "arXiv: Four limit cycles in a predator-prey system of Leslie type with generalized Holling type III functional response",
+     "url": "https://arxiv.org/abs/1806.04401v1"
+    }
+   ],
+   "explanation_id": "P183669.en.v1",
+   "notes": [],
+   "pack_sha256": "18674711115f536a94eba9facb0521ee3c08f9bf27890f1958ba7ad80e96c837",
+   "usd": 0.10916000000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8983bbece293cb9ddf6787fd6a1241d7227dac58b7c91c5ac6f8504e499b1a41",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/sync-eulerian-half-square"
+    }
+   ],
+   "explanation_id": "P184041.en.v1",
+   "notes": [],
+   "pack_sha256": "857fd9865ccd62d3fbe465b0ecf0e9a156faef6bebee585040eb86d47fc7e403",
+   "usd": 0.113498
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b0ddddf59ede90bffe782f30e29e1b1c9137f427a23382c7e295e99f38fdbe3f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/biology/p/hp-2d-square-benchmark-100mers"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2502.20632v2",
+     "sha256": "aaf1463230ec1fbf2708d169713a04eb9eda3e90ea994f9fd1a4584fb189009d",
+     "title": "arXiv: Lattice Protein Folding with Variational Annealing",
+     "url": "https://arxiv.org/abs/2502.20632v2"
+    }
+   ],
+   "explanation_id": "P183642.en.v1",
+   "notes": [],
+   "pack_sha256": "6a2e58971fba0e94e26e1d9b742ba85708acdb3acc2507dd94b439e67f544bcc",
+   "usd": 0.195926
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5852979d5571c836e398e3b9d11c99f8e0911f43c3b668accef565d389eccb2f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/tfdw-atom-existence-masses-interval"
+    }
+   ],
+   "explanation_id": "P183853.en.v1",
+   "notes": [],
+   "pack_sha256": "8de9aa0bc2c9ca64614902da75cdf110c574d93104467f4f114113a298a8c307",
+   "usd": 0.155744
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d321119d72da7aa1bfe8a1e55af08402f1d99e7f39cd06ffaca9fc699f1c1aa4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/srs-random-45"
+    }
+   ],
+   "explanation_id": "P183912.en.v1",
+   "notes": [],
+   "pack_sha256": "bcc341ffb0866ca63d5bbd03d72dffc571c5d5e6a161f82c1d08712a9a294d18",
+   "usd": 0.123746
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5e03ee4f8716185e7ce1e738b85d3cc605609adab69ddadff7349a58438aacf7",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/mostar-index-odd-value-infinitely-often"
+    }
+   ],
+   "explanation_id": "P184036.en.v1",
+   "notes": [],
+   "pack_sha256": "44db19c834d7e8288fdee31ed4adb334b33751f22fccba493dae080c58b2a0be",
+   "usd": 0.143626
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "600fcd5e34d1fa5c1567f27f8f76efa687dea84216799638b014ff182b8b3571",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-polygrid-steinitz"
+    }
+   ],
+   "explanation_id": "P184127.en.v1",
+   "notes": [],
+   "pack_sha256": "93bcac29a238e287adc20a78662d0fe6312d77aa1ed0554222575da7b5af8eaf",
+   "usd": 0.179078
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "147a8e2421f7e3f607c8d3a0dcd5d9d3935eedc8bbc8f1ff167c9d7fcd692366",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/helium-hartree-fock-ground-state-unique"
+    }
+   ],
+   "explanation_id": "P183745.en.v1",
+   "notes": [],
+   "pack_sha256": "60375f689b63a32c1c6ec0283ad5ad7a621f42d1cdd3a78ebf114a1752905e9e",
+   "usd": 0.220984
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e7a5be7ee9c5eaadd0868d5ef11423ceba7470b487f80617f2e30c1f68ae77ee",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-s3-recog-poly"
+    }
+   ],
+   "explanation_id": "P183991.en.v1",
+   "notes": [],
+   "pack_sha256": "e0042d012a8b1ff2fe7d302c2db46cdacbb05e656eb8d92060dfc9b634f25bec",
+   "usd": 0.214698
   }
  ]
 }
