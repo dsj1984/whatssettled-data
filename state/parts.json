@@ -1,0 +1,93 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_01LP8idkUzvpNbPwdUwzVKki",
+   "key": "extra",
+   "reserved_usd": 2.4387088,
+   "round": "parts",
+   "settled": {
+    "at": "2026-12-28T18:57:44.788Z",
+    "input_tokens": 145496,
+    "output_tokens": 6641,
+    "usd": 0.35740199999999994
+   },
+   "submitted_at": "2026-12-28T18:55:42.961Z"
+  },
+  {
+   "id": "msgbatch_013xvVG2qthqExWrARmpmLEf",
+   "key": "extra",
+   "reserved_usd": 2.4064303999999996,
+   "round": "parts",
+   "settled": {
+    "at": "2026-12-28T18:59:46.928Z",
+    "input_tokens": 138783,
+    "output_tokens": 4773,
+    "usd": 0.32529600000000003
+   },
+   "submitted_at": "2026-12-28T18:57:45.234Z"
+  },
+  {
+   "id": "msgbatch_01QtVAqyMtESoQX2QjvBi7eP",
+   "key": "extra",
+   "reserved_usd": 0.4774374,
+   "round": "parts",
+   "settled": {
+    "at": "2026-12-28T19:01:49.061Z",
+    "input_tokens": 29768,
+    "output_tokens": 754,
+    "usd": 0.067076
+   },
+   "submitted_at": "2026-12-28T18:59:47.300Z"
+  },
+  {
+   "id": "msgbatch_01HQH73osQWBxqU1xZbNM3cc",
+   "key": "extra",
+   "reserved_usd": 0.4652472,
+   "round": "parts",
+   "settled": {
+    "at": "2026-12-28T19:03:51.040Z",
+    "input_tokens": 26495,
+    "output_tokens": 433,
+    "usd": 0.05732
+   },
+   "submitted_at": "2026-12-28T19:01:49.311Z"
+  },
+  {
+   "id": "msgbatch_01KymHTPdKiE2J5o1btD8Rid",
+   "key": "extra",
+   "reserved_usd": 0.0837672,
+   "round": "parts",
+   "settled": {
+    "at": "2026-12-28T19:05:53.150Z",
+    "input_tokens": 7242,
+    "output_tokens": 75,
+    "usd": 0.015234
+   },
+   "submitted_at": "2026-12-28T19:03:51.243Z"
+  },
+  {
+   "id": "msgbatch_01Lca3Mar8H9Utn8rsCnT39r",
+   "key": "extra",
+   "reserved_usd": 0.08168160000000001,
+   "round": "parts",
+   "settled": {
+    "at": "2026-12-28T19:07:54.974Z",
+    "input_tokens": 6650,
+    "output_tokens": 558,
+    "usd": 0.01888
+   },
+   "submitted_at": "2026-12-28T19:05:53.336Z"
+  }
+ ],
+ "dropped": [
+  {
+   "based_on": "S2268.v1",
+   "prompt_version": "part-7ac2041b",
+   "reasons": [
+    "wrong_claim: The sentence says the product of the counts has limsup 3x/2, but a limsup as x grows cannot depend on x, and the product itself is unbounded. The statement says the ratio of the product to x has limsup 3/2; fix by writing, for example, \"For some two endless lists whose sums make every large number, the product of their counts up to x, divided by x, has limsup 3/2, yet the product equals x+1 infinitely often.\""
+   ],
+   "statement_id": "S2268"
+  }
+ ],
+ "items": []
+}
