@@ -3843,6 +3843,78 @@
     "usd": 0.09648799999999999
    },
    "submitted_at": "2026-12-29T12:39:07.286Z"
+  },
+  {
+   "id": "msgbatch_012YF4uy94dRPWiYqfZMmmKg",
+   "reserved_usd": 20.500623000000004,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T13:44:35.030Z",
+    "input_tokens": 599838,
+    "output_tokens": 232346,
+    "usd": 3.523136000000001
+   },
+   "submitted_at": "2026-12-29T13:42:30.476Z"
+  },
+  {
+   "id": "msgbatch_01Gfy5E6J79zG9rH4V7Ex2V2",
+   "reserved_usd": 20.658094600000002,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T13:46:41.487Z",
+    "input_tokens": 592070,
+    "output_tokens": 135287,
+    "usd": 2.53701
+   },
+   "submitted_at": "2026-12-29T13:44:37.042Z"
+  },
+  {
+   "id": "msgbatch_01GKiEeHoEvAtEaxj6pPAxhD",
+   "reserved_usd": 16.2928436,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T13:49:48.368Z",
+    "input_tokens": 580509,
+    "output_tokens": 178392,
+    "usd": 2.944938
+   },
+   "submitted_at": "2026-12-29T13:46:43.271Z"
+  },
+  {
+   "id": "msgbatch_017kEp3w29wt7ApFX9vqPN4T",
+   "reserved_usd": 15.129120600000007,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T13:51:53.698Z",
+    "input_tokens": 456055,
+    "output_tokens": 99722,
+    "usd": 1.9093300000000004
+   },
+   "submitted_at": "2026-12-29T13:49:50.217Z"
+  },
+  {
+   "id": "msgbatch_01QPzRp5AYr2XVNan4SciHR5",
+   "reserved_usd": 8.4208894,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T13:53:58.781Z",
+    "input_tokens": 295058,
+    "output_tokens": 96287,
+    "usd": 1.5529859999999998
+   },
+   "submitted_at": "2026-12-29T13:51:55.311Z"
+  },
+  {
+   "id": "msgbatch_01XaC4TTMMw3QgwkEyaEpxqx",
+   "reserved_usd": 5.1771148,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T13:56:04.180Z",
+    "input_tokens": 133194,
+    "output_tokens": 29116,
+    "usd": 0.557548
+   },
+   "submitted_at": "2026-12-29T13:54:00.488Z"
   }
  ],
  "dropped": [
@@ -6809,6 +6881,315 @@
     "unclear_question: \"If a rule stretches and turns arrows, can comparing directions show how much it stretches the ones it doesn't turn?\" A reader without training must go over this twice. The line first says the rule turns arrows, then asks about 'the ones it doesn't turn', without saying that only some arrows keep their direction. 'Comparing directions' does not say what is compared. In the pack, a value (the Rayleigh quotient) is computed for each direction, and the eigenvalues are found from the highest and lowest of these values. Say first that a rule turns most arrows but only stretches a few special ones, then ask whether the amounts of stretch for those few can be found just by searching for highs and lows of a score over all directions."
    ],
    "usd": 0.273228
+  },
+  {
+   "at": "2026-12-29T13:37:26.453Z",
+   "based_on": [
+    "S268.v1"
+   ],
+   "problem_id": "P92",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "There is nothing to read that says what it states."
+   ],
+   "usd": 0
+  },
+  {
+   "at": "2026-12-29T13:42:03.262Z",
+   "based_on": [
+    "S27962.v1"
+   ],
+   "problem_id": "P23797",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "There is nothing to read that says what it states."
+   ],
+   "usd": 0
+  },
+  {
+   "at": "2026-12-29T13:42:07.672Z",
+   "based_on": [
+    "S28018.v1"
+   ],
+   "problem_id": "P23853",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "There is nothing to read that says what it states."
+   ],
+   "usd": 0
+  },
+  {
+   "at": "2026-12-29T13:51:53.708Z",
+   "based_on": [
+    "S28226.v1"
+   ],
+   "problem_id": "P24061",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "why_it_matters[0] says something about status: \"Nobody has\"."
+   ],
+   "usd": 0.14462999999999998
+  },
+  {
+   "at": "2026-12-29T13:51:53.722Z",
+   "based_on": [
+    "S33798.v1"
+   ],
+   "problem_id": "P29633",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "exact_statement[1] says something about status: \"open problems\".",
+    "exact_statement[1] says something about status: \"not yet\".",
+    "exact_statement[1] says something about status: \"not yet\".",
+    "exact_statement[2] says something about status: \"open questions\".",
+    "one_line says something about status: \"open questions\".",
+    "what_is_asked[2] says something about status: \"open questions\".",
+    "why_it_matters[1] says something about status: \"open questions\".",
+    "real_world[1] says something about status: \"open questions\".",
+    "terms \"Open question\" says something about status: \"Open question\"."
+   ],
+   "usd": 0.152958
+  },
+  {
+   "at": "2026-12-29T13:51:53.732Z",
+   "based_on": [
+    "S35160.v1"
+   ],
+   "problem_id": "P30995",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "exact_statement[0] says something about status: \"open problems\".",
+    "exact_statement[1] says something about status: \"open problems\".",
+    "what_is_asked[1] says something about status: \"open problems\".",
+    "what_is_asked[1] says something about status: \"nobody has\".",
+    "terms \"Open problem\" says something about status: \"Open problem\".",
+    "terms \"Open problem\" says something about status: \"nobody has\"."
+   ],
+   "usd": 0.091402
+  },
+  {
+   "at": "2026-12-29T13:53:58.813Z",
+   "based_on": [
+    "S4222.v1",
+    "S4223.v1",
+    "S4224.v1",
+    "S4225.v1",
+    "S4226.v1",
+    "S4227.v1"
+   ],
+   "problem_id": "P1434",
+   "prompt_version": "mathematics-f5d59e95",
+   "reasons": [
+    "parts S4224 has a sentence that is too long: \"If a collection holds a fixed positive share of the whole numbers 1 to x, its pair sums contain an evenly spaced run of length at least x, for large x.\"",
+    "parts S4227 has a sentence that is too long: \"For large x, some collections with a given share below one half of the whole numbers 1 to x have no evenly spaced run longer than x among their pair sums.\""
+   ],
+   "usd": 0.18938
+  },
+  {
+   "at": "2026-12-29T13:53:58.822Z",
+   "based_on": [
+    "S34210.v1"
+   ],
+   "problem_id": "P30045",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"For how many dots and colors can numbers on connecting lines make single-color patterns total one and mixed patterns zero?\" A reader without training must go over this line twice and still cannot tell what is asked. It does not say what a 'pattern' is, that patterns come from pairing up the dots along the lines, or how a pattern can 'total' something. 'Single-color patterns total one' can also be read as 'there is only one single-color pattern', whereas in the pack each of the d single-color colorings must have weight 1. Rewrite it around the gist: dots are paired up by colored, numbered lines, and the question is for how many dots and colors the numbers can be chosen so that all mixed-color results cancel out while each single-color result remains."
+   ],
+   "usd": 0.154294
+  },
+  {
+   "at": "2026-12-29T13:53:58.824Z",
+   "based_on": [
+    "S27644.v1"
+   ],
+   "problem_id": "P23479",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "wrong_statement: \"such that for every $n$ there is a continuous map $S_n : I^n \\to \\mathbb{R}^m$ for which $S_n(X_1, \\dots, X_n)$ is a sufficient statistic for $\\theta$.\" Continuity of S_n is too weak when sufficiency has its usual meaning, where the factorization holds only almost everywhere. There are continuous real-valued functions on R^n that are one-to-one off a null set (a result of J. L. Denny, from general knowledge, not the pack). Such a function is sufficient for every family of densities, so the hypothesis holds with m = 1 even for non-exponential families, and the stated theorem is false. Require S_n to be locally Lipschitz or continuously differentiable, or require the factorization f(x_1|θ)···f(x_n|θ) = g_n(S_n(x),θ)h_n(x) to hold at every point of I^n. The pack gives no regularity conditions, only that exponential families are the only families whose sufficient statistics summarize arbitrary amounts of i.i.d. data in a fixed number of values, so the chosen version also needs a source.",
+    "wrong_statement: \"For continuous measurements, the formula and the summary must also change without jumps. This rules out tricks that pack many numbers into one.\" Absence of jumps does not rule out such packing: a continuous function can encode almost every data set of n real numbers in one number. A stronger smoothness condition on the summary is needed. The condition is also limited to continuous measurements, so nothing excludes packing for counts, where a whole list of whole numbers can always be coded as one number. The claim as described therefore fails for discrete data, while the exact statement covers only continuous data. Say that the version described is for continuous measurements and that the summary must be suitably smooth.",
+    "unsupported_fact: \"For continuous measurements, the formula and the summary must also change without jumps.\" The cited Wikipedia entry has no such condition. It states the theorem only as: exponential families are the only families with sufficient statistics that can summarize arbitrary amounts of independent identically distributed data using a fixed number of values. It says nothing about continuity of the density or the statistic. Cite a source for the regularity conditions or say only that technical conditions are needed."
+   ],
+   "usd": 0.23520800000000003
+  },
+  {
+   "at": "2026-12-29T13:53:58.835Z",
+   "based_on": [
+    "S27791.v1"
+   ],
+   "problem_id": "P23626",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "terms \"Symmetric\" uses the word \"just\", which is not allowed."
+   ],
+   "usd": 0.142088
+  },
+  {
+   "at": "2026-12-29T13:56:04.180Z",
+   "based_on": [
+    "S5788.v1",
+    "S5789.v1"
+   ],
+   "problem_id": "P2153",
+   "prompt_version": "mathematics-exact-2b20ac36",
+   "reasons": [
+    "unclear_question: \"can finitely many rules describe a larger, unsimplifiable system containing them?\" \"Unsimplifiable system\" is not an everyday expression. It stands in for the technical notion of a simple group, and a reader with only school mathematics cannot tell what it would mean for a system of moves to be simplified. \"Them\" is also ambiguous, since it could refer to the computers, the moves or the rules. With the computer condition, the finite rules, the larger system and the unsimplifiable property all in one sentence, the reader has to go over it twice. Name the collection of moves first, then ask in plain words whether it always fits inside a bigger collection that finitely many rules describe and that has no simpler version except the trivial one."
+   ],
+   "usd": 0.31939799999999996
+  },
+  {
+   "at": "2026-12-29T13:56:04.182Z",
+   "based_on": [
+    "S33652.v1"
+   ],
+   "problem_id": "P29487",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"built by adding and subtracting whole basic tables?\" \"Basic tables\" is the draft's private stand-in for irreducible characters. It is not an everyday idea, and the line does not say what these tables are, so a reader without training cannot tell what is being asked. \"Whole basic tables\" is also puzzling, because the point is whole-number amounts of each table. With \"recipes for combining moves\" and \"table of result counts\" in the same sentence, the line has to be read more than once. Give the gist in plain words instead, for example: which recipes for combining the elements of a finite system give counts of results that always follow a certain whole-number pattern, whatever the system."
+   ],
+   "usd": 0.19999
+  },
+  {
+   "at": "2026-12-29T13:56:04.183Z",
+   "based_on": [
+    "S34640.v1"
+   ],
+   "problem_id": "P30475",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"If reversible moves have all their simplest actions in spaces with finitely many dimensions, must their order matter only slightly?\" A reader with no training cannot tell what it means for moves to have \"simplest actions in spaces\". \"Simplest action\" is a private stand-in for irreducible representation and is only defined further down. \"Order matter only slightly\" is also vague, since the line does not say it means the order in which moves are carried out. The line has to be read more than once and still does not give the gist. Rewrite it in everyday words, for example by saying that a collection of reversible moves can be represented in spaces, and asking whether finite dimensions for all the basic representations force the collection to be almost order-independent.",
+    "wrong_statement: \"This question also counts actions without that restriction. An answer would tell us whether the match holds in this wider setting too.\" This presents the question as Thoma's setting plus extra actions. The pack says the unitary setting is \"a different category than I am looking at, but relevant\", not a smaller part of the same one. If the question really counted all of Thoma's actions and more, finite dimensions for all of them would include all the unitary ones, and Thoma's theorem would give a yes at once. A careful reader would be misled about why the question is not settled by that theorem. In fact, an infinite-dimensional irreducible unitary representation need not be a simple module in the purely algebraic sense. Say that the question uses a different, purely algebraic notion of simplest action, and drop \"also counts\" and \"wider\"."
+   ],
+   "usd": 0.197554
+  },
+  {
+   "at": "2026-12-29T13:56:04.183Z",
+   "based_on": [
+    "S27689.v1"
+   ],
+   "problem_id": "P23524",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "wrong_statement: \"A no would mean that this guarantee fails for some space.\" The guarantee in question is that every endless list of limited rules keeps coming close to some limited rule. The draft itself says the full claim, compactness, is a stronger property than this. The theorem in the pack asserts compactness of the closed unit ball in the weak-* topology, so a 'no' would only mean that compactness fails for some normed space. The weaker guarantee about lists could still hold there. Say instead that a 'no' would mean the full property, compactness, fails for some space, or drop the sentence."
+   ],
+   "usd": 0.26083
+  },
+  {
+   "at": "2026-12-29T13:56:04.183Z",
+   "based_on": [
+    "S4181.v1",
+    "S4182.v1",
+    "S4183.v1",
+    "S4184.v1",
+    "S4185.v1",
+    "S4186.v1",
+    "S4187.v1"
+   ],
+   "problem_id": "P1423",
+   "prompt_version": "mathematics-f5d59e95",
+   "reasons": [
+    "unclear_question: \"If all 0-1 strings are within a few digit changes of picked ones, does allowing more changes force heavy overlap?\" The line never says what overlaps. The overlap is between the groups of strings lying within the allowed number of changes of each picked string, and this is only explained further down. \"0-1 strings\" is also specialist shorthand that a reader with only school arithmetic may not know. Such a reader must go over the line twice and still cannot tell what is being asked. Say \"lists of 0s and 1s\" and state the overlap plainly, for example that many lists end up close to several picked ones at once."
+   ],
+   "usd": 0.279832
+  },
+  {
+   "at": "2026-12-29T13:56:04.184Z",
+   "based_on": [
+    "S32512.v1"
+   ],
+   "problem_id": "P28347",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "unclear_question: \"Does a limit on what two number grids can build, when their multiplication order doesn't matter, also hold for three?\" A reader without training cannot tell what it means for number grids to 'build' something, or what kind of limit is meant. The clause about multiplication order in the middle forces a second reading. The pack's question is whether the bound proved for two commuting n-by-n matrices (the algebra they generate has dimension at most n) also holds for three. Say in plain words that grids of numbers are multiplied and added together to make new grids, and that the limit is on how many truly different grids can result, then ask whether the limit known for two grids also holds for three."
+   ],
+   "usd": 0.12661
+  },
+  {
+   "at": "2026-12-29T13:56:04.185Z",
+   "based_on": [
+    "S33759.v1"
+   ],
+   "problem_id": "P29594",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"must some move belong to at most half the self-contained collections inside it?\" \"Self-contained collections\" is a coined phrase for subgroups, and the line does not say what makes a collection self-contained (combining or undoing its moves never leads outside it). A reader without training cannot tell what is being counted and has to reread \"collection ... collections inside it\". Say in everyday words that these are smaller sets of moves that are closed under combining and undoing.",
+    "wrong_statement: \"That is a prime, or a prime multiplied by itself, like 4 or 9.\" This reads as only primes and squares of primes, and both examples are squares. The pack asks about any prime power order, so 8, 16 and 27 also count. The draft's own `terms` entry (\"one or more times, such as 4, 8 or 9\") and its exact statement ($p^k$, $k \\ge 1$) are wider than this sentence. Say \"multiplied by itself one or more times, like 4, 8 or 9\"."
+   ],
+   "usd": 0.24248400000000003
+  },
+  {
+   "at": "2026-12-29T13:56:04.185Z",
+   "based_on": [
+    "S34263.v1"
+   ],
+   "problem_id": "P30098",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"Why can one object count at both level 3 and level −3, say, in a method for studying shapes?\" \"Count at level 3 and level −3\" is a specialised idea (the degree of a KO-class) that the line does not explain. A reader without training cannot tell what a level is, how it can be negative, or what it means for an object to \"count\" at one, and the inserted \"say\" forces a second reading. In the pack, one bundle represents an element in both KO^n(X) and KO^{-n}(X). Say this in plain words, for example that a method sorts labels for shapes into numbered levels and the same object gives a label at a level and at its negative.",
+    "reading_level: \"A method that uses bundles of real spaces to give a shape labels, sorted into levels numbered by whole numbers.\" \"Real spaces\" is an unexplained technical term. A lay reader will take \"real\" to mean \"actual\", while the pack means real Hilbert spaces, whose coordinates are real numbers. Say something like \"spaces whose points are located using ordinary (real) numbers\". This would also make the contrast in the Complex K-theory entry understandable."
+   ],
+   "usd": 0.202428
+  },
+  {
+   "at": "2026-12-29T13:56:04.185Z",
+   "based_on": [
+    "S34954.v1"
+   ],
+   "problem_id": "P30789",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"A collection of mathematical operations has no gaps wherever the order of doing them doesn't matter. Is the whole gap-free?\" A reader without training cannot tell what a 'gap' in a collection of operations is. Here it means a limit that the collection approaches but does not contain, and the draft explains this only further down. The phrase 'has no gaps wherever the order of doing them doesn't matter' also needs a second reading, because it does not say that it is about parts of the collection whose members can be done in either order. Say in everyday words that the collection has such parts, that each of the largest ones already contains everything its members get ever closer to, and ask whether the whole collection must do so too."
+   ],
+   "usd": 0.17781
+  },
+  {
+   "at": "2026-12-29T13:56:04.185Z",
+   "based_on": [
+    "S28073.v1"
+   ],
+   "problem_id": "P23908",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "wrong_statement: \"A number that can be multiplied by another number of the same system to give 1.\" The draft uses 'system' for the whole number field: 'Larger systems can be built from one solution of an equation', each of which 'has its own version of whole numbers'. In that system every number except 0 has a partner giving 1 (for example 2 and one half), so by this definition all nonzero numbers would be units. The pack speaks of the units in the ring of algebraic integers of K. Say that both the number and its partner must be among the system's algebraic integers (its 'whole numbers'), here and in `what_is_asked`, where units are only said to pair up 'inside one system'.",
+    "unclear_question: \"Some numbers in a system multiply with a partner to 1: how many build the rest by multiplying and dividing?\" A reader without training must go over this twice. 'A system' is not said to be a number system, 'multiply with a partner to 1' is compressed, and 'how many build the rest' does not make clear that it asks how many basic numbers of this kind are needed to produce all the others of the same kind. Say plainly that in some number systems certain numbers have a partner with which they multiply to give 1, and ask how many of them are needed to make all the others."
+   ],
+   "usd": 0.245008
+  },
+  {
+   "at": "2026-12-29T13:56:04.186Z",
+   "based_on": [
+    "S35162.v1"
+   ],
+   "problem_id": "P30997",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"Can a computer always tell whether mixing two reversible number operations, without backtracking, can ever return you to the start?\" A reader without training cannot tell what a 'reversible number operation' is, what 'backtracking' means for operations, or what 'the start' is. These ideas only become clear in the later paragraphs, and the line needs a second reading because of the nested 'whether mixing ..., without backtracking, can ever'. The line also never mentions that the objects are two given grids of whole numbers (the pack: two given elements of GL(n,Z)). Name the grids and say the rest plainly, for example by asking whether a computer can always work out if multiplying two given number grids and their inverses, in some order, can cancel out without a step being undone right away."
+   ],
+   "usd": 0.16635999999999998
+  },
+  {
+   "at": "2026-12-29T13:56:04.187Z",
+   "based_on": [
+    "S35213.v1"
+   ],
+   "problem_id": "P31048",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"Can solutions of suitable equations always copy how symmetries combine, if their number is a prime multiplied by itself repeatedly?\" A reader has to go over this line twice. \"Their number\" can refer to the solutions, the equations or the symmetries, and it is not clear what it means for solutions to \"copy how symmetries combine\". The pack asks whether every finite p-group (a finite system of elements with a combining rule, whose size is a power of a prime) arises as the group of solutions of equations of a certain kind. Say plainly that it is the collection of symmetries whose size is a power of a prime, and that the solutions should combine in the same way.",
+    "overclaim: \"An answer would change our picture of that relation.\" The pack only asks whether every finite p-group can be realized this way and notes that the abelian case works via Witt vectors. It says nothing about an answer changing how the relation between finite groups and equations is seen, and an answer could simply confirm what people expect. Delete the sentence; the next one already says what an answer would show."
+   ],
+   "usd": 0.149006
+  },
+  {
+   "at": "2026-12-29T13:56:04.188Z",
+   "based_on": [
+    "S34662.v1"
+   ],
+   "problem_id": "P30497",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"come from simplifying one in a certain well-behaved family?\" The line is hard to take in on one reading: 'one' has to be traced back to 'system of reversible moves', and 'simplifying' and 'a certain well-behaved family' do not tell a lay reader what is done or to what. It also drops any hint that only a special kind of part (an amenable normal subgroup) may be ignored. That restriction is the point of the pack's question, because without it every group is trivially a quotient of a residually finite (free) group. Say in plain words that the starting system is one that finite systems can fully tell apart, and that only a part of a restricted, mild kind may be ignored."
+   ],
+   "usd": 0.177124
   }
  ],
  "items": [],
@@ -132142,6 +132523,1988 @@
    "notes": [],
    "pack_sha256": "a2ddd6675f5643785faa8e89205bf29d6da12e3f6417e1f401645b349bbe5d54",
    "usd": 0.22996
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "4c5c687bf6d9427343eeb6afef054a59ac360457ebd310a2f97243440119a29f",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2010.01906"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2010.01906v2",
+     "sha256": "22a20ddb41c71936960b4de38631e09035d3f100f002a199242c912ace43ad85",
+     "title": "arXiv: The stack of local systems with restricted variation and geometric Langlands theory with nilpotent singular support",
+     "url": "https://arxiv.org/abs/2010.01906v2"
+    }
+   ],
+   "explanation_id": "P28008.en.v1",
+   "notes": [],
+   "pack_sha256": "10d15f4363b8585e7e99809e2b8ede31c2fc9d4e14c73de4610b9cad38183205",
+   "usd": 0.038988
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "70d7762969360af8107f1799ed33a7f78d45e06d9d66e9ffb60dbba587cd5b7a",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q657903"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393239394",
+     "sha256": "292aebe25b1149b5352c5b7054a371872eb4fc40b0d14da1366fc040031caff9",
+     "title": "Wikipedia: Waring's problem",
+     "url": "https://en.wikipedia.org/wiki/Waring's_problem"
+    }
+   ],
+   "explanation_id": "P23532.en.v1",
+   "notes": [],
+   "pack_sha256": "8cf6e89914cfeb1af82c7f73f45eee3e99535ddbca2003b486d6857bf4b81815",
+   "usd": 0.05419
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "27fe78de98b861308d189e21c1db9db563157bf6a57dd9d29d1e483814032707",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2608.26207"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391387926",
+     "sha256": "d82e4dfd16ecf118df9152a323bd7df8a5cbcd9fbfbee122c809db0a60c18dd4",
+     "title": "Wikipedia: Nuclear physics",
+     "url": "https://en.wikipedia.org/wiki/Nuclear_physics"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1388925028",
+     "sha256": "0bab08715bdc71996c5356d6cdd9f0a633d7414b2715b82bd85525cc5734f85d",
+     "title": "Wikipedia: Nuclear structure",
+     "url": "https://en.wikipedia.org/wiki/Nuclear_structure"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1388557054",
+     "sha256": "ea92571f444418a7d95b0981ad68fd668bcfba6a067569a4ce9b4800c12a64b9",
+     "title": "Wikipedia: Quark–gluon plasma",
+     "url": "https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2608.26207v1",
+     "sha256": "9c2020783a9492795c1537ac6e2955b37816920d7a5b1bcdd72cd5a5891931aa",
+     "title": "arXiv: Frontier Questions and Emerging Directions in Nuclear Science and Technology",
+     "url": "https://arxiv.org/abs/2608.26207v1"
+    }
+   ],
+   "explanation_id": "P90731.en.v1",
+   "notes": [
+    "reading_level: \"a balance between left-handed and right-handed quarks in the theory does not show up in matter\" \"Left-handed\" and \"right-handed\" quarks are technical terms and are never explained, here or in `terms`. A reader who left school at 16 cannot tell what handedness means for a particle, or what kind of \"balance\" is lost, so half of the second part of the question stays opaque. Add a plain explanation, for example that handedness describes how a particle's spin is oriented relative to its motion, and that the theory treats the two kinds alike if the small quark masses are ignored.",
+    "reading_level: \"The loss, in actual matter, of a balance between left-handed and right-handed quarks that the theory has when quark masses are ignored.\" The glossary entry should make the term understandable, but it relies on the same unexplained \"left-handed and right-handed quarks\" and packs in a further condition about ignoring quark masses. Say in plain words what handedness is, and split the definition into short sentences."
+   ],
+   "pack_sha256": "84c878fb1a2a722663cbe508b09e34a3da96625e79f68b912a27bf5d71eb49f0",
+   "usd": 0.089986
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "72335997cdcb16c13ed620ca2a9c7ae87e4c427374d6aa8bdd9a508da8db0964",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/17.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1811.09947v3",
+     "sha256": "91981ee1731f868bb6d2a79303ca849d9a7c38ad66264c151d55c8d7308359ee",
+     "title": "arXiv: On arithmetic progressions in symmetric sets in finite field model",
+     "url": "https://arxiv.org/abs/1811.09947v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2411.15133v1",
+     "sha256": "403d1dcb6fbe5b869ff7dec954c70c3b63b760459d61b61258c4882e822c455b",
+     "title": "arXiv: On Approximability of Satisfiable $k$-CSPs: VI",
+     "url": "https://arxiv.org/abs/2411.15133v1"
+    }
+   ],
+   "explanation_id": "P1400.en.v1",
+   "notes": [],
+   "pack_sha256": "96f81d77b146d824a63f1da47d3e60e03e815a1e1f8df4bab4fcb3b676d722ff",
+   "usd": 0.067958
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "4e48ff4f26c3e124d76947bc1ca25d694b838e43a8cc65860a1d1fc694baf116",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q258374"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1379334481",
+     "sha256": "b661ff93b5fa7c6483e934b4d61ca5c379ff18cd02f3eb742b3340b9de272625",
+     "title": "Wikipedia: Outer measure",
+     "url": "https://en.wikipedia.org/wiki/Outer_measure"
+    }
+   ],
+   "explanation_id": "P24178.en.v1",
+   "notes": [],
+   "pack_sha256": "b243288098b3c865c06d3c449b42007d67a16468cac14a0e99c6bf33d4876785",
+   "usd": 0.064704
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "ff1a9e4ddc8f623414c6e8d8f48746873c2718e99ceb5ef07a2c21720b13d29b",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/24.lean"
+    }
+   ],
+   "explanation_id": "P1407.en.v1",
+   "notes": [],
+   "pack_sha256": "1f895cd7204f2eb1fe4480be725ad16c7e99e50593635ae3fe46c9a1cb72505f",
+   "usd": 0.050350000000000006
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b178954617e5a42832f30aaca7e9eb3098fa6e504df9400cc5ede43c24621dd9",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/19974/minimal-volume-of-4-manifolds"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1185717241",
+     "sha256": "b5f08756537e728e8082fa475861c570d78a872b7cdb80fa626742f924eaeea3",
+     "title": "Wikipedia: Minimal volume",
+     "url": "https://en.wikipedia.org/wiki/Minimal_volume"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "math/0410215v2",
+     "sha256": "e3752b7b81944b0467db803afb097c5304a69a1b42f218a19ef029bd1d5b514c",
+     "title": "arXiv: Entropies, volumes, and Einstein metrics",
+     "url": "https://arxiv.org/abs/math/0410215v2"
+    }
+   ],
+   "explanation_id": "P30853.en.v1",
+   "notes": [],
+   "pack_sha256": "115895f282255ea49b2c3650fffc6f1ae7c8560972332800c793fbba0dd795b8",
+   "usd": 0.050570000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "f6866aaeecce29efbe840d971ca0cb6f230cf565f1389106154fa316b30dc004",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/32.lean"
+    }
+   ],
+   "explanation_id": "P1415.en.v1",
+   "notes": [],
+   "pack_sha256": "fb26c6d4fe1aaa8351198ba5b1574b77d4548fef5d4af92fdef40b248ca41b80",
+   "usd": 0.053884
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "18b78db35893eb6d8729ef6a38e1605276de8d107410050295ac658bf1e78be1",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2311.01144"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2311.01144v1",
+     "sha256": "052a995e72b0ef7a332899ce80b3b957c268db6dd5fd80325eda67da6636dba5",
+     "title": "arXiv: On Stable Rationality of Polytopes",
+     "url": "https://arxiv.org/abs/2311.01144v1"
+    }
+   ],
+   "explanation_id": "P29190.en.v1",
+   "notes": [
+    "reading_level: \"Nicaise and Ottem carried this idea over to polytopes.\" The draft defines \"stably rational\" only for solutions of equations, both here and in `terms`. It never says what it means for a polytope to be stably rational. The next paragraph then asks about a polytope that is \"not* stably rational\", which is the core of the question, so a lay reader cannot tell what property is meant. Add a plain sentence linking the two, for example that a polytope is called stably rational when a typical equation built from that shape has a stably rational set of solutions, and match this in the `terms` entry."
+   ],
+   "pack_sha256": "a9d3dbeaa2ec4c6a69d8b167447dc7cba1e649d338969e640040fc6152093464",
+   "usd": 0.043806
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1d20716de06db7cd7cd9a4c8b1c84f17655aa7857daaa2f8066ad71d39741914",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/45.lean"
+    }
+   ],
+   "explanation_id": "P1428.en.v1",
+   "notes": [],
+   "pack_sha256": "88143c1528a8ecdd7565700ba3bfca049489dd5ffbc95defe6131b3fc4344248",
+   "usd": 0.044084
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "13801146ec241b284c1310aca64085f23dcde6cc6b32e6048379cde9bda5b3b0",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/61.lean"
+    }
+   ],
+   "explanation_id": "P1444.en.v1",
+   "notes": [],
+   "pack_sha256": "bc282edc77ded9b9755fd78ac357465859fb3dbeb76d1122e4bba5a02a09c68f",
+   "usd": 0.047914
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "88136fd9ef030409e6057b554c40e8306f201c0ede0eb124f00bca69c01ad7d2",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/221181/isometric-embeddings-of-finite-subsets-of-ell-2-into-infinite-dimensional-ban"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1609.08971v2",
+     "sha256": "709edbaf1db683a97925ac762501e8d68f0ef3a6c4972711096e55c678d53c31",
+     "title": "arXiv: On embeddings of finite subsets of $\\ell_2$",
+     "url": "https://arxiv.org/abs/1609.08971v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "1704.00319v1",
+     "sha256": "a1ea1b1c98ffb8045595a68de8ef66680595f999082a74b5eb5842f298d50c34",
+     "title": "arXiv: On Embeddings of Finite Subsets of $\\ell_p$",
+     "url": "https://arxiv.org/abs/1704.00319v1"
+    }
+   ],
+   "explanation_id": "P29710.en.v1",
+   "notes": [],
+   "pack_sha256": "63e14ac0e1bebaeffacf78ec316fdb4cc600bbf46db89bffc87dfd61f4bf893e",
+   "usd": 0.046908000000000005
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d6449e196f5211ff085c36f805a0815368a262565c029c117aab02ccb43a8358",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2411.17604"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2411.17604v2",
+     "sha256": "832e6791638c90b8723cf902f130b8ddaa5a0f72f6d45ed846b8e1d9263f18bf",
+     "title": "arXiv: The period-index problem for hyperkähler manifolds",
+     "url": "https://arxiv.org/abs/2411.17604v2"
+    }
+   ],
+   "explanation_id": "P184302.en.v1",
+   "notes": [],
+   "pack_sha256": "30f2514ecf094eb81eb1c6f5ef9b49f82c56678ac5da8c95bcc6ae15bdd754f8",
+   "usd": 0.039316000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "a2e0ecfbef06a282905ccca68f6cd275d9f315122c0d92a27574f86e3862dc92",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/75.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2308.02466v2",
+     "sha256": "76e904b6341ecfd431c558c9adec2e3065cce14c69caf76302d2fcf7e75217e0",
+     "title": "arXiv: Everywhere unbalanced configurations",
+     "url": "https://arxiv.org/abs/2308.02466v2"
+    }
+   ],
+   "explanation_id": "P1457.en.v1",
+   "notes": [],
+   "pack_sha256": "35e1480ef1e3bbef79250ac89a4b1760d2bd0a36229583a353942cb055a824a4",
+   "usd": 0.045663999999999996
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "d9e5dd7220042149fbd17fd240ecaa5f9ea9d7d0f0f21c3f77445ed2a68daa1f",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/85.lean"
+    }
+   ],
+   "explanation_id": "P1463.en.v1",
+   "notes": [],
+   "pack_sha256": "c02bb50e0e54f9108821c551462a5fff3b64923bf724ae0d7c491313d6358148",
+   "usd": 0.0554
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "2fbb2ff16f2740bee97c241dcebdcf3ca40824e84d26c4beb2bf9c9c6a225de8",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/95.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1602.06208v2",
+     "sha256": "6ea73db99df89f4b5f3eb2ea3cc645133b42760784d574018b5550839c4fb4d4",
+     "title": "arXiv: Every positive integer is a sum of three palindromes",
+     "url": "https://arxiv.org/abs/1602.06208v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2402.10808v1",
+     "sha256": "e011db75438ab6e163eb3323b4906b833b2e45e6deda3807ccea94df940217ac",
+     "title": "arXiv: Most integers are not a sum of two palindromes",
+     "url": "https://arxiv.org/abs/2402.10808v1"
+    }
+   ],
+   "explanation_id": "P1472.en.v1",
+   "notes": [],
+   "pack_sha256": "ee88249ff29592883bc73f4fd4129c482ea297bd46497343d0fe7f51f2c9e9aa",
+   "usd": 0.051288
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "041c68c7051bcb5566945ecadf9b9f659f287a424595e513980cc5a8565a06d7",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/259117/the-field-of-fractions-of-the-rational-group-algebra-of-a-torsion-free-abelian-g"
+    }
+   ],
+   "explanation_id": "P31093.en.v1",
+   "notes": [],
+   "pack_sha256": "cbec45990e0155f05c586b796c5b11281f02564eb7ae9adcc5b990c059131302",
+   "usd": 0.04115
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "456643da8ae434947acb691bc579b7fe77b0a475b672eb4c4f7b8d5272554fa8",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q268031"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1370488728",
+     "sha256": "af325b2a964751f9416cbbb2ea3a063eebc335818b01d2eba0d49e8b9edeacc5",
+     "title": "Wikipedia: Abel's binomial theorem",
+     "url": "https://en.wikipedia.org/wiki/Abel's_binomial_theorem"
+    }
+   ],
+   "explanation_id": "P23719.en.v1",
+   "notes": [],
+   "pack_sha256": "fb9824b69664d3a6978c71192e284a14c377450a6f78cb8eaf431a281dbb74cd",
+   "usd": 0.04214
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "bb03c9f3921526d59de16f8dc3569e9f851330c1d8dfa673b4538b9490d77c4d",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q867839"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1358765317",
+     "sha256": "9011eae427507621dd978aab02fca2a42596ccd12d5eb1b6e3352b5ee7925f0b",
+     "title": "Wikipedia: Rosser's theorem",
+     "url": "https://en.wikipedia.org/wiki/Rosser's_theorem"
+    }
+   ],
+   "explanation_id": "P24337.en.v1",
+   "notes": [],
+   "pack_sha256": "d1a4097bd92571177a8348f90d9c625ebc7873e20809e34450ab65d6e8cdb179",
+   "usd": 0.036070000000000005
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1bb97bf28a371d27654adf4aed0aa71a8999f8ef0694e40749f042de3c52b05d",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/68950/axiom-of-choice-and-bases-of-vector-spaces-over-a-fixed-field"
+    }
+   ],
+   "explanation_id": "P31176.en.v1",
+   "notes": [],
+   "pack_sha256": "ee33ee5299ed2be0816a214ffa466fec200561d013ac6d9635c7c898d5715143",
+   "usd": 0.041946
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "413236947ff8e15c4e7585ad41749f820e5d5c0b38197d1c943b0da281c302aa",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/277969/is-sum-n-1-infty-fracnnn-rational"
+    }
+   ],
+   "explanation_id": "P30359.en.v1",
+   "notes": [],
+   "pack_sha256": "30722d8b2d371d20db1e362b0c3eb7c8c9135cb30fe1564b5787e8f3a2dc17be",
+   "usd": 0.035714
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "33f1f34ebb9d4d90f36f85d0d9844af62d7c359197134016f83acbc68f879ede",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/242286/is-the-number-sum-p-text-primep-2-known-to-be-irrational"
+    }
+   ],
+   "explanation_id": "P29510.en.v1",
+   "notes": [],
+   "pack_sha256": "274250b8124dc333bccb85e447e62be41b6092358f4ef2549c4ca582d35c4bba",
+   "usd": 0.035132
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9dc5f653d1b0a44844db1d4181ebc751dc14a5866e31ced3cdcb1772e04a2eb6",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/302928/straight-line-drawing-of-regular-polyhedra"
+    }
+   ],
+   "explanation_id": "P30782.en.v1",
+   "notes": [],
+   "pack_sha256": "0729203fe211dea86e4fc2f227b4b1f980f97f48601c78793493726f4e77ab4b",
+   "usd": 0.042940000000000006
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7d5106846c77a603c7055c4a3700f65aac8aba83786e00ae1704a5fa50f5d7fb",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/483734/chromatic-number-of-unit-distance-graph-of-mathbb-rn"
+    }
+   ],
+   "explanation_id": "P30720.en.v1",
+   "notes": [],
+   "pack_sha256": "82b98b244769f416201e6511bde27b6e2cd878e01fab5c24236650021cbda756",
+   "usd": 0.02783
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "99d6685d3c66c3647a7390dee7c65c21706a5ab9e48f57d24ed18d021c12a0c3",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1188392"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1379037548",
+     "sha256": "cfaf56f87e05c255e6a138d88b9f4420286cbf24eae46b8cea5c5c5a63f81e71",
+     "title": "Wikipedia: Zeckendorf's theorem",
+     "url": "https://en.wikipedia.org/wiki/Zeckendorf's_theorem"
+    }
+   ],
+   "explanation_id": "P24111.en.v1",
+   "notes": [],
+   "pack_sha256": "52da2bc2e56db5c60707a6ad1ddd952383c62ccd19b062c2394c7e5479ba7c21",
+   "usd": 0.095706
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7b7b3b15cbea215e1a4b4e61b0beabb90f0402c1bb338d7f55b20d5bca40e25b",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/248604/is-a276175-integer-only"
+    }
+   ],
+   "explanation_id": "P30862.en.v1",
+   "notes": [],
+   "pack_sha256": "7d719ae011e7f2ff7cb10e9827aa7f1ac502ef3b89d0929938aa84f103c7e88a",
+   "usd": 0.061906
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "fe3cbe5482894bc0b9d9bc29b6dadbd794e9f9c4fb78c4b47b3d2750eedf961a",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/535.lean"
+    }
+   ],
+   "explanation_id": "P535.en.v1",
+   "notes": [],
+   "pack_sha256": "af0dc9a0adc76d42a26907f2b8fc208e5a4d4967fc01268eae32e3ddca5a738c",
+   "usd": 0.088022
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "facc93ac05c3dc1eef00883fec0a8b7e73aa9b0877099c20a76930c156ed9b9e",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/382047/are-there-high-dimensional-knots-with-non-trivial-normal-bundle"
+    }
+   ],
+   "explanation_id": "P30274.en.v1",
+   "notes": [],
+   "pack_sha256": "8adb41c2c1005b697fd3da62b6e123b2af82278ce34f3dc6671a643d4263570a",
+   "usd": 0.071548
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f7265df2651c24add2a7a531133006b46156ddb10b6a1fef7e96e117552b9938",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1739994"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1292299051",
+     "sha256": "8c9a55eda0aec1c4c80d99d087519d6f6a189dcb5a741dd7b94b125fdfa68924",
+     "title": "Wikipedia: Brauer–Suzuki theorem",
+     "url": "https://en.wikipedia.org/wiki/Brauer%E2%80%93Suzuki_theorem"
+    }
+   ],
+   "explanation_id": "P24116.en.v1",
+   "notes": [],
+   "pack_sha256": "550f4af7faa11e838dae09e0a0e739ba069b311324b7e8a5d8758281ddbc3f1f",
+   "usd": 0.08126799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f7cc88c9fc5068a9d5f955549c0733144b8bc3a768ef33e316137a750397eaf9",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.1905.00382"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391391889",
+     "sha256": "01177eb095e287cffc15138c08bfe9706073358687cd3415c7c9573b50893638",
+     "title": "Wikipedia: Higgs boson",
+     "url": "https://en.wikipedia.org/wiki/Higgs_boson"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1389869897",
+     "sha256": "677dabb099dcbefd86ea68522e608fe9937afd85a2ee8920d3722c1b37d709f1",
+     "title": "Wikipedia: Physics beyond the Standard Model",
+     "url": "https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1905.00382v2",
+     "sha256": "9cd19e7e385039540dcbfefc0e589f597dec6f34478e0181ed9fc8c36e14d963",
+     "title": "arXiv: The Higgs program and open questions in particle physics and cosmology",
+     "url": "https://arxiv.org/abs/1905.00382v2"
+    }
+   ],
+   "explanation_id": "P90740.en.v1",
+   "notes": [],
+   "pack_sha256": "e754e0dd1066d9764980f9808f8739987e3de8502ef691a605884c3117c491c2",
+   "usd": 0.147926
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ff6776c43d7b5045f035ebe6d097ebf485f47e619cdafc92df8b66921e491663",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2111.08611"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2111.08611v3",
+     "sha256": "4a3651117d6f43ee0639d357f9a10c9bb9bdbb722ae8300856b18180f43707a0",
+     "title": "arXiv: Stochastic Extragradient: General Analysis and Improved Rates",
+     "url": "https://arxiv.org/abs/2111.08611v3"
+    }
+   ],
+   "explanation_id": "P27629.en.v1",
+   "notes": [
+    "reading_level: \"The total has a helpful property called monotonicity, but some single pieces may lack it.\" The technical term \"monotonicity\" is named but never explained, either here or in `terms`. \"A helpful property\" does not tell the reader what it is, yet this part of the question (monotone finite-sum problems with possibly non-monotone terms) depends on it. Add a short plain explanation, for example that moving from one point to another never makes the problem's pushes turn against that move, so the steps are not driven away from a solution, or add an entry in `terms`."
+   ],
+   "pack_sha256": "6c3bce08f67d8e566e9ecb7d3d0b769f7f0c839dd5b1295bbea8fa2046f2680f",
+   "usd": 0.076816
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "02a4c52e6de207106e6f442ce8bbe0fa3ee194a7ec466c8fd4eaa5c2c2eb18d8",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/1804.02424"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1804.02424v1",
+     "sha256": "f5dedd32b1a56a9d1926c2c3923224b9b3a436c061977e83a3dd42884c81d28d",
+     "title": "arXiv: On topological invariants of algebraic threefolds with ($\\mathbb Q$-factorial) singularities",
+     "url": "https://arxiv.org/abs/1804.02424v1"
+    }
+   ],
+   "explanation_id": "P27387.en.v1",
+   "notes": [],
+   "pack_sha256": "7f9fc617e473b5cae785dadc4e3d9316cd6cf840f856fc03368805a68da8d5ab",
+   "usd": 0.09033999999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "7c618907cc801b76d580a697a4f2abf09f11b518e4ee9bff8f5f2ea0cc7324d1",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q425432"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1385620270",
+     "sha256": "8cf885fed80ddc88595329e0a91d4d0f19d292b0a3ee5bc5a6472e2dec7c8c4e",
+     "title": "Wikipedia: Laurent series",
+     "url": "https://en.wikipedia.org/wiki/Laurent_series"
+    }
+   ],
+   "explanation_id": "P23650.en.v1",
+   "notes": [],
+   "pack_sha256": "3fb7e0146ccb46cad69137ecd9e344ceb67a362f766e1773db98033282d16bc9",
+   "usd": 0.135906
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "fc14d95c5cbddb3dd78866ee401f0e143545b2af96b4b061c079d128fcb357cc",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2501.00971"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390572698",
+     "sha256": "3ff6ad29f28448821ee9b2c8e50fbc810a120b88adc806916cd0b8292df6ba40",
+     "title": "Wikipedia: Titan (moon)",
+     "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1387285062",
+     "sha256": "8fab8e19e0c8c3bed7847dae2ac727f3537013ca432ebe0d880ed892ba4965b9",
+     "title": "Wikipedia: Atmosphere of Titan",
+     "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Titan"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1384687160",
+     "sha256": "af0de9caa1d254de63cb3b4b4736c5a83c287cce3cd9ada534ebb4acd61c6604",
+     "title": "Wikipedia: Lakes and rivers of Titan",
+     "url": "https://en.wikipedia.org/wiki/Lakes_and_rivers_of_Titan"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2501.00971v2",
+     "sha256": "f99c5d5ea754e76df73fa7bd7b320c3f17cb9b540a6614637866389ca47498f5",
+     "title": "arXiv: Open Questions and Future Directions in Titan Science",
+     "url": "https://arxiv.org/abs/2501.00971v2"
+    }
+   ],
+   "explanation_id": "P81473.en.v1",
+   "notes": [],
+   "pack_sha256": "c71d7bda7d557dcfe5d7498473bc3354e906e233f010bf45f237e4c09e219aff",
+   "usd": 0.16459800000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3bf3d85195620da752442f7430b7ba760b7fdba7d013d20e29c67b1f24c2a93f",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/54568/open-map-d%e2%81%b4-%e2%86%92-s%c2%b2"
+    }
+   ],
+   "explanation_id": "P30429.en.v1",
+   "notes": [
+    "reading_level: \"A map from the three-dimensional sphere to the ordinary sphere's surface in which each point of the surface comes from a whole circle.\" \"Three-dimensional sphere\" is a technical term (S^3 in the pack) and is not explained. A lay reader will take it to mean an ordinary ball or globe, so the contrast with \"the ordinary sphere's surface\" makes no sense, and it is easily confused with the \"three-dimensional ball\" used in why_it_matters. Say what it is, for example: all points at a fixed distance from a center in a space where each position takes four numbers."
+   ],
+   "pack_sha256": "8c19d6577ede2f61364917d189784f81a5aeadb9c300633d9a6980def670d743",
+   "usd": 0.113956
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "145265e8f4dd10072c9e8c52392021ddb2e83b1cf170d39a9cf17a770891586b",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/48138/cochains-on-eilenberg-maclane-spaces"
+    }
+   ],
+   "explanation_id": "P29781.en.v1",
+   "notes": [
+    "reading_level: \"It would also show that layer zero is only the number system used at the start.\" No number system has been mentioned anywhere before this sentence, so \"the number system used at the start\" points to nothing and a lay reader cannot follow it. In the pack this is the coefficient ring k, a commutative ring in which p = 0, over which the algebras are built, and the claim is that π_0 R ≃ k. Introduce k in plain words earlier, for example when describing the recipe: the building is done over a chosen number system in which a fixed prime p counts as zero. Then refer back to it here."
+   ],
+   "pack_sha256": "9a8cbb3426ca90ab7c4e4ba2452a0f90be58ea84fd1b035d7d66dc42997963ed",
+   "usd": 0.10664
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "fbe4708a2a6649b5921f73cdfd3f9052ff937244e5ad274f59334d3cac7f01ac",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.5194/wes-1-1-2016"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392790778",
+     "sha256": "4f94c603132ce7278b127e9066572ec408ee9eaedc1d1575782f38ab7bf07ee9",
+     "title": "Wikipedia: Wind power",
+     "url": "https://en.wikipedia.org/wiki/Wind_power"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393699087",
+     "sha256": "8a6245c4b14f7dc5bd30cc0aa404add074527b32da7549f15b52772278da579f",
+     "title": "Wikipedia: Wind turbine",
+     "url": "https://en.wikipedia.org/wiki/Wind_turbine"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1391458603",
+     "sha256": "0cae6f9d1eb06ce1671d8ae2328012897db157cee346c4a375ae21af8d45c33b",
+     "title": "Wikipedia: Wind farm",
+     "url": "https://en.wikipedia.org/wiki/Wind_farm"
+    }
+   ],
+   "explanation_id": "P63922.en.v1",
+   "notes": [],
+   "pack_sha256": "0b0803ae3675006ea87d9990aadbd10a8982f64fc68dffda811c3bc684f2d5c6",
+   "usd": 0.160492
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3492a49942520c1c316df12498bae16b4cad22f3bef60cdd16413ddadc35cb10",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/16.lean"
+    }
+   ],
+   "explanation_id": "P1399.en.v1",
+   "notes": [
+    "reading_level: \"some collection of at least $N^{1/3 - h(N)}$ numbers from 1 to $N$ has only automatic solutions to $x + 2y + 3z = x' + 2y' + 3z'$, where $h(N)$ shrinks to 0.\" The size is given only as a power with a fractional, varying exponent, and neither this sentence nor `terms` explains it. A reader with only school mathematics cannot tell that $N^{1/3}$ is the cube root of $N$, or that subtracting $h(N)$ makes the size slightly smaller in a way that matters less and less in the exponent. Say in words that the size is close to the cube root of $N$, with the exponent approaching 1/3 as $N$ grows, or add a `terms` entry for $N^{1/3 - h(N)}$."
+   ],
+   "pack_sha256": "69a9496bc5602ba4ec49b8276653a1806aa2f8af4dea024dfd7888c578db06ff",
+   "usd": 0.146588
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "2b3380e54b9209cb7eede8f280da76680068d474ea181dcdd6c3a076fada4ffa",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q939927"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392119337",
+     "sha256": "fa382c78adb39ae1c244cad8d4422d41432d4d3e45d1626cacfb9eb1276264c0",
+     "title": "Wikipedia: Stone–Weierstrass theorem",
+     "url": "https://en.wikipedia.org/wiki/Stone%E2%80%93Weierstrass_theorem"
+    }
+   ],
+   "explanation_id": "P24339.en.v1",
+   "notes": [],
+   "pack_sha256": "ce7e94929965aa95d09c9d3d72caee3bbd0e89d7a0f21e4f3204c8bf5312f4d9",
+   "usd": 0.136406
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "447450b2fa80a9ad28b11fb87e69d161d91d8dedc5490be48dde217106712f74",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/191889/x4y4-powerful-for-relatively-prime-x-y"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391762450",
+     "sha256": "35145163128e7bcf65821fb4836e69cf02ca9424bbf6c26c353b3f1d3a464198",
+     "title": "Wikipedia: Powerful number",
+     "url": "https://en.wikipedia.org/wiki/Powerful_number"
+    }
+   ],
+   "explanation_id": "P30337.en.v1",
+   "notes": [],
+   "pack_sha256": "44e4563ce2c8701f20c32a4593836b7d957bfe22962ae5317f6d5d037c8b4292",
+   "usd": 0.155124
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "6f48b6435630b920f939c5f001d0352829c71e47046a1cdbddf4c0db56b8e017",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/25.lean"
+    }
+   ],
+   "explanation_id": "P1408.en.v1",
+   "notes": [],
+   "pack_sha256": "fb749ac2de987078eca5a1b5f8231edf95ce86ccd0968d25deafe715acfb463c",
+   "usd": 0.12593200000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "148c9d393c4ec6ebe9d7568797c243f92ae21c8f3e1b18ca888b80178fb209d0",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/28.lean"
+    }
+   ],
+   "explanation_id": "P1411.en.v1",
+   "notes": [],
+   "pack_sha256": "5448a948098873a2868e022960e815882c22ded0597064c8398bb3448f2148a1",
+   "usd": 0.091412
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "56432c94dfe20246eeb6a78dbe0f980bb6bd3c872d81d15569126b54dbd0fa5c",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/312396/chern-character-of-a-representation"
+    }
+   ],
+   "explanation_id": "P30880.en.v1",
+   "notes": [],
+   "pack_sha256": "d9fa672705fe1c5ec0c123d826794eb71a5c61b87ee9724fbe92d3090bca6991",
+   "usd": 0.107626
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "15ee9b7ec8a1f06946e2a3a764f1c106a40ff2c77597c981e936cce55117ffdd",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/69.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1302.5777v1",
+     "sha256": "08e11022639642eba4e887eeb85b6a39e09e7bd0bd03c42168d1a60eea69b40d",
+     "title": "arXiv: On Triple Lines and Cubic Curves --- the Orchard Problem revisited",
+     "url": "https://arxiv.org/abs/1302.5777v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "1208.4714v3",
+     "sha256": "598122c559ec888cd88f928aab9fb946a399034d5ac745036df862a3fdf61f12",
+     "title": "arXiv: On sets defining few ordinary lines",
+     "url": "https://arxiv.org/abs/1208.4714v3"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2612.21250v1",
+     "sha256": "73d9ed642d9a6ba423cae12bf69e60a54140e5a8f42f2d8a60cd4831ed164cdb",
+     "title": "arXiv: Collinear triples, cubic curves, and long lines",
+     "url": "https://arxiv.org/abs/2612.21250v1"
+    }
+   ],
+   "explanation_id": "P1451.en.v1",
+   "notes": [],
+   "pack_sha256": "12295abd77998ed5e155789e64a25d0916a4b16da63dfe65377eda8d5653d570",
+   "usd": 0.123792
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e50b588ad1af064d7f682e0b4e920fdce1ecb24ee3433766bbe9dc32791face8",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1135706"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1317476066",
+     "sha256": "f508a00f2d042329d14dcfc8862d6f316d734243a6849515884d17b76a0ed8a5",
+     "title": "Wikipedia: Harnack's principle",
+     "url": "https://en.wikipedia.org/wiki/Harnack's_principle"
+    }
+   ],
+   "explanation_id": "P23904.en.v1",
+   "notes": [],
+   "pack_sha256": "d6d5dd55c921595c237f64310184dfd1550f9eba85fb82e2bf30f44b249ea7ca",
+   "usd": 0.104128
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3f4b79db8bf5894fc03509d32277d8973c23b27e00519cac930d5a6a3e7eb37d",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/9.lean"
+    }
+   ],
+   "explanation_id": "P1467.en.v1",
+   "notes": [],
+   "pack_sha256": "d1f887ddc15ee2634dab216a59350dbb739252d34261184023de1e645edc25b7",
+   "usd": 0.103724
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "deba171dd6db288e7ec2ad82faa4cb407b180f56acaf5a7045f4e1801336fb3c",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2509.19162"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2509.19162v2",
+     "sha256": "6f04c67f7005263262ebfb13ca5b597e01aba2acd0e9e8a90ce21bf14a81b8fc",
+     "title": "arXiv: CayleyPy Growth: Efficient growth computations and hundreds of new conjectures on Cayley graphs (Brief version)",
+     "url": "https://arxiv.org/abs/2509.19162v2"
+    }
+   ],
+   "explanation_id": "P28840.en.v1",
+   "notes": [],
+   "pack_sha256": "a6e7e54893e707c75e78cbf99b3bc00ac40651b948371078e20bffd4ce738a71",
+   "usd": 0.091048
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9ec394d6109012a2292b76358c5216fa300d8ca4b3c2cf18d92ae35409e229a5",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/179790/is-the-fixed-point-property-for-posets-preserved-by-products"
+    }
+   ],
+   "explanation_id": "P30849.en.v1",
+   "notes": [],
+   "pack_sha256": "859efc893d0ab6f48e01d5f28d01385db24078c0138fc97b3232cca4deae51b9",
+   "usd": 0.08859199999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "54266f8a0336d1bfb2f4d8ee146e12bd945fec3aae915e6da55998a2c5c33345",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/73428/when-is-a-compact-topological-4-manifold-a-cw-complex"
+    }
+   ],
+   "explanation_id": "P30099.en.v1",
+   "notes": [],
+   "pack_sha256": "2697e510a39ee783fb78813e508b529814c54aa0d308940a394380d020736037",
+   "usd": 0.095942
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "58a2c5d1994a1023cc7648c0e15b6e9ac2790c127da7cc87b9f049d7adb0bb7c",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/68094/ricci-flat-metric-on-n-sphere"
+    }
+   ],
+   "explanation_id": "P30928.en.v1",
+   "notes": [],
+   "pack_sha256": "f16dfda58255f9fd05ea687d027b28d671fdf50a1ded24ce51c13ae8705795e9",
+   "usd": 0.079544
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4c56f44e2bac4fbd97d5ce725492642c7c7b961f78ff6df1bbf077d59514609e",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/110147/series-for-envelope-of-triangle-area-bisectors"
+    }
+   ],
+   "explanation_id": "P29890.en.v1",
+   "notes": [],
+   "pack_sha256": "f95878d503d00453126ac6dab5fd89c9d105f3567f33d0429d663572ac13b85b",
+   "usd": 0.076782
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d7f97b7ce10b98012ea228d7b3caa48ebf360b81243e04f30442481c7dd16362",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/48407/derived-category-of-equivariant-coherent-sheaves-and-fixed-points"
+    }
+   ],
+   "explanation_id": "P30419.en.v1",
+   "notes": [],
+   "pack_sha256": "e720a03b07a79d89c71ba07d5eaccf806b221cf40f13118960d0fcc21767eeb4",
+   "usd": 0.090642
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9d91e551c3eb1a8b35798bfa371216bf096302eea5ed3d78a7d9a3ab015a87ab",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/393993/0s-in-815915283247897734345611269596115894272000000000"
+    }
+   ],
+   "explanation_id": "P29654.en.v1",
+   "notes": [],
+   "pack_sha256": "eef37f5afdb92dae374ca79f10d0c7d7e05f869bacc20979ea54d7352d6729de",
+   "usd": 0.089248
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e56e0f27fec979bec00051560207d65eece119100ff4872acadf7e223d761b22",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/162578/finite-limits-in-the-category-of-smooth-manifolds"
+    }
+   ],
+   "explanation_id": "P30451.en.v1",
+   "notes": [],
+   "pack_sha256": "fd69e86ad6239008dc3d27b0c34d231eadde8ac0ab28f6ed3d361f241af282a2",
+   "usd": 0.085716
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a7fcd6366ce24c5d8efe4ae22195da2c3bbbf8334a2a02419fc3003ba5d69e7c",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1119094"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1378942957",
+     "sha256": "ff073d61ae730d4471f6b1630743820e826b58c72a67bc8494c396cdca82dd2f",
+     "title": "Wikipedia: Paley–Wiener theorem",
+     "url": "https://en.wikipedia.org/wiki/Paley%E2%80%93Wiener_theorem"
+    }
+   ],
+   "explanation_id": "P24162.en.v1",
+   "notes": [],
+   "pack_sha256": "cfb349c6047fe356128ec4b147d946e3e53b63eee4ca08a1c73118f966bf50ca",
+   "usd": 0.13373200000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a775f78ce313ec778945357185a8b035caeaecaf998f71b7ea894a89cc05d3f4",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q4455037"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1354561730",
+     "sha256": "000b3e1124627351c76190a54df8a9b2f11bb275cef055896ababb97150e5f68",
+     "title": "Wikipedia: Hardy's theorem",
+     "url": "https://en.wikipedia.org/wiki/Hardy's_theorem"
+    }
+   ],
+   "explanation_id": "P24192.en.v1",
+   "notes": [],
+   "pack_sha256": "3c8040fbd8d45a09432e18d45ecf3e9275ee27b01713ff3d6eeccb660cf4a1f9",
+   "usd": 0.080958
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "469d5ac5c29f0708f73fc96aab868a588668b948602d0582680103b1ca469fd2",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1111.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2611.24735v1",
+     "sha256": "7c8c197d27d6c55c6f046edfd9542214f049adb21dcbb60edbb780d725ece555",
+     "title": "arXiv: A disproof of the El-Zahar--Erdős conjecture",
+     "url": "https://arxiv.org/abs/2611.24735v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2303.13449v1",
+     "sha256": "6cebd3f99870b3fbd16e452b8c7b56128cbf4c02d396eb64492e95f310e20e62",
+     "title": "arXiv: On a problem of El-Zahar and Erdoos",
+     "url": "https://arxiv.org/abs/2303.13449v1"
+    }
+   ],
+   "explanation_id": "P1111.en.v1",
+   "notes": [],
+   "pack_sha256": "6e722b249aa208b06cd6a4f4ccd04e615afee8675f2ebee3af1c50be0efc3cfd",
+   "usd": 0.11558199999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "75648f3d3be5c03228fb530049f54689ffe62ca3d94b93c670f7268821eacec4",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/203957/decidability-of-x3y3z3-c"
+    }
+   ],
+   "explanation_id": "P30340.en.v1",
+   "notes": [],
+   "pack_sha256": "3e5be882024846387340f77defe3b17697698aaf4549694b1a21f7a419a9d8e8",
+   "usd": 0.074752
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "9436accc7a9bdc98912f424b97dcb1048722c0857c51114311f2b3fffc5e5a6f",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/272.lean"
+    }
+   ],
+   "explanation_id": "P272.en.v1",
+   "notes": [],
+   "pack_sha256": "9abdbec235b88fae1632d5df7cdedf45481de687e6860216fbe3297483a343ca",
+   "usd": 0.091548
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "36b2c8a24e7a2b9544f1de48f649e696bdba92bdcf5be99d0e540bdf29a568b4",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/120415/does-every-connected-set-that-is-not-a-line-segment-cross-some-dyadic-square"
+    }
+   ],
+   "explanation_id": "P29488.en.v1",
+   "notes": [],
+   "pack_sha256": "8b5438a0bb17423f2a71f7930a791ebaf49d3a2ed19cfbf7cd8729895331326c",
+   "usd": 0.093872
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ecb85cfe2bf4498eed45cd88ffef1cbb3cbc0e71b91115a02f514a48cb1bf121",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/112524/smooth-curves-on-smooth-varieties"
+    }
+   ],
+   "explanation_id": "P29891.en.v1",
+   "notes": [],
+   "pack_sha256": "a78560269d6cafdec1f2f534453ef92ab7ebd678a77ce74a3fdc274d6928db2f",
+   "usd": 0.072794
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e28cb575f2c7c627cc181b7295b0a8ebf07b78f251302b97b8e08ee6238de1bd",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/151396/the-exponent-of-%d0%a8-of-y2-x3-px-where-p-is-a-fermat-prime"
+    }
+   ],
+   "explanation_id": "P30539.en.v1",
+   "notes": [
+    "reading_level: \"A prime number of the form $2^{2^k}+1$, such as 5, 17 or 257.\" The symbol k is never explained in this entry or anywhere else in the plain-language text, and a power inside a power is hard to follow for a reader who left school at 16. The pack says k is an integer (k ≥ 1 in the question). State that k is a whole number and show how it works, e.g. k = 1 gives 2^2+1 = 5, k = 2 gives 2^4+1 = 17, k = 3 gives 2^8+1 = 257, or say in words that the power of 2 is itself a power of 2."
+   ],
+   "pack_sha256": "da83133919f3dec45e988390cd227178a22b72dcb728f4c9d969f02a936c1405",
+   "usd": 0.18003199999999997
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d6a3cc4ea5407e1336a0eea980f266cafef6da704ce7cc3d69be8fdc5666b85e",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/93601/concerning-proofs-from-the-axiom-of-choice-that-%e2%84%9d%c2%b3-admits-surprising-geometrical"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391779608",
+     "sha256": "b91a68c4cb7835aadb02c907140fa03c42153470c8eb3ae1c2336c3ba5aada96",
+     "title": "Wikipedia: Ruled surface",
+     "url": "https://en.wikipedia.org/wiki/Ruled_surface"
+    }
+   ],
+   "explanation_id": "P30827.en.v1",
+   "notes": [],
+   "pack_sha256": "531a3a6ec18929bb8cd343f738faed8625db668b416095b4798b05b6348b98b8",
+   "usd": 0.198276
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "40d4d608b2557ed84ba316402c9fdcb5fef9ca3aad43e1e858a9baab6029eeb7",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q931001X"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393275948",
+     "sha256": "ffcc12ea3129e3200eeff93286085d340e696159237f46e94a45af088dfe0cc2",
+     "title": "Wikipedia: Inverse function theorem",
+     "url": "https://en.wikipedia.org/wiki/Inverse_function_theorem"
+    }
+   ],
+   "explanation_id": "P23615.en.v1",
+   "notes": [
+    "unclear_question: \"When can a curved rule for moving points around be treated, close up, as a plain straight one?\" A reader with no training does not know what a 'curved rule' or a 'plain straight' rule is. Rules are not curved or straight in everyday language, and the line gives no picture to help. The idea only becomes clear from the room-and-floor example further down, so the reader must go over the line twice. Say it in concrete words, for example by asking when a smooth warping or flattening of space looks, near a point and after relabelling the points, like a simple flattening that keeps some directions and drops the others."
+   ],
+   "pack_sha256": "323b8458ea5288b63d3a6df747fbabc0da8b5bc73e31b6888b8fb1ec6828b45f",
+   "usd": 0.235698
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "6434f539e43fd650b50ccf3e2a949f5e53da8660c18b2bd4677bece22ae59f6e",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/19.lean"
+    }
+   ],
+   "explanation_id": "P1402.en.v1",
+   "notes": [],
+   "pack_sha256": "8780b64500952070de5130f09f0c78cf38f5639a97ad675a1d218e6547975879",
+   "usd": 0.14518
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "a5da3e6c003cb53ff5dbe96fa280cbe3f2bd3908ea3f5843eb3c0f71d3f25b11",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/37.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "math/0404188v6",
+     "sha256": "6ac7728220fda7ba3f305d3afb7c372fcb026ad609cdbef9ba82b2de8795034b",
+     "title": "arXiv: The primes contain arbitrarily long arithmetic progressions",
+     "url": "https://arxiv.org/abs/math/0404188v6"
+    }
+   ],
+   "explanation_id": "P1419.en.v1",
+   "notes": [],
+   "pack_sha256": "ceeef029eb3ab703eb5526e40ccd6f5c8335584068817e86593e7142bb6ee0f1",
+   "usd": 0.165756
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "153a9dc77621165c3c319a595110c4059596f00f1191a5c3ceb680f391d72512",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/122221/is-there-a-discrete-monoid-m-injecting-into-its-group-completion-g-for-which-b"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "math/0202260v1",
+     "sha256": "d8c25ae597ebdd865c3e1d7c75c193d1dcc32061d2a9a8c24aeaa05c58a5705f",
+     "title": "arXiv: A counterexample to a group completion conjecture of JC Moore",
+     "url": "https://arxiv.org/abs/math/0202260v1"
+    }
+   ],
+   "explanation_id": "P30738.en.v1",
+   "notes": [
+    "unclear_question: \"Can giving every step in a system an “undo” change the shape built from it, even if no steps merge?\" A reader without training cannot tell from this line what 'the shape built from' a system of steps is, or what it means for steps to 'merge'. Both ideas are explained only further down (the classifying space, and different elements becoming equal in the group completion), so the line has to be read twice and still stays obscure. Say in everyday words that mathematicians can turn a system of combinable steps into a geometric shape, and replace 'no steps merge' with something like 'different steps all stay different'."
+   ],
+   "pack_sha256": "6457f9fa503da95ff2124f7e91982bc50ac12dec2de1bc6a029ef6a7fb829367",
+   "usd": 0.13774999999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d1d7a404bedec46c3ec22dd360fd9fb0552a1ee1d5120c9bd2ad96f96a13bb35",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/65664/peano-arithmetic-and-the-field-of-rationals"
+    }
+   ],
+   "explanation_id": "P30631.en.v1",
+   "notes": [
+    "unclear_question: \"Has anyone published proof that whole numbers and fractions can be rebuilt from each other using fewer rules than usual?\" A reader without training cannot tell what 'rebuilt from each other' means or which 'rules' are 'usual', and has to go over the line twice. It also reads as if the rebuilding of the ordinary whole numbers and fractions uses fewer rules. In the pack, the weaker rules (EFA instead of PA) are the ones the number system itself is assumed to obey, and the ordinary case is already covered by Robinson's 1949 result. Say plainly that a known link between number systems and their fractions is claimed for systems obeying the usual basic rules of arithmetic, and ask whether a proof is in print for systems that only have to obey a weaker set of rules."
+   ],
+   "pack_sha256": "b5d574238e491a58cde9c3f809b9b96a0da3be65fda3bb0448ab5a889dca2068",
+   "usd": 0.14695199999999997
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "b2edf02e538681a546faacbf3b6e2301ae79588654167619fb9b611dca919544",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/74.lean"
+    }
+   ],
+   "explanation_id": "P1456.en.v1",
+   "notes": [],
+   "pack_sha256": "645d1150cf5699200abea8dce3caef45777ae44295afe67be8616d72b04ca232",
+   "usd": 0.11983
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "51b8839d7e53fdf292ba569447a0664649c4dac24a3b99708a0bd1201fe56bf2",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/18882/f-circ-f-g-revisited"
+    }
+   ],
+   "explanation_id": "P30549.en.v1",
+   "notes": [
+    "unclear_question: \"Can two rules for changing numbers be scaled and added however you like, each result being one rule done twice?\" A reader without training must go over this line twice. It does not say what it means to 'scale' or 'add' rules, and the trailing clause 'each result being one rule done twice' hides the actual condition. It can also be read as saying that the same single rule, done twice, gives every result. The pack asks whether every combination g in the subspace has some f, which may differ for each g, with f∘f = g. Reword it so the condition is the main point, for example by asking whether there are two really different rules for turning one number into another such that every mix of them can be done as some simpler rule applied twice in a row."
+   ],
+   "pack_sha256": "fc5301dcb6adba9764210f0ad7c33c5ac7be687d1d575fc7f64f395b06b5a524",
+   "usd": 0.13914400000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1346ffcbf9340f471b29e74b60c38c1f0ae1e7ae221962db9698ed6127b669ef",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean"
+    }
+   ],
+   "explanation_id": "P1373.en.v1",
+   "notes": [
+    "reading_level: \"the exceptions form a large set, measured by dimension\" \"The exceptions\" is used here without saying what they are exceptions to. Nothing earlier in the draft introduces them, so a lay reader could take them for terms of the list. In S3877 and S3873 they are the numbers ξ whose multiples by the list fail to be dense. Say so at first use, e.g. \"the numbers whose multiples miss some stretch form a large set\".",
+    "reading_level: \"If a list of positive real numbers is unbounded and its neighboring ratios tend to 1, the numbers failing to give density have dimension zero.\" The sentence first speaks of a list of \"real numbers\" and then of \"the numbers failing to give density\", so a reader can take the second to mean members of the list. The formal set consists of the real ξ that are multiplied by the list. Say \"the numbers that, multiplied by the list, fail to give density\", as the S3877 part does with \"the multiplied numbers\". \"Unbounded\" and \"tend to 1\" are also left unexplained here; plain wording such as \"grows past every limit\" and \"get closer and closer to 1\" would help.",
+    "reading_level: \"with at most $(\\log\\log N)^2$ terms up to $N$ once $N$ is large\" The terms list explains only $\\log n$, not the nested $\\log\\log N$. A reader without mathematics after school will not know that it means the logarithm of the logarithm, or how small it is. Add a short explanation or an example, e.g. for N = 1,000,000 the logarithm is about 13.8, its logarithm is about 2.6, and the square is about 6.9."
+   ],
+   "pack_sha256": "51a8ca7d863f1355d93130f1953970076ceefd411a9e690b8ef57f632ca04420",
+   "usd": 0.269084
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fc1537018238e6144a3b52e07c680f15eb6ea32ebf44c6b7d75052f3daba8ba1",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/58793/nontrivial-tangent-bundle-that-is-diffeomorphic-to-the-trivial-bundle"
+    }
+   ],
+   "explanation_id": "P29984.en.v1",
+   "notes": [],
+   "pack_sha256": "94a874096b3b2a6a99fbd56ec82dce8a083a42e276e458689590e6dcfe5c11a9",
+   "usd": 0.117242
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "78541bf180cf0ec624e05ab7fc35fe171849cb32cac6277b1e496bc9adba41ef",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/104623/negative-einstein-manifolds"
+    }
+   ],
+   "explanation_id": "P29887.en.v1",
+   "notes": [],
+   "pack_sha256": "47e7296f05442b7b1b5c04a27185215788d7ec155cdaaae71c9ea2ae4538551b",
+   "usd": 0.128882
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d8d8044503ab32a15d5cc1eb3d2a2163df194b89b3dc4d44350aca9ca54bd4da",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2609.01367"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2609.01367v1",
+     "sha256": "2add0b146b2fa00649e361f91f2b1de0e7ba82ebf1c1e297872873128c87f17b",
+     "title": "arXiv: Common neighbour conjectures for Saxl graphs fail at every base size",
+     "url": "https://arxiv.org/abs/2609.01367v1"
+    }
+   ],
+   "explanation_id": "P28864.en.v1",
+   "notes": [],
+   "pack_sha256": "b72b1926499c2738459115bd2e086a31c5e12035d8334bf9dbc4ae8e5d0c7cf5",
+   "usd": 0.141238
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "4e662715f4bd89b2f70b2d8d5005b5cc9997aee95993156248be0e2bb1dda018",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/1807.02627"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1807.02627v1",
+     "sha256": "8b59ab071cc048773f8edd559c9aaa491ca8669f88d7ab82d6981c96fd788bd0",
+     "title": "arXiv: Regular polygraphs and the Simpson conjecture",
+     "url": "https://arxiv.org/abs/1807.02627v1"
+    }
+   ],
+   "explanation_id": "P26390.en.v1",
+   "notes": [
+    "unclear_question: \"In layered mathematical networks of arrows, can all combining rules be exact while only “do nothing” and “undo” stay loose?\" A reader without training cannot tell what this asks on a first reading. \"Layered networks of arrows\", rules being \"exact\", and “do nothing” and “undo” staying \"loose\" are used in special senses that the draft explains only further down (loose = two results are only connected by an arrow of the next level). The line should give the gist in everyday words, for example: whether structures made of steps, and steps between steps, can always be described so that joining steps obeys strict equations, while standing still and going back work only approximately."
+   ],
+   "pack_sha256": "6225bf3a5a4b9fc8f5516cddad7b72723ea12aed168d0974e67643c914d87ff0",
+   "usd": 0.129202
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "7483b00cdd6a86d1ac022d90d61fa104f567f30b073a06f26a4a5b5b36de1762",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/WeighingMatrix.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1361580637",
+     "sha256": "8a44bd9c1957b51692166da531cb2f74603a079e39938271f57e4aec06c036ea",
+     "title": "Wikipedia: Weighing matrix",
+     "url": "https://en.wikipedia.org/wiki/Weighing_matrix"
+    }
+   ],
+   "explanation_id": "P2375.en.v1",
+   "notes": [
+    "unclear_question: \"can 1s and −1s make every two rows cancel in any multiple-of-4 square grid?\" \"Cancel\" is used here in a special sense (multiply the two rows entry by entry, add the results, get 0) that is only explained further down. A reader with school arithmetic would likely take it to mean that the two rows add up to 0, which is a different question. \"Multiple-of-4 square grid\" is also unclear: it could mean the number of cells, while the statement means the number of rows (order 4m). Say in plain words that the products of matching entries add to 0, and that the number of rows is a multiple of 4."
+   ],
+   "pack_sha256": "bad547b63533aecefba2158a4cb5eca80234683e1c65bf5276277605d58c9dfa",
+   "usd": 0.305588
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "b01c692465fba3207fcc9144aeca5cacdd68a46e66c0fb643a61050378e61b19",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2302.12229"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2302.12229v1",
+     "sha256": "b234b1d38e1129addab65e19e2c7b40256a45b573765a00d2f4167f12eb1ed88",
+     "title": "arXiv: An Explicit Expansion of the Kullback-Leibler Divergence along its Fisher-Rao Gradient Flow",
+     "url": "https://arxiv.org/abs/2302.12229v1"
+    }
+   ],
+   "explanation_id": "P27081.en.v1",
+   "notes": [
+    "unclear_question: \"is the long-run speed linked to a formula for one?\" The ending has to be read twice. \"The long-run speed\" does not say what is getting faster or slower, or towards what, and \"a formula for one\" does not say one of what, or what the formula describes. In the pack, the question is whether the rate at which the combined (Wasserstein-Fisher-Rao) flow approaches its target is related to the expansion that describes how the remaining mismatch shrinks under the Fisher-Rao flow alone. Say that the speed is how fast the combined method closes in on a target pattern of chances, and that the formula describes how one of the two methods closes in on it by itself."
+   ],
+   "pack_sha256": "4cbc1ba2779db739afca56da175efdd161732313ec8e1eb45f92c394dabf8cac",
+   "usd": 0.13508599999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1c108cd43095b586778c1eaeb71286a1e39b760978f6366b06bc0c7f8a25a5dc",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/23.lean"
+    }
+   ],
+   "explanation_id": "P1406.en.v1",
+   "notes": [],
+   "pack_sha256": "cb8f981bbe487852aea58c1dd0ed4f0d11e38fdcbef8bfbd692758e0935b7305",
+   "usd": 0.115586
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9ddb413b82443f6503efa6142f8a58265ae27b2af77d116f8b5081dc765e1c1d",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/38356/what-heuristic-evidence-is-there-concerning-the-unboundedness-or-boundedness-of"
+    }
+   ],
+   "explanation_id": "P29761.en.v1",
+   "notes": [],
+   "pack_sha256": "c5f091ae0043c0c809c9734590cf58c3d3598319de54c623747b6ac4c3a4c711",
+   "usd": 0.171812
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0caffc8eaddc4e4c05bc8304d2b0875885b9aaef0a66132f55ab1cc91f4f2e90",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1317367"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1368691858",
+     "sha256": "26eb52ff60d10ef29fefee1b29a9604ec77b27877171dbd2a27b590f52e77236",
+     "title": "Wikipedia: Japanese theorem for cyclic polygons",
+     "url": "https://en.wikipedia.org/wiki/Japanese_theorem_for_cyclic_polygons"
+    }
+   ],
+   "explanation_id": "P23972.en.v1",
+   "notes": [],
+   "pack_sha256": "4a49ae29d3cb618e52dbf8c29402e86883fa9295779d4d03e8a4b3ce033aadde",
+   "usd": 0.169828
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "761bb33d45d43f3ca3a5bb53a1db00dc499646e9d806d87f5e98624293db9838",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2409.09793"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2409.09793v4",
+     "sha256": "ca69340991f00dac85b71d3653fb96a8bcbf7d9eb0906935c4af414884381fc9",
+     "title": "arXiv: On the principal minors of Fourier matrices",
+     "url": "https://arxiv.org/abs/2409.09793v4"
+    }
+   ],
+   "explanation_id": "P28822.en.v1",
+   "notes": [],
+   "pack_sha256": "c29c7ea2f31da1bdc1db5b2b279ac68481b8b274690e67fb9c39ce9a03166138",
+   "usd": 0.140962
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "850cc9aafbf5ef226e22edb30be8f385ed041ba1912d06bd298f5b37e08f4471",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/2328/when-does-the-converse-to-schurs-lemma-hold"
+    }
+   ],
+   "explanation_id": "P30351.en.v1",
+   "notes": [
+    "unclear_question: \"If every transformation of a mathematical system can be undone, except erasing it, when must it contain no smaller system?\" A reader without training must go over this twice. 'Erasing it' is an unexplained stand-in for the map that sends everything to zero, and it is unclear how erasing counts as a transformation of a system. The condition, the exception and the negative 'must it contain no smaller system' are packed into one sentence, with 'it' used twice. The pack asks when a property of a structure's self-maps (all nonzero ones are invertible) guarantees that the structure has no smaller one inside. Say that more directly, for example by asking when the reversible transformations of a mathematical structure are enough to show that it cannot be broken into something smaller, and leave the zero-map exception to the body."
+   ],
+   "pack_sha256": "71faf0d51b39d66b818140ba9d4f3897fdddae27cce7f10c0f9bc6f36ed7bf18",
+   "usd": 0.15156399999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1ec4703acf4ed6ca8f12b73c7e9ee070964a5bd78304517ed04333e83c9b710b",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/173442/base-change-for-sqrt2"
+    }
+   ],
+   "explanation_id": "P30953.en.v1",
+   "notes": [
+    "unclear_question: \"If √2's digits counted elevenths, not tenths, would the new number solve any equation built from whole numbers and powers?\" A reader without training must go over this twice. \"Digits counted elevenths, not tenths\" does not make sense until the later paragraph explains place value, and it sounds as if every digit counts elevenths, while the pack means reading the decimal digits of √2 as a base 11 expansion (elevenths, then 121sts, and so on). Say plainly that the digits of √2 (1.41421...) are kept but each place is worth eleven times less than the one before, instead of ten times less, and then ask whether the resulting number can be a solution of an equation using only whole numbers and powers of the unknown."
+   ],
+   "pack_sha256": "26375f392259cb06388695a2a560bc0934df11bcba8658e157b3db6d996b1916",
+   "usd": 0.147988
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ca87ccf5e799bb76fa4f4ab31515a79f1b7425a3c5402fb91198459372a063fd",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/273976/g-a-group-with-p-a-prime-number-and-g-2p-1-is-it-abelian"
+    }
+   ],
+   "explanation_id": "P31102.en.v1",
+   "notes": [
+    "unclear_question: \"If a system's total number of moves is on a special list, can the order of two moves ever matter?\" A reader without training cannot tell what a \"system\" with a \"total number of moves\" is, or what the \"special list\" contains, so the line does not make sense until the later paragraphs are read. The pack asks whether a group whose size is 2^p - 1, with p prime, must be abelian. Say in everyday words what the moves are (for example, actions that can be combined and undone, like turns of an object) and replace \"on a special list\" with the actual condition, for example that the number of moves is one less than 2 multiplied by itself a prime number of times."
+   ],
+   "pack_sha256": "ca34a654655283cb63ada2d01e7670c644f1a85b77c4db0ccc66a5f502267071",
+   "usd": 0.13459400000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "88f8d59c70ca1a3e63cc6d7930631c8cda219cc66ac7b7b3f612896c41936f94",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q256303"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1295012985",
+     "sha256": "751fba45501b8a1472aca3998bb9882d9aae2898553c2b48fd591938f6e4fcd1",
+     "title": "Wikipedia: Lax equivalence theorem",
+     "url": "https://en.wikipedia.org/wiki/Lax_equivalence_theorem"
+    }
+   ],
+   "explanation_id": "P23991.en.v1",
+   "notes": [],
+   "pack_sha256": "563a46f4828246b90fc96b508e0b8be358292bbaf6f84b44b8173550dcccb135",
+   "usd": 0.16504000000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ac82a649d57e4e33c1330eae23486d3c9bf4106b50443de23385b00bd25b771f",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q4736422"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1286472350",
+     "sha256": "0f3b8f96fc6f02d58f0733355c5f5acb2f911d51a0fb44e8d5037ae71bdeda39",
+     "title": "Wikipedia: Denjoy–Luzin theorem",
+     "url": "https://en.wikipedia.org/wiki/Denjoy%E2%80%93Luzin_theorem"
+    }
+   ],
+   "explanation_id": "P23733.en.v1",
+   "notes": [],
+   "pack_sha256": "326532c6518aad80d62d4f31b858d526549338d4794fc927e22cdf3bdb02c70e",
+   "usd": 0.144928
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "02931631e7af881b71adf6e362f73deda0ca7d785b730c1f37085107e8375e49",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/392387/does-the-ackermann-function-count-something"
+    }
+   ],
+   "explanation_id": "P31021.en.v1",
+   "notes": [],
+   "pack_sha256": "14bf445a63a9f6730e2d05681c882d87b9d187ab69e16b88c99756656237f92c",
+   "usd": 0.134772
   }
  ]
 }
