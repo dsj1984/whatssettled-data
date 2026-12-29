@@ -6200,6 +6200,8 @@
 {"id":"S188868","problem_id":"P184587","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188882","problem_id":"P184599","role":"variant","label":"Variant: implied","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S188896","problem_id":"P184612","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S188899","problem_id":"P184615","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S188905","problem_id":"P184621","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18933","problem_id":"P14768","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18944","problem_id":"P14779","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18966","problem_id":"P14801","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -7220,7 +7222,7 @@
 {"id":"S33808","problem_id":"P29643","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S33817","problem_id":"P29652","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S33821","problem_id":"P29656","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S33830","problem_id":"P29665","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S33830","problem_id":"P29665","role":"main","label":"The question","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S33836","problem_id":"P29671","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S33850","problem_id":"P29685","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S33851","problem_id":"P29686","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}

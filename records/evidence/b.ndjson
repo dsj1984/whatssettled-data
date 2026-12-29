@@ -566,6 +566,7 @@
 {"id":"E9225","claim_id":"C5273","kind":"paper","url":"https://arxiv.org/abs/2612.20478","version_ref":null,"external_id":null,"details_json":{},"stance":"supports"}
 {"id":"E9230","claim_id":"C5278","kind":"paper","url":"https://doi.org/10.5281/zenodo.25430846","version_ref":null,"external_id":null,"details_json":{},"stance":"supports"}
 {"id":"E9232","claim_id":"C5280","kind":"paper","url":"https://arxiv.org/abs/2607.15296","version_ref":null,"external_id":null,"details_json":{},"stance":"supports"}
+{"id":"E9241","claim_id":"C5247","kind":"checker_log","url":"https://math.mit.edu/~drew/full-bsd/","version_ref":"0364b3e06d1c3b91010358658966a9ae79491f15","external_id":null,"details_json":{"proof":"https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean"},"stance":"supports"}
 {"id":"E931","claim_id":"C746","kind":"paper","url":"https://doi.org/10.1007/s10902-011-9269-3","version_ref":null,"external_id":"10.1007/s10902-011-9269-3","details_json":{},"stance":"supports"}
 {"id":"E953","claim_id":"C757","kind":"paper","url":"https://doi.org/10.1007/s11127-008-9327-5","version_ref":null,"external_id":"10.1007/s11127-008-9327-5","details_json":{},"stance":"supports"}
 {"id":"E96","claim_id":"C64","kind":"lean_proof","url":"https://github.com/jbaelaw/erdos1219-lean/tree/00e696a9cd2bbd8cad33d2cdc90ad385058c1466","version_ref":"00e696a9cd2bbd8cad33d2cdc90ad385058c1466","external_id":"PALOMAR-2026-09-30-000003","details_json":{"entry_version":1,"theorem_names":["erdos_1219"]},"stance":"supports"}
