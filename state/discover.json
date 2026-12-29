@@ -475,36 +475,19 @@
    "id": "msgbatch_01Jo7EwsiPqEkU7oZSqnxKvy",
    "key": "extra",
    "reserved_usd": 0.05238640000000001,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-29T00:22:02.813Z",
+    "input_tokens": 2649,
+    "output_tokens": 415,
+    "usd": 0.009448
+   },
    "submitted_at": "2026-12-29T00:06:46.094Z"
   }
  ],
  "cursors": {
   "arxiv": "2026-12-28"
  },
- "leads": [
-  {
-   "abstract": "We prove Schanuel’s conjecture. If m complex numbers are linearly independent over the rationals, then among these numbers and their exponentials at least m are algebraically independent over ℚ. In particular, e, π, log π, eπ, πe are jointly algebraically independent. We also prove the four exponentials conjecture and its strong form. By a theorem of Macintyre and Wilkie, Schanuel’s conjecture implies that the first-order theory of the real exponential field is decidable. The proof treats z as an integral of du/u along a path from 1 to ez and uses arithmetic estimates for periods.",
-   "batch_id": "msgbatch_01Jo7EwsiPqEkU7oZSqnxKvy",
-   "comments": "Part of: Arithmetic tensor geometry, periods and transcendence",
-   "paper_id": "openai-math:a261c29253131081",
-   "problem_id": "P2201",
-   "reading": {
-    "conditional": false,
-    "quote": "We also prove the four exponentials conjecture and its strong form.",
-    "statement_ids": [
-     "S5952",
-     "S5953",
-     "S188573"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Schanuel’s conjecture"
-  }
- ],
+ "leads": [],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",

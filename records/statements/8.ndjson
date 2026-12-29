@@ -6282,6 +6282,9 @@
 {"id":"S188708","problem_id":"P184427","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188712","problem_id":"P184431","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188737","problem_id":"P184456","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S188743","problem_id":"P184462","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S188788","problem_id":"P184507","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S188803","problem_id":"P184522","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18887","problem_id":"P14722","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18911","problem_id":"P14746","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18959","problem_id":"P14794","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -7396,7 +7399,7 @@
 {"id":"S3424","problem_id":"P1175","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S34250","problem_id":"P30085","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34254","problem_id":"P30089","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S34258","problem_id":"P30093","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S34258","problem_id":"P30093","role":"main","label":"The question","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S34260","problem_id":"P30095","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S3432","problem_id":"P1178","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S34337","problem_id":"P30172","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}

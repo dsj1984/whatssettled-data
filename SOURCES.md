@@ -359,7 +359,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, oceans, weather, hazards and fossils
 
-- **Credit:** The authors of 160 papers, each named on its page
+- **Credit:** The authors of 161 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -391,7 +391,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of engineering, buildings and transport
 
-- **Credit:** The authors of 131 papers, each named on its page
+- **Credit:** The authors of 133 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -407,7 +407,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on farming, nature and climate
 
-- **Credit:** The authors of 111 reviews, each named on its page
+- **Credit:** The authors of 112 reviews, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. A few of the reviews are under CC BY 3.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1407,7 +1407,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on work, money, cities, media and politics
 
-- **Credit:** The authors of 336 reviews, each named on its page
+- **Credit:** The authors of 337 reviews, each named on its page
 - **Home:** <https://openalex.org>
 - **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Words in square brackets replace an abbreviation. Checked 2026-12-26
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/>
