@@ -2999,6 +2999,144 @@
     "usd": 0.08038000000000001
    },
    "submitted_at": "2026-12-28T23:08:29.764Z"
+  },
+  {
+   "id": "msgbatch_01KkRCoLQuzR2sPZN3uQpqdd",
+   "key": "extra",
+   "reserved_usd": 0.7648894,
+   "settled": {
+    "at": "2026-12-29T00:05:39.498Z",
+    "input_tokens": 26433,
+    "output_tokens": 7869,
+    "usd": 0.131556
+   },
+   "submitted_at": "2026-12-28T23:41:32.816Z"
+  },
+  {
+   "id": "msgbatch_01USjYNcKgBjcJnBoFfWnQah",
+   "key": "extra",
+   "reserved_usd": 38.23935279999998,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T00:06:41.560Z",
+    "input_tokens": 1137437,
+    "output_tokens": 460656,
+    "usd": 6.881434000000002
+   },
+   "submitted_at": "2026-12-29T00:04:36.543Z"
+  },
+  {
+   "id": "msgbatch_01Mh5J6BQo94ML4YcUBNfJbL",
+   "key": "extra",
+   "reserved_usd": 0.7728820000000001,
+   "settled": {
+    "at": "2026-12-29T00:08:47.825Z",
+    "input_tokens": 26197,
+    "output_tokens": 6284,
+    "usd": 0.115234
+   },
+   "submitted_at": "2026-12-29T00:06:43.134Z"
+  },
+  {
+   "id": "msgbatch_01TubFodCjfooUMFUMH1gTQM",
+   "key": "usual",
+   "reserved_usd": 38.752313599999994,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T00:09:50.265Z",
+    "input_tokens": 1240223,
+    "output_tokens": 282833,
+    "usd": 5.308775999999998
+   },
+   "submitted_at": "2026-12-29T00:06:44.440Z"
+  },
+  {
+   "id": "msgbatch_01NdhJCeYx7WaVa2wbNnHdz9",
+   "key": "extra",
+   "reserved_usd": 0.7872282,
+   "settled": {
+    "at": "2026-12-29T00:11:56.329Z",
+    "input_tokens": 33652,
+    "output_tokens": 8042,
+    "usd": 0.14772400000000002
+   },
+   "submitted_at": "2026-12-29T00:09:51.406Z"
+  },
+  {
+   "id": "msgbatch_011m1fbmxVwCQ8BR3LW2RyCe",
+   "key": "extra",
+   "reserved_usd": 26.894109000000007,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T00:12:58.117Z",
+    "input_tokens": 913799,
+    "output_tokens": 223120,
+    "usd": 4.0587979999999995
+   },
+   "submitted_at": "2026-12-29T00:09:52.942Z"
+  },
+  {
+   "id": "msgbatch_014QYCGgDrHBg2t7Xf5qAaNi",
+   "key": "extra",
+   "reserved_usd": 0.7734496,
+   "settled": {
+    "at": "2026-12-29T00:15:03.848Z",
+    "input_tokens": 26450,
+    "output_tokens": 4701,
+    "usd": 0.09991
+   },
+   "submitted_at": "2026-12-29T00:12:59.585Z"
+  },
+  {
+   "id": "msgbatch_01XoSXHkmHkwb98MvKoptQRZ",
+   "key": "extra",
+   "reserved_usd": 17.846193200000005,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T00:15:04.395Z",
+    "input_tokens": 570332,
+    "output_tokens": 129004,
+    "usd": 2.430704
+   },
+   "submitted_at": "2026-12-29T00:13:00.786Z"
+  },
+  {
+   "id": "msgbatch_01DFKfL5MnVv2CsyVMtR363n",
+   "key": "extra",
+   "reserved_usd": 0.2033658,
+   "settled": {
+    "at": "2026-12-29T00:17:09.746Z",
+    "input_tokens": 12119,
+    "output_tokens": 1739,
+    "usd": 0.041628
+   },
+   "submitted_at": "2026-12-29T00:15:05.661Z"
+  },
+  {
+   "id": "msgbatch_018imByCeh9kUrVgfDDdQPDA",
+   "key": "extra",
+   "reserved_usd": 8.963046400000001,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T00:17:10.301Z",
+    "input_tokens": 303097,
+    "output_tokens": 75966,
+    "usd": 1.365854
+   },
+   "submitted_at": "2026-12-29T00:15:06.588Z"
+  },
+  {
+   "id": "msgbatch_017AuyM3BcHYHBqG1CCfBU4b",
+   "key": "extra",
+   "reserved_usd": 3.4598696000000007,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T00:19:14.014Z",
+    "input_tokens": 95969,
+    "output_tokens": 16859,
+    "usd": 0.36052799999999996
+   },
+   "submitted_at": "2026-12-29T00:17:11.540Z"
   }
  ],
  "dropped": [
@@ -4490,6 +4628,297 @@
     "parts S187882 has a sentence that is too long: \"Determine the smallest charge of a fixed nucleus that can hold two electrons, by proving a range that starts above 0.5 or ends below 0.9111, with the goal of fixing several digits.\""
    ],
    "usd": 0.156534
+  },
+  {
+   "at": "2026-12-29T00:09:50.284Z",
+   "based_on": [
+    "S188081.v1"
+   ],
+   "problem_id": "P183817",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.01604
+  },
+  {
+   "at": "2026-12-29T00:09:50.293Z",
+   "based_on": [
+    "S188298.v1"
+   ],
+   "problem_id": "P184034",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.01604
+  },
+  {
+   "at": "2026-12-29T00:09:50.294Z",
+   "based_on": [
+    "S188328.v1"
+   ],
+   "problem_id": "P184064",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.01604
+  },
+  {
+   "at": "2026-12-29T00:09:50.317Z",
+   "based_on": [
+    "S188347.v1"
+   ],
+   "problem_id": "P184083",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.022588
+  },
+  {
+   "at": "2026-12-29T00:09:50.332Z",
+   "based_on": [
+    "S188029.v1"
+   ],
+   "problem_id": "P183765",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.024924
+  },
+  {
+   "at": "2026-12-29T00:09:50.339Z",
+   "based_on": [
+    "S188418.v1"
+   ],
+   "problem_id": "P184154",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.021924
+  },
+  {
+   "at": "2026-12-29T00:09:50.356Z",
+   "based_on": [
+    "S188234.v1"
+   ],
+   "problem_id": "P183970",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.016064
+  },
+  {
+   "at": "2026-12-29T00:09:50.356Z",
+   "based_on": [
+    "S188268.v1"
+   ],
+   "problem_id": "P184004",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.016016
+  },
+  {
+   "at": "2026-12-29T00:09:50.361Z",
+   "based_on": [
+    "S188367.v1"
+   ],
+   "problem_id": "P184103",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.016036
+  },
+  {
+   "at": "2026-12-29T00:09:50.377Z",
+   "based_on": [
+    "S188052.v1"
+   ],
+   "problem_id": "P183788",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "stopped with refusal"
+   ],
+   "usd": 0.016016
+  },
+  {
+   "at": "2026-12-29T00:17:09.748Z",
+   "based_on": [
+    "S1080.v1",
+    "S1081.v1"
+   ],
+   "problem_id": "P367",
+   "prompt_version": "mathematics-f5d59e95",
+   "reasons": [
+    "terms \"abc conjecture\" has a sentence that is too long: \"abc conjecture: If positive whole numbers with no shared prime satisfy x, then x is only rarely much larger than the product of the different primes dividing x, x and x.\""
+   ],
+   "usd": 0.185496
+  },
+  {
+   "at": "2026-12-29T00:17:10.304Z",
+   "based_on": [
+    "S188277.v1"
+   ],
+   "problem_id": "P184013",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"Whatever fraction below 1 sets the strength of sideways and upward slants, can two different series give the same picture?\" The line is hard to take in on one reading. It opens with an abstract clause (a fraction that 'sets the strength of' slants), and 'two different series' does not say series of what. A reader without training cannot tell that the same two slanting moves are repeated in different orders, or that the fraction is the same for both moves. Say plainly that two slanting moves, one sideways and one upward, use the same fraction below 1, and ask whether two different sequences of these moves always exist that have exactly the same effect.",
+    "wrong_statement: \"It would tell us whether the combined effect of two basic moves can ever keep a full record of the order in which they were used.\" This is wider than the question. The pack asks only about the shears A and B with the same rational l, 0 < l < 1. 'Two basic moves can ever' has no such limit, so it suggests that a yes would rule out a full record for any pair of moves or any strength. The question says nothing about l of 1 or more, irrational l or other moves. Limit the sentence to these two shears and to fractions between 0 and 1."
+   ],
+   "usd": 0.135216
+  },
+  {
+   "at": "2026-12-29T00:17:10.305Z",
+   "based_on": [
+    "S188267.v1"
+   ],
+   "problem_id": "P184003",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"does one rule based on its shape always allow them enough energy of motion?\" A reader must go over this twice and may still miss the point. A 'rule' that 'allows' particles 'enough' energy does not say what is compared with what, and it can sound as if the particles might run short of energy. The pack asks whether the lowest possible kinetic energy of particles forming a given cloud always stays below a limit computed from the cloud alone, with the same constant for any number of particles. Say that directly, for example: 'Can the least energy of motion needed to form a cloud of particles always be capped by one formula based on the cloud's shape, however many particles there are?'"
+   ],
+   "usd": 0.176674
+  },
+  {
+   "at": "2026-12-29T00:17:10.307Z",
+   "based_on": [
+    "S188408.v1"
+   ],
+   "problem_id": "P184144",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "overclaim: \"An answer would change our picture of how those two ideas fit together.\" The pack says nothing about an answer changing anyone's picture of the subject. It only states the question and one 2025 partial result. A yes or a no could equally confirm what specialists expect, so the promised effect is unsupported. Say only what the answer would settle, for example: 'An answer says whether some oracle's Omega can compute the second-level halting problem on its own.'"
+   ],
+   "usd": 0.17207199999999997
+  },
+  {
+   "at": "2026-12-29T00:17:10.311Z",
+   "based_on": [
+    "S188284.v1"
+   ],
+   "problem_id": "P184020",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "terms \"Nut graph\" has a sentence that is too long: \"Nut graph: A network whose dots can be numbered, with no zeros, so that the numbers on each dot's neighbors add up to zero, in only one way apart from scaling.\""
+   ],
+   "usd": 0.152902
+  },
+  {
+   "at": "2026-12-29T00:17:10.318Z",
+   "based_on": [
+    "S188369.v1"
+   ],
+   "problem_id": "P184105",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"is telling cases that meet strict rules from cases failing looser ones always either quick or very hard?\" A reader without training has to go over this line twice. 'Telling ... from ...' is split by a long phrase, 'telling' first reads as 'informing', and 'looser ones' has to be traced back to 'rules'. Nothing says that the strict and loose rules form a pair defining one sorting task, or that the question is about every such task. The pack asks whether every problem PCSP(A,B) is either polynomial-time solvable or NP-hard. Name the task first and then ask about all such tasks, for example: 'Some computer tasks ask whether something fits strict rules or fails even looser ones: is every such task either quick or very hard?'"
+   ],
+   "usd": 0.18006599999999998
+  },
+  {
+   "at": "2026-12-29T00:17:10.318Z",
+   "based_on": [
+    "S188475.v1"
+   ],
+   "problem_id": "P184211",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "overclaim: \"With a multiple of four atoms, the spring rule makes a difference.\" This states as fact that the rule used here behaves differently from other rules. With repulsion, that would only be true if the conjecture holds, so it hints at a yes. It also conflicts with the later sentence 'An answer would tell whether the rule used here prevents this.' The pack says only that for other elastic energies alternation can fail, with an explicit 8-site example. Say just that, for example: 'With a multiple of four atoms, alternation can fail under some other spring rules.'",
+    "unclear_question: \"do bonds always alternate\" A reader without chemistry training cannot tell what it means for bonds to 'alternate', because the line does not say what alternates. The idea is explained only further down. Say it in the line itself, for example that every second bond around the ring has the same strength."
+   ],
+   "usd": 0.190926
+  },
+  {
+   "at": "2026-12-29T00:17:10.320Z",
+   "based_on": [
+    "S188166.v1"
+   ],
+   "problem_id": "P183902",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"Can every shared network have routes nobody would save by changing, within the same fixed multiple of the lowest cost?\" The line has to be read more than once. 'Routes nobody would save by changing' is hard to parse, and 'within the same fixed multiple of the lowest cost' has no clear subject: it never says that the total cost of the routes is what is being limited, or that 'the same' means one number for all networks. It also does not say that people split the cost of the links they share. The pack asks whether there is always a stable choice of routes whose total cost is at most a fixed number of times the cheapest possible total, with one number serving every network. Say that in plainer order, for example: 'When people split the cost of shared links, is there always a choice of routes that nobody gains by leaving and whose total cost is at most some fixed number of times the cheapest, however big the network?'"
+   ],
+   "usd": 0.166898
+  },
+  {
+   "at": "2026-12-29T00:17:10.323Z",
+   "based_on": [
+    "S188472.v1"
+   ],
+   "problem_id": "P184208",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"Can every network with the same round-trip counts as a single two-loop point be turned into it by one rule?\" The phrases 'round-trip counts' and 'single two-loop point' are not everyday expressions and are only explained further down in the draft, so an untrained reader cannot picture what is compared and must reread the line. 'It' is also hard to resolve, and 'by one rule' does not say that the rule may be applied repeatedly (the pack asks for a finite chain of steps). Say in plain words that a network of dots and arrows has as many round trips of each length as one dot with two loops, and ask whether repeating one kind of step always turns the network into that dot."
+   ],
+   "usd": 0.158544
+  },
+  {
+   "at": "2026-12-29T00:19:14.015Z",
+   "based_on": [
+    "S188342.v1"
+   ],
+   "problem_id": "P184078",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"Can small and/or/not formulas do tasks that small circuits with majority votes but a fixed number of layers cannot?\" A reader with no training in the subject would not know what an \"and/or/not formula\" is, or what it means for a circuit to have \"majority votes\" and \"layers\". These ideas are only explained further down. The stacked phrase \"with majority votes but a fixed number of layers cannot\" also needs a second reading. Say the gist in everyday words, for example whether some yes-or-no tasks that can be done by combining simple logic steps one after another are out of reach for a computation limited to a fixed number of rounds, even if each step may take a majority vote and both methods must stay reasonably small."
+   ],
+   "usd": 0.163178
+  },
+  {
+   "at": "2026-12-29T00:19:14.016Z",
+   "based_on": [
+    "S188236.v1"
+   ],
+   "problem_id": "P183972",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"If computers can stretch a few coin flips to pass each lenient test sometimes, can they make them look random?\" The line is hard to follow on one reading. \"Lenient test\" is the draft's own term and is only explained further down, so a newcomer cannot tell what is tested or what \"pass each lenient test sometimes\" means. \"Them\" seems to refer to the coin flips, which are already random, rather than to the longer strings made from them. Say plainly that a program stretches a few coin flips into a long string, and ask whether being able to hit at least one accepted string for every easy-to-pass check means that a program can also make long strings that look truly random to every check."
+   ],
+   "usd": 0.22336200000000003
+  },
+  {
+   "at": "2026-12-29T00:19:14.016Z",
+   "based_on": [
+    "S188119.v1"
+   ],
+   "problem_id": "P183855",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"If a row of squares can turn any pattern into any other, does every large enough number of steps work?\" The line never mentions a rule that changes the squares step by step, so a reader without training cannot tell how a 'row of squares' turns one pattern into another, what the 'steps' are, or what 'work' means. It has to be read twice and still does not give the gist. In the pack, a fixed rule updates the row, and the question is whether being able to get from any pattern to any other at some time means this is possible at every time from some point on. Say that a rule repeatedly recolors the row, and replace 'work' with what must be possible, namely getting from the one pattern to the other in exactly that many steps."
+   ],
+   "usd": 0.172294
+  },
+  {
+   "at": "2026-12-29T00:19:14.017Z",
+   "based_on": [
+    "S188231.v1"
+   ],
+   "problem_id": "P183967",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"Can swapping the beginnings of endless rows of 0s and 1s imitate every system of reversible moves with simple rules?\" The line must be read more than once. \"With simple rules\" can attach to \"imitate\", to \"moves\" or to \"system\", and the natural reading is that the moves themselves follow simple rules. In the pack the condition is on language: the sequences of moves that do not cancel out to nothing (the words not representing 1) must form a context-free language, so a simple grammar can generate them. \"Imitate\" is also vague for having an exact copy inside V. Say plainly that the simple rules produce the lists of moves that have an effect, and ask whether every such system has an exact copy among the moves that swap beginnings of rows of 0s and 1s."
+   ],
+   "usd": 0.19836800000000004
+  },
+  {
+   "at": "2026-12-29T00:19:14.017Z",
+   "based_on": [
+    "S188384.v1"
+   ],
+   "problem_id": "P184120",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"If rules reach every conclusion within limited steps, is whatever holds in all finite cases also true in infinite ones?\" The line never says what the rules act on or what a \"case\" is. A reader without training cannot tell that the rules add facts to a database, or that the \"cases\" are finite or infinite collections of facts that contain the data and obey the rules. They must reread it and still have to guess, and it can be taken as a general question about finite versus infinite numbers. Name the setting in everyday words, for example rules that add new facts to a set of stored facts, and ask whether a conclusion that holds in every finite collection fitting the data and rules must also hold in every infinite one."
+   ],
+   "usd": 0.22622600000000004
   }
  ],
  "items": [],
@@ -78537,6 +78966,3743 @@
    "notes": [],
    "pack_sha256": "e0042d012a8b1ff2fe7d302c2db46cdacbb05e656eb8d92060dfc9b634f25bec",
    "usd": 0.214698
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "96cd534d52e21a7ab2da8331a3553e42819558549349f3381db038ac26b95be4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/hartree-fock-binds-a-negative-atomic-ion"
+    }
+   ],
+   "explanation_id": "P183744.en.v1",
+   "notes": [],
+   "pack_sha256": "236702b20ba298aafadee1f4cc83d6367dc0b8f3263c2f417ad426407471dd67",
+   "usd": 0.062974
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3a123f40af5907e25360641b317723f53ac25fa6acbaa8890dd9c528011037c6",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/soltes-problem-chemical-graphs"
+    }
+   ],
+   "explanation_id": "P183756.en.v1",
+   "notes": [],
+   "pack_sha256": "e585e0e00f7e2cc9e4b724727b81c2c017a763635731cf659c101a92655a65f3",
+   "usd": 0.044316
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f960bc4cbb1ed2bc20c45b6401f617d979ed01f9e811a6f5e5f15d3716aab537",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/cwcode-23-8-6"
+    }
+   ],
+   "explanation_id": "P183923.en.v1",
+   "notes": [],
+   "pack_sha256": "6f1af48c91c8e53beb21e0f60884141f719f184bc78b3b6a58f626ec61b406be",
+   "usd": 0.037436
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ff433629f38e2f17e87767b78461d382af23d267826b5038af9fe9f5fcad4b3b",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/transmission-irregular-fullerene"
+    }
+   ],
+   "explanation_id": "P184114.en.v1",
+   "notes": [],
+   "pack_sha256": "7d59e6b92df5f0716de287837cea138ed885f9190b3cf890b22ba862b0612ca2",
+   "usd": 0.04544
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c8edb55a1535b41ad19841661274bc3fcf5fb55bc4a02597743fe6db492f5caf",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/standard-map-no-invariant-circles-above-greene-threshold"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1601.00084v1",
+     "sha256": "aa85bc35d27bbc1c2f561e608689a48e5751ebb1f311159611c54e8aaef67686",
+     "title": "arXiv: Rigorous computer assisted application of KAM theory: a modern approach",
+     "url": "https://arxiv.org/abs/1601.00084v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2610.28449v1",
+     "sha256": "07218cfb42bb2d02de76f1333f55d9e202fadf6992d47f4910e062f0b8db40d8",
+     "title": "arXiv: Real-analytic standard families and rotational invariant curves",
+     "url": "https://arxiv.org/abs/2610.28449v1"
+    }
+   ],
+   "explanation_id": "P183718.en.v1",
+   "notes": [],
+   "pack_sha256": "216b613713425bf18ad485ea4851e0e6a95daca8222e8c1582dc77c55b80aa8b",
+   "usd": 0.060712
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2f9b3b26af06ba02320b27cdae15152e0822e7ef27788ede5cf448118c22f452",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/chemical-m-curve-degree-six"
+    }
+   ],
+   "explanation_id": "P183860.en.v1",
+   "notes": [],
+   "pack_sha256": "464958d4252e95d7895457c90a2453c36446d8dc2d4dc710eea610cedd4006e9",
+   "usd": 0.057488
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "94d19c86655b0cda7a7ca1917a367b99a6a759316b9e18604d7d37fdcdd5c531",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/atoms-bind-at-most-one-extra-electron"
+    }
+   ],
+   "explanation_id": "P183915.en.v1",
+   "notes": [],
+   "pack_sha256": "61ebf125520a95015c0f6da8e2df840af663cdabd21295efa4f4864bd9079a8b",
+   "usd": 0.06178
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "213b32c9b65ea87953637db9505fdd8a3bdaab7fe042c791183c003c42415bd1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/odd-cycle-power-independence"
+    }
+   ],
+   "explanation_id": "P183945.en.v1",
+   "notes": [],
+   "pack_sha256": "1eaa201dc30c825e7f09c8bc00e374538c26ed0047e5f52cbf10cca3b2bb162e",
+   "usd": 0.05333
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1ebf785b9aeb48903f36d9ed2511f4d6cf4ee2f7905ddd8b55d4cba43b5649b9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/smooth-words-complexity"
+    }
+   ],
+   "explanation_id": "P184074.en.v1",
+   "notes": [],
+   "pack_sha256": "a873b864897f2ad4c12335c733e147105037ed6d98ef68ae115a1ec9ff9972a4",
+   "usd": 0.050117999999999996
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ab088a4716785695d3def20d6305b6d4e934974f9d9bd62d968bc4fa06004bed",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/two-rule-termination"
+    }
+   ],
+   "explanation_id": "P184085.en.v1",
+   "notes": [],
+   "pack_sha256": "8765149b7859f8fc7f4316950d00a1c3346574ff501e00bf946608070dce653e",
+   "usd": 0.043104
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "735af861c8cac6b6c7c747085f50cf7c7a91a8df27e7c89f9eaec4d29ba20c3f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/conduction-class-icc-nullity-one"
+    }
+   ],
+   "explanation_id": "P184122.en.v1",
+   "notes": [],
+   "pack_sha256": "a1c82efc5a2b74f3bbd3541100445acdf371a9c921e4e4c0137bcbbb9b369843",
+   "usd": 0.049659999999999996
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "532b9ea44a7befa612c0690681747e17d1e8d123db5200e87ed4db289287a3d0",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/unambiguous-cfg-equivalence"
+    }
+   ],
+   "explanation_id": "P184156.en.v1",
+   "notes": [
+    "reading_level: \"A class of context-free grammars for which a method of checking sameness exists.\" This does not explain the term 'deterministic grammars'. It only repeats the result already given in `why_it_matters` (equivalence is decidable for them, by Sénizergues), so a reader never learns what makes a grammar deterministic. It also reads as if the class were defined by having such a method. Say what the property is in plain words, for example that the strings can be read from left to right by a simple machine with a stack that never has to choose between two possible next steps."
+   ],
+   "pack_sha256": "cbab90ab0098cfa60ecf10adce2ddcab437b937e436f16a6b46a7d1f303f090b",
+   "usd": 0.062892
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "91023585cb1e34fec863666ad6cfab652bad425d3e3e0579aca08957ce5684d8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/frege-vs-ef"
+    }
+   ],
+   "explanation_id": "P184241.en.v1",
+   "notes": [],
+   "pack_sha256": "ea20a34f38760c942904926c3cf30d304c12df78421c63775d04e6d29cc81d3d",
+   "usd": 0.057747999999999994
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "59dc6ad382699ad08a3a001a14e6681f7e2215b2fb80a9f2076b586dae11cd0e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/two-input-perfect-ququart-advantage"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2608.05092v2",
+     "sha256": "f42170bc584001b7ac6922d1a1eb8f4331ef014f8d8af6c8cf47831d4080b11b",
+     "title": "arXiv: Perfect Games in Dimension-Bounded Communication",
+     "url": "https://arxiv.org/abs/2608.05092v2"
+    }
+   ],
+   "explanation_id": "P183619.en.v1",
+   "notes": [],
+   "pack_sha256": "296e79c13cf86cc02675fbaf83cfcfde60e08341470180ffb07cc3b76db3302d",
+   "usd": 0.059399999999999994
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fbe707eb840c835ab27f024b594fe2da1671cc3a00f80ca96d701d5fa64a1b24",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/fewest-faces-homogeneous-mono-monostatic-polyhedron"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1380981045",
+     "sha256": "9eb788ae5eea0b14709790a26308bbd02173b2876c9894621879033d3e97ac0b",
+     "title": "Wikipedia: Monostatic polytope",
+     "url": "https://en.wikipedia.org/wiki/Monostatic_polytope"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2609.07827v1",
+     "sha256": "383021130abbbcffcdf023f10ff6185edd33b3c120f141e471a714ff039dbc1d",
+     "title": "arXiv: An explicit mono-monostatic polyhedron",
+     "url": "https://arxiv.org/abs/2609.07827v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2401.17906v2",
+     "sha256": "d52207709e9cdd477d778891bedfd050a22725ca35a38a37ead2ddb07575d257",
+     "title": "arXiv: The smallest mono-unstable, homogeneous convex polyhedron has at least 7 vertices",
+     "url": "https://arxiv.org/abs/2401.17906v2"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2103.13727v4",
+     "sha256": "6bc346b735c06bcc324cd7d29c8431707605ff7c83fec1947f7219dd26a1229f",
+     "title": "arXiv: Conway's spiral and a discrete Gömböc with 21 point masses",
+     "url": "https://arxiv.org/abs/2103.13727v4"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "2008.02090v3",
+     "sha256": "1473eec228e344c6ebabadb8b0daa22f19a8df8e03bdc5338209fdba3dab1731",
+     "title": "arXiv: A solution to some problems of Conway and Guy on monostable polyhedra",
+     "url": "https://arxiv.org/abs/2008.02090v3"
+    }
+   ],
+   "explanation_id": "P183701.en.v1",
+   "notes": [],
+   "pack_sha256": "c59c3fb83faeed2718f403cc30d430e4a6d06af9e81b22573c04c401de598da8",
+   "usd": 0.068218
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ece99d3fbb5e3b6c60a42865b09c43d703471b4e3392709570cf89b8b22bf406",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/flagged-hesse-ququart-projective-simulability"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2508.03652v2",
+     "sha256": "73565c978df10f3beaa2129e6ee7424f5e128f9f54db03b9b442b30a31077f56",
+     "title": "arXiv: Maximally non-projective measurements are not always symmetric informationally complete",
+     "url": "https://arxiv.org/abs/2508.03652v2"
+    }
+   ],
+   "explanation_id": "P183708.en.v1",
+   "notes": [],
+   "pack_sha256": "67a5bc71c1345f3f7819b9e921aae37f6fc7972123019e8deea6be19d3a7eefa",
+   "usd": 0.06909
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "07a6851287766162a9725bf231613b77a310a3ec89457f10678b8ca77d43ff66",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/sort-25-elements"
+    }
+   ],
+   "explanation_id": "P183757.en.v1",
+   "notes": [],
+   "pack_sha256": "f209e3885267371c0482e30e8157ec4b581b09d8d8206b61f04aca1e89bb1936",
+   "usd": 0.041946
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fe533622586049c28b57077d2a37d267c750eb75c79661c8f3b30328ed975b79",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/every-real-k-below-random"
+    }
+   ],
+   "explanation_id": "P183780.en.v1",
+   "notes": [],
+   "pack_sha256": "82ca93c9928ebdaa22296ef1cc8c645854fe2610a07191f7f7b961457ca526e6",
+   "usd": 0.053714
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "054b76ad3636fba78e48604b49acd5fab221823b82fed802df7cfe09bad5e032",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/ternarycode-a3-7-3"
+    }
+   ],
+   "explanation_id": "P184043.en.v1",
+   "notes": [],
+   "pack_sha256": "445da7999d4669df8fdd91eb4062972869045c5f23998796a584b4983226eb14",
+   "usd": 0.041262
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c4b66a739e692a42b0d0dd605d0fc0961361dbf773a0365aab97fa45ad8ea05e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/sat-not-quasilinear"
+    }
+   ],
+   "explanation_id": "P184107.en.v1",
+   "notes": [],
+   "pack_sha256": "671c7b48bdb4145a19dad8f0b704eafb0e44449d895c08aab7c1b64eaab2050d",
+   "usd": 0.062794
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "796918d7245cf44e09f8aa0e695c12b207afd4b08a89c357a35b008f14ac4074",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-4754-unconditional-zero-knowledge-for-gap-cir"
+    }
+   ],
+   "explanation_id": "P184112.en.v1",
+   "notes": [],
+   "pack_sha256": "37703042481a0097d63444081339a3c6474e7dae87be06ed38ac3ba6876e5712",
+   "usd": 0.062754
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3017f6a2e76ec91af5e1b4d9b63a04d7a3cd44296d5012e9c5704bc54b2c219d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/straubing-therien-level-four"
+    }
+   ],
+   "explanation_id": "P184152.en.v1",
+   "notes": [],
+   "pack_sha256": "6cc0ff43e477312ef13c3c9d799ced091ccde236d6aed72bc8433fcda09a4436",
+   "usd": 0.057022
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7decd88229ba1649b72e591f854c41f44093d6bf1f45445a007b998fd6dff0ff",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/shorter-lattice-knot-up-to-eight-crossings"
+    }
+   ],
+   "explanation_id": "P183755.en.v1",
+   "notes": [],
+   "pack_sha256": "ee89a9a5ab7e4f77f7fb6a9cc53f5598d23016718c428a585e71590cd5ebbad1",
+   "usd": 0.044770000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1353eca981dd2bca6016cf4118b9b14a37aa880343e8f6a669fd0cc10f2836ee",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/conduction-class-ixc-nullity-one"
+    }
+   ],
+   "explanation_id": "P183770.en.v1",
+   "notes": [],
+   "pack_sha256": "c72bb96b243c05a8252dd47b24656984c6aa345ac3a91346ff75af475914bbd1",
+   "usd": 0.049946
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "aef80ad4996a13257601da76e935f3dfe2a0e15457a80db747243b22c9a682f2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/restricted-chase-termination-guarded-multihead"
+    }
+   ],
+   "explanation_id": "P183794.en.v1",
+   "notes": [],
+   "pack_sha256": "7f2b2b2a55616e2bdbda9d814e409154c38716c1940f6cbc31a9068ed4407db5",
+   "usd": 0.068586
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9e7251349c01dbee7e9749b2a8306d5ed8dab6f4a1de99e4823562fdf7c446f2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/cage-3-13"
+    }
+   ],
+   "explanation_id": "P183807.en.v1",
+   "notes": [],
+   "pack_sha256": "5cb0394fef580f97011623e8792d4491adbd0da9de4cb2fe1675afe7bc1a68cc",
+   "usd": 0.039018
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "467bcaf5b3753be9c5dfb9d9f703a9e833c63cc36d1357b6a7c4aa9d743908f7",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/extremal-square-free-four-letters"
+    }
+   ],
+   "explanation_id": "P183837.en.v1",
+   "notes": [],
+   "pack_sha256": "e3945008ba35d050820c1b501a7457c9f6d2d2029abb1c03c632b20e845161ac",
+   "usd": 0.045282
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f20248b3cc41d1fd68faef14e3c1404fc9bc9d2ad627bd485543883684e5fe28",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/covering-array-binary-strength3"
+    }
+   ],
+   "explanation_id": "P183890.en.v1",
+   "notes": [],
+   "pack_sha256": "92dca932894d49208aa960a55a5095b22a7d4b2e4507913370cf1a4f0c042347",
+   "usd": 0.043042
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e925a6c56c73cafe6a4ee1652c12f26c3d0e9fa2d55102b9ac816cd228384a9b",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/helium-natural-occupation-numbers-never-zero"
+    }
+   ],
+   "explanation_id": "P183903.en.v1",
+   "notes": [],
+   "pack_sha256": "123c1efb316b735ecf36440281966347393969f2858f9dc7bdc626e8cbe17fe1",
+   "usd": 0.058718
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7680ec3733dda5effb3eac30fe125f86a53142ad6bdbd90ba9cd00f8c213dcef",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/miplib-sorrell7"
+    }
+   ],
+   "explanation_id": "P184006.en.v1",
+   "notes": [],
+   "pack_sha256": "f52445e6c3e17c4394f37aa1a3b4da51b148813215eafef484fdd97078e39c80",
+   "usd": 0.045354
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9feebd5b665cfaa060f58a27b325202c6037f0d5d448f994d1644ff5806cdc41",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/biology/p/planar-mass-action-hilbert-number"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2406.05057v2",
+     "sha256": "9ffce2313487a22c8df61867de02f0f80b35724256f3cd9e10e0184a076315f9",
+     "title": "arXiv: Planar chemical reaction systems with algebraic and non-algebraic limit cycles",
+     "url": "https://arxiv.org/abs/2406.05057v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2202.10406v2",
+     "sha256": "54c184ab5e88e5b07641ce6d7bc04dbf34af9ffa39a2dc3ae132da66009c8bb6",
+     "title": "arXiv: Limit cycles in mass-conserving deficiency-one mass-action systems",
+     "url": "https://arxiv.org/abs/2202.10406v2"
+    }
+   ],
+   "explanation_id": "P183616.en.v1",
+   "notes": [],
+   "pack_sha256": "d814ab189ec0ac3c9cb63e4bc18b14060c35a95473d721a56ff11681ed34d92f",
+   "usd": 0.057582
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f919fd9078b66cbc36788fbb3dd3d87a0287217760ca28300e8e870073ac4d2e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/relative-equilibria-eight-identical-point-vortices"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2609.15090v2",
+     "sha256": "3795f9c2749e88ecf7ff1d9a34b91d3e568733e40fd6b72c2b6cbd9ec8f60c5d",
+     "title": "arXiv: Classification of Stationary Configurations of Four Identical Point Vortices",
+     "url": "https://arxiv.org/abs/2609.15090v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2610.00358v1",
+     "sha256": "b8b624207869b82cc1d98668d16d9b7ce5fff68a68ae1ba1c14ec683e1a619dc",
+     "title": "arXiv: The Five-Point Case of Mordell's Discriminant Inequality",
+     "url": "https://arxiv.org/abs/2610.00358v1"
+    }
+   ],
+   "explanation_id": "P183672.en.v1",
+   "notes": [],
+   "pack_sha256": "624f5a998a37d9b8b2873daac9749ad8958324463c242e297b334daf866bc750",
+   "usd": 0.051851999999999995
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9889bb6acadf595317f0bbdc9bad34ba6a166772063521d6fb15d924f5748165",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/chem-chaos-proof-cs16"
+    }
+   ],
+   "explanation_id": "P183859.en.v1",
+   "notes": [],
+   "pack_sha256": "08a78015aa23c55dc8ae892af9c217ada25fc2a291701925d271ac59809adafd",
+   "usd": 0.046216
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "28f110f9c23398fbb836608387f525ae941d2c1d367b845208b197402ab5f113",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/maximal-crystal-field-splitting-j-four"
+    }
+   ],
+   "explanation_id": "P183907.en.v1",
+   "notes": [],
+   "pack_sha256": "a3efc347d471d457e8cbc1709ab0cafbc29611778bddfb9079793265d814b272",
+   "usd": 0.06377
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5df9cfcdf46cbf7ed5daa00b53a5fd17120896fb97005f629862daa96a4b22a1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/space-needle-power-of-two"
+    }
+   ],
+   "explanation_id": "P183911.en.v1",
+   "notes": [],
+   "pack_sha256": "7a8c41303bd4a8d69e168f798f82233603bd888a74db8a87bbc5409d5e58130b",
+   "usd": 0.047798
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9fd4ea85a9f68d0eabdfa24ff3fdf10a3b57e9d2becb2a6203bb8c2f190cf631",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-det-dyn-conn"
+    }
+   ],
+   "explanation_id": "P183928.en.v1",
+   "notes": [],
+   "pack_sha256": "1859933268db8aab72db54a09d5dd4aaf1c297f3c0b7b1d8269a854a1fcb4cd8",
+   "usd": 0.05878
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c4575dcfdece8f83c32bd600951b7418d14e09268744fb10afdf1ee4284f9559",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/mueller-functional-diatomic-binding"
+    }
+   ],
+   "explanation_id": "P183944.en.v1",
+   "notes": [],
+   "pack_sha256": "11a336b18a2c8bed8621d49a2a4419f3f767516779a9370bee1a7806371613c6",
+   "usd": 0.06732199999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d58aa8f6349c94d7c5fa14c1bf350cc5120fb070189ff490e12fd91b617a5065",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-planar-3ec"
+    }
+   ],
+   "explanation_id": "P184056.en.v1",
+   "notes": [],
+   "pack_sha256": "c224e2c9e6d60fba451b1430f14b57c4e221e2637cb4ae15fe6657d522e70bce",
+   "usd": 0.053751999999999994
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "98bac6c6a499700f35b74a302265cc43a0def13afd243fccd1fbb05ad50077ca",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-truthful-auction-submodular-constant"
+    }
+   ],
+   "explanation_id": "P184061.en.v1",
+   "notes": [],
+   "pack_sha256": "28476c56d262591b72d88f298a3bf0ebc2c81d6c7261321d5f4007ed073bb9dc",
+   "usd": 0.056408
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e3426aec91565780fa9e7c9f94ea49e7a6083c99aa783426adeff207b5d9c5eb",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/fullerene-maximum-wiener-index-nanotubes"
+    }
+   ],
+   "explanation_id": "P184130.en.v1",
+   "notes": [],
+   "pack_sha256": "8c451e3e4d1a74fcbbccd177cde961c2401911c2194e0bb2ab1150a28599b8cf",
+   "usd": 0.044862
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "bd2b5326c38136a1c5b53a6c33ebb6c3f3771c6262fc8ff8a367e2c2c82f40d2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/shannon-capacity-c9-lower"
+    }
+   ],
+   "explanation_id": "P184150.en.v1",
+   "notes": [],
+   "pack_sha256": "5bdf18e3bbe4e8027d4d1c2d79a425eebadc116ec512ad10060486c2b44679c5",
+   "usd": 0.05388
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "57f933325208ebf13a5364a43a5a176d1c3c1582dc95c57b3474dbfed11cb8b8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/shuffle-squares-4-avoidable"
+    }
+   ],
+   "explanation_id": "P184217.en.v1",
+   "notes": [],
+   "pack_sha256": "0364f63c401deb4585f63373376272a94543136ed51e8690a77ff9258678e95b",
+   "usd": 0.046576
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c574d178296f951b97c41bf850ae58d7bef2450cd3a94bdb789805483ddb73c3",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/how-well-can-a-many-outcome-quantum-device-hide-its-nonlinea-p-0089"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "math/0505291v1",
+     "sha256": "c215f7c26ba8f50389bb5c0687123365bae7b62d93558988ec31990ecd68c1b4",
+     "title": "arXiv: Seven views on approximate convexity and the geometry of K-spaces",
+     "url": "https://arxiv.org/abs/math/0505291v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "1307.4382v1",
+     "sha256": "c27546c9e4626531ecb507ac48143f1fee69f0e3a7b5cfec1da6345dfceea2b9",
+     "title": "arXiv: Stability constants and the homology of quasi-Banach spaces",
+     "url": "https://arxiv.org/abs/1307.4382v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "1208.4755v2",
+     "sha256": "aa988d01f80a7de95bcc219539fba937bd98e9b25d4eb4c29223cf3f907d3489",
+     "title": "arXiv: Stability of vector measures and twisted sums of Banach spaces",
+     "url": "https://arxiv.org/abs/1208.4755v2"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "1812.10019v1",
+     "sha256": "e48334a52bc82869ed50635c62370f9ad405fd2aa740b63b74fe4e24c29995e8",
+     "title": "arXiv: Are almost-symmetries almost linear?",
+     "url": "https://arxiv.org/abs/1812.10019v1"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "1907.05733v1",
+     "sha256": "60893bcb0a3311e7d8c0b4a0ce1908dbea3b07b0b8debf0c19e3e9a50b44ac5a",
+     "title": "arXiv: (Co-)type and the linear stability of Wigner's symmetry theorem",
+     "url": "https://arxiv.org/abs/1907.05733v1"
+    }
+   ],
+   "explanation_id": "P183684.en.v1",
+   "notes": [],
+   "pack_sha256": "7602f90cd840a105a32474ee30f7270511cb9634fc1aeea1f5ec35cef70ccbd1",
+   "usd": 0.07563399999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b9320bc8412f5cb8db1b71460af126193787b982a1d598d36bca7e0775c5a7f0",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/qcode-24-12"
+    }
+   ],
+   "explanation_id": "P183849.en.v1",
+   "notes": [],
+   "pack_sha256": "37a8d2f47a16e76847512733c40795fc6be4b4203bf3582ba9a49dd9dc1b1712",
+   "usd": 0.047536
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9c9b7e613da191bd3249ea5c34bc1b214ad677261899b46150abd74f1a27e6bc",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/wp1m-abababaa-baaba"
+    }
+   ],
+   "explanation_id": "P183981.en.v1",
+   "notes": [],
+   "pack_sha256": "430d4979039753ea35bbb4cb37bad69cdd4c2d530777ca3e087da8bd20b70fb0",
+   "usd": 0.049432000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "92eba93eadee1b5828d5fab6bf4ff9e0328a3606fa8f97244d05f899ae843075",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/two-head-two-way-nondeterminism"
+    }
+   ],
+   "explanation_id": "P184045.en.v1",
+   "notes": [],
+   "pack_sha256": "a884cc9d989d10649d2bb2ec83c11c266953a467d92d1778ff042cc5aa85f1a7",
+   "usd": 0.059052
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "722289bfac35cdfe774d7558722dfb1f986cde80a17dc37cea326967dbe69269",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/dissipation-coherence-eleven-states"
+    }
+   ],
+   "explanation_id": "P184054.en.v1",
+   "notes": [],
+   "pack_sha256": "4aeeb584eb1d6cea71138462715f3d22cb1940064d11f0d6ce7c45a6d9c40b65",
+   "usd": 0.046914
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2aa756d7c4abc655c0c52680c6f71c53e909b17eb2b31cda8c04daaa71ab30bf",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/chem-chaos-proof-cs9"
+    }
+   ],
+   "explanation_id": "P184091.en.v1",
+   "notes": [],
+   "pack_sha256": "4c57e8d9531e2ea7f23ba02c5acb3931debd3c8095bb8767aaa16af71afe066f",
+   "usd": 0.05014
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0531b091d73cbed2882e5cf87c18594a3d16301eeddd47411cf41c9fba895321",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-erdos-girth"
+    }
+   ],
+   "explanation_id": "P184094.en.v1",
+   "notes": [],
+   "pack_sha256": "54fe39fea14f6bd53ecc36a2dab9dc4b5121d062e15d4acd523c5bb34b008734",
+   "usd": 0.04702
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f0c37a928756d2350120f36576674ceb632200cc04808c0c178121f486487a80",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-np-hard-improper-learning"
+    }
+   ],
+   "explanation_id": "P184098.en.v1",
+   "notes": [],
+   "pack_sha256": "1d3ae5a4efc63f73045df6874334f1e50b5741d3553f4351f5879758f751a963",
+   "usd": 0.053854
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c7db36a1121da190ab92547b298934c84bc01054c77a58f2cffa6a28338ea0e5",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/formulas-vs-linear-circuits"
+    }
+   ],
+   "explanation_id": "P184167.en.v1",
+   "notes": [],
+   "pack_sha256": "27d0074eacebc36728370b6e83104603555013525e4c323ef9f890a2a3c22a06",
+   "usd": 0.053928
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fdd272b764f818a05e18f8bcca7e195db1859d25c100767ed0801978d0fc29ed",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-congest-sssp"
+    }
+   ],
+   "explanation_id": "P184197.en.v1",
+   "notes": [],
+   "pack_sha256": "44e5952f7f4a56a6dab09714f39d18d12e5b30de313332e88fbe39ad5d91d749",
+   "usd": 0.04819
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e04cff152e59bf2af00d1b60faec203327a52a297dd03922ba30ff3057d017f4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/rank-four-ppt-white-noise"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2611.24473v1",
+     "sha256": "c012dc580f8456d09899ba47534edc3c3a8a4ddd28389500a5449281bd775c92",
+     "title": "arXiv: Bound entanglement as a trigonometric moment problem",
+     "url": "https://arxiv.org/abs/2611.24473v1"
+    }
+   ],
+   "explanation_id": "P183698.en.v1",
+   "notes": [],
+   "pack_sha256": "6e86c2315f90a528e085fd81547873f6c9c2655f7048a735719cc3be4565847b",
+   "usd": 0.11223999999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6587b6413fa7eae6bdf1b58dca9ff72f9072a20578af0c59df7c2400c105ba35",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-smallest-grammar-constant"
+    }
+   ],
+   "explanation_id": "P183742.en.v1",
+   "notes": [],
+   "pack_sha256": "5393cc7084a4164d9fa83486620fd6d45b75d06383139f2ac4fc92c9a0c561af",
+   "usd": 0.087876
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4978620cc133245c310cbc615a3963bac7eb30c973ef12d637e93f4d068431e1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/bpp-in-subexp"
+    }
+   ],
+   "explanation_id": "P183768.en.v1",
+   "notes": [],
+   "pack_sha256": "d509952e70dd515aff288403147d3925620a3ee4895a42503e39b348672c95f8",
+   "usd": 0.094314
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c237d8cf1cd23c36e5a93f47d6d9174654b626f8c4058f95892a0156a702e4ff",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/dissipation-coherence-uniform-fewer-32-states"
+    }
+   ],
+   "explanation_id": "P183771.en.v1",
+   "notes": [],
+   "pack_sha256": "a606d193d7ac9dbe1b4bb235eb2e8a521fe2264ba2e519250828d5035c1b148c",
+   "usd": 0.085588
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "51d761b4168add8e4f292cf71869d6cd076369daec5246f3806f510a3667404a",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/collapsing-walks-and-rings-same-free-energy"
+    }
+   ],
+   "explanation_id": "P183832.en.v1",
+   "notes": [],
+   "pack_sha256": "adbc16226f5bd57aaca3793c52a39138975001366d876afa6072a7d3367e6808",
+   "usd": 0.091254
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d34525b79c731399be72b0766283bcac978ed93c095e7410e13bde63b34757e9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/isospectral-two-point-planar-crystals-are-congruent"
+    }
+   ],
+   "explanation_id": "P183868.en.v1",
+   "notes": [],
+   "pack_sha256": "721df5756af05afd862e058e51968ce530296f518d549c28934965ceba17f952",
+   "usd": 0.08501800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3abf9a42b5a3355812ed58cfb7a9bee1256bcdac15aa65f8261dbf069a2bdbca",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/srs-gebhardt-20"
+    }
+   ],
+   "explanation_id": "P184184.en.v1",
+   "notes": [],
+   "pack_sha256": "5a35308e85b6dd436a43351fd88df0c476be8eba6556678e1f9eb0687ba1eebc",
+   "usd": 0.07647
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "312d5ace20865f8cbd634e2ad14c225d157e27ac3f1af250c949d2b139fd28ab",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/zariski-closure-context-free"
+    }
+   ],
+   "explanation_id": "P184258.en.v1",
+   "notes": [
+    "reading_level: \"Results reported in 2026 say it can be done for one family, called one-counter languages, but not for another, called indexed languages.\" \"One-counter languages\" and \"indexed languages\" are technical terms that are explained neither here nor in `terms`. A lay reader cannot tell how these families compare with regular or context-free languages, so the point about how complex the rules can be is lost. Add a short gloss, e.g. one-counter: recognized by a machine with finite memory plus a single counter; indexed: a wider family than the context-free languages. Or add both to `terms`."
+   ],
+   "pack_sha256": "ccf9b2e9c3dd1459417b7ef425e4d92a90053837fde2473637489bfd3a5a67e6",
+   "usd": 0.102516
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1d06cfecc230c5d7e04053f9372469efd78e2d7586063d817acdc3fff3fb5b5d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/diamond-lattice-ice-residual-entropy"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2611.29726v1",
+     "sha256": "6d334d8904bfa6cc6bf2a289f14eefeb532647c543e8fe57942d9840e2b51462",
+     "title": "arXiv: Counting Eulerian Orientations in Regular Graphs",
+     "url": "https://arxiv.org/abs/2611.29726v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2608.07613v2",
+     "sha256": "3fc02ac0dfd69174ebdeedfa988d739eb0ddeeab6b3e57c025c7916e2a448208",
+     "title": "arXiv: Hexagonal Stacking Maximizes Proton Configurational Entropy among Ice-I Polytypes",
+     "url": "https://arxiv.org/abs/2608.07613v2"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2409.04989v2",
+     "sha256": "11062b2687fead9b9c017717a7286c5ac738fa98f482aa69d023a521bdfd1d68",
+     "title": "arXiv: Correlation between residual entropy and spanning tree entropy of ice-type models on graphs",
+     "url": "https://arxiv.org/abs/2409.04989v2"
+    }
+   ],
+   "explanation_id": "P183650.en.v1",
+   "notes": [],
+   "pack_sha256": "47ffac86bb00868815975d35877a75453cebe0e8361ad84a8f8685995ff0ae23",
+   "usd": 0.09818400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "92182d3eb102ad2554667f68c2144478c0c8bd247d7f9274122f006e48f5383f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130"
+    }
+   ],
+   "explanation_id": "P183652.en.v1",
+   "notes": [],
+   "pack_sha256": "870d5ee9cbb9dc822ec2fce15b33acc9af9a2c5721498c4dcdb13b0fb6fdd740",
+   "usd": 0.08821999999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7762e3adb2d90adea694621ddbda41be0d65b48e286f482f409f52af3c8c29e0",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/word-equations-in-np"
+    }
+   ],
+   "explanation_id": "P183803.en.v1",
+   "notes": [],
+   "pack_sha256": "e9bcb6727d967410a9fc7514e9d1e89ebe0af7158cfdd178123deade7f473246",
+   "usd": 0.08784399999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e183795ed12029a02dd3147d12d18988302e16d11f92e0e60fa7866fe0964409",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/even-heisenberg-spin-rings-first-excited-triplet"
+    }
+   ],
+   "explanation_id": "P183895.en.v1",
+   "notes": [],
+   "pack_sha256": "b5870b2b0885e898722e1afcdf822b0cd6e82158c121215680314e015b9f5fdb",
+   "usd": 0.10068200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7a111f40a93a2e71677279ea5f305004df0765104ba23e6f73b8b2c50e6aa76e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/heisenberg-spin-rings-odd-k-rule"
+    }
+   ],
+   "explanation_id": "P183937.en.v1",
+   "notes": [],
+   "pack_sha256": "d3a7c6af2efa8bec679d4ab5fef4a5681d88662276dac8b8a5d7cead0a57cde7",
+   "usd": 0.10834999999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "76d14cb6056425d13d6cd1197f0f6aebdddd1fe31e41ad976b0ac0a42b4ed532",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/parallel-tetrahedra-densest-packing-18-49"
+    }
+   ],
+   "explanation_id": "P183947.en.v1",
+   "notes": [
+    "reading_level: \"A solid, symmetric about its center, whose shape comes from taking all the differences between points of a regular tetrahedron.\" A reader who left school at 16 will not know what 'differences between points' of a solid means, since this is the difference body T-T in words. The entry therefore does not explain the term, which `why_it_matters` uses without any other explanation. Describe the solid by its faces instead: 14 faces, of which 8 are equal-sided triangles and 6 are squares, like a cube with its corners cut off at the midpoints of the edges."
+   ],
+   "pack_sha256": "4cc8ca838fc225027d5d15c6bdf41f918b4a453afee35acd76d309e7ba2ae92f",
+   "usd": 0.094216
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "aeafa59c85bb50549b1c7110781a6a8290ae6875c9c0742d90f0a59447a08933",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/target-discounted-sum-decidable"
+    }
+   ],
+   "explanation_id": "P184254.en.v1",
+   "notes": [],
+   "pack_sha256": "57391206900e1ef75b0c888e5533e7f9fd31ad2afacf547533c64c5a66e1e4fa",
+   "usd": 0.086464
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "31683dcebd4f0c4f1db0c8ed1fd53f42df42e0ead066ff1ea49d7b023d43f2d4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/klarner-constant-polyomino-growth"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1906.11447v2",
+     "sha256": "09383d56ad7e5bd41589ba4a8d42b8921a26a03c65906a326d72ba2b0bfde068",
+     "title": "arXiv: Improved Upper Bounds on the Growth Constants of Polyominoes and Polycubes",
+     "url": "https://arxiv.org/abs/1906.11447v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2511.00461v2",
+     "sha256": "482b78535c9f3f7f6134f32ec5483e67b316d8a25ed9997ba4c113052013b3f8",
+     "title": "arXiv: A convolutional approach to bounding the number of polyominoes",
+     "url": "https://arxiv.org/abs/2511.00461v2"
+    }
+   ],
+   "explanation_id": "P183611.en.v1",
+   "notes": [
+    "reading_level: \"The logarithm of the constant gives the entropy per building block of a large molecule in this model.\" \"Logarithm\" is a technical term that is not explained here or in `terms`, and a reader who left school at 16 may not know it. The pack does say that log λ is the entropy per monomer, so the fact is right. Either explain the word briefly or say in plain words that the entropy per building block can be calculated directly from the constant."
+   ],
+   "pack_sha256": "a9e97b9929b289b88a342331fab5d9932be91598f2fa7ca8fc650d37907a944e",
+   "usd": 0.10110599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fbcf6e2a43001275b00f43977411970fe07e1265d140d74d02d277cb9e3309d5",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/biology/p/feliu-helmer-one-reversible-reaction-three-steady-states"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1807.02991v2",
+     "sha256": "df9b5dcc6592f3f359c9e6bccc340a1663399815e50929a7d0e43e1969145b45",
+     "title": "arXiv: Multistationarity and Bistability for Fewnomial Chemical Reaction Networks",
+     "url": "https://arxiv.org/abs/1807.02991v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2407.01760v4",
+     "sha256": "6a853190f5b078b7d14fa7b2d6897b0b34bb0903a61b5fd7ca5b497cef70fc1c",
+     "title": "arXiv: Understanding Multistationarity of Fully Open Reaction Networks",
+     "url": "https://arxiv.org/abs/2407.01760v4"
+    }
+   ],
+   "explanation_id": "P183624.en.v1",
+   "notes": [],
+   "pack_sha256": "5e3ba0a6ef0f0680ea1d8da6bafa726ed18f0a70015c3bd7f669794e94dc96be",
+   "usd": 0.09111
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8b2a9d14f7cc6a4c978b5c249a8d8a95b133d06103456389f92c589e3677b1bd",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/lambda-74-bits"
+    }
+   ],
+   "explanation_id": "P183785.en.v1",
+   "notes": [
+    "reading_level: \"The question belongs to the study of the Busy Beaver for lambda calculus, a topic of the bbchallenge community.\" \"Busy Beaver\" is a technical name that is not explained here or in `terms`. A reader who left school at 16 cannot tell what is being studied or how this term relates to it. Add a short plain explanation, for example that it asks how large a normal form can be reached from a term of a given length in bits, or drop the name.",
+    "reading_level: \"It touches logic and algorithmic information theory, which John Tromp linked to the lambda calculus in a 2023 work.\" \"Algorithmic information theory\" is a specialist term that is not explained here or in `terms`. The pack only gives it in the title of Tromp's 2023 work. Add a few plain words, for example that it measures information by the length of the shortest program that produces something, or leave the term out."
+   ],
+   "pack_sha256": "2d9d7794563603999633e77b6e9e41457acc75c9db36cc9e9b5f76509e20199a",
+   "usd": 0.097458
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "23093cff45336fccdeb9f4594dfe071ae7cae804e6dc5e875cf73539cb4e2cb2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-reach-sc"
+    }
+   ],
+   "explanation_id": "P183931.en.v1",
+   "notes": [],
+   "pack_sha256": "974cd866dd0ade167e849be4669997a5cbbb6f2ba5b081aa71324857739a2248",
+   "usd": 0.087948
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c36886dc4a00ed7f762470af3770647bd56d09c0fbc9989c61dca095bfbbc3e8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/p-vs-np-cap-conp"
+    }
+   ],
+   "explanation_id": "P184009.en.v1",
+   "notes": [],
+   "pack_sha256": "5196863dfd12fc3a8ac85c447d0aed9a805d0e6a9f2953249f829f7a277e00dd",
+   "usd": 0.093088
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "cc311c55d7ed82350ea489da5785b797dd5c304b61955721dbb461c03cd62c82",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/hexagonal-and-cubic-ice-same-residual-entropy"
+    }
+   ],
+   "explanation_id": "P184173.en.v1",
+   "notes": [
+    "reading_level: \"Here, the logarithm of the number of allowed proton arrangements, divided by the number of oxygen atoms, for ever larger crystals.\" \"Logarithm\" is a technical term that is not explained anywhere in the draft, and many readers who left school at 16 will not know it. The definition of the central term depends on it. Add a short gloss, for example that a logarithm turns repeated multiplication into steady addition, so dividing by the number of oxygen atoms gives a fixed amount per atom. Alternatively, define the term through the effective number of choices per oxygen atom, which the draft already explains."
+   ],
+   "pack_sha256": "dd11dd5218a74896d0c93f18b5fcfd2cd6b6e0b22e42a5f1a69d83bb4715e372",
+   "usd": 0.102164
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "93ff362457e9cfacffb343dea19e6af910bc38e28032412cda8fc37639abc649",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/least-surface-cells-around-unit-spheres-fcc"
+    }
+   ],
+   "explanation_id": "P184176.en.v1",
+   "notes": [],
+   "pack_sha256": "53f7c5e4833f717cc37f51816cae3c0d206beda356a634d75099962c4977359d",
+   "usd": 0.09944999999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1b174ea7e4fd0b90bd70aff2a358299542110f815c786c73a24098e32401e70f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/cubic-lattice-site-percolation-threshold"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2107.06272v1",
+     "sha256": "9a04180ad4badadc86ad278a46c3716d33ce356edcf3520d0b0911312ea4c6ce",
+     "title": "arXiv: On the exponential growth rates of lattice animals and interfaces II: new asymptotic bounds",
+     "url": "https://arxiv.org/abs/2107.06272v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "1604.04849v2",
+     "sha256": "fe243ba9d688ea7368bd22115623e60765ed3ca52124bbc3aa6e8141b342215b",
+     "title": "arXiv: The work of Lucio Russo on percolation",
+     "url": "https://arxiv.org/abs/1604.04849v2"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2106.10388v2",
+     "sha256": "c769277076c54ca1465a6cf40a1ae44b09d2224a1d6bfdccfd73901393a500d9",
+     "title": "arXiv: Upper bounds for critical probabilities in Bernoulli Percolation models",
+     "url": "https://arxiv.org/abs/2106.10388v2"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "1312.0961v1",
+     "sha256": "059b0ae2a92e3ffc6ace0b20a74da2b1f80413b367cb5c5b03cca79faffecba8",
+     "title": "arXiv: Rigorous Confidence Intervals on Critical Thresholds in 3 Dimensions",
+     "url": "https://arxiv.org/abs/1312.0961v1"
+    }
+   ],
+   "explanation_id": "P183693.en.v1",
+   "notes": [],
+   "pack_sha256": "8b78fab12fac23d665cd1747a96139906b160f340f6158cc09b6ce9565f01e73",
+   "usd": 0.09534200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5a69147f41c6d37713edb6a7efcc8ad6708e8b7f47f0d562607d88cc267ee22d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-sq-sparse-halfspaces"
+    }
+   ],
+   "explanation_id": "P183743.en.v1",
+   "notes": [],
+   "pack_sha256": "e9bb4aa945db5e06db6912fe82da12b716287ff438c8f1b3bc17e5754f18c5af",
+   "usd": 0.090478
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "831c8cd7f6e764728d2b69f4156f8303ed8a75fae6ddb824fe6f505970d91d4d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-condorcet-dimension-4-or-5"
+    }
+   ],
+   "explanation_id": "P183866.en.v1",
+   "notes": [],
+   "pack_sha256": "d4993cf4eeb3839b49fd367a50cca6e97e4443ee833d770646b3d953cc2787db",
+   "usd": 0.076006
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8f77fbbb6d1250ace22550c78b79f6fd18baeed04619ec036b79916a66496994",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/ltl-in-ctl-decidable"
+    }
+   ],
+   "explanation_id": "P183872.en.v1",
+   "notes": [],
+   "pack_sha256": "15b86e699e6f7e3e75cd427ace6f01ab0ead1967763800344fed0d003b30726f",
+   "usd": 0.095916
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5f3c0463312c72a284ac2262fbad9d00f9f9088a7eb13fd6f5d1d0f310ca421b",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-planar-euclid-matching"
+    }
+   ],
+   "explanation_id": "P184095.en.v1",
+   "notes": [],
+   "pack_sha256": "daad6b5952a5a593bed0262c2839acc748d0d2173e3df19fc90c7bc5b8ebc0d7",
+   "usd": 0.08961799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ee0bab698bbfd1d391fed3ef649aae1354644f6d3bb99aa14f833363f8838c34",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/chvatal-sankoff-binary"
+    }
+   ],
+   "explanation_id": "P184159.en.v1",
+   "notes": [],
+   "pack_sha256": "f0a23d54fdb03afe7a908972d6f213c139e7fb826ffd9ca04592482f8650ed26",
+   "usd": 0.08737
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "feeddc6e50c36f85ba670646c72aea92480a4215b99c75d180e4656b73b4ab90",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-nonmonotone-submodular-matroid-ratio"
+    }
+   ],
+   "explanation_id": "P184170.en.v1",
+   "notes": [],
+   "pack_sha256": "d0c61f63b6dba38b2c86528058cc050872f67023786b246fd67331a721dfef99",
+   "usd": 0.082648
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1af71c2e59949d05e6f88714bc24085b48fa4e18f463436cf258d727c4bebcea",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-deg3-emst-ratio"
+    }
+   ],
+   "explanation_id": "P184237.en.v1",
+   "notes": [],
+   "pack_sha256": "555a1664f0adc27964878430e62069ad3590225200aad6fe646abaca715dbd55",
+   "usd": 0.07674
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b86e529207a3f16892fb096e08c8d37d617f956fe46c6b2eb8a86e106583a224",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/polycube-growth-constant-cubic-lattice-animals"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1385252696",
+     "sha256": "82b36740d9899b947ac5cd3b1536bd8fbbc2c2cdd7bee18df2854531a76fd2f4",
+     "title": "Wikipedia: Polycube",
+     "url": "https://en.wikipedia.org/wiki/Polycube"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1906.11447v2",
+     "sha256": "09383d56ad7e5bd41589ba4a8d42b8921a26a03c65906a326d72ba2b0bfde068",
+     "title": "arXiv: Improved Upper Bounds on the Growth Constants of Polyominoes and Polycubes",
+     "url": "https://arxiv.org/abs/1906.11447v2"
+    }
+   ],
+   "explanation_id": "P183627.en.v1",
+   "notes": [],
+   "pack_sha256": "1e3bb07e5d63274e3d7e74b34af0645977d2d0231256a475241d1610a2f8e72b",
+   "usd": 0.09826800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ac5c44953469e0e73143294f324c5d40c999cfd08abbfc781d0720071235dc69",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/square-lattice-site-percolation-threshold"
+    }
+   ],
+   "explanation_id": "P183634.en.v1",
+   "notes": [],
+   "pack_sha256": "4c48350a41f7bec377cdccdc8fee99eb2b24abf10026fb1d45766b677c8c42db",
+   "usd": 0.074716
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f10e280347db34999eb2ec3d5b5a95dcb5db7219b22957c37f5d229b75a34814",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/cubic-lattice-bond-percolation-threshold"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2106.10388v2",
+     "sha256": "c769277076c54ca1465a6cf40a1ae44b09d2224a1d6bfdccfd73901393a500d9",
+     "title": "arXiv: Upper bounds for critical probabilities in Bernoulli Percolation models",
+     "url": "https://arxiv.org/abs/2106.10388v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "1302.0421v4",
+     "sha256": "a1f16c6893b420b76a08ec6352462b8e472d319643b8b3e1b061caa837ebede8",
+     "title": "arXiv: Bond and Site Percolation in Three Dimensions",
+     "url": "https://arxiv.org/abs/1302.0421v4"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "1312.0961v1",
+     "sha256": "059b0ae2a92e3ffc6ace0b20a74da2b1f80413b367cb5c5b03cca79faffecba8",
+     "title": "arXiv: Rigorous Confidence Intervals on Critical Thresholds in 3 Dimensions",
+     "url": "https://arxiv.org/abs/1312.0961v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "2611.31872v1",
+     "sha256": "91eeb4a5d6083bde0bfd9f28b7b060e21275b2b6203e5ba0b8ca7f4d4435a9da",
+     "title": "arXiv: Upper and lower bounds for the critical point of the three-dimensional Ising model",
+     "url": "https://arxiv.org/abs/2611.31872v1"
+    }
+   ],
+   "explanation_id": "P183713.en.v1",
+   "notes": [],
+   "pack_sha256": "c3b112afbe04071b34592076b9dbee3112c70964ce90706d6bb0119f53b7cbe8",
+   "usd": 0.08885599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6a8368101282c6799b2688709ea7564be1e28c16dc29e0c71a534ece0b5fbbc1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/overcharged-atoms-have-no-bound-state"
+    }
+   ],
+   "explanation_id": "P183792.en.v1",
+   "notes": [],
+   "pack_sha256": "6ce7a53b03c2339777f32b348bc2d28862c9499ac2129deafef23a86b44e816f",
+   "usd": 0.098088
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2352a3e426dbe58cfc81672349f27493ebb4e49aa3b6e224cd7baf5c7469906c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-gasca-maeztu-7"
+    }
+   ],
+   "explanation_id": "P183813.en.v1",
+   "notes": [],
+   "pack_sha256": "d706ee922a38103dbe2ed76d302d1f3a130b45cf02487d0e3374295349f98f1d",
+   "usd": 0.076576
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fd53e0012ed18d1215eaa49a8226bc9e949415e35be16178c6f0cd6958434d62",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-msa-sum-of-pairs-below-two"
+    }
+   ],
+   "explanation_id": "P183899.en.v1",
+   "notes": [
+    "reading_level: \"A 1997 paper by Bafna, Lawler and Pevzner is credited with the factor $2 - l/k$, where $k$ is the number of strings. If $l$ stays fixed while $k$ grows, this factor creeps up toward 2.\" The symbol $l$ is never explained; only $k$ is. A lay reader cannot tell what $l$ stands for or why it might stay fixed. The pack gives only \"2 - l/k (Bafna et al.)\" and does not define $l$ either. Either say plainly that $l$ is a number chosen in advance that does not depend on $k$, if a source supports that, or drop the formula and say in words that the guaranteed factor moves closer to 2 as the number of strings grows while the other number in the formula is held fixed."
+   ],
+   "pack_sha256": "d728a232c761d577b62ad5c02d2c7e490cb701a1dcead3121f3cdc4a7923cb02",
+   "usd": 0.100556
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "023d6eaa6fafd27e5e4d96576e81601b2c6eed09cb6bd33bad7163fa8b1d4019",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/quadratic-uncertainty-principle"
+    }
+   ],
+   "explanation_id": "P183973.en.v1",
+   "notes": [],
+   "pack_sha256": "cd63799e0bb4fae43229a50c75c792c39e0ced95067a12e0234a9d2954153b77",
+   "usd": 0.09457399999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f55e1b729f310b9f27f651bf6d2715106163fd2c27299ac3fdb79fb006d133d1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/optimal-qutrit-projective-simulability"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2508.03652v2",
+     "sha256": "73565c978df10f3beaa2129e6ee7424f5e128f9f54db03b9b442b30a31077f56",
+     "title": "arXiv: Maximally non-projective measurements are not always symmetric informationally complete",
+     "url": "https://arxiv.org/abs/2508.03652v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2501.09339v1",
+     "sha256": "9129f3a1f73414b37513af4ffdbb3925a4362972076797781d5bf844dcb85d18",
+     "title": "arXiv: Pretty-good simulation of all quantum measurements by projective measurements",
+     "url": "https://arxiv.org/abs/2501.09339v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2511.04446v2",
+     "sha256": "d27773b8ad4def17dd5411de5c28d23acc08e5935f0a15a60f9f19560f755ac4",
+     "title": "arXiv: Robust certification of non-projective measurements: theory and experiment",
+     "url": "https://arxiv.org/abs/2511.04446v2"
+    }
+   ],
+   "explanation_id": "P183636.en.v1",
+   "notes": [],
+   "pack_sha256": "95ca49e2fb4499da1117d3f0b92d73ba282bf1bd9e71b35ae4225576b505f915",
+   "usd": 0.115482
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6d9f11a7b19d64b5f2197bfa6adc3a4047553390a07428a35fc03c906e204a47",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2601.07800v1",
+     "sha256": "02051cce1f4b9b48edfceaf625d5a521d3fda23eb98d1ec73d01db4843e09a0f",
+     "title": "arXiv: Rigorous Anderson-type lower bounds on the ground-state energy of the pyrochlore Heisenberg antiferromagnet",
+     "url": "https://arxiv.org/abs/2601.07800v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2509.13746v3",
+     "sha256": "5ee818aee8c03b6db35f9ac0fc5c247479eb80edffbb238da27abda96e75a2d3",
+     "title": "arXiv: Closely competing valence bond crystal orders in the ground state of the spin-$\\frac{1}{2}$ antiferromagnetic Heisenberg model on the pyrochlore lattice: a large scale unrestricted variational study",
+     "url": "https://arxiv.org/abs/2509.13746v3"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2210.07235v3",
+     "sha256": "9e22ee7da845608b3fba04b29a5f1ead14ccacc8410b1fe9411dc972ffd457db",
+     "title": "arXiv: Abundance of hard-hexagon crystals in the quantum pyrochlore antiferromagnet",
+     "url": "https://arxiv.org/abs/2210.07235v3"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "2010.03563v2",
+     "sha256": "914a2b9f3708d06cb50a99fbc2212dcd02f3ce761f94973504ae4210f40da7c6",
+     "title": "arXiv: Possible inversion symmetry breaking in the $S=1/2$ pyrochlore Heisenberg magnet",
+     "url": "https://arxiv.org/abs/2010.03563v2"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "2311.11561v1",
+     "sha256": "6cd0ab342a9b69bb828c322c92241a0d0f3ed49872c0e8b5d56eeeb0c40e52c5",
+     "title": "arXiv: Ground state of the $S$=1/2 pyrochlore Heisenberg antiferromagnet: A quantum spin liquid emergent from dimensional reduction",
+     "url": "https://arxiv.org/abs/2311.11561v1"
+    }
+   ],
+   "explanation_id": "P183653.en.v1",
+   "notes": [],
+   "pack_sha256": "357e37ac05bbfcda412846c1324ecfd500ecddd21ca9b0d653ca0666e00f395c",
+   "usd": 0.113434
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "74ba2da71c7b4e81a35333d52905b5e40e3dcc7f8f8168a2b91df3350c3c67cc",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-triangle-almost-linear"
+    }
+   ],
+   "explanation_id": "P183779.en.v1",
+   "notes": [],
+   "pack_sha256": "2dd66c5cf74353c2eaf10db1853909eab3ed1a0fca359d15e33bb7ac59dec1b2",
+   "usd": 0.10667599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "353b8cba4604d8911e615e8f7955244be6f48a86f105d97ca386294005bd3832",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/primitive-words-not-cf"
+    }
+   ],
+   "explanation_id": "P183820.en.v1",
+   "notes": [],
+   "pack_sha256": "933a4976c140a019f30178e7c19498ca4dbb8e5af444c5399f76b506067ee7cc",
+   "usd": 0.08249799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ff16e775482ab51d161ce66989bc13fab078b89b8758a8b6168959c9cd9a6443",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/dirichlet-stereohedron-more-than-38-facets"
+    }
+   ],
+   "explanation_id": "P183926.en.v1",
+   "notes": [],
+   "pack_sha256": "63bf98c9335d3b7820c6482daf61854a4f20c667420d8e7438c30a477fc62366",
+   "usd": 0.073588
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d4121e7e9b8b6cc8f3d2953dbb932b2b898d9aaf2005a36fb2af168ed9703604",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/erasing-pattern-language-equivalence"
+    }
+   ],
+   "explanation_id": "P183992.en.v1",
+   "notes": [],
+   "pack_sha256": "6f46cb91a4361aa7fced1aa3cb87d3b0ccf8b11d31f614f7b39194d1a10b5382",
+   "usd": 0.08499
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "56ed37477e89842b37d680f7067c47b2122cf7762b3a37fa56c2ee3e98f0e461",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/molecular-ground-state-density-strictly-positive"
+    }
+   ],
+   "explanation_id": "P184177.en.v1",
+   "notes": [],
+   "pack_sha256": "ce631b2ea727d9049aa2cc7279462bb53fbda64ab4ad230afce359e32127962e",
+   "usd": 0.109354
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "651c75199f3e199592e82bb154fa2faab56dc2765da414243cc7873b56eb7d8f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-freezetag-ratio"
+    }
+   ],
+   "explanation_id": "P184198.en.v1",
+   "notes": [],
+   "pack_sha256": "e45e43dd5002295b5bc43340840fad0d87a7fad805d1dcffb944c40d28b216d2",
+   "usd": 0.08608400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8d9201791488f529c1fbbcec30a4f5757b729a7427361bc35386d11d2a84d721",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/beat-gilbert-varshamov-binary"
+    }
+   ],
+   "explanation_id": "P184229.en.v1",
+   "notes": [],
+   "pack_sha256": "f2958cb8897e291103068f84a9242d2768a720527ca5843ebd3568e668d2c5bb",
+   "usd": 0.086668
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "c87128b650509d08f3a715803caffc7cb3d8701acbf08e7d7781dd09a6e084f9",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/208.lean"
+    }
+   ],
+   "explanation_id": "P208.en.v1",
+   "notes": [],
+   "pack_sha256": "80340618b0ce9ef93ec5497b7e63ba12b6fc4ae163e9d1aa81186e5a64ca1a0f",
+   "usd": 0.108484
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e20ad3f04f3c2c96fdef48ff6623aebeeccee2756a6c67a02ca96e8003d374b6",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/373.lean"
+    }
+   ],
+   "explanation_id": "P373.en.v1",
+   "notes": [],
+   "pack_sha256": "f4e0b60a7cffb21a5baf8beffe42e1be6a0d3824079ba4d3589062c9522e49df",
+   "usd": 0.11106400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1ab0a46079eedd5e78b5a1cc1b248934a7b120ed1559b707a0d53eacc039952a",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/436.lean"
+    }
+   ],
+   "explanation_id": "P436.en.v1",
+   "notes": [
+    "reading_level: \"The result of multiplying together a set number of copies of a number, such as a square (two copies) or a cube (three copies).\" The glossary defines \"power\" as the resulting number (e.g. 9 or 27), but the draft mostly uses the word for the exponent k: \"odd powers from 3 upward\", \"For every power from 2 upward\", \"as the power increases\", \"For even powers\". A lay reader applying this definition would take \"odd power\" to mean an odd result such as 9 or 27, when the formal statement means that k, the number of copies multiplied, is odd (k ≥ 3, Odd k). The exponent sense is never explained. Define the term as the number of copies multiplied together (2 for squares, 3 for cubes), or say that \"odd power\" and \"power from 2 upward\" refer to that number."
+   ],
+   "pack_sha256": "c5016daefa86982cbb380c8705e3059e8538d595e7cd5d7e6e6a98ac9099e0d3",
+   "usd": 0.13100799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d07517cb73bd6e09819373ddcf7a7e17d9b2baa5ec9e64e3f695f5bf9159654d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/k-degrees-forall-exists"
+    }
+   ],
+   "explanation_id": "P183816.en.v1",
+   "notes": [],
+   "pack_sha256": "ef7364451b63d6d6c232cf50ed044bd42f36e41436ba357bb149794b1c1b5905",
+   "usd": 0.131808
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "68584b05e6f3b18f6f3deed3c42e2053756016c21fc925f75b1e22e7438ccbf1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-strips11-longest-plan-7"
+    }
+   ],
+   "explanation_id": "P183966.en.v1",
+   "notes": [],
+   "pack_sha256": "d81efbc5f4e71812ed1382c6c40cf338a67a3dbc049dcc0cb725f4831b18b42f",
+   "usd": 0.091582
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0bc84e5155a3c347c2991e94b7da4e0e7cd042f1cf83218d8afb8aeb6ca7af61",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-ip-proximity-delta-minus-1"
+    }
+   ],
+   "explanation_id": "P184028.en.v1",
+   "notes": [],
+   "pack_sha256": "b938da7a2c9573b43749af5f9d0f6a0cd7c19a41e8acc779bf4e3662efde1004",
+   "usd": 0.121574
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "574e077d608bc2ab63bdea6faea65531087f408449e0cc03c72eb6b2e19d3ec9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/degdiam-3-5"
+    }
+   ],
+   "explanation_id": "P184092.en.v1",
+   "notes": [],
+   "pack_sha256": "d7a9fc91d077588ae48d561fac4c0fbb31e05a2a65d13cd7f7ea4cfcd44d285c",
+   "usd": 0.078834
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2512368d24ea1e7a8ac664686b58fa21a769ea170b97f0028d0e0dd6aae79a43",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/march-young-kinetic-energy-upper-bound"
+    }
+   ],
+   "explanation_id": "P184102.en.v1",
+   "notes": [],
+   "pack_sha256": "26d0540380a8fd416b33b628dda4b61503f2a496092e9f989240793e3e033edf",
+   "usd": 0.14904
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "dcca33cee1f36889591382e7c31fedf27d6b23c9377193b8c21784aff5841a70",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/positivity-order-6"
+    }
+   ],
+   "explanation_id": "P184147.en.v1",
+   "notes": [],
+   "pack_sha256": "065c4d7bacc2c6d5bf1470397635a81b653fc97153af69fc44ca170e2e99a368",
+   "usd": 0.08675
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a1dd08b65e69d08a8d565e0866442d41a7d852c0521e751c34c2c850880117a5",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/degdiam-3-8"
+    }
+   ],
+   "explanation_id": "P184162.en.v1",
+   "notes": [],
+   "pack_sha256": "2cb7d45cd6d426339cf19393123a1b50ea5e9dff6c28d29084686f321a33469e",
+   "usd": 0.085162
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "03d7b3f676bbe630a13baa42effa7b42bb57c7b1dc99d3b500337c9d97153493",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/qcode-36-18"
+    }
+   ],
+   "explanation_id": "P184182.en.v1",
+   "notes": [],
+   "pack_sha256": "d826875eb98aa612fe5b5c75c93b3a2b0b6c8620923a80a17f5215c279d062ba",
+   "usd": 0.104312
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f9f7f2b287097973c32fcccf44ae474513ebf9362ceb6f626881c28faf200945",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/vass4-pspace"
+    }
+   ],
+   "explanation_id": "P184226.en.v1",
+   "notes": [],
+   "pack_sha256": "5f04787469035c42fa2da52c8bfb04ac6124d07c506aba67d52787f2e1cab2d9",
+   "usd": 0.108732
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3f3f1e285a5a9fa16d71feea7d1306112e1be7052e6c8965ef9d2abea339ddb1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/subspace-code-a2-7-4-3"
+    }
+   ],
+   "explanation_id": "P184253.en.v1",
+   "notes": [],
+   "pack_sha256": "89d5f859ca68573be78c3a63c6b6ab8a779970f77dabe86ca29d4823f0f55f57",
+   "usd": 0.09365799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0689509eecb19526a97520e675d6a6b80e4f44414db6e1cae80490e7e82148e8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/ppt-state-schmidt-number-three-two-ququarts"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2402.12966v1",
+     "sha256": "e2df510ba790c4c5bc0ca19c72adbcfc08c133282ece51944ba6ad8bf9840a9c",
+     "title": "arXiv: High Schmidt number concentration in quantum bound entangled states",
+     "url": "https://arxiv.org/abs/2402.12966v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2509.07086v1",
+     "sha256": "474d6d2c0dfdf35d17fe18af9c131d036570efe67d3928e2ee736a726a70880a",
+     "title": "arXiv: Scaling Bound Entanglement through Local Extensions",
+     "url": "https://arxiv.org/abs/2509.07086v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2609.11849v1",
+     "sha256": "d5dac873e80740b5ac2a84ae9475502d5c7c91f2dde413308e0ee5922809d0cf",
+     "title": "arXiv: PPT states of almost maximal Schmidt number",
+     "url": "https://arxiv.org/abs/2609.11849v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "2602.09860v3",
+     "sha256": "def8befd7b4b863ca0328a994f5941a8115b68536ec24b83f44c479225febd2e",
+     "title": "arXiv: $k$-Positivity and high-dimensional bound entanglement under symplectic group symmetries",
+     "url": "https://arxiv.org/abs/2602.09860v3"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "1603.03534v1",
+     "sha256": "b945f5c51e3ff7793ba10b1190e27045ab5c1631700dc30515f063d4ac18d26f",
+     "title": "arXiv: All 2-positive linear maps from M3 to M3 are decomposable",
+     "url": "https://arxiv.org/abs/1603.03534v1"
+    }
+   ],
+   "explanation_id": "P183657.en.v1",
+   "notes": [],
+   "pack_sha256": "92a921a4b35a275987a153767b314c85a5a877e59a79897df15ceb7401f8e534",
+   "usd": 0.169238
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "037412817572cba927a503ab31b4dcd510c2f9e40895cfb2cd8289ecb2b25636",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/spatial-central-configurations-seven-equal-masses"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2006.06768v2",
+     "sha256": "57685eaad6a8b27dc22fa6fc5d0de51a94979c31dca3132eec3b732ddd63ecd8",
+     "title": "arXiv: Central configurations in spatial n-body problem for n = 5, 6 with equal masses",
+     "url": "https://arxiv.org/abs/2006.06768v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "1812.07279v3",
+     "sha256": "7a8df197306da66887729be12dad70fcb3fb8baa975fad7ccd94ddcd110712b1",
+     "title": "arXiv: Central configurations in planar $n$-body problem with equal masses for $n = 5, 6, 7$",
+     "url": "https://arxiv.org/abs/1812.07279v3"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2611.33570v1",
+     "sha256": "ffdeab7ea764a078a49c93c52f7fe19281e9b168e203594dbd76da6f6fd6b196",
+     "title": "arXiv: Equilibrium finiteness and Saari's conjecture for the planar circular restricted N-body problem",
+     "url": "https://arxiv.org/abs/2611.33570v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "0909.4887v1",
+     "sha256": "e1602be9eceaaf32abaea0d7fdde7ec00960aea685c34883afb4ca3d93bfdf6c",
+     "title": "arXiv: Seven-body central configurations: a family of central configurations in the spatial seven-body problem",
+     "url": "https://arxiv.org/abs/0909.4887v1"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "1506.04666v1",
+     "sha256": "c156c9014efff622fb34e8e8b45d15227c796d32f0b01b390d439d85d8e347cf",
+     "title": "arXiv: Central configurations of the spatial seven-body problem: two twisted triangles plus one",
+     "url": "https://arxiv.org/abs/1506.04666v1"
+    }
+   ],
+   "explanation_id": "P183680.en.v1",
+   "notes": [],
+   "pack_sha256": "8c7f6c5ddaab69e5fde25a661ce215bc15238b86b4a7bbfd872d00bb14e1811f",
+   "usd": 0.12345400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "30cece828ed5dd1b762c0c7c174f4f97f04fdc6ad7d8bf4dcf9e54bec71ec551",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/nut-fullerene-odd-frustration-only-c42"
+    }
+   ],
+   "explanation_id": "P183848.en.v1",
+   "notes": [],
+   "pack_sha256": "c8a6fe7ad4682dc1f52de3ef4a7e80b6ba9cf590ee3525d608cabba5c515a50a",
+   "usd": 0.09249600000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d585e3a532314f07e64ee08ae734a146fafe48d11be82073ef14473a74834f0e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/knuth-mod3-conjecture"
+    }
+   ],
+   "explanation_id": "P184206.en.v1",
+   "notes": [],
+   "pack_sha256": "4474cfc4d8b6c1ec04ec3f9d19a3008111936b5ae3b7b6032210bd095573c0f0",
+   "usd": 0.10710999999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "86658960c3c4bcc7a66525601918c024cb400636ba44a3d3482bb190beb143ee",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/vass5-elementary"
+    }
+   ],
+   "explanation_id": "P184227.en.v1",
+   "notes": [],
+   "pack_sha256": "1bd73e85824757c7997067ad991355b7333cf27eb45b44ceda1719b51d2f08ec",
+   "usd": 0.12345
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2213bf5a6be80ed55c3730de21e6d706151c23c841a0698b9e436ab369fa3022",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/heisenberg-odd-ring-first-excited-state"
+    }
+   ],
+   "explanation_id": "P184244.en.v1",
+   "notes": [],
+   "pack_sha256": "bda8e547cb73ee47f71952d326550e4777b537cb1ef0e0796ff21cc39e80b8c5",
+   "usd": 0.1257
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b06410ed578df3f9f57f2c5c765e089003daaefcc16c1a5b79f11dd91aca4f52",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/dna-tiles-truncated-octahedron-biminimal-pot"
+    }
+   ],
+   "explanation_id": "P183773.en.v1",
+   "notes": [],
+   "pack_sha256": "2f8b955719a5596c0aa69acf916ef90a1140a75113f8c77d0f4c0a81534def2e",
+   "usd": 0.11352400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9c3cda5b4b9b9a7e6678d6d5ef33c097215b45a31ba835e0544eba17d6171b42",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/online-makespan-four-machines"
+    }
+   ],
+   "explanation_id": "P183819.en.v1",
+   "notes": [],
+   "pack_sha256": "5861fdeb56e5bf9bcc51eef51a9ec399d4e7c425120f765b6a296420cfa9184f",
+   "usd": 0.113928
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0f04fef80eb6e4e1611fca70b22da5015166ef6b04f85370f6c9ddec2b2ad528",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-6547-collision-resistant-hashing-from-one-way"
+    }
+   ],
+   "explanation_id": "P183823.en.v1",
+   "notes": [],
+   "pack_sha256": "427bee2a2cab24282107e477923db1cf98bc2b8ed5b89db6929d352e5e8a6d8a",
+   "usd": 0.132888
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "099a40f83da14ba558e119b8a0db89b09647ab4f0e898d70eed2200acd81d9c8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/mother-of-giants-1rc"
+    }
+   ],
+   "explanation_id": "P184037.en.v1",
+   "notes": [],
+   "pack_sha256": "f671953be0566290c1235dd57d25e57e08b56aacb7bb355f0fcc1257f5f7bc41",
+   "usd": 0.0959
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b6d2d8b8263d583f6cdcd28274f3293bcf456551514a35baa5c757afde4e13b2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/cqa-primary-key-dichotomy"
+    }
+   ],
+   "explanation_id": "P184053.en.v1",
+   "notes": [],
+   "pack_sha256": "ad6223a34f5d5fd7df015aeda42aabfddb496331129ad34aa0e214f89142d0f3",
+   "usd": 0.14313199999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "7eb240057e61d58d1c82cf032a1204fb4e550655e718d4d3ff2b79851ec2cdd4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-submodular-minimization-randomized-lower-bound"
+    }
+   ],
+   "explanation_id": "P184134.en.v1",
+   "notes": [],
+   "pack_sha256": "678e0be272166ddce0a8f99de253be8df04d89f17cff1c76bcc7fcfe26427dfb",
+   "usd": 0.10790000000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "668e7edc61bd01c7760f44d3f4f2b19ee413d773313a8390e4e17c9bfbc6b09c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/sortnet-size-32"
+    }
+   ],
+   "explanation_id": "P184151.en.v1",
+   "notes": [],
+   "pack_sha256": "f90e79936c0cfb15569f7e7ce12a7d61adbdd30cfca1d7460fd3dccbadf34662",
+   "usd": 0.086064
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6d21af0433664a5fcaefa47835722e169eafa0be1212101a797c5612064558b8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/degdiam-5-3"
+    }
+   ],
+   "explanation_id": "P184233.en.v1",
+   "notes": [],
+   "pack_sha256": "5a644dad283c7fcb27fb59f486efddf20fabf132cbe7da3a495fcb537197a163",
+   "usd": 0.078414
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e9aa9eab6939fcf84aac4340a9f32c05d43de99c3e0395656946bbbab518f13e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/golay-logical-zero-five-cnot-layers"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1106.2190v2",
+     "sha256": "0152bca9728ebbac8bcf5d888ac510bc8eb5a8fd53b79ed8fab1e16bed47bba7",
+     "title": "arXiv: Fault-tolerant ancilla preparation and noise threshold lower bounds for the 23-qubit Golay code",
+     "url": "https://arxiv.org/abs/1106.2190v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2610.35579v1",
+     "sha256": "e64797d629a0afb0c4b7cb5ecb49098cf5f08ed31bfd3fcbacd5481e0dc80ef7",
+     "title": "arXiv: Infinity Machine: a self-improving AI agent for research",
+     "url": "https://arxiv.org/abs/2610.35579v1"
+    }
+   ],
+   "explanation_id": "P183633.en.v1",
+   "notes": [],
+   "pack_sha256": "c4a496a6a3b353ba841eebc87948da1d7a1eebf0fb4c892df700a0d690f459f7",
+   "usd": 0.138912
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "add240e81bd2b3995253b7b7189df1bbc196e6d6a5e25fe829f402d219bf553d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/kolakoski-recurrent"
+    }
+   ],
+   "explanation_id": "P183784.en.v1",
+   "notes": [],
+   "pack_sha256": "87af54132a13e7c36727f35b3cea7e31bc8a643d1aa0b4260cdb8b167f0d55eb",
+   "usd": 0.10160200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "cd7b61f004cfc4679d2bd26527b6c5b92373525ae3d57e353992c5d0552314d8",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/rational-matrix-zero-word-polynomial"
+    }
+   ],
+   "explanation_id": "P183793.en.v1",
+   "notes": [],
+   "pack_sha256": "06f7143b8bd84c647ef91786895fbc9feced336cc2fca269fe628b144bd084f0",
+   "usd": 0.11182
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "10f8727b06905e767e35b7049b9edd1f64dc475191e9c495f52aa50b5b72236d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-7454-efficient-split-state-non-malleable-code"
+    }
+   ],
+   "explanation_id": "P183824.en.v1",
+   "notes": [],
+   "pack_sha256": "d217c3034e2c849d932f5930f55e1e8a7261c3b64dd45cdab486b3e25e66e61f",
+   "usd": 0.12180200000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b2b15e6acc5e701c1fd63d41307f73cf636ece72100ecc260b64f1d791ec3c37",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/max-minimal-dominating-sets"
+    }
+   ],
+   "explanation_id": "P183906.en.v1",
+   "notes": [],
+   "pack_sha256": "b0db2eb28ab2337ab6d35ffa3f09f29ace743a5f00114a701599c546730c4474",
+   "usd": 0.111934
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4e51a51d386ec554ea5c5d7da4d5b2539e4b1c1cde78d0df01bf394acc16fa42",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-telephone-broadcast-approx"
+    }
+   ],
+   "explanation_id": "P183962.en.v1",
+   "notes": [],
+   "pack_sha256": "a1600a69ff4f8a54e7c0d6e6b8e2767747ce0f54dd3f38be23870f71cca6f45e",
+   "usd": 0.1162
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1a7bd06649f2b5b9a8afd1ed1302b2f327ddcb60b3fd54d1bc5a09756eaac2c0",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-dyn-matching"
+    }
+   ],
+   "explanation_id": "P184022.en.v1",
+   "notes": [],
+   "pack_sha256": "3f205b0a274feede169307c810f67a1734be0a8f47d4dd4aa16eba8832281353",
+   "usd": 0.11295000000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "aa1cdb3f1458cb0d72ec62f2fa8cc3e77e75884d42993018a66dfc0f479330a6",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-topp35-freezetag-metric"
+    }
+   ],
+   "explanation_id": "P184023.en.v1",
+   "notes": [],
+   "pack_sha256": "8b09c688f8a903a3a7935a9318a2e01a826e955cbc3b9a0d7152b82b4b518e99",
+   "usd": 0.120452
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "48384eeeb34dde66e29e4ee5ee513f2e248729b82acf30e3f0d991e2e86f6450",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/decision-tree-vs-degree"
+    }
+   ],
+   "explanation_id": "P184160.en.v1",
+   "notes": [],
+   "pack_sha256": "9ec0f6175e57c11e7f179df58b6ecf8ec5e92863db81ab980afd1a1ca9357338",
+   "usd": 0.11773600000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5e1bbcce0a72e0da06af7b585963e45e960366f53d2403af7483eeb2a413f79c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/planar-central-configurations-eight-equal-masses"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392969040",
+     "sha256": "4e72c60014d58275aff6e847f57cced0567590c809026d5576a34508dbfdeabe",
+     "title": "Wikipedia: Smale's problems",
+     "url": "https://en.wikipedia.org/wiki/Smale's_problems"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1812.07279v3",
+     "sha256": "7a8df197306da66887729be12dad70fcb3fb8baa975fad7ccd94ddcd110712b1",
+     "title": "arXiv: Central configurations in planar $n$-body problem with equal masses for $n = 5, 6, 7$",
+     "url": "https://arxiv.org/abs/1812.07279v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2010.15358v2",
+     "sha256": "38baa75a4723f7a869c92986bd35dc0f560cef1bc9a7021af08016c828f2c643",
+     "title": "arXiv: A stochastic optimization algorithm for analyzing planar central and balanced configurations in the $n$-body problem",
+     "url": "https://arxiv.org/abs/2010.15358v2"
+    }
+   ],
+   "explanation_id": "P183678.en.v1",
+   "notes": [],
+   "pack_sha256": "9b22e18107c2c2299c98979ec711538db15aca295dbde005c4183f8a42639805",
+   "usd": 0.11566800000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8dff37fdc2807ca5a1336357b12b2579dd32b6e5686aaa93731d91303b89b737",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2610.00549v1",
+     "sha256": "35add73f18c78d66f65c5eed33a0b01c9087e90938f2b23e364ad911141a1e3e",
+     "title": "arXiv: Negative Correlations for Forests and the $q&lt;1$ Random Cluster Model",
+     "url": "https://arxiv.org/abs/2610.00549v1"
+    }
+   ],
+   "explanation_id": "P183686.en.v1",
+   "notes": [],
+   "pack_sha256": "e5e36e773ee62181507610a4a717854feb5119b3b401733dffffcdd858fbe382",
+   "usd": 0.129032
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d6b1feb0c243a534c55ee0d7524eef140f854d3f91465ea5ff162b51b7e07ccc",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/fewest-protons-nonconvex-electron-energies"
+    }
+   ],
+   "explanation_id": "P183740.en.v1",
+   "notes": [],
+   "pack_sha256": "b58801c455379e613c03fd36c15196678b7e59eadc5d9f3ee9122d7290b5b5f0",
+   "usd": 0.13183000000000003
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fc3cb61e3074852352705e7a02c1a7b1333b340f4d819927f3f28310d62e765d",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-4927-a-finite-quantum-gate-set-with-decision"
+    }
+   ],
+   "explanation_id": "P183761.en.v1",
+   "notes": [],
+   "pack_sha256": "e826830c7ca259fb01de7312d3fad1ba354634bdb91a559d49f004121f5d4312",
+   "usd": 0.16713799999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "de8963689480d373d281b043ae7d0218a7f410058cd4a1e47801f77225494158",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/mansour-conjecture"
+    }
+   ],
+   "explanation_id": "P183844.en.v1",
+   "notes": [],
+   "pack_sha256": "489707ab33c108ee511bd412f90607ce71f82d58da0844d4b87128c114a0747c",
+   "usd": 0.12184199999999999
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3850101a5bc6424d7ec724b363a9f7bbc60d9b15367119a7ea6215832afad069",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/lennard-jones-cluster-minimal-pair-distance"
+    }
+   ],
+   "explanation_id": "P183869.en.v1",
+   "notes": [],
+   "pack_sha256": "c39fdd57798556cd48bdc0b68989b44a6d1f8f3fe703991f0c7cbb8d18383c0c",
+   "usd": 0.11610399999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e56d3f6c06a829e5758902d8bf1d3a22b929bd91de86d00da53a24a4e2b13be6",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/irrational-lattices-same-powder-peak-positions"
+    }
+   ],
+   "explanation_id": "P184138.en.v1",
+   "notes": [],
+   "pack_sha256": "f58564e0b0b97226e14f129c96418d4bb482f1307c054a2ad88c59e038e01272",
+   "usd": 0.120516
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "57c03b62b29ed3f5db6bd2d0037b21074c47809a577612cf14ea0212c718ae7f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/legendre-pair-115"
+    }
+   ],
+   "explanation_id": "P184139.en.v1",
+   "notes": [],
+   "pack_sha256": "77ae2ee9ce30d804906e58646913f518a95a1f3e63dfabd427fbb22a0089a75a",
+   "usd": 0.098034
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a9f40dcd4fa71f5630939f879165006d6dead5f0b637907f32570b4fbaa2c53a",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-5793-pseudorandom-functions-from-worst-case-h"
+    }
+   ],
+   "explanation_id": "P183881.en.v1",
+   "notes": [],
+   "pack_sha256": "bbe04b41b5fa0b5720242dce2b09885907cd218b67a37ece005233614a4c15db",
+   "usd": 0.147642
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8cc130c2062cd6df6236a3869df310186c46d42c17b82f9d46e74745e9e2ef7c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/pcsp-search-vs-decision"
+    }
+   ],
+   "explanation_id": "P183908.en.v1",
+   "notes": [],
+   "pack_sha256": "bd9c8c88810fdeb3e4d02f9e1a3b859145b3952f175f99a6890c8906ff61818c",
+   "usd": 0.12637199999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "677d293f9641517905e4152d5fb81c9cc7907e9e9a277b043d06a4af21fa301a",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-track-number-planar"
+    }
+   ],
+   "explanation_id": "P184024.en.v1",
+   "notes": [],
+   "pack_sha256": "4a8b783166b7b1935bf38d30334218876d9784904e0bfece780272f5c774efc0",
+   "usd": 0.10653800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "81c502671d4af108262797afd3592ccadc7d28041ab871158b8733e28307cc41",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/np-not-in-ppoly"
+    }
+   ],
+   "explanation_id": "P184209.en.v1",
+   "notes": [],
+   "pack_sha256": "4f3b73828c67ce4357d22697ddedd88d3ad4779af5678fcdeff3f2fdfba41abb",
+   "usd": 0.104486
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b0ce32877757c3ccb67913928031818e37c508ddab273f42768eee7ec10b2208",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/fixed-angle-chain-flat-state-connected"
+    }
+   ],
+   "explanation_id": "P184239.en.v1",
+   "notes": [],
+   "pack_sha256": "e369b5f1916c9455e00b77b3344c1d727eeb23f08d9f5f0ebafbe655d90d2eb8",
+   "usd": 0.11454
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "dcb43a53fc21e0f1d1ef9a824d45fc47d4cef05daae86ab09c1ecaa6ca592b69",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/two-electron-atom-critical-nuclear-charge"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1406.2136v2",
+     "sha256": "2ae9cabe78859edff2b09009506fceefc0c811c447083cfe6c0f79587f093d78",
+     "title": "arXiv: Nuclear critical charge for two-electron ion in Lagrange mesh method",
+     "url": "https://arxiv.org/abs/1406.2136v2"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2101.02445v1",
+     "sha256": "f94204212cc06748daa2e46bb5bf0398d5507543fc0e2f800827bebcefb4d602",
+     "title": "arXiv: Hartree-Fock Critical Nuclear Charge in Two-Electron Atoms",
+     "url": "https://arxiv.org/abs/2101.02445v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2504.18487v1",
+     "sha256": "6c886d9dfbb7a767926b9191e2cfe237362ae5fdd7c3765134e7698812f6e2ee",
+     "title": "arXiv: On the Excess Charge Problem of Atoms",
+     "url": "https://arxiv.org/abs/2504.18487v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "1908.04883v3",
+     "sha256": "c9834a095376dcd031049940f3f3cadedd3d2681165cca0e0a27080fd1662ee9",
+     "title": "arXiv: Quantum Systems at The Brink: Helium-type systems",
+     "url": "https://arxiv.org/abs/1908.04883v3"
+    },
+    {
+     "id": "arxiv-5",
+     "kind": "reference",
+     "revision": "1506.06487v1",
+     "sha256": "702381f80f57daa0e1750ad0a120a6fe93c71ed48a0f6530d5ba4bce8dcf7935",
+     "title": "arXiv: Critical nuclear charge and shape resonances for the two-electron systems",
+     "url": "https://arxiv.org/abs/1506.06487v1"
+    }
+   ],
+   "explanation_id": "P183618.en.v1",
+   "notes": [],
+   "pack_sha256": "fc7349cacea593545c97d208861c01eef7f3e737a2e204b3705a521856c4c2ae",
+   "usd": 0.177964
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "303f2dd87d21e92b853bdef7e3f8e1738bef9030087a425ee7c0283a11f5c7b3",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/deep-water-stokes-wave-limiting-steepness"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2211.05473v1",
+     "sha256": "e79c446c4175e286add7ad1067027ca83f09309895c922851ae01222b066994f",
+     "title": "arXiv: The instability of near-extreme Stokes waves",
+     "url": "https://arxiv.org/abs/2211.05473v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2009.01754v2",
+     "sha256": "2d1fea72be349583e792d8297f51f0751b7bc730e021f4197bd051e440ea8fde",
+     "title": "arXiv: A tale of two Nekrasov's integral equations",
+     "url": "https://arxiv.org/abs/2009.01754v2"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "1810.10935v1",
+     "sha256": "9a4acdf1dc381caf69e6c508bf03e6b02d3fd1faa50821b5d5774c605c1535bc",
+     "title": "arXiv: Convexity of Whitham's highest cusped wave",
+     "url": "https://arxiv.org/abs/1810.10935v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "2511.09927v1",
+     "sha256": "21a16e4f3287c33df0bebce02cb47703fc7e1e489bec2c9ec4b372777679297f",
+     "title": "arXiv: Convergent series of Stokes wave of arbitrary height in deep water via machine learning",
+     "url": "https://arxiv.org/abs/2511.09927v1"
+    }
+   ],
+   "explanation_id": "P183714.en.v1",
+   "notes": [],
+   "pack_sha256": "5781084218d81c683e84dfe8b5ca6dcfad0370792276dc7c0209225ad73b5c9e",
+   "usd": 0.172126
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c65539aff0a76af80830aee9239b5bf66ed4039f5df1a2f3a98fb8a7fc465f16",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-slow-server-threshold"
+    }
+   ],
+   "explanation_id": "P183842.en.v1",
+   "notes": [],
+   "pack_sha256": "0b4025d58cdcd8212dec4534566128358c840b434539e62b5ed2a816ea3acb67",
+   "usd": 0.172568
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8d357c39cd09b40da3467db63fb99cc74606a951a480c056d92b7f98b9b43620",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/lieb-simon-monotonicity-electronic-energy"
+    }
+   ],
+   "explanation_id": "P184207.en.v1",
+   "notes": [],
+   "pack_sha256": "a0089059040f4596cda0b193cb0e8a3e13e31315b9713ee28f9f5f473931aeac",
+   "usd": 0.163566
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4184c4e45e00720c3029a90a2afbac62250363b833c33d70fcf3c0bcb9361255",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/shastry-sutherland-dimer-phase-boundary"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "cond-mat/0104385v1",
+     "sha256": "8480abd62255dc25340bf46446faf41a5d61a39f93545edc01769fb85053c7ff",
+     "title": "arXiv: Exact bounds on the critical frustration in the Shastry-Sutherland Model",
+     "url": "https://arxiv.org/abs/cond-mat/0104385v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "cond-mat/0107019v1",
+     "sha256": "db7e85000146bc200b9491acf0e50d6617bbbc3827a1386f5d87964bb28fd789",
+     "title": "arXiv: The Phase Diagram of the Shastry-Sutherland Antiferromagnet",
+     "url": "https://arxiv.org/abs/cond-mat/0107019v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "cond-mat/9807075v4",
+     "sha256": "aad7cf3fd0f6149b25efe5b5b8332c39f87d782680f83eff6ddb2dca9e220ae7",
+     "title": "arXiv: Exact dimer ground state of the two dimensional Heisenberg spin system SrCu_2(BO_3)_2",
+     "url": "https://arxiv.org/abs/cond-mat/9807075v4"
+    }
+   ],
+   "explanation_id": "P183629.en.v1",
+   "notes": [],
+   "pack_sha256": "f3c76889b09eb82aed64cc1ccccc9ed2b16f97a9a26bc15782fcc02de3459ebb",
+   "usd": 0.174924
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "03e7fa669c24a3ed06e71622b38ae1f43ee40d708f405b73a5a3c81e653dbf6e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/minimal-pair-delta2-k"
+    }
+   ],
+   "explanation_id": "P184142.en.v1",
+   "notes": [],
+   "pack_sha256": "7da80a28f5aed3a544fd30750fa5bd925114e28d24cbb2f06b64651e32d6b71e",
+   "usd": 0.16166
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d5d3861f230b37cd1bfcb53d4d5d5b30b7e78a811a011f9a6f465f2ac8c61476",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-learn-separated-gaussian-mixtures"
+    }
+   ],
+   "explanation_id": "P184203.en.v1",
+   "notes": [],
+   "pack_sha256": "9e6ffeb011d2e14033f81fe7546a8e778ec494e692de45d72b0727077f3e1c19",
+   "usd": 0.173468
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4b79e4c5f7db261902a6356109efa0acce02bab60688ae637eed04d01670a5f9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/cubic-lattice-saw-connective-constant"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2508.01993v3",
+     "sha256": "cf2a52cff34e2eefb8ca714f16b5e6db4993168c44f74aed59c156b4e1f6c61b",
+     "title": "arXiv: Upper bounds for the connective constant of weighted self-avoiding walks",
+     "url": "https://arxiv.org/abs/2508.01993v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2509.04568v1",
+     "sha256": "80e6c8ba06f95b71afe9dcd9f71b061cb799892c24b43f53aa269f3cd57e5c18",
+     "title": "arXiv: Existence and bounds of growth constants for restricted walks, surfaces, and generalisations",
+     "url": "https://arxiv.org/abs/2509.04568v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "hep-lat/9302003v1",
+     "sha256": "543de209639007cc60134e6a89af77f6fc1ca841537dde5e382474335f2b62b0",
+     "title": "arXiv: New Lower Bounds on the Self-Avoiding-Walk Connective Constant",
+     "url": "https://arxiv.org/abs/hep-lat/9302003v1"
+    },
+    {
+     "id": "arxiv-4",
+     "kind": "reference",
+     "revision": "1302.2106v1",
+     "sha256": "b8e889faeeff49125985ea8f0330a1875d0fd7ce7d9272b03920a512b4a6e1e0",
+     "title": "arXiv: Calculation of the connective constant for self-avoiding walks via the pivot algorithm",
+     "url": "https://arxiv.org/abs/1302.2106v1"
+    }
+   ],
+   "explanation_id": "P183692.en.v1",
+   "notes": [],
+   "pack_sha256": "9c21c74f027a08e599d3b6b890cfab1c45107e22c438a7b1abee3b52cef4ab81",
+   "usd": 0.160358
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4b7b20d7464572a9e8b17c6fac3ad2db619ea797c94c04d1d139b3069298060e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-tensor-pca-threshold"
+    }
+   ],
+   "explanation_id": "P184205.en.v1",
+   "notes": [],
+   "pack_sha256": "dd6d60bdf526c6dab7903ff2e53e04b2658bc62a3b616b60ce9b7aa421723b7d",
+   "usd": 0.14356200000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9d515cf1b491f627535a9b45320bb454ccda33ad146081624f8d2b82cfda9726",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/anti-recurrence-automatic"
+    }
+   ],
+   "explanation_id": "P183856.en.v1",
+   "notes": [],
+   "pack_sha256": "c46ac1b20426428b2c33ef209db7bd06d4f0d9b535a7d9099410a748b211fee1",
+   "usd": 0.137024
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "97c003d2181c0031970e4c9b930894eaa54fc496692ccfe06a6c97355c5a65f4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/benzenoid-sombor-index-internal-vertices"
+    }
+   ],
+   "explanation_id": "P184048.en.v1",
+   "notes": [],
+   "pack_sha256": "b9afffa9c6b0e8f056466b206131e22c4ee7cd275df8fdbf2d22865dbed2dced",
+   "usd": 0.17592999999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4c81cf1fb03c3629ef931990bcac554894d1ec70fdb96f851a5f4ad3507e2b4f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-6548-chosen-ciphertext-security-from-ordinary"
+    }
+   ],
+   "explanation_id": "P184042.en.v1",
+   "notes": [],
+   "pack_sha256": "26b4fd7175fd3ca1b427807a6153f6fd28987572273c6661615b63dc394a3b86",
+   "usd": 0.17035
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "49486ab0b0d2650e82fe71b660202be5a637839c62627468cc822d0b0371d1f9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-1020-polynomial-length-constant-query-locally"
+    }
+   ],
+   "explanation_id": "P184185.en.v1",
+   "notes": [],
+   "pack_sha256": "a76ce68539421476b87a47fa7d1e42a664ea4716fe6eca32c245887408675e85",
+   "usd": 0.133402
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ab409001c4ff86c15d8b654fe4afdc08a9a3884dbffba8a7b129a7d74962f1a2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/does-the-spin-1-2-kagome-heisenberg-antiferromagnet-have-a-s-p-0133"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2606.03836v5",
+     "sha256": "48d181d839517fdd8fd0ed03c2e318af40d296fb439045ac58d8469b1de1ed52",
+     "title": "arXiv: The bulk spectral gap is certifiable from above but uncomputable from below",
+     "url": "https://arxiv.org/abs/2606.03836v5"
+    }
+   ],
+   "explanation_id": "P183639.en.v1",
+   "notes": [],
+   "pack_sha256": "98c7c0af63d33eea2952512bd5bd752e76b7371854855bfaa1828f5c62758e64",
+   "usd": 0.20057799999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "aa53e51064c668880e4941e33887c6180fa58da15b6dfe8d0c00d7c455d87683",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/kagome-lattice-bond-percolation-threshold"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1910.12376v1",
+     "sha256": "bc55ac445e8171866c848615af79b06663c98971758aede8f4665a3e3bbbd904",
+     "title": "arXiv: Bond percolation thresholds on Archimedean lattices from critical polynomial roots",
+     "url": "https://arxiv.org/abs/1910.12376v1"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "cond-mat/0602431v2",
+     "sha256": "ffa8ac92189d1938aee81b3894c2087114916f587c518ea0459fcede2847f147",
+     "title": "arXiv: Predictions of bond percolation thresholds for the kagomé and Archimedean $(3,12^2)$ lattices",
+     "url": "https://arxiv.org/abs/cond-mat/0602431v2"
+    }
+   ],
+   "explanation_id": "P183677.en.v1",
+   "notes": [],
+   "pack_sha256": "384d666d02f5d382362f9f9824741bcac69ec81b19530cc304aa4af0bfff97dc",
+   "usd": 0.145414
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e671f6138e9712fe04bee16063e1bb55d9eaabedd96836d85ca835a63b39a3d1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/am-vs-np"
+    }
+   ],
+   "explanation_id": "P183731.en.v1",
+   "notes": [],
+   "pack_sha256": "398645372c1edee660fad3bd02156f3f829b698885054095d7bb9e000db5a933",
+   "usd": 0.14966799999999997
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e41fde7aacfe172e8c324bc6e25b25621c5ee55bbb8976499aa47d4e9bd9727f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-two-sided-simes"
+    }
+   ],
+   "explanation_id": "P183936.en.v1",
+   "notes": [],
+   "pack_sha256": "272239ff5d5d901f2bc787068e234894721e2ff4e165aa040a51a80ffbd0f1f0",
+   "usd": 0.134298
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2c28daf7e2afab000efbee2288a78c23d0abafd7b6c26f323c1027e7a7b68872",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/resolution-weak-automatability"
+    }
+   ],
+   "explanation_id": "P183951.en.v1",
+   "notes": [
+    "reading_level: \"Pudlák showed that the question is equivalent to one about pairs of problems that never share a yes answer.\" A lay reader cannot tell what it means for two problems to 'never share a yes answer'. The pack says weak automatability is equivalent to a statement about disjoint NP pairs, that is, two yes-or-no problems for which no single input gets a yes in both, and where every yes can be quickly checked. The draft explains neither the 'same input' idea nor the quick-checking (NP) condition. Spell both out in plain words or drop the sentence."
+   ],
+   "pack_sha256": "51a98ff2032375aade29192924f17feb62cb3442480fd9c07de281bce26a3d2a",
+   "usd": 0.17568
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ff4962227f73dd412917a90c2baa126befe8ed9a7a975add8aff3cebb44a0d9b",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-average-case-np-from-p-neq-np"
+    }
+   ],
+   "explanation_id": "P184058.en.v1",
+   "notes": [],
+   "pack_sha256": "e90f72eb22424c2707db592aae2a816a9da2c6b13b509faaf7b490ebcadf6b3d",
+   "usd": 0.182774
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0fb8a0d8c6af63e4c2f255e4848c41b5f705b9158b0f7827484f50c2678b6f0b",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-l1-low-rank-constant-factor"
+    }
+   ],
+   "explanation_id": "P184202.en.v1",
+   "notes": [],
+   "pack_sha256": "1f5a372acba80a42ccefec32fc89278dbc2fd1ae9a78bddc9c3f2480844c2373",
+   "usd": 0.1487
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "cd60a1c5625d5ac1319038d4869f4a6456d14da580b19d76c4424a983da663d9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/chemistry/p/benzenoid-convexity-deficit-unimodal"
+    }
+   ],
+   "explanation_id": "P183857.en.v1",
+   "notes": [],
+   "pack_sha256": "291cdbf29c00e6944975c579c3599973c8d45d3636c5868bc91b673fe8813ca2",
+   "usd": 0.17545799999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "51a37eb048466a01ac838995ed7e93354e56a54ba9d979535a34236336295af3",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-7229-key-agreement-from-one-way-functions"
+    }
+   ],
+   "explanation_id": "P184113.en.v1",
+   "notes": [],
+   "pack_sha256": "226eaf11c0ae4b9094c970db4587d45fa1b48efe88dcd6c91e348ca8d8a9c57a",
+   "usd": 0.18474199999999996
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "aa1938b46ea625caa880c49e358d9f7bfaaeffd0e4c6f700dd0a9d50dd712096",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/majority-not-in-acc0"
+    }
+   ],
+   "explanation_id": "P183969.en.v1",
+   "notes": [],
+   "pack_sha256": "ae89e2370d6929fe72d6f72192588a579b3d719881b3c0054a710ff78b699679",
+   "usd": 0.212812
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "25d606dad37a079206fc975f9155c9df44e6b45865ed736f95c68fd552f13f78",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/costas-33"
+    }
+   ],
+   "explanation_id": "P184019.en.v1",
+   "notes": [],
+   "pack_sha256": "de137cce929af25eaf0e8aa0ee59cb8ad772ccc7c15a5bc20488097a72873547",
+   "usd": 0.14034200000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9110e418963aab7f95cf41c62a59eced787790974ed891f7410dac789efaaec4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/physics/p/bell-polytope-three-binary-settings-four-outcome-facets"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2212.03212v3",
+     "sha256": "11a04fa997be93510d7006535748301e8676eb8d3b247a116a2e3ce9f4cb4c9e",
+     "title": "arXiv: Tight Bell inequalities from polytope slices",
+     "url": "https://arxiv.org/abs/2212.03212v3"
+    },
+    {
+     "id": "arxiv-2",
+     "kind": "reference",
+     "revision": "2604.22859v1",
+     "sha256": "33e082b59d63f3b5f56d0387b00f25762e2dcdce4a3caa01fe6b56fb2fdf50b2",
+     "title": "arXiv: Bell Inequalities from Polyhedral Sampling",
+     "url": "https://arxiv.org/abs/2604.22859v1"
+    },
+    {
+     "id": "arxiv-3",
+     "kind": "reference",
+     "revision": "2611.37893v1",
+     "sha256": "ed438c0a2aad52b58006c11d6861b3974e806a3f02add688edc57d3cfc4efb31",
+     "title": "arXiv: How many settings can a tight Bell inequality require?",
+     "url": "https://arxiv.org/abs/2611.37893v1"
+    }
+   ],
+   "explanation_id": "P183719.en.v1",
+   "notes": [],
+   "pack_sha256": "8b7a444d4c5cbc446c0a3295cb5074d5abd54bd21b635425946512e0ff52f506",
+   "usd": 0.188174
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b172ce8ab89b0d4a738b83deb9822214182004037d2557e3008f0661c8e2b994",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/kolakoski-complement"
+    }
+   ],
+   "explanation_id": "P183843.en.v1",
+   "notes": [
+    "reading_level: \"A member of a certain family of finite strings of ones and twos; being in the family does not assume that the string occurs in the sequence.\" This does not explain the term. It never says what makes a string smooth, and the body text only says \"Some finite strings of ones and twos are called smooth words\". A reader therefore cannot follow the stated equivalence with \"every smooth word occurs in the sequence\". The pack uses the term without defining it. Give the actual property in plain words: replacing a string by the list of its run lengths, with suitable treatment of cut-off runs at the ends, can be repeated and always gives only ones and twos until nothing is left. Otherwise, drop the term and the passage that depends on it."
+   ],
+   "pack_sha256": "64565635494f4c0f9b1f88cfa86d9699b8710897381d198985ba72bff540da4a",
+   "usd": 0.148654
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "172568261c8d667697d6ecf12e6bde3595e69876b0c62a0298a3268cd272e2b4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/g-suffix-tree-bwt-runs"
+    }
+   ],
+   "explanation_id": "P184032.en.v1",
+   "notes": [],
+   "pack_sha256": "7af479220bf564e6ae050743ab7788134dc7e0233444f530b808943524c00407",
+   "usd": 0.20362
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "65ad7e9e3706c3b3fd37d8bcf8a2aceb5bbc4e81920d246101e66b14be6e9ce3",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/surjective-ca-dense-periodic"
+    }
+   ],
+   "explanation_id": "P184076.en.v1",
+   "notes": [],
+   "pack_sha256": "cd4219635502b3a1ccb5da48ec93c3fb494be6ef6113e0742bc932741f1cecb8",
+   "usd": 0.206088
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "94423f2c59801ac8040d3fbeab3f0d0e7b3028ad988c10194abab1ec5a65d785",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/hindman-computable-coloring-double-jump"
+    }
+   ],
+   "explanation_id": "P184245.en.v1",
+   "notes": [],
+   "pack_sha256": "847453cf53423457766684daff0e5085517af89995448cb9949dbf0aaf6f1593",
+   "usd": 0.209352
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0368208a6fd6f7441da219fcc7197916b6587eb7543cdaadcb14962222d10f9e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/quadratic-word-equation-length-equalities-decidable"
+    }
+   ],
+   "explanation_id": "P184183.en.v1",
+   "notes": [],
+   "pack_sha256": "90f72ec3866269940834a703543bb0bce85112c7adb9ae840aeb77ca3be65617",
+   "usd": 0.15676800000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6eccb6e7e767b9e821a4258ab763fb9d185ff4c09d443c685c1b86554f339c11",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/cwcode-18-6-5"
+    }
+   ],
+   "explanation_id": "P183986.en.v1",
+   "notes": [],
+   "pack_sha256": "00a9f3b61b958be1cea1dee408256b5a8da8a13849ca44a5ad791a03b83fa7e5",
+   "usd": 0.13241999999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b9c37004e151fa19977f40db569e72ecfbebd766d9aef045f32cbc8935ed1eb3",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/e-lll-loglog"
+    }
+   ],
+   "explanation_id": "P184055.en.v1",
+   "notes": [],
+   "pack_sha256": "72ece3ff6efd7dae5a4668847fc58c20aae8dc1022971701cc6157e41a42e4df",
+   "usd": 0.19864400000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "72d083e823d7e6d0c76f8e37523196e1a67347f0a17b25d68a7b06637d72db56",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/cs/p/tcs500-7527-polylogarithmic-communication-for-two-se"
+    }
+   ],
+   "explanation_id": "P184256.en.v1",
+   "notes": [],
+   "pack_sha256": "e1dcdedc8909bbc99d5fc9939ca5f277cd53d4f470395f85c96c94225e37df95",
+   "usd": 0.144294
   }
  ]
 }
