@@ -3137,6 +3137,84 @@
     "usd": 0.36052799999999996
    },
    "submitted_at": "2026-12-29T00:17:11.540Z"
+  },
+  {
+   "id": "msgbatch_01UHFAAMJLPZAoh6GZZBPbDL",
+   "key": "extra",
+   "reserved_usd": 12.015812600000002,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T01:21:12.410Z",
+    "input_tokens": 348926,
+    "output_tokens": 160255,
+    "usd": 2.300402
+   },
+   "submitted_at": "2026-12-29T01:19:08.293Z"
+  },
+  {
+   "id": "msgbatch_01KsqjnKLukCpfJadLdSVgur",
+   "key": "extra",
+   "reserved_usd": 12.288702799999996,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T01:23:16.811Z",
+    "input_tokens": 435068,
+    "output_tokens": 120546,
+    "usd": 2.0755960000000004
+   },
+   "submitted_at": "2026-12-29T01:21:13.516Z"
+  },
+  {
+   "id": "msgbatch_012up1xSwpzqA2aVwMvnBii6",
+   "key": "extra",
+   "reserved_usd": 10.411550600000004,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T01:25:21.658Z",
+    "input_tokens": 310178,
+    "output_tokens": 64226,
+    "usd": 1.2626160000000004
+   },
+   "submitted_at": "2026-12-29T01:23:18.321Z"
+  },
+  {
+   "id": "msgbatch_01JpJoTJ4bNHus3C9Xcnk79V",
+   "key": "extra",
+   "reserved_usd": 2.9152618000000006,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T01:27:26.066Z",
+    "input_tokens": 96514,
+    "output_tokens": 22852,
+    "usd": 0.4215479999999999
+   },
+   "submitted_at": "2026-12-29T01:25:22.883Z"
+  },
+  {
+   "id": "msgbatch_01HFkTT9RCZiJcLErFctSvFp",
+   "key": "extra",
+   "reserved_usd": 1.5496514,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T01:29:29.929Z",
+    "input_tokens": 49075,
+    "output_tokens": 10732,
+    "usd": 0.20547
+   },
+   "submitted_at": "2026-12-29T01:27:27.066Z"
+  },
+  {
+   "id": "msgbatch_01GxuZmqD2KJfYruQFAaqDRP",
+   "key": "extra",
+   "reserved_usd": 0.38443900000000003,
+   "round": "posed-texts",
+   "settled": {
+    "at": "2026-12-29T01:31:34.230Z",
+    "input_tokens": 10768,
+    "output_tokens": 2397,
+    "usd": 0.045506000000000005
+   },
+   "submitted_at": "2026-12-29T01:29:31.138Z"
   }
  ],
  "dropped": [
@@ -4919,6 +4997,30 @@
     "unclear_question: \"If rules reach every conclusion within limited steps, is whatever holds in all finite cases also true in infinite ones?\" The line never says what the rules act on or what a \"case\" is. A reader without training cannot tell that the rules add facts to a database, or that the \"cases\" are finite or infinite collections of facts that contain the data and obey the rules. They must reread it and still have to guess, and it can be taken as a general question about finite versus infinite numbers. Name the setting in everyday words, for example rules that add new facts to a set of stored facts, and ask whether a conclusion that holds in every finite collection fitting the data and rules must also hold in every infinite one."
    ],
    "usd": 0.22622600000000004
+  },
+  {
+   "at": "2026-12-29T01:29:29.933Z",
+   "based_on": [
+    "S188617.v1"
+   ],
+   "problem_id": "P184336",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "unclear_question: \"If overlapping shapes show a dent-forcing pattern, must one such pattern be built on what their largest groups share?\" A reader with no training has to go over this twice. \"Dent-forcing pattern\" is a coined phrase that the line does not explain. \"Their largest groups\" does not say what is grouped (sets of shapes that overlap at a common point), and \"built on what they share\" does not convey that one part of the pattern, the rim, must equal the overlap of two or more maximal groups. Say in plain words that the way the shapes overlap forces at least one of them to have a dent or similar flaw, and ask whether such a pattern can always be found using only the members common to two or more of the groups that cannot be enlarged."
+   ],
+   "usd": 0.213624
+  },
+  {
+   "at": "2026-12-29T01:31:34.230Z",
+   "based_on": [
+    "S188643.v1"
+   ],
+   "problem_id": "P184362",
+   "prompt_version": "posed-cc6951dd",
+   "reasons": [
+    "overclaim: \"An answer would change our picture of how much room a short list of overlaps can demand.\" The pack does not say that an answer would change any picture, and an answer could just as well confirm what is expected, since the source states the existence of such a code as a conjecture. 'Short list' also points at the wrong quantity: the question compares the dimension with the number of neurons n, not with the length of the list of codewords, which can be as large as 2^n. Say instead that an answer would tell whether the number of dimensions needed can exceed the number of neurons."
+   ],
+   "usd": 0.18419
   }
  ],
  "items": [],
@@ -82703,6 +82805,1051 @@
    "notes": [],
    "pack_sha256": "e1dcdedc8909bbc99d5fc9939ca5f277cd53d4f470395f85c96c94225e37df95",
    "usd": 0.144294
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b3d1fd870330cee3b13d48e84346a108a4ea2c2445e82bfe95340e944580c9a4",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-max-closed-dimension-grows"
+    }
+   ],
+   "explanation_id": "P184355.en.v1",
+   "notes": [],
+   "pack_sha256": "97c6e971db8a7df3fdae3ed67745761b576f6e31d83169f1f7a516390dc130ca",
+   "usd": 0.055628000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6477f32d7bb4f32fcbe33f52c7fc5c169549d60e30e46f0c0ce86c9eab314215",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-8"
+    }
+   ],
+   "explanation_id": "P184380.en.v1",
+   "notes": [
+    "reading_level: \"It would be a statement about geometry and combinatorics.\" \"Combinatorics\" is a technical term that is not explained here or in `terms`. A reader who left school at 16 is unlikely to know it. Replace it with plain words, for example \"a statement about geometry and about which combinations of regions can occur\", or add a short explanation."
+   ],
+   "pack_sha256": "19bc5cd53644d2092f5dc5d38f1de5dc31c0eed3d099a83ad199da67a4eb7c68",
+   "usd": 0.055864
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "86a0644e759c9e3e2a06ed70a05f14cfe69607eed4b8af7a57182b03c5e6407a",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-2"
+    }
+   ],
+   "explanation_id": "P184403.en.v1",
+   "notes": [],
+   "pack_sha256": "3350d51c6fa6ab9d921b3432209a064f78131763cd3bfec4aaa2c9f83dd8b319",
+   "usd": 0.053265999999999994
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ed16bc0399e77dd4489fd9ca345ecfceedadb0ac1093f402a686a4f918be78de",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-9"
+    }
+   ],
+   "explanation_id": "P184335.en.v1",
+   "notes": [],
+   "pack_sha256": "38257fab7f63c0535289e2a706b862dc64a95adc4191d299a7341c5379d5aaee",
+   "usd": 0.053138000000000005
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "20bf0739e54139a8b8fdde22ece54c6571f19135349c155478fcc28e2d29bb70",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-1"
+    }
+   ],
+   "explanation_id": "P184397.en.v1",
+   "notes": [],
+   "pack_sha256": "eb8aed1bba057c58cac023a615130b419189ce094679bb52e2598873019bc570",
+   "usd": 0.054608
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3e3e896dc85f9d0a74895bc1a8e4b887c578e9818ee15bf6baf6ed3beafee35c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-four-maximal-codewords-convex"
+    }
+   ],
+   "explanation_id": "P184445.en.v1",
+   "notes": [],
+   "pack_sha256": "7df2d2da96dd50557fc81a6a9375d0a34df48e9296ebf19c6680ada4e21ba9b4",
+   "usd": 0.068536
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2e916f6d9e3785e61a82fbd0833c88d38a2b75e55e00e09e708be94b4bb4a097",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-10"
+    }
+   ],
+   "explanation_id": "P184418.en.v1",
+   "notes": [],
+   "pack_sha256": "29d1edfaf23978c7b14a0831ee432fe08a6f94b7a10ff321bc6d47c58f82a478",
+   "usd": 0.055444
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5064d73cfd507f38a0d6f90ceb3be8695b7c0c852423b41a145970067d6bee70",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-7"
+    }
+   ],
+   "explanation_id": "P184332.en.v1",
+   "notes": [],
+   "pack_sha256": "1c4cd1fad6249d16cb201a90948b49486bac0bc5850196a30d81fdb67a94a300",
+   "usd": 0.05367
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "879f1e67edf0c673b282ebcd642c0012a44acf10f948fc8689bb98f6c223a6dc",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-1"
+    }
+   ],
+   "explanation_id": "P184356.en.v1",
+   "notes": [],
+   "pack_sha256": "7bbfd28965f8e382a4739a3fa8d3f9acf472f1225b368eb3ebf7781be8a844b1",
+   "usd": 0.056576
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "48894740a769e6ea89e7d3805b214ee8ba12fbb50e716a83787b5b41593e4a59",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-decomposable-convexity"
+    }
+   ],
+   "explanation_id": "P184326.en.v1",
+   "notes": [],
+   "pack_sha256": "3b24327b8b7a13fd34ccf43f0bd26f39fb1e1cce1a1c7e686879dfb9e6131142",
+   "usd": 0.104708
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0a07dfae98ec6fe08240f5c5621be41bc6f59bd21967b357240ed195b24f792a",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-obstructions-and-wheels-suffice"
+    }
+   ],
+   "explanation_id": "P184327.en.v1",
+   "notes": [],
+   "pack_sha256": "750b55730038588a48303b991f03c36e4cbc63df759a757ed5d44ee65bcf4be6",
+   "usd": 0.11674600000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "05fce510613aa55d5ebeea1ece9f95936d6ca04f4cd1e50c33a02720211a8fe7",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-4"
+    }
+   ],
+   "explanation_id": "P184330.en.v1",
+   "notes": [],
+   "pack_sha256": "f322eee52fd4fb96d162ccba39f987af230d1007ca125205c5bd3f5073bc3082",
+   "usd": 0.09196599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9ef922e7ca455cad26c793a98927445fdd17b11481c0ab01014c16c11bd4a617",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-3"
+    }
+   ],
+   "explanation_id": "P184359.en.v1",
+   "notes": [],
+   "pack_sha256": "b02fa0491a5c69c60541af0acdec76a6bbf7cda69c557d69898fdea1a8ade0d2",
+   "usd": 0.089808
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "de1939eb47282aac7fafa517a53a17a0b5fa2962aec5608b58316db5973c9b10",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-1"
+    }
+   ],
+   "explanation_id": "P184366.en.v1",
+   "notes": [],
+   "pack_sha256": "4665bd4468e53deb4699cd49dab1fb9c990498affa2dcd2351cb32758e87bb17",
+   "usd": 0.090962
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "739c75f6bd09c9bc69bbdb58d81be7f69b568ee8026da1c6346391074ff6bb09",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-10"
+    }
+   ],
+   "explanation_id": "P184379.en.v1",
+   "notes": [],
+   "pack_sha256": "f0657feb7092d82b252683f6dd54e8921488cdb30e1c85bf040441c2fb7d1a9f",
+   "usd": 0.093308
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ef147f35742f83f1f97f1fe70c9a66f798606fb725461c22d6fda8a49d0da57c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-7"
+    }
+   ],
+   "explanation_id": "P184331.en.v1",
+   "notes": [],
+   "pack_sha256": "cf829cf989c0acf356a544a4afc7c5295617fad7d2495590e6d22ff0fe6d78b3",
+   "usd": 0.097286
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "34c9c476e88bc7f7f714c068d4cda26d41a5b022a7f102a673ae4f496bc861eb",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-10"
+    }
+   ],
+   "explanation_id": "P184431.en.v1",
+   "notes": [],
+   "pack_sha256": "4a025ac80d221c5fc52f63274081561eb1842cbcf9a5d8066f70c44f35e76edc",
+   "usd": 0.091764
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "21e1aef17c83401a6f413b43c38411d204066ae3ba990da57dcf4a5c077ded45",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-7"
+    }
+   ],
+   "explanation_id": "P184460.en.v1",
+   "notes": [],
+   "pack_sha256": "c249433e28b44604711a78e002ca0eb4b0d05a314cdf37d0eda16910d0c90a2b",
+   "usd": 0.08822600000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f60fc2a53e85b5d08a58e3c4bad02d2593f819a22ab5b4ac2ab8a50054962345",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-10"
+    }
+   ],
+   "explanation_id": "P184404.en.v1",
+   "notes": [],
+   "pack_sha256": "56e3c353a626fc8d389da98376948cc3ae78e714f563c73c3f611a3da01ce4f9",
+   "usd": 0.09613400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f53d7469ad4778bf718abacd385992644f1ae32458b6a7335acc321f61c593df",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-4"
+    }
+   ],
+   "explanation_id": "P184435.en.v1",
+   "notes": [],
+   "pack_sha256": "754d71c24f7eb0db1982bc055a8e37132ee0a82e9895c3bfdf0b7f95a83b2081",
+   "usd": 0.09455399999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "52cca2abcbcdbe36d01af7ad6a6272d5c4e967e1a054c3bfe7963638dacd9f19",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-6"
+    }
+   ],
+   "explanation_id": "P184416.en.v1",
+   "notes": [],
+   "pack_sha256": "4ebfe6c22eaafc067a9360dabe6b03419acb1bc869f9072728a0d98f070a974b",
+   "usd": 0.08644
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e55f4af5f5a2132dab7b9d47f385d7f37a00bce9aeb68c4d4f5b8d25a90d5164",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-5"
+    }
+   ],
+   "explanation_id": "P184364.en.v1",
+   "notes": [],
+   "pack_sha256": "21d7f7709cb9a8113a6209784624f61cee2b86ed95662655d773e0adce557bb5",
+   "usd": 0.089156
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "83a4bb2f447179ec84cc5c1f8623860cf1468e8283c41227b5b3b2f9cb5a0fc7",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-3"
+    }
+   ],
+   "explanation_id": "P184446.en.v1",
+   "notes": [
+    "reading_level: \"Each neuron is matched with a region in a space of stimuli, and the code lists which groups of regions share a point that lies in no other region.\" \"Space of stimuli\" is a technical phrase that is explained neither here nor in `terms`. A reader who left school at 16 may not know that a stimulus is something a nerve cell responds to, or that each point of the space stands for one possible stimulus. Say this in plain words, and split the sentence, since its second half also packs in the condition about lying in no other region."
+   ],
+   "pack_sha256": "15eee1306380c8ceeac4511a0f393f93dc8e34ab1c1b3006dc8886a1327fb7f6",
+   "usd": 0.09090599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "af0ead7c813e29bd41861f6d92fb5a23a98bc6357d90b8527c11a67d55ab0527",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-8"
+    }
+   ],
+   "explanation_id": "P184342.en.v1",
+   "notes": [],
+   "pack_sha256": "65d85ffbbc0e9d32d73e62ec15e951f5743269d2e267d57844a8de8d2d5a84ab",
+   "usd": 0.08897
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8a6fe02717134627b2217aa8938585e2a8e595395bd95251204d560acddbd975",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-8"
+    }
+   ],
+   "explanation_id": "P184367.en.v1",
+   "notes": [],
+   "pack_sha256": "35a06ff3d20bbc1bfb07d541f33e9549ca0b27a47f52b0a77518763fbcec8257",
+   "usd": 0.09002399999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "44275dceea01e8f749dadeb86feb46429b9658d94a6f45704d6a2a8cad8c5460",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-2"
+    }
+   ],
+   "explanation_id": "P184447.en.v1",
+   "notes": [],
+   "pack_sha256": "aa75b3c3184f36355413ed49cfa8decd0f59f1f8f7ec5c46615e2b02e3d3d5bd",
+   "usd": 0.08497600000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ffb092817f5f6ba8f77501fc22d9e445a2cb087c74c35a1113596f7d61b75d73",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-2"
+    }
+   ],
+   "explanation_id": "P184448.en.v1",
+   "notes": [],
+   "pack_sha256": "27af7f3c0e02c520f70e9e0bb95b0913613774b51b3985c4ab3f6299f3fdc208",
+   "usd": 0.091832
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a5902d5e51d9bbfce8b482cc7084067fc12b4cbf5f93eb321715eb2f8efb191a",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-3"
+    }
+   ],
+   "explanation_id": "P184344.en.v1",
+   "notes": [],
+   "pack_sha256": "3dca6f6c4fd728d10c9df22b679f452cd3328e538b1db4bbe1a0f2eb3cfab704",
+   "usd": 0.087008
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "06f866d639fc4ea3842b0bc149a69e8e35d7ec9d8eb6c7cd1f20e8cf38033fe9",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-10"
+    }
+   ],
+   "explanation_id": "P184423.en.v1",
+   "notes": [
+    "reading_level: \"described through overlapping regions in a space of stimuli\" \"Space of stimuli\" is a technical phrase that is not explained here or in `terms`. The draft also never says how a neuron relates to a region, so a reader who left school at 16 cannot tell what the regions are. Say it in plain words, for example that each neuron is given a region, and that the points of the space stand for the things a neuron can react to, with the neuron active for the points in its region."
+   ],
+   "pack_sha256": "a21d221b29260cf22e2deec13a1e488197b2cf7ce61b3384dbe2d2905ea3949d",
+   "usd": 0.095126
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "833957521a319b90c7779f5743862568f1824a86ae3734851ddb319a8fe23687",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-4"
+    }
+   ],
+   "explanation_id": "P184436.en.v1",
+   "notes": [],
+   "pack_sha256": "67c37a3aeaaeff122b3e4c859045134ef19113e20d786ae47861e31af6c46d2c",
+   "usd": 0.095558
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "1cc1962bb77e693c0c9ec0ab2dfff2922fb64bae5946d6a4f9aad8b522435b23",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-6"
+    }
+   ],
+   "explanation_id": "P184334.en.v1",
+   "notes": [],
+   "pack_sha256": "73f4dc2a9ce98f8fe10cadbf5d2306548b42a5498c91f96f01f0a0a517fc4515",
+   "usd": 0.090604
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6705fde4b0a55dcb456eecb73cacf273f4ed65165139eb1fdcb4fac9488b0683",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-8"
+    }
+   ],
+   "explanation_id": "P184365.en.v1",
+   "notes": [],
+   "pack_sha256": "43761fb8ab22aab2cd09d866bdc67dfe1f3b03461182831907314f8fd42f1e9f",
+   "usd": 0.088364
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "d526d37df967cf46e3d2eeb74f5f3012f134c69449a32e52e5fe15d8794d47ac",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-4"
+    }
+   ],
+   "explanation_id": "P184402.en.v1",
+   "notes": [],
+   "pack_sha256": "8d98e75f30635eb9565918167021328ea5e52f534fbe3cab9a7bd344b273f40e",
+   "usd": 0.091246
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "596ea747282a05f2024919b355ecb5e56231512bf3e95f339e0939ae1ba67578",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-wheel-rim-not-codeword"
+    }
+   ],
+   "explanation_id": "P184454.en.v1",
+   "notes": [],
+   "pack_sha256": "58b8a4768861debcf4ab9ebf2bb13a27f5b4487fc7f376b09f9e6f346e531ab0",
+   "usd": 0.111276
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ec9c33cdc2fb4e54ee30ddc00c31c8ddb989274e1ddf1e0ccabc364ece1b7843",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-1"
+    }
+   ],
+   "explanation_id": "P184459.en.v1",
+   "notes": [],
+   "pack_sha256": "b0f9ea07a241c29670de74f90deade2ac8f236492b7795d0226355a36b6aefe3",
+   "usd": 0.091152
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2a4ae1bd2b43b62d537083d148ef50dd8d00271d0dba9543ce8353e38cd36155",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-9"
+    }
+   ],
+   "explanation_id": "P184345.en.v1",
+   "notes": [],
+   "pack_sha256": "3f00ed1e8a2d2fd57e0bb5f70b24758f2e9a8d74ce063ef36f2ea357c2c5ab00",
+   "usd": 0.09412799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2b7a4799fd6b4baff2d0c0893347d3e2da2ef799bea075e698f15468f717d142",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-7"
+    }
+   ],
+   "explanation_id": "P184328.en.v1",
+   "notes": [],
+   "pack_sha256": "8132bbdf9e14c610f73a35b134a2f82f263c3cbe9ad7a8fe731c896bb9df498f",
+   "usd": 0.097676
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "af27bda365cbfe40eaf9af9d922ab6220fb3eb7204fada841790e27c86bc7cb6",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-6"
+    }
+   ],
+   "explanation_id": "P184329.en.v1",
+   "notes": [],
+   "pack_sha256": "48745ff04afbfd41c0bd08333d93c894f9325391907e910c9b193af5922fb1ae",
+   "usd": 0.088228
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fbedc88d74af33b6aaa7fe8c950676e62cc50227cf600d09825936543eaa75b3",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-max-nondegenerate-dimension-grows"
+    }
+   ],
+   "explanation_id": "P184378.en.v1",
+   "notes": [],
+   "pack_sha256": "87dc5927f899a5263be30cfb8e52fec89aa67b87d9b78dc204ef77bb4f70d508",
+   "usd": 0.09131
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e14e5d8a0c22825cf2611d56cbca4cdcca80efc5b2aaac76adbc368ee75ed0e0",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-1"
+    }
+   ],
+   "explanation_id": "P184396.en.v1",
+   "notes": [],
+   "pack_sha256": "4bf76ed8aef41cfc3efdfe96db7e688e6fd0208ab23420880d4afacdcb8833b3",
+   "usd": 0.093752
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "4dce5acb472361ba22b7ffd0b28543e5995bc52e1aa3b9e0879c6d3dd1e64e5e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-5"
+    }
+   ],
+   "explanation_id": "P184417.en.v1",
+   "notes": [],
+   "pack_sha256": "4f9361720525887467a7b38d5f05172392f7f22c464d50cd6cacadd43578c101",
+   "usd": 0.093638
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "539304238c87c6c3828c1f5ad1ea1f0a368dc4cf147d11cb21cbafc0ee782a70",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-5"
+    }
+   ],
+   "explanation_id": "P184422.en.v1",
+   "notes": [],
+   "pack_sha256": "e37c87b7b7364df54e966a9cb026948041d37309e0f10dbac13fa1888328df4c",
+   "usd": 0.09096
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "dc047a4f37d39a00c19d59b59982b7e1bfb4cb734c8c26ae750c50855725c9d7",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-2"
+    }
+   ],
+   "explanation_id": "P184357.en.v1",
+   "notes": [],
+   "pack_sha256": "19a775cd709d073cddb7989ef0b57e35563992ce362f0301752f3fb4a9889e3e",
+   "usd": 0.091282
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "37c39022797f5a64d8e534d02cf81b10ac736bfeb13d6a296e3a9f00b9af4af5",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-8"
+    }
+   ],
+   "explanation_id": "P184395.en.v1",
+   "notes": [],
+   "pack_sha256": "8ce1da7cea02d44a91c26b9f67efa6d44e77361ebfeddcf799debb12c0d2c702",
+   "usd": 0.09054200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a3655c2812cfd91f3b2dbfd21c5238663ace9bd1589085557c50d9fb468202ec",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-9"
+    }
+   ],
+   "explanation_id": "P184433.en.v1",
+   "notes": [
+    "reading_level: \"Each neuron is matched with a region in a space of stimuli, and the code records which regions overlap.\" \"Space of stimuli\" is a technical phrase that is not explained here or in `terms`. A reader who left school at 16 would not know what a stimulus is in this model, or how stimuli can form a space with regions in it. The pack only mentions a \"stimulus space\", which is all of R^d. Say in plain words that each point stands for one possible stimulus, that is, something a neuron can react to, and that a neuron's region is the set of points it is matched with. Otherwise drop the phrase."
+   ],
+   "pack_sha256": "82fbde151fc6179da068511850bef98aa688ec2c10dcae6dc362a5efe9cd646c",
+   "usd": 0.095434
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "05b0ec137fbe55af69239a98ca33004a8ecd5ba5909f0bed1d68bd27b48133c2",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-3"
+    }
+   ],
+   "explanation_id": "P184434.en.v1",
+   "notes": [],
+   "pack_sha256": "6be598a6a9584aed9508bf9d075dc55edadb43420c924df4410f4cc51a3da052",
+   "usd": 0.08958
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "17731558c5f683779692b8faa1b6f3b48dc536b14ba8582c145f4ea9b6019b79",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-7max-9"
+    }
+   ],
+   "explanation_id": "P184343.en.v1",
+   "notes": [],
+   "pack_sha256": "6f717f2f9529a68c8b2cf9216288f901ffb81fb8e4ee9289c9093e1bdd792b18",
+   "usd": 0.08759600000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "678ec89fc7531a560bb31444c42825722923820d5295ed18a2756583a6646b95",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-6"
+    }
+   ],
+   "explanation_id": "P184432.en.v1",
+   "notes": [],
+   "pack_sha256": "591b5d3d8122c08bdc26dfefeef7018d64b9ecbb72c2832a196b2f705816e182",
+   "usd": 0.093832
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "8ce767c9073d396dacf147e8c972dc4fff67116683c1b462850e03c59aa254d6",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-quadruples-6"
+    }
+   ],
+   "explanation_id": "P184358.en.v1",
+   "notes": [],
+   "pack_sha256": "ad3b254150e65b20d1deb96f2ed75a46283b12dddf2e251069cf0af18b62e164",
+   "usd": 0.11476800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f26e9768ef4d08046309fb2c4c14ff8b533c528fb3b680b13bf6f6432955f222",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-5"
+    }
+   ],
+   "explanation_id": "P184405.en.v1",
+   "notes": [],
+   "pack_sha256": "83b3d91d434cb9e79f645b589ff5025002c1239b327016bc1a740ba835035ae7",
+   "usd": 0.124306
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3166c8c982e841b8df8c66e7fdb4f8aac1116293ce9e2f7e5d44cadb6d56beb1",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/ctln-clique-rule-threshold-logarithmic"
+    }
+   ],
+   "explanation_id": "P184361.en.v1",
+   "notes": [],
+   "pack_sha256": "8eea947ceec3296f4e376710e219177563787b11aad964627e74fb78007ff097",
+   "usd": 0.145228
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "adaa3687e9f53eb10bda17c63d4564a641228c347afaa4270636c4efc2d94889",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-5"
+    }
+   ],
+   "explanation_id": "P184394.en.v1",
+   "notes": [],
+   "pack_sha256": "3556e54c927a858a49f06bf79bf423a8d013b7a0bbc4401a5a8e970a8e6ce35e",
+   "usd": 0.12314800000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c30a6cb4e04820039794fe180b101872dd35d67ebf57fa53757cfa565643c57e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-7"
+    }
+   ],
+   "explanation_id": "P184437.en.v1",
+   "notes": [],
+   "pack_sha256": "b53a3639efd8189749506208c1511c518cb73e6cc770da72a08fa1c22a37bb1b",
+   "usd": 0.11965200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "de18852addcef2d369e6d0d280269891a47ebf49a9389c0e705602ac3451acaf",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-3"
+    }
+   ],
+   "explanation_id": "P184322.en.v1",
+   "notes": [],
+   "pack_sha256": "9ad11a2c7735beb9b3650bc266424a1eff03afe7fdd790c25dc40894e0c22ee7",
+   "usd": 0.11028400000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "469291af072b301d6bee930f2d4077601c87529e30a2951d3f442df34c9fe073",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/ctln-proper-sources-die"
+    }
+   ],
+   "explanation_id": "P184444.en.v1",
+   "notes": [],
+   "pack_sha256": "f72643768e01837b88932219df3e6548e6da7b024b57285268fdb12b12376df2",
+   "usd": 0.09718399999999999
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "2d9be1a06bc1d64ed4e01ab038ca9e52dbf23b9603104f8c66aca34ee8b525ff",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-max-open-dimension-grows"
+    }
+   ],
+   "explanation_id": "P184393.en.v1",
+   "notes": [],
+   "pack_sha256": "01cf21f588db6147dba1dde103cec4cab6c344378af60464eab0df8208b5d51e",
+   "usd": 0.15053999999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "84b99a14aebb9ce1164738c7ec72f8b62696f9a8ea037c552029edb706c4293e",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-6max-9"
+    }
+   ],
+   "explanation_id": "P184411.en.v1",
+   "notes": [],
+   "pack_sha256": "f4557971123c0814edca61812ef7bd2c3f956f156a2d6251d85e1257fc7708e6",
+   "usd": 0.154024
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "53314f4ce8e0dae98193700bf09bcc1fa37c7f1d1e41e1ddb0b09c519d85a67f",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-convexity-decidable"
+    }
+   ],
+   "explanation_id": "P184363.en.v1",
+   "notes": [],
+   "pack_sha256": "9ae3ca7b075dff6f9219b5730a1ae8199efff1b7c2219961033310ecc6bba09a",
+   "usd": 0.14079599999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "501270b4eb243e87a978d745f4f47a9e06d11a7e48ee0efb736ae4d3dcfddc41",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-5max-4"
+    }
+   ],
+   "explanation_id": "P184458.en.v1",
+   "notes": [],
+   "pack_sha256": "20bfd50caca01bccfb0b55fc69f20a0a242349219412e137a1377b8e42123f89",
+   "usd": 0.154118
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "a7bc58796aa6a92b5a3466e6ca38492c308b1890f09c4651214f60539ca92dc6",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/neural-code-six-neurons-triples-2"
+    }
+   ],
+   "explanation_id": "P184333.en.v1",
+   "notes": [],
+   "pack_sha256": "c89e2616c5596f281e4986e538fd37b3b4908bf3f304398cd219db94b27f5014",
+   "usd": 0.145878
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "b7347531e3f655829f6f8f05ef43b38bae01666f04deba87d432a0f5534d4f1c",
+     "title": "Left to Solve (sciences)",
+     "url": "https://lefttosolve.com/neurology/p/ctln-clique-rule-threshold-linear"
+    }
+   ],
+   "explanation_id": "P184353.en.v1",
+   "notes": [],
+   "pack_sha256": "80f7069636fefb5a1f5fff3534c9c56680dadc3f522566acf55f251c4f9705fe",
+   "usd": 0.20060999999999998
   }
  ]
 }
