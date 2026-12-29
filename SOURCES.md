@@ -1081,6 +1081,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.niehs.nih.gov/about/od/ocpl/policies>
 - **Kept here:** listing, name, published, title
 
+## Open Problem Garden
+
+- **Credit:** The contributors of the Open Problem Garden, and the papers that each page links
+- **Home:** <https://www.openproblemgarden.org/>
+- **License:** GFDL-1.2-or-later. Facts only: which questions are listed, and links. The questions are in our words, and no text is copied. Checked 2026-12-29
+- **Terms:** <https://www.openproblemgarden.org/robots.txt>
+- **Kept here:** title, asked, claim, names, papers, question, status, subfields
+
 ## Open Problems in Quantum Mechanics
 
 - **Credit:** Open Problems in Quantum Mechanics, by Jean-Philippe Bruneton, CC BY 4.0

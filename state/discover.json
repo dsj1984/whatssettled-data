@@ -482,12 +482,92 @@
     "usd": 0.009448
    },
    "submitted_at": "2026-12-29T00:06:46.094Z"
+  },
+  {
+   "id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "key": "extra",
+   "reserved_usd": 0.30011740000000003,
+   "settled": null,
+   "submitted_at": "2026-12-29T00:52:01.174Z"
   }
  ],
  "cursors": {
   "arxiv": "2026-12-28"
  },
- "leads": [],
+ "leads": [
+  {
+   "abstract": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is $\\displaystyle \\frac14\\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor \\left\\lfloor\\frac{n-2}{2}\\right\\rfloor \\left\\lfloor\\frac{n-3}{2}\\right\\rfloor.$",
+   "batch_id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
+   "paper_id": "openai-math:74826a82b2b41dd7",
+   "problem_id": "P184548",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The crossing number of complete graphs"
+  },
+  {
+   "abstract": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is $\\displaystyle \\frac14\\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor \\left\\lfloor\\frac{n-2}{2}\\right\\rfloor \\left\\lfloor\\frac{n-3}{2}\\right\\rfloor.$",
+   "batch_id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
+   "paper_id": "openai-math:74826a82b2b41dd7",
+   "problem_id": "P184575",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "The crossing number of complete graphs"
+  },
+  {
+   "abstract": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem. For all positive integers m, n, the ordinary crossing number of the complete bipartite graph $K_{m,n}$ is $\\displaystyle \\left\\lfloor\\frac m2\\right\\rfloor \\left\\lfloor\\frac{m-1}{2}\\right\\rfloor \\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor.$",
+   "batch_id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
+   "paper_id": "openai-math:a527959a00d1a0b1",
+   "problem_id": "P184548",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "The crossing number of complete bipartite graphs"
+  },
+  {
+   "abstract": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem. For all positive integers m, n, the ordinary crossing number of the complete bipartite graph $K_{m,n}$ is $\\displaystyle \\left\\lfloor\\frac m2\\right\\rfloor \\left\\lfloor\\frac{m-1}{2}\\right\\rfloor \\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor.$",
+   "batch_id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
+   "paper_id": "openai-math:a527959a00d1a0b1",
+   "problem_id": "P184575",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The crossing number of complete bipartite graphs"
+  },
+  {
+   "abstract": "We prove that every finite nonempty graph G satisfies $\\chi_{\\mathrm{list}}(G)\\le C h(G)$ for an absolute integer C, where $h(G)$ is the largest order of a clique minor. This resolves the Linear List Hadwiger conjecture affirmatively.",
+   "batch_id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "comments": "Part of: Graph coloring, clique minors, and Colin de Verdière invariants",
+   "paper_id": "openai-math:0d6416a13d49a999",
+   "problem_id": "P184540",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "A linear list-coloring bound in terms of the Hadwiger number"
+  },
+  {
+   "abstract": "We prove Barnette's conjecture: every finite simple cubic bipartite planar 3-vertex-connected graph has a Hamiltonian cycle.",
+   "batch_id": "msgbatch_01AM5ebrB9zSsWTezK5RrzdE",
+   "comments": "Part of: Barnette’s Hamiltonian-cycle conjecture",
+   "paper_id": "openai-math:d50f509d46b6abc5",
+   "problem_id": "P184555",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Paired states and Hamiltonian cycles in cubic bipartite planar graphs"
+  }
+ ],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
@@ -808,6 +888,7 @@
   "openai-math:01f17afc3d7f068b P2208": "76aeda746e4c1dfc",
   "openai-math:086de04d12c8edf3 P1580": "bc86ed3ac6c20015",
   "openai-math:0b0d10ed132cf31f P64146": "6ce8f8d4abd91a43",
+  "openai-math:0d6416a13d49a999 P184540": "e97dcbf937094db3",
   "openai-math:0e9a52fc50d4d7e5 P2177": "64f6c02e9eab8dd5",
   "openai-math:0f33c81e76f0c830 P2167": "f8326c508832e45d",
   "openai-math:0f52ccb0021aff44 P2201": "dc18a5aefe7d3e0d",
@@ -851,6 +932,8 @@
   "openai-math:6363b2895d533f2a P2154": "6638c586fd8f4789",
   "openai-math:6467487e6c75dd85 P88444": "eb07c1e5c99c60f6",
   "openai-math:6f08c825f7899762 P2218": "6a5fb06761252853",
+  "openai-math:74826a82b2b41dd7 P184548": "b33f47f6e1a91c74",
+  "openai-math:74826a82b2b41dd7 P184575": "b33f47f6e1a91c74",
   "openai-math:80ac73334c276170 P183575": "a616a92db8f92543",
   "openai-math:80f77345a135ed91 P1580": "2c931f933c79d945",
   "openai-math:8192d1c7680006bd P1229": "720d7000703af051",
@@ -861,6 +944,8 @@
   "openai-math:9849074553e6f1d8 P2177": "790cbb07c41cf5e6",
   "openai-math:a19a7ad5a8bce8d4 P2153": "d1604b5ae56ca95e",
   "openai-math:a261c29253131081 P2201": "49043ef12c134641",
+  "openai-math:a527959a00d1a0b1 P184548": "8a296f88d257324c",
+  "openai-math:a527959a00d1a0b1 P184575": "8a296f88d257324c",
   "openai-math:ab0074e1cf7eb071 P30896": "cba648b4968b4d72",
   "openai-math:ab1faa6d321b2518 P90": "0d57f60e0e83a98d",
   "openai-math:b3304aff59b3d31e P2077": "00898c84062dbe97",
@@ -880,6 +965,7 @@
   "openai-math:c7393196199f76aa P1580": "594eec08666f9929",
   "openai-math:cdfe04163b1d32c0 P27286": "f3600352ab97e878",
   "openai-math:d3688db01f5cf067 P1580": "1a348e6b80b9932f",
+  "openai-math:d50f509d46b6abc5 P184555": "cfa1c9b056f41d0c",
   "openai-math:d83fb3f55dc18978 P7509": "23fc3911ef4c56ed",
   "openai-math:da392fdd105182f0 P2080": "4cbf1ba5685df7da",
   "openai-math:de8c15da0752fe83 P2381": "10e4363fe981366e",
