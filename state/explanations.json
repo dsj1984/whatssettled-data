@@ -3215,6 +3215,84 @@
     "usd": 0.045506000000000005
    },
    "submitted_at": "2026-12-29T01:29:31.138Z"
+  },
+  {
+   "id": "msgbatch_01CAH8CXaeJfeP5FxsVbovvf",
+   "key": "extra",
+   "reserved_usd": 5.9553802000000005,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T02:31:07.890Z",
+    "input_tokens": 227050,
+    "output_tokens": 58960,
+    "usd": 1.0437
+   },
+   "submitted_at": "2026-12-29T02:29:04.867Z"
+  },
+  {
+   "id": "msgbatch_014sFnAU2B1y5SfgkWNftCyJ",
+   "key": "extra",
+   "reserved_usd": 6.0148572,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T02:33:13.518Z",
+    "input_tokens": 229998,
+    "output_tokens": 35958,
+    "usd": 0.819576
+   },
+   "submitted_at": "2026-12-29T02:31:08.981Z"
+  },
+  {
+   "id": "msgbatch_01Jq3iudofyFXrBToGypuEtQ",
+   "key": "extra",
+   "reserved_usd": 3.4349700000000007,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T02:35:16.915Z",
+    "input_tokens": 143506,
+    "output_tokens": 27732,
+    "usd": 0.564332
+   },
+   "submitted_at": "2026-12-29T02:33:14.415Z"
+  },
+  {
+   "id": "msgbatch_01FZwpBrK1E6fEBFaXazfwDz",
+   "key": "extra",
+   "reserved_usd": 3.0192491999999995,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T02:37:20.606Z",
+    "input_tokens": 120213,
+    "output_tokens": 21121,
+    "usd": 0.45163600000000004
+   },
+   "submitted_at": "2026-12-29T02:35:17.957Z"
+  },
+  {
+   "id": "msgbatch_01U9N5vfZkNnBiUvhjPhUwdX",
+   "key": "extra",
+   "reserved_usd": 1.9791332000000001,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T02:39:24.086Z",
+    "input_tokens": 71681,
+    "output_tokens": 14214,
+    "usd": 0.285502
+   },
+   "submitted_at": "2026-12-29T02:37:21.447Z"
+  },
+  {
+   "id": "msgbatch_016rbKhM4oFcEwdibcwFm4JH",
+   "key": "extra",
+   "reserved_usd": 0.9959378000000001,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T02:41:28.030Z",
+    "input_tokens": 33696,
+    "output_tokens": 5203,
+    "usd": 0.119422
+   },
+   "submitted_at": "2026-12-29T02:39:25.465Z"
   }
  ],
  "dropped": [
@@ -5021,6 +5099,31 @@
     "overclaim: \"An answer would change our picture of how much room a short list of overlaps can demand.\" The pack does not say that an answer would change any picture, and an answer could just as well confirm what is expected, since the source states the existence of such a code as a conjecture. 'Short list' also points at the wrong quantity: the question compares the dimension with the number of neurons n, not with the length of the list of codewords, which can be as large as 2^n. Say instead that an answer would tell whether the number of dimensions needed can exceed the number of neurons."
    ],
    "usd": 0.18419
+  },
+  {
+   "at": "2026-12-29T02:41:28.031Z",
+   "based_on": [
+    "S32173.v1"
+   ],
+   "problem_id": "P28008",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "unclear_question: \"How are highly symmetric ways of attaching data to spaces linked to a kind of geometry and to symmetric functions?\" A reader without training cannot tell what \"ways of attaching data to spaces\" are, what makes them \"highly symmetric\", or which \"kind of geometry\" is meant, and must go over the line twice. The idea of a sheaf is only explained further down. The line also packs two separate links into one vague question. The pack has two conjectures: a version of geometric Langlands that makes sense for any constructible sheaf theory, and a precise connection between automorphic sheaves and automorphic functions. Give the gist in everyday words, for example whether two very different-looking areas of mathematics, one about symmetry and one about geometry, match in a precise way."
+   ],
+   "usd": 0.128834
+  },
+  {
+   "at": "2026-12-29T02:41:28.032Z",
+   "based_on": [
+    "S94956.v1"
+   ],
+   "problem_id": "P90740",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "unclear_question: \"why do quark types blur together only slightly?\" Someone without training in physics cannot tell what it means for 'quark types' to 'blur together'. The line gives no hint that quarks come in several kinds or that the blurring stands for a measured mixing between them, so the reader would have to look it up. Say it in plain words, for example that quarks come in several kinds and that the kinds mix with one another only a little.",
+    "reading_level: \"These types are not fully separate: the lines between them are slightly blurred.\" This is the only explanation of quark mixing, and it is a metaphor that never says what is blurred or what mixing means physically. The next sentence only says that nothing is stirred together, and the 'Mixing angles' term repeats the same image ('blur into one another'). A reader who left school at 16 cannot tell what the mixing angles measure. State it concretely, for example that the quark types that take part in the weak force are blends of the types that have definite masses, and that the angles say how much of each is in the blend."
+   ],
+   "usd": 0.259354
   }
  ],
  "items": [],
@@ -83850,6 +83953,749 @@
    "notes": [],
    "pack_sha256": "80f7069636fefb5a1f5fff3534c9c56680dadc3f522566acf55f251c4f9705fe",
    "usd": 0.20060999999999998
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e5be74a463a4aa064788aef834806b4b77a4ce6a1f0b754821ae563c6c370b0e",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q205966"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393752577",
+     "sha256": "af226d58030c8c7b1a865f212a893d3cb82dcc290090a89aad4362adc4a761e7",
+     "title": "Wikipedia: Riemann hypothesis",
+     "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+    }
+   ],
+   "explanation_id": "P23922.en.v1",
+   "notes": [],
+   "pack_sha256": "8c137b819c78059074d050004495b4316d3682c43b1bed68b32d7e72abece292",
+   "usd": 0.084442
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "6e329e6bca62d12e3644d5782f4501d18a02a06a52f3cec6dbf37a3af325b8a3",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/3332/two-commuting-mappings-in-the-disk"
+    }
+   ],
+   "explanation_id": "P30382.en.v1",
+   "notes": [],
+   "pack_sha256": "36a84f1a79ad54660a98e5ec459fbc415bd3b70908a2a48d4d012925c2a3ffb2",
+   "usd": 0.036368
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e9f682d40f95dd7e936e179bed1f54957f6139f8f4640801a33b6ca6eb26091e",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q200787"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392036663",
+     "sha256": "cf02b47d217d17a4a6a685a9a2032faf9247382d2906b3ebb9d5073ca0033374",
+     "title": "Wikipedia: Gödel's incompleteness theorems",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6del's_incompleteness_theorems"
+    }
+   ],
+   "explanation_id": "P23560.en.v1",
+   "notes": [],
+   "pack_sha256": "c94cb7404a9aa0e5774482ecfe3a9c59f5dd38e9fcbb7bad8be960fc9b850928",
+   "usd": 0.068768
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "5be7611ac380a8ff91701e3011d8ad4a7c53f78f63e12d3bd74e011db215d2b7",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q179692"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390158518",
+     "sha256": "cf17af1fdcd41a18d89707725020a5ba81cec101beaeaf95b5951825fcab158e",
+     "title": "Wikipedia: Axiom of choice",
+     "url": "https://en.wikipedia.org/wiki/Axiom_of_choice"
+    }
+   ],
+   "explanation_id": "P23917.en.v1",
+   "notes": [],
+   "pack_sha256": "30e1f13bff2579c5983bc3ab7c0e52dcd2bfccebc7117e53b94f8462443f10ec",
+   "usd": 0.069764
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ea909ab9a9358591a11436c17c5350b1186e49febbf246ffbc4e93777deb8f5b",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/13933/dropping-three-bodies"
+    }
+   ],
+   "explanation_id": "P29802.en.v1",
+   "notes": [
+    "reading_level: \"That would help in understanding the wider family of motions with no overall spin and negative total energy.\" \"Negative total energy\" is a technical term that is explained neither here nor in `terms` (only \"overall spin\" is). A reader who left school at 16 would not know how energy can be negative. Either explain it in plain words, for example that the bodies do not have enough energy of motion for all three to fly apart from each other for good, or add it to `terms`."
+   ],
+   "pack_sha256": "1f58f58c16357cbb42f9752b53fd61b7e011cef4d71d227a189409a5685952a1",
+   "usd": 0.050112000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "cdb1a0b5adf5a5b0fa75d3ff52ef6abc7fab7d587dca53202fbcb033ac47abeb",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q852973"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391736476",
+     "sha256": "ff845807654c38061da1490bdce3ad3a3a88a6e21b6d7d153f9aca6e75aff19f",
+     "title": "Wikipedia: Euler characteristic",
+     "url": "https://en.wikipedia.org/wiki/Euler_characteristic"
+    }
+   ],
+   "explanation_id": "P24466.en.v1",
+   "notes": [],
+   "pack_sha256": "969369cb695b0a73c29f0ee999bbce57b6a2da0ccb449b542fe252f93de74d9b",
+   "usd": 0.06679399999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "69ae7b720e6279e3c5179f4c6efecba1bae23ee91860f0ae9315087d7807923e",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2505.09014"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391267358",
+     "sha256": "70ffa1a557f02d0c1b059fefeea5160270f9ff62da5c0f78d370dcefcc095f0c",
+     "title": "Wikipedia: Exotic star",
+     "url": "https://en.wikipedia.org/wiki/Exotic_star"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1381437563",
+     "sha256": "0731c0c338f419a6bddfaead0f97afe90093cb0f40b668c7eceb856ae463e391",
+     "title": "Wikipedia: Event horizon",
+     "url": "https://en.wikipedia.org/wiki/Event_horizon"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392392601",
+     "sha256": "39d17f0e2b748f8be630547af23e8b7dd43a1209d7597591989bc642b59d120b",
+     "title": "Wikipedia: Black hole",
+     "url": "https://en.wikipedia.org/wiki/Black_hole"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2505.09014v1",
+     "sha256": "da45a3dd88e868aec5fb4f59adfa06cc643c5b259ed35b443087d39b5c2e42f3",
+     "title": "arXiv: Black hole mimickers: from theory to observation",
+     "url": "https://arxiv.org/abs/2505.09014v1"
+    }
+   ],
+   "explanation_id": "P90746.en.v1",
+   "notes": [],
+   "pack_sha256": "dcd83573078017b3065f3bb08795139afb004399b10b41850c8b402a0b2d08b6",
+   "usd": 0.05817
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "f318f0c409801d282b704c489cb64d5f6ea0b1289a8d0dbbdd4899a81f684df3",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/29000/volumes-of-sets-of-constant-width-in-high-dimensions"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392294732",
+     "sha256": "27beb65387bb0ec7f31b3b012fd870108aeb1f23e2027a53fc86490e86173b8f",
+     "title": "Wikipedia: Reuleaux triangle",
+     "url": "https://en.wikipedia.org/wiki/Reuleaux_triangle"
+    }
+   ],
+   "explanation_id": "P30875.en.v1",
+   "notes": [],
+   "pack_sha256": "4735eeb25ccbdcf96e8d3315aca0e42c2799031022875a35d9206c81592d6f7f",
+   "usd": 0.079694
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "74f93c093ad7a6b164bb4b3bde88ccf698ebf826d49386d78d408b013e572c5b",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2002.05309"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2002.05309v2",
+     "sha256": "0ace5012a99719ff32f59282505b9604fa197a0aed879fce4c7b98a27bdcf66d",
+     "title": "arXiv: Optimal Epoch Stochastic Gradient Descent Ascent Methods for Min-Max Optimization",
+     "url": "https://arxiv.org/abs/2002.05309v2"
+    }
+   ],
+   "explanation_id": "P27996.en.v1",
+   "notes": [],
+   "pack_sha256": "b65ac8da47a643128c8835ba871e49e491f14984cfa9f4188ce3f54db91bdb36",
+   "usd": 0.037614
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9f844fc353606ab50f2659218ea292e57f709d8868a815be0c4d0822ea4cb663",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/18264/ell2-ell3-and-ell4-a-possible-fixed-point-result"
+    }
+   ],
+   "explanation_id": "P30227.en.v1",
+   "notes": [],
+   "pack_sha256": "1a2e5149560bfed8ec3253b29ad5d83b9544440fc8c8f6e4103087e6d439e3fc",
+   "usd": 0.045682
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a442f11c51b1528de71cb605a3a09559c94996ea7e964af2a6a86e7d0b91d08a",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q245098X"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1382115080",
+     "sha256": "4388ca6e0fea46cf1982124406ebceca99ffc51469990d13557705b722ec0141",
+     "title": "Wikipedia: Intermediate value theorem",
+     "url": "https://en.wikipedia.org/wiki/Intermediate_value_theorem"
+    }
+   ],
+   "explanation_id": "P24429.en.v1",
+   "notes": [],
+   "pack_sha256": "3dd79678aa23075baa296bfab6f82cd979d8a76758f1e23039fdc688364babac",
+   "usd": 0.068106
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "0f44417a1869e8b2d8c1d5efbe5982394371125c8c84a18908eb3e1e687d893a",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2006.08012"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2006.08012v2",
+     "sha256": "e5da31dea59fb32c1c55d2348edadd9e777e124551e03217d75ff6d362771c8d",
+     "title": "arXiv: Wasserstein barycenters can be computed in polynomial time in fixed dimension",
+     "url": "https://arxiv.org/abs/2006.08012v2"
+    }
+   ],
+   "explanation_id": "P28180.en.v1",
+   "notes": [
+    "reading_level: \"Here, a very small error $\\varepsilon$, reached with work that grows only like a power of the logarithm of $1/\\varepsilon$.\" This definition relies on 'a power of the logarithm of 1/ε', and 'logarithm' is not explained anywhere in the draft. A reader who left school at 16 could not follow it. The pack's polylog(1/ε) condition can be put in plain words, for example: each extra correct digit adds only a modest amount of work, so the work grows no faster than a fixed power of the number of correct digits."
+   ],
+   "pack_sha256": "e299a8acee18a4e882f219b9e17136b1425a23b78815acdfef082b1d8f1cc65f",
+   "usd": 0.039848
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "5e32c8f88d882f9b833910e11871404e8988303b55bda238c1f3de6dd7a424fd",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.3389/fspas.2019.00023"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1379282469",
+     "sha256": "cc811639062c88bec7e960f554839cbf7179b63d75702a0bb7f68f008f30a8e4",
+     "title": "Wikipedia: Ultra-high-energy cosmic ray",
+     "url": "https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392032387",
+     "sha256": "048722b51842da37e48e5fad4e03e0af36bf996e86462151285cd9a237eee6ca",
+     "title": "Wikipedia: Cosmic ray",
+     "url": "https://en.wikipedia.org/wiki/Cosmic_ray"
+    }
+   ],
+   "explanation_id": "P90749.en.v1",
+   "notes": [],
+   "pack_sha256": "cc93736e593812eb251fae89bda0e127ed2bb5c51bef0d7e12b218e62010e4d5",
+   "usd": 0.057404
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "fd0525fafeea8c2a5e828d0e9f5d9ca3aafab5d6bb6cb04949a573e3c453faac",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q154210"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1379192897",
+     "sha256": "612be0ca3ecf0d55e44579d3d707a01c8c53c21f0ee95566c8aa92732373a2aa",
+     "title": "Wikipedia: Congruence (geometry)",
+     "url": "https://en.wikipedia.org/wiki/Congruence_(geometry)"
+    }
+   ],
+   "explanation_id": "P23709.en.v1",
+   "notes": [],
+   "pack_sha256": "794c11e2b9b6ffcb0f876342e6bfcdbb4182372049a564beabb8bfef477eb679",
+   "usd": 0.08394
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "29c40aabd94506f2910e117c139f3aa0fc4cf69d169391d204d289f9e5be11be",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/172350/a-proof-of-dimrt-dimr1-without-prime-ideals"
+    }
+   ],
+   "explanation_id": "P30652.en.v1",
+   "notes": [],
+   "pack_sha256": "33e9bbef113fd29e44e51ebfe30a64916c27ef4052707f13c88bcf489c2e8f3e",
+   "usd": 0.099054
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f60065cb05dec9a27eaf4bde0a80e50ef7c92e014e334483343596147beb7579",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q179467"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1389118395",
+     "sha256": "4fc6fcba8cfeebe2272dd4f5f06499300d78706a47c809fc1cec8b5b40bf03d7",
+     "title": "Wikipedia: Fourier series",
+     "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+   ],
+   "explanation_id": "P24170.en.v1",
+   "notes": [],
+   "pack_sha256": "a84618d33c50c79e2d50b7a4766e8b0de54c09baec76796595edca3bb418c89d",
+   "usd": 0.160388
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "1b3534b074955abe4a632bfce05810276367e21049e7d19d114cb7e0b01cbbc7",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.1088/0031-8949/92/1/012501"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392458939",
+     "sha256": "b1eaacd8591acf2889ff90ebfb6af94735cf3fb7f401a921da30da1bfa057399",
+     "title": "Wikipedia: Black hole thermodynamics",
+     "url": "https://en.wikipedia.org/wiki/Black_hole_thermodynamics"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1391268480",
+     "sha256": "f5b38fa5036bce0daa8cc0b23944fc883c808354c44a0be33fc40c25dac1b032",
+     "title": "Wikipedia: Hawking radiation",
+     "url": "https://en.wikipedia.org/wiki/Hawking_radiation"
+    }
+   ],
+   "explanation_id": "P90734.en.v1",
+   "notes": [
+    "reading_level: \"Another, from loop quantum gravity, says the microstates are quantum shapes of the horizon.\" \"Quantum shapes\" is not explained, and a reader who left school at 16 could not tell what it means. The draft never explains \"quantum\" in the text or in `terms`, although it also relies on \"quantum effects\" and \"quantum theory\". The entry for loop quantum gravity only repeats the word (\"has quantum states\"). The pack says the microstates are \"the quantum geometries of the horizon\". Add a short plain explanation, for example that quantum theory is the physics of nature at the smallest scales, and that in this idea the horizon's surface can take many different tiny-scale shapes, which are the arrangements being counted."
+   ],
+   "pack_sha256": "8449b60cce1ccb813254f391745edb280341c03d077481fbf73c007bea94a8ee",
+   "usd": 0.142568
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "9d1ff41a238b230a6ea0fb310727bdc109d0236df6d1df533710fd64f5787cc9",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.1098/rspa.2013.0299"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393626038",
+     "sha256": "7248eadb08787483758b5fbed13216a75f22419788ea949c83a77994f89d2c0f",
+     "title": "Wikipedia: Interpretations of quantum mechanics",
+     "url": "https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386380610",
+     "sha256": "01d1ecda54eb9c21c9aa282022f958e883b8af425ab1b874f0276d5b6629edd8",
+     "title": "Wikipedia: Measurement problem",
+     "url": "https://en.wikipedia.org/wiki/Measurement_problem"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1379281678",
+     "sha256": "6936e60930af8c7ae156688186be117c0f2b0456b1a4c24af60a81e768e0b149",
+     "title": "Wikipedia: Quantum foundations",
+     "url": "https://en.wikipedia.org/wiki/Quantum_foundations"
+    }
+   ],
+   "explanation_id": "P90721.en.v1",
+   "notes": [],
+   "pack_sha256": "35aba9a54b2e139ed8760a9a2c0b5c282ab03abb2efb40230705fe282d13c102",
+   "usd": 0.152942
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "5035c361fe5339ed535ff9e7f9cfc65374d6a1948827af49a3e6c5d0fe11cb6b",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/377545/which-finite-abelian-groups-arent-homotopy-groups-of-spheres"
+    }
+   ],
+   "explanation_id": "P30273.en.v1",
+   "notes": [],
+   "pack_sha256": "d97de5641a85840ce75d2de998ce36e056c3fc37e37e551cbe602e2620a6f479",
+   "usd": 0.099876
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "2ea662dd225430d379d6da7af2f1a2345f786a52a7df66bdb9a1c5bb13e671af",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2403.02907"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1389706453",
+     "sha256": "3ffca03f4e7e5dde3392250240a297a063fed73ad6eba77b1315f7a7b7ac7d0b",
+     "title": "Wikipedia: Primordial black hole",
+     "url": "https://en.wikipedia.org/wiki/Primordial_black_hole"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393646189",
+     "sha256": "a86ed430f368343d960f0e15520eb75ec9c2e53bd8ad488d786fe1c4ccfa87ff",
+     "title": "Wikipedia: Dark matter",
+     "url": "https://en.wikipedia.org/wiki/Dark_matter"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2403.02907v1",
+     "sha256": "e272b70fd337cbd273e879c20490aca8c68fd8e49179b66b96dcaa4d02409a2e",
+     "title": "arXiv: The Future of Primordial Black Holes: Open Questions and Roadmap",
+     "url": "https://arxiv.org/abs/2403.02907v1"
+    }
+   ],
+   "explanation_id": "P81472.en.v1",
+   "notes": [],
+   "pack_sha256": "9f282032c5e54967351cc9aeaca0bfe264819b7407ad720854e85993cc3da424",
+   "usd": 0.14418
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "dcfa7ca3db5d975578c930a07ceb4fe03eaa857f",
+     "sha256": "31ccd78ca42ae9fd22578fe18e0bfb41653ba3f67fb88a7142f4e8d7803eaef3",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/OddGracefulTree.lean"
+    }
+   ],
+   "explanation_id": "P100509.en.v1",
+   "notes": [],
+   "pack_sha256": "eea6b6756a5ff43a2d944b16d5fa9a0d6b490779773f9c3d898e3e619a15787a",
+   "usd": 0.136738
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "01ad9d30d4f02d40a2c406021867bbbef9f52b4924d4edefdc2d623e8b1e7d40",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/9731/polynomial-representing-all-nonnegative-integers"
+    }
+   ],
+   "explanation_id": "P30638.en.v1",
+   "notes": [],
+   "pack_sha256": "3bbc66b7fdf3b67583091394724d138dc54521a64da7ed532f516aaf4f4d9da9",
+   "usd": 0.110732
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f1a9c5cb9b46be08481198cdc038ad15860db87403c2e05aaf0ad44edc066d65",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/1904.10491"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1904.10491v4",
+     "sha256": "34f2ade227e2aa93c4931e7da8984d1a943d3cd9b43b0e83e549c102977370fd",
+     "title": "arXiv: Quantum geometry of moduli spaces of local systems and representation theory",
+     "url": "https://arxiv.org/abs/1904.10491v4"
+    }
+   ],
+   "explanation_id": "P27983.en.v1",
+   "notes": [],
+   "pack_sha256": "fea29bd23d4e7a7d570abffe5a3d5eab472519d6f8eb2e2d9d3b3114a7ee1156",
+   "usd": 0.11318
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "094991ef62f1ddb45b6941dbf6d589c29bfac410158e44db7cca912f2c6a832d",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BusyBeaver.lean"
+    }
+   ],
+   "explanation_id": "P2161.en.v1",
+   "notes": [],
+   "pack_sha256": "9deb541263a614df1ab37e8a6c5465a1c2f5ccda110c8ba3243e82a67b509ba5",
+   "usd": 0.14782800000000001
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ebf9b179c3c40ae894418237fce6f09b6c1582dc3acd4b76bcfe3c0a09160d2d",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q190391X"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391484950",
+     "sha256": "dea9874bb9d9cf15273f907dea47f3f58f8f6e590b54076ad2725d2fa20b6c54",
+     "title": "Wikipedia: Central limit theorem",
+     "url": "https://en.wikipedia.org/wiki/Central_limit_theorem"
+    }
+   ],
+   "explanation_id": "P23850.en.v1",
+   "notes": [],
+   "pack_sha256": "1efc41aaedaebdf43ddf11ca9b39d06760bc2a97aabbcc7701ff2f439f84c63a",
+   "usd": 0.201626
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "fa6ff3506821c1b9e5792d3ff095d2440c2561560a16af22dbe43c85f55a373c",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2606.09096"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2606.09096v4",
+     "sha256": "54cf75d6b09538eff60e5c15ded4941beb1bb48cb46d574533f0f6b985d747d4",
+     "title": "arXiv: Weil's quadratic form via the screw function",
+     "url": "https://arxiv.org/abs/2606.09096v4"
+    }
+   ],
+   "explanation_id": "P26563.en.v1",
+   "notes": [
+    "reading_level: \"That list comes from certain inputs, called nontrivial zeros, where the Riemann zeta function equals zero.\" The Riemann zeta function is central to the question, but neither the body nor `terms` explains what it is. The only hint is \"a formula\" in `one_line`. A reader who left school at 16 cannot tell what takes these inputs or why they have two parts. Add a short explanation here or a `terms` entry, for example: a function that takes a complex number and gives back a complex number, built from the sum 1 + 1/2^s + 1/3^s + ... and extended to inputs where that sum does not settle on a value, and closely tied to the prime numbers."
+   ],
+   "pack_sha256": "d789721d64b7b9cdde747b6891eb081e1efa6df562b918668fed8de385ae37b4",
+   "usd": 0.158252
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "6d9bcf262fcf281bb9817476644dc96d008de3ba19a496a106b778a677d2eda4",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2209.04165"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392839816",
+     "sha256": "059414a6d2475afedc7f6ca0c54dc4f6197d52be6088822df849f2d75d82c656",
+     "title": "Wikipedia: Stellar evolution",
+     "url": "https://en.wikipedia.org/wiki/Stellar_evolution"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386767603",
+     "sha256": "344f96385926e64cd047e043e51fd566c1309933b8c1874beb2599db08669622",
+     "title": "Wikipedia: O-type star",
+     "url": "https://en.wikipedia.org/wiki/O-type_star"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1391982303",
+     "sha256": "93772e06a487700ff1f0993ba6db94301ba72b686f7226772aeade864dc16ce7",
+     "title": "Wikipedia: Supernova",
+     "url": "https://en.wikipedia.org/wiki/Supernova"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2209.04165v1",
+     "sha256": "9152e044836a0b999a763185f5a6812fdbc3f0a60a1ef7769b3c55182b3ffca2",
+     "title": "arXiv: Open questions in massive star research",
+     "url": "https://arxiv.org/abs/2209.04165v1"
+    }
+   ],
+   "explanation_id": "P81476.en.v1",
+   "notes": [
+    "reading_level: \"The name of a type of supernova that is discussed in research on massive stars.\" This does not explain the central technical term. It only says that it is the name of a type of supernova, so the reader cannot tell what sets it apart from others or what 'pair instability' means. The pack excerpts only name the type and give no mechanism, so the writer needs a source that does. The meaning should then say in plain words what happens: in a very massive star, the core gets so hot that light turns into pairs of particles, the pressure support drops, and the star collapses and then blows itself apart.",
+    "reading_level: \"Pair-instability supernovae are a type discussed in research on massive stars. The question asks where they are.\" The key passage repeats the title without explaining it. The type is never described, and the preceding paragraph on core collapse and scattered stars does not say which case it belongs to. A reader cannot tell what is being looked for or in what sense 'where' is meant: a place in the sky, or which observed explosions match a type described by theory. Say what this kind of explosion is and spell out the sense of 'where'."
+   ],
+   "pack_sha256": "ecf89282f288bb08ac5d2bb08168b1b9fd73c0ff8605d6ca46da8b285263c19e",
+   "usd": 0.26473199999999997
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d000889b785a11d25fb9ca1cf8afc2b3f21f01d585036c88e02a3aacf40ee515",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/1906.10655"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1906.10655v2",
+     "sha256": "9562759bccf83c58774c76a74b62a2ac7e8f2be70c9ede530827f59b50ffd4d5",
+     "title": "arXiv: Complexity of Highly Parallel Non-Smooth Convex Optimization",
+     "url": "https://arxiv.org/abs/1906.10655v2"
+    }
+   ],
+   "explanation_id": "P27008.en.v1",
+   "notes": [],
+   "pack_sha256": "853b08009549cb52540f26f138a8907dd0de946ddc26f48591bd0d0833e6f349",
+   "usd": 0.117178
   }
  ]
 }
