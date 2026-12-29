@@ -1,0 +1,59 @@
+# Finds the year in which settled questions were settled. The code and its spending cap are in
+# packages/explain of dsj1984/whatssettled. No page shows the results.
+name: Find years
+
+on:
+  workflow_dispatch:
+    inputs:
+      problems:
+        description: The problems to look at, such as P1,P2
+        required: true
+        type: string
+      blind:
+        description: Those whose year we know. The model is not told, to grade its answers
+        required: false
+        default: ''
+        type: string
+
+# With every other job that writes, which share the money and must see what each has spent.
+concurrency:
+  group: explain
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  find:
+    name: Find
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    permissions:
+      contents: write # commits the results
+    env:
+      # Without this, Node uses about 4 GB, and reading all data takes more than 3.
+      NODE_OPTIONS: --max-old-space-size=12000
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: data
+          persist-credentials: false
+      - uses: ./data/.github/actions/setup
+      - name: Find years
+        working-directory: code
+        env:
+          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PROBLEMS: ${{ inputs.problems }}
+          BLIND: ${{ inputs.blind }}
+        run: |
+          set -o pipefail
+          pnpm explain years run --data ../data --wait 300 --problems "$PROBLEMS" --blind "$BLIND" |
+            tee -a "$GITHUB_STEP_SUMMARY"
+      # Also after a failure: the record of what was spent must not be lost.
+      - name: Commit
+        if: always()
+        uses: ./data/.github/actions/save
+        with:
+          message: 'years of settled questions,'
+          token: ${{ github.token }}
