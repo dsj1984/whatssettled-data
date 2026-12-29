@@ -39,7 +39,6 @@ jobs:
       - name: Sort open problems
         working-directory: code
         env:
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LIMIT: ${{ inputs.limit }}
         run: |

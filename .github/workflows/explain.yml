@@ -55,7 +55,7 @@ jobs:
       published: ${{ steps.commit.outputs.published }}
     env:
       NODE_OPTIONS: --max-old-space-size=12000
-      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' || secrets.ANTHROPIC_API_KEY_DAN_ORG != '' }}
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
       - name: Say so when there is no key
         if: env.HAS_KEY != 'true'
@@ -72,7 +72,6 @@ jobs:
         if: env.HAS_KEY == 'true' && !inputs.trial_writers
         working-directory: code
         env:
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ALERTS_TOKEN: ${{ github.token }}
           LIMIT: ${{ inputs.limit }}
@@ -88,7 +87,6 @@ jobs:
         if: env.HAS_KEY == 'true' && !inputs.trial_writers && format('{0}', inputs.questions_limit) != '0'
         working-directory: code
         env:
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ALERTS_TOKEN: ${{ github.token }}
           LIMIT: ${{ inputs.questions_limit }}
@@ -100,7 +98,6 @@ jobs:
         if: env.HAS_KEY == 'true' && inputs.trial_writers
         working-directory: code
         env:
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ALERTS_TOKEN: ${{ github.token }}
           WRITERS: ${{ inputs.trial_writers }}
