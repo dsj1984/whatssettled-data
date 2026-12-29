@@ -499,8 +499,19 @@
    "id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "key": "usual",
    "reserved_usd": 0.6264676000000001,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-29T05:31:56.325Z",
+    "input_tokens": 31108,
+    "output_tokens": 1820,
+    "usd": 0.08041600000000002
+   },
    "submitted_at": "2026-12-29T04:04:58.722Z"
+  },
+  {
+   "id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "reserved_usd": 0.8553753999999999,
+   "settled": null,
+   "submitted_at": "2026-12-29T05:32:26.790Z"
   }
  ],
  "cursors": {
@@ -509,147 +520,236 @@
  "leads": [
   {
    "abstract": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is $\\displaystyle \\frac14\\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor \\left\\lfloor\\frac{n-2}{2}\\right\\rfloor \\left\\lfloor\\frac{n-3}{2}\\right\\rfloor.$",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
    "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
    "paper_id": "openai-math:74826a82b2b41dd7",
    "problem_id": "P184548",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is",
+    "statement_ids": [
+     "S188829"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
-   "title": "The crossing number of complete graphs"
-  },
-  {
-   "abstract": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is $\\displaystyle \\frac14\\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor \\left\\lfloor\\frac{n-2}{2}\\right\\rfloor \\left\\lfloor\\frac{n-3}{2}\\right\\rfloor.$",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
-   "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
-   "paper_id": "openai-math:74826a82b2b41dd7",
-   "problem_id": "P184575",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "The crossing number of complete graphs"
   },
   {
    "abstract": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem. For all positive integers m, n, the ordinary crossing number of the complete bipartite graph $K_{m,n}$ is $\\displaystyle \\left\\lfloor\\frac m2\\right\\rfloor \\left\\lfloor\\frac{m-1}{2}\\right\\rfloor \\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor.$",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
-   "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
-   "paper_id": "openai-math:a527959a00d1a0b1",
-   "problem_id": "P184548",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The crossing number of complete bipartite graphs"
-  },
-  {
-   "abstract": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem. For all positive integers m, n, the ordinary crossing number of the complete bipartite graph $K_{m,n}$ is $\\displaystyle \\left\\lfloor\\frac m2\\right\\rfloor \\left\\lfloor\\frac{m-1}{2}\\right\\rfloor \\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor.$",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
    "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
    "paper_id": "openai-math:a527959a00d1a0b1",
    "problem_id": "P184575",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem.",
+    "statement_ids": [
+     "S188856"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "The crossing number of complete bipartite graphs"
-  },
-  {
-   "abstract": "We prove that every finite nonempty graph G satisfies $\\chi_{\\mathrm{list}}(G)\\le C h(G)$ for an absolute integer C, where $h(G)$ is the largest order of a clique minor. This resolves the Linear List Hadwiger conjecture affirmatively.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
-   "comments": "Part of: Graph coloring, clique minors, and Colin de Verdière invariants",
-   "paper_id": "openai-math:0d6416a13d49a999",
-   "problem_id": "P184540",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "A linear list-coloring bound in terms of the Hadwiger number"
   },
   {
    "abstract": "We prove Barnette's conjecture: every finite simple cubic bipartite planar 3-vertex-connected graph has a Hamiltonian cycle.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
    "comments": "Part of: Barnette’s Hamiltonian-cycle conjecture",
    "paper_id": "openai-math:d50f509d46b6abc5",
    "problem_id": "P184555",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "We prove Barnette's conjecture: every finite simple cubic bipartite planar 3-vertex-connected graph has a Hamiltonian cycle.",
+    "statement_ids": [
+     "S188836"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Paired states and Hamiltonian cycles in cubic bipartite planar graphs"
   },
   {
    "abstract": "For every sufficiently large $n$, we construct two distinct binary words of length $n$ with the same letter counts. Any deterministic finite automaton that accepts exactly one of them needs at least $\\exp(c\\sqrt{\\log n})$ states, where $c>0$ is an absolute constant.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
    "comments": "122 pages",
    "paper_id": "arxiv:2612.21244",
    "problem_id": "P64169",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "Any deterministic finite automaton that accepts exactly one of them needs at least $\\exp(c\\sqrt{\\log n})$ states, where $c>0$ is an absolute constant.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Superpolylogarithmic Lower Bound For the Separating Words Problem"
   },
   {
    "abstract": "Let $A \\subset \\mathbb{R}^2$ be a set of $n$ points with minimum distance equal to 1, chosen to minimize the diameter of $A$. In 1994, Paul Erdős conjectured that for all sufficiently large $n$, there must be three points in $A$ which form an equilateral triangle of size 1. This problem later came to be known as Erdős Problem 99. We prove that there must exist three points forming an equilateral triangle of size 1 if the number of total incongruent diameter-minimizing sets of $n$ points, denoted $h(n)$, is finite and $n$ is sufficiently large. This provides a partial solution to Erdős Problem 99.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
    "comments": "",
    "paper_id": "arxiv:2612.41492",
    "problem_id": "P99",
-   "reading": null,
+   "reading": {
+    "conditional": true,
+    "quote": "We prove that there must exist three points forming an equilateral triangle of size 1 if the number of total incongruent diameter-minimizing sets of $n$ points, denoted $h(n)$, is finite and $n$ is sufficiently large.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Erdős Problem 99 with Finite Multiplicity"
   },
   {
-   "abstract": "We give two equivalent formulations of the $abc$ conjecture over $\\Q$, one on the Calkin--Wilf tree and the other in the hyperbolic plane. This paper does not prove the $abc$ conjecture. Both formulations arise from the action of $\\SL_2(\\Z)$ on signed primitive triples $a+b=c$. On the tree of positive triples, the conjecture takes the form of a bound uniform over all finite paths from the root. In the hyperbolic plane, it bounds the displacement of $i$ in terms of the primes at which a vertex of the corresponding Farey triangle has the same reduction as $[1:2]$. We identify the tree of positive triples with a component of the dual Farey tree cut along one edge. Assuming rational $abc$, we prove that $\\log c/\\log\\rad(abc)$ tends to $1/3$ on every eventually periodic branch whose repeating block contains both elementary additions. Under the same assumption, the estimates of Ribenboim and Walsh for Fibonacci and Lucas numbers give $\\log\\rad(Φ_n)/\\logΦ_n\\to 1/2$, where $Φ_n$ counts the fixed points of the $n$th iterate of Arnold's cat map. The same $Φ_n$ is the order of the torsion subgroup of the first homology of the $n$-fold cyclic cover of the figure-eight knot complement.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
-   "comments": "",
-   "paper_id": "arxiv:2612.41527",
-   "problem_id": "P2130",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The action of $SL_2(\\mathbb{Z})$ on primitive integer triples $a+b=c$"
-  },
-  {
    "abstract": "A rainbow matching in $s+1$ families $\\mathcal F_1,\\ldots,\\mathcal F_{s+1}\\subseteq\\binom{[n]}k$ consists of $s+1$ pairwise disjoint edges, one from each family. A common $s$-cover is an $s$-set meeting every edge of every family. Fix an integer $k\\ge3$ and let $s$ be sufficiently large in terms of $k$. For $n\\ge k(s+1)$, we prove that if the families have no rainbow matching and satisfy \\[ |\\mathcal F_i|\\ge\\binom{k(s+1)-1}k \\text{ and } |\\mathcal F_i|>\\binom nk-\\binom{n-s}k-\\binom{n-s-k}{k-1}+1 \\] for every $i\\in[s+1]$, then either the families have a unique common $s$-cover or $\\mathcal F_1=\\cdots=\\mathcal F_{s+1}=\\binom Qk$ for some $(k(s+1)-1)$-set $Q\\subseteq[n]$. Moreover, both bounds are sharp as $n$ varies. As a first corollary, we settle the rainbow Erdős matching conjecture of Aharoni and Howard and of Huang, Loh and Sudakov in this range and characterize all extremal systems. As a second corollary, we resolve the rainbow Hilton--Milner conjecture of Lu, Wang and Yu in the same range.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
    "comments": "",
    "paper_id": "arxiv:2612.42160",
    "problem_id": "P1020",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "As a first corollary, we settle the rainbow Erdős matching conjecture of Aharoni and Howard and of Huang, Loh and Sudakov in this range and characterize all extremal systems.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "Rainbow matchings and the rainbow Hilton-Milner theorem for uniform hypergraphs"
   },
   {
-   "abstract": "Wilf's conjecture has remained open since 1978. The first conductor depth at which the Eliahou number $W_0(S)$ can be negative is four. In 2019, Eliahou and Fromentin made two conjectures about numerical semigroups of this depth. We prove their first conjecture by giving the stronger bound \\[ W_0(S) \\geq - \\binom{|X_1| + 1}{3} \\geq - \\binom{e_L}{3}, \\] where $X_1$ is the first nonzero Apéry slice and $e_L$ is the number of primitive elements below the conductor. We determine exactly when $W_0(S) = -\\binom{e_L}{3}$. We also disprove their second conjecture on the minimum of $W_0 - ρ$ by giving infinitely many counterexamples for every $e_L \\geq 3$.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
-   "comments": "19 pages",
-   "paper_id": "arxiv:2612.42217",
-   "problem_id": "P2380",
+   "abstract": "Let $\\mathrm{JC}_2(D)$ denote the two-dimensional complex Jacobian conjecture up to degree $D$. We prove that $\\mathrm{JC}_2(100)$, $\\mathrm{JC}_2(104)$ and $\\mathrm{JC}_2(107)$ are equivalent. We give two proofs of $\\mathrm{JC}_2(100)\\Rightarrow\\mathrm{JC}_2(104)$. The first revises the author's published proof. The second avoids Heitmann's gcd bound and extends to degree $107$. We use the regular-corner theory of Valqui, Guccione and Guccione to restrict the first edge of the Newton polygon. For a standard polynomial $(m,n)$-pair $(P,Q)$ with starting triple $(A,C,(ρ,σ))$, write $A=(u,v)$ and $t=\\gcd(u,v)$. When $t$ is prime, we prove that the lattice length of the normalized segment $CA$ is coprime to $t$. We deduce that if the corresponding leading form of $P$ is an $e$th power in $\\mathbb{C}[x^{1/ρ},x^{-1/ρ},y]$, then $e$ divides $m$. Assuming $\\mathrm{JC}_2(104)$, we use this to exclude a gcd of $15$ at degree $105$ for a counterexample of minimal degree sum under the bound $107$. For such a minimal counterexample, each of the four degree pairs $(42,105)$, $(63,105)$, $(70,105)$ and $(84,105)$ forces the direction $(3,-1)$. We exclude them by hand using the multiplicity determined by two parallel edges. Our proof of the equivalence requires no additional computer-assisted computations and is independent of the 2022 preprint of Guccione, Guccione, Horruitiner and Valqui, whose stronger result implies $\\mathrm{JC}_2(107)$. Moh's degree-$100$ theorem now yields $\\mathrm{JC}_2(107)$ as a corollary.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "14 pages",
+   "paper_id": "arxiv:2612.42914",
+   "problem_id": "P2241",
+   "reading": {
+    "conditional": false,
+    "quote": "Moh's degree-$100$ theorem now yields $\\mathrm{JC}_2(107)$ as a corollary.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
+   "retried": false,
+   "rule": "name",
+   "stage": "check",
+   "title": "From degree 104 to degree 107 in the two-dimensional complex Jacobian conjecture"
+  },
+  {
+   "abstract": "The Caccetta--Häggkvist conjecture states that every digraph of order $n$ with minimum out-degree at least $d\\ge 1$ contains a directed cycle of length at most $\\lceil n/d\\rceil$. A digraph is bipartite if its underlying graph is bipartite. We give an independent proof that every bipartite digraph $D$ of order $n$ with minimum out-degree at least $d\\ge 1$ satisfies $n\\ge g(D)\\,d$, where $g(D)$ is the length of a shortest directed cycle of $D$. This bound also follows from a stronger result obtained earlier by Bo Ning. No assumption is made on the orders of the two parts, and the bound is attained for every even value of $g(D)$. Hence the Caccetta--Häggkvist conjecture holds for all bipartite digraphs. This confirms a conjecture of Seymour and Spirkl on bipartite digraphs with two parts of equal order. Our proof uses a weighted counterexample of minimum order. We project two steps onto one part and bound the mass of the projection by an order estimate for digraphs of given girth, which we prove by counting the walks that return to the first few distance layers. We then compare the surpluses and the deficits of the distance layers at two complementary radii, and count pairs of vertices after excluding a set of endpoints.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "",
+   "paper_id": "arxiv:2612.37087",
+   "problem_id": "P184549",
    "reading": null,
    "retried": false,
    "rule": "name",
    "stage": "read",
-   "title": "Cubic Shadows, Eliahou Numbers, and Wilf's Conjecture"
+   "title": "Directed girth in bipartite digraphs"
   },
   {
-   "abstract": "Let $\\mathrm{JC}_2(D)$ denote the two-dimensional complex Jacobian conjecture up to degree $D$. We prove that $\\mathrm{JC}_2(100)$, $\\mathrm{JC}_2(104)$ and $\\mathrm{JC}_2(107)$ are equivalent. We give two proofs of $\\mathrm{JC}_2(100)\\Rightarrow\\mathrm{JC}_2(104)$. The first revises the author's published proof. The second avoids Heitmann's gcd bound and extends to degree $107$. We use the regular-corner theory of Valqui, Guccione and Guccione to restrict the first edge of the Newton polygon. For a standard polynomial $(m,n)$-pair $(P,Q)$ with starting triple $(A,C,(ρ,σ))$, write $A=(u,v)$ and $t=\\gcd(u,v)$. When $t$ is prime, we prove that the lattice length of the normalized segment $CA$ is coprime to $t$. We deduce that if the corresponding leading form of $P$ is an $e$th power in $\\mathbb{C}[x^{1/ρ},x^{-1/ρ},y]$, then $e$ divides $m$. Assuming $\\mathrm{JC}_2(104)$, we use this to exclude a gcd of $15$ at degree $105$ for a counterexample of minimal degree sum under the bound $107$. For such a minimal counterexample, each of the four degree pairs $(42,105)$, $(63,105)$, $(70,105)$ and $(84,105)$ forces the direction $(3,-1)$. We exclude them by hand using the multiplicity determined by two parallel edges. Our proof of the equivalence requires no additional computer-assisted computations and is independent of the 2022 preprint of Guccione, Guccione, Horruitiner and Valqui, whose stronger result implies $\\mathrm{JC}_2(107)$. Moh's degree-$100$ theorem now yields $\\mathrm{JC}_2(107)$ as a corollary.",
-   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
-   "comments": "14 pages",
-   "paper_id": "arxiv:2612.42914",
+   "abstract": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $Δ(G)\\ge 9$ satisfies $χ(G)\\le\\max\\{ω(G),Δ(G)-1\\}$. The main step is to partition a $K_9$-free graph of maximum degree at most nine into two $4$-colorable subgraphs. We do this by exchanging vertices between the parts. We choose the exchanges so that a return to an earlier $5$-critical subgraph would give an edge cut of size at most three in another $5$-critical graph. The exceptional case reduces to a list coloring problem on eleven vertices. We obtained our first Lean proof independently of Wang. The proof given here combines ideas from his endgame with ours.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "35 pages, 2 figures. Revised proof with simpler arguments for support separation, simultaneous neighbor selection, and the critical graph density bound. Appendix C gives a four-page proof skeleton. Both Lean 4 proofs are available",
+   "paper_id": "arxiv:2612.39535",
+   "problem_id": "P2018",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "A partition proof of the Borodin-Kostochka conjecture"
+  },
+  {
+   "abstract": "We construct counterexamples to the Dixmier conjecture for Weyl algebras of rank at least two over every field of characteristic zero. Our first example of a nonsurjective endomorphism of the second Weyl algebra, verified in Lean, sends $x$ to $x(2-3xq)$ in coordinates $x,q$. Two residues, realised as periods on a punctured Fermat cubic, determine its last two coefficients. Our second example is defined over $\\mathbb Q$. Its classical limit is a symplectic polynomial map of affine four-space identifying two distinct rational points. More generally, a polynomial $F(x,q)$ without critical points is the image of $x$ under infinitely many inequivalent nonsurjective endomorphisms, if its generic fibre carries a regular unit whose logarithmic differential vanishes nowhere. If the plane Jacobian conjecture holds over $\\mathbb C$, this condition is necessary even for one such endomorphism. Passing to division rings of fractions, we compute right indices for this family and classify intermediate division rings. Moreover, a Weyl pair commuting with $F$ extends to an endomorphism exactly when its obstruction in the relative de Rham cohomology of $F$ vanishes.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "69 pages, 5 figures, ancillary files. Lean formalisation and scripts at https://doi.org/10.5281/zenodo.25667908",
+   "paper_id": "arxiv:2612.43062",
+   "problem_id": "P1360",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Pencils of plane curves, relative de Rham cohomology and the failure of the Dixmier conjecture for the second Weyl algebra"
+  },
+  {
+   "abstract": "We construct counterexamples to the Dixmier conjecture for Weyl algebras of rank at least two over every field of characteristic zero. Our first example of a nonsurjective endomorphism of the second Weyl algebra, verified in Lean, sends $x$ to $x(2-3xq)$ in coordinates $x,q$. Two residues, realised as periods on a punctured Fermat cubic, determine its last two coefficients. Our second example is defined over $\\mathbb Q$. Its classical limit is a symplectic polynomial map of affine four-space identifying two distinct rational points. More generally, a polynomial $F(x,q)$ without critical points is the image of $x$ under infinitely many inequivalent nonsurjective endomorphisms, if its generic fibre carries a regular unit whose logarithmic differential vanishes nowhere. If the plane Jacobian conjecture holds over $\\mathbb C$, this condition is necessary even for one such endomorphism. Passing to division rings of fractions, we compute right indices for this family and classify intermediate division rings. Moreover, a Weyl pair commuting with $F$ extends to an endomorphism exactly when its obstruction in the relative de Rham cohomology of $F$ vanishes.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "69 pages, 5 figures, ancillary files. Lean formalisation and scripts at https://doi.org/10.5281/zenodo.25667908",
+   "paper_id": "arxiv:2612.43062",
    "problem_id": "P2241",
    "reading": null,
    "retried": false,
    "rule": "name",
    "stage": "read",
-   "title": "From degree 104 to degree 107 in the two-dimensional complex Jacobian conjecture"
+   "title": "Pencils of plane curves, relative de Rham cohomology and the failure of the Dixmier conjecture for the second Weyl algebra"
+  },
+  {
+   "abstract": "Let $P_{n,2d}$ be the cone of nonnegative $n$-ary forms of degree $2d$. Every $F\\in P_{3,6}\\cup P_{4,4}$ admits a nonzero quadratic sum-of-squares multiplier. We give a common proof through determinant maximization: a strictly positive form outside the sum-of-squares cone is the sum of an interior sum of squares and an exposed extreme nonnegative form with ten real projective zeros. For quartics, the multiplier follows from the conjugate-cubic factorization of the branch sextic of a quartic symmetroid. For sextics, it follows from the normalization conic and the conductor at the ten nodes. Trace normalization extends the result to the boundary. The multiplier can have rank at most three in the quartic case and rank two in the non-SOS sextic case. For a non-SOS extreme quartic, the leading quadratic at every real zero is itself a multiplier; counterexamples by the 1st author show that this prescribed choice can fail for general boundary quartics. We also give an obstruction in five variables and degree four. Combined with the ternary-octic obstruction of Blekherman--Smith--Velasco and the quaternary-sextic obstruction of Guo--Kaltofen--Zhi, it shows that the two cases $(n,2d)=(3,6)$ or $(4,4)$ are exactly the non-Hilbert cases in which quadratic SOS multipliers suffice for every nonnegative form.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "20 pages, AI-assisted",
+   "paper_id": "arxiv:2612.43148",
+   "problem_id": "P1476",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The cases of Hilbert 17th Problem where a quadratic multiplier suffices"
+  },
+  {
+   "abstract": "Let $G$ be a countably infinite amenable group. In their 2019 work on Erdős's sumset conjecture, Moreira, Richter and Robertson proved that every subset of \\(G\\) with positive upper density along a two-sided Følner sequence contains an infinite product set \\(BC=\\{bc:b\\in B,\\,c\\in C\\}\\), where \\(B\\) and \\(C\\) are infinite subsets of \\(G\\). They asked whether the same holds for one-sided Følner sequences. We answer this question affirmatively if and only if the FC-centre \\(\\FC(G)\\), consisting of all elements with finite conjugacy classes, has finite index in \\(G\\). When \\([G:\\FC(G)]=\\infty\\), we construct a set of density one along an increasing exhaustive left Følner sequence that contains no infinite product set. For finitely generated groups, the finite-index condition is equivalent to virtual abelianness. We also establish the same criterion for right-thick sets without assuming amenability. We show that every right-thick subset of a countably infinite group \\(G\\) contains an infinite product set if and only if \\([G:\\FC(G)]<\\infty\\). In this case, every right-thick set contains all nonempty finite products of a pairwise commuting sequence in \\(\\FC(G)\\) whose finite subset products are pairwise distinct.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "",
+   "paper_id": "arxiv:2612.43361",
+   "problem_id": "P109",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "One-sided density and infinite product sets in countable groups"
+  },
+  {
+   "abstract": "For polynomials with exactly two distinct critical points, we prove the dual mean value conjecture of Dubinin-Sugawa and Ng in every degree and determine the sharp constant in Smale's mean value problem. This result settles the dual conjecture for the simplest class in which critical points interact, by a computation-free proof. For this class, only the uniform Smale bound $2/3$ of Hinkkanen and Kayumov was known. If the critical points are $0$ and $1$, with multiplicities $m$ and $k$, then at every noncritical base point $λ$, the critical point $0$ satisfies the conjectured inequality when $\\mathrm{Re}\\,λ\\le m/(m+k)$, and the critical point $1$ does so when $\\mathrm{Re}\\,λ\\ge m/(m+k)$. The proof writes one critical quotient as $(1-\\mathbb{E}z^L)/(1-z)$ where $L$ is a random integer with an explicit distribution. A quantitative form, with the sharp constant $\\sqrt2-1$, follows from one exact computation. Via the Grace-Walsh-Szegő theorem, the result gives a half-plane criterion for any polynomial. For real critical points, the theorem suggests an inflection-strip rule, which we prove in degrees up to $9$ and in several infinite families. We also prove that the Taylor sections of $e^z$ satisfy $|k!\\,T_k(z)|>|z|^k$ for $\\mathrm{Re}\\,z\\ge k-\\sqrt k$. Exact Pólya certificates give real-part rules for multiplicities up to $39$. Near coalescence, effective rigidity holds for arbitrary configurations. On Smale's side, the extremal base point, where the smaller Smale ratio is largest, lies on the segment joining the critical points. The sharp constant is attained when one critical point is simple. This constant equals $K_n=(1+nq_n)/(n(n-1)q_n)$, with $q_n$ the positive root of $(1+q)^n=1+(n+1)q+nq^2$. The constants $K_n$ decrease strictly to $1/2$. With three critical points, Smale's constant is at least $2/3+47/(240n)$ for large $n$.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "33 pages, 2 figures. Ancillary files contain the exact and interval verification scripts and their logs",
+   "paper_id": "arxiv:2612.43618",
+   "problem_id": "P2273",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The mean value problems of Smale and Dubinin-Sugawa for polynomials with two critical points"
+  },
+  {
+   "abstract": "We study the Graphical Traveling Salesman Problem (Graphical TSP) and Hamiltonian Cycle, parameterized by the minimum number $k$ of vertices whose deletion leaves a forest. For Graphical TSP, we rule out a polynomial compression, and hence a polynomial kernel, unless $\\mathrm{NP}\\subseteq\\mathrm{coNP}/\\mathrm{poly}$. This holds even for unit edge lengths. The proof uses a reduction from Set Cover parameterized by the universe size. For Hamiltonian Cycle, we give a deterministic polynomial kernel with $O(k^6)$ vertices and $O(k^7)$ edges. For each fixed integer $t\\ge0$, let $δ_t(G)=\\min\\{|X|:\\operatorname{tw}(G-X)\\le t\\}$, where $\\operatorname{tw}$ denotes treewidth. Together with known results, our bounds give a classification for these parameters: unless $\\mathrm{NP}\\subseteq\\mathrm{coNP}/\\mathrm{poly}$, Hamiltonian Cycle admits a polynomial kernel parameterized by $δ_t$ exactly for $t=0,1$, whereas Graphical TSP admits one exactly for $t=0$.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "",
+   "paper_id": "arxiv:2612.43651",
+   "problem_id": "P7868",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Kernelization of Hamiltonian Cycle and the Graphical Traveling Salesman Problem parameterized by feedback vertex number"
+  },
+  {
+   "abstract": "Erdős and Simonovits conjectured that a bipartite graph $H$ satisfies $\\operatorname{ex}(n, H) = O(n^{3/2})$ if and only if $H$ is $2$-degenerate. Janzer disproved this conjecture, and Dong, Gao, and Liu subsequently gave a shorter disproof. In this note, we present a very short, self-contained disproof combining their construction with a first-moment argument discovered by AI.",
+   "batch_id": "msgbatch_01TRyWXYiy8J5StsCftyCyah",
+   "comments": "2 pages, 2 figures",
+   "paper_id": "arxiv:2612.43846",
+   "problem_id": "P113",
+   "reading": null,
+   "retried": false,
+   "rule": "number",
+   "stage": "read",
+   "title": "A very short disproof of Erdős Problem #113"
   }
  ],
  "seen": {
@@ -956,6 +1056,7 @@
   "arxiv:2612.35780": "6a2c7fe0b5a7796d",
   "arxiv:2612.35922": "f37f928dc1b8f89c",
   "arxiv:2612.36044": "273e1612fdbd0ea1",
+  "arxiv:2612.37087": "5acf385efc07151b",
   "arxiv:2612.37176": "7210bba8b4d24006",
   "arxiv:2612.37189": "e12ac8c1dcaea4a0",
   "arxiv:2612.37578": "2da1a69d93c9f27f",
@@ -966,7 +1067,7 @@
   "arxiv:2612.39031": "59acf512e11f44ab",
   "arxiv:2612.39501": "477a7e0e09415c37",
   "arxiv:2612.39525": "08997fc98b57b8c1",
-  "arxiv:2612.39535": "e3a9e4f9fea939e2",
+  "arxiv:2612.39535": "e9e2d5b68425eef3",
   "arxiv:2612.39753": "e48901f2068dd8ca",
   "arxiv:2612.40224": "aad568bbf8c17529",
   "arxiv:2612.41492": "8b61c562e994ee3c",
@@ -974,6 +1075,12 @@
   "arxiv:2612.42160": "35e174c2d13ff79a",
   "arxiv:2612.42217": "07128f5d91526a60",
   "arxiv:2612.42914": "f24837cc5921b09c",
+  "arxiv:2612.43062": "e32bbf8e7da4d388",
+  "arxiv:2612.43148": "b1f7e2142785bfdf",
+  "arxiv:2612.43361": "0002d711258ee635",
+  "arxiv:2612.43618": "bc96fbe8a6f242bf",
+  "arxiv:2612.43651": "86818ab7dab69aa4",
+  "arxiv:2612.43846": "17dd026af5eacf3f",
   "openai-math:01b9c2f18dc5b683 P7842": "6c83907f6d70b102",
   "openai-math:01f17afc3d7f068b P2208": "76aeda746e4c1dfc",
   "openai-math:086de04d12c8edf3 P1580": "bc86ed3ac6c20015",

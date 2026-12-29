@@ -6177,6 +6177,7 @@
 {"id":"S18883","problem_id":"P14718","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188833","problem_id":"P184552","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188854","problem_id":"P184573","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S188888","problem_id":"P184605","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18891","problem_id":"P14726","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18901","problem_id":"P14736","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18910","problem_id":"P14745","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -7246,7 +7247,7 @@
 {"id":"S3461","problem_id":"P1184","role":"variant","label":"Variant: lower","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S34612","problem_id":"P30447","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34615","problem_id":"P30450","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S34633","problem_id":"P30468","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S34633","problem_id":"P30468","role":"main","label":"The question","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S34639","problem_id":"P30474","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34645","problem_id":"P30480","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S34666","problem_id":"P30501","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
