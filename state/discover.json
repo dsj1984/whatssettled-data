@@ -494,15 +494,22 @@
     "usd": 0.30011740000000003
    },
    "submitted_at": "2026-12-29T00:52:01.174Z"
+  },
+  {
+   "id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "key": "usual",
+   "reserved_usd": 0.6264676000000001,
+   "settled": null,
+   "submitted_at": "2026-12-29T04:04:58.722Z"
   }
  ],
  "cursors": {
-  "arxiv": "2026-12-28"
+  "arxiv": "2026-12-29"
  },
  "leads": [
   {
    "abstract": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is $\\displaystyle \\frac14\\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor \\left\\lfloor\\frac{n-2}{2}\\right\\rfloor \\left\\lfloor\\frac{n-3}{2}\\right\\rfloor.$",
-   "batch_id": null,
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
    "paper_id": "openai-math:74826a82b2b41dd7",
    "problem_id": "P184548",
@@ -514,7 +521,7 @@
   },
   {
    "abstract": "We prove the Harary–Hill conjecture: for every positive integer n, the ordinary crossing number of the complete graph Kn is $\\displaystyle \\frac14\\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor \\left\\lfloor\\frac{n-2}{2}\\right\\rfloor \\left\\lfloor\\frac{n-3}{2}\\right\\rfloor.$",
-   "batch_id": null,
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
    "paper_id": "openai-math:74826a82b2b41dd7",
    "problem_id": "P184575",
@@ -526,7 +533,7 @@
   },
   {
    "abstract": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem. For all positive integers m, n, the ordinary crossing number of the complete bipartite graph $K_{m,n}$ is $\\displaystyle \\left\\lfloor\\frac m2\\right\\rfloor \\left\\lfloor\\frac{m-1}{2}\\right\\rfloor \\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor.$",
-   "batch_id": null,
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
    "paper_id": "openai-math:a527959a00d1a0b1",
    "problem_id": "P184548",
@@ -538,7 +545,7 @@
   },
   {
    "abstract": "We prove the Zarankiewicz crossing-number conjecture, resolving Turán's brickyard problem. For all positive integers m, n, the ordinary crossing number of the complete bipartite graph $K_{m,n}$ is $\\displaystyle \\left\\lfloor\\frac m2\\right\\rfloor \\left\\lfloor\\frac{m-1}{2}\\right\\rfloor \\left\\lfloor\\frac n2\\right\\rfloor \\left\\lfloor\\frac{n-1}{2}\\right\\rfloor.$",
-   "batch_id": null,
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "comments": "Part of: The Harary–Hill and Zarankiewicz crossing-number formulas",
    "paper_id": "openai-math:a527959a00d1a0b1",
    "problem_id": "P184575",
@@ -550,7 +557,7 @@
   },
   {
    "abstract": "We prove that every finite nonempty graph G satisfies $\\chi_{\\mathrm{list}}(G)\\le C h(G)$ for an absolute integer C, where $h(G)$ is the largest order of a clique minor. This resolves the Linear List Hadwiger conjecture affirmatively.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "comments": "Part of: Graph coloring, clique minors, and Colin de Verdière invariants",
    "paper_id": "openai-math:0d6416a13d49a999",
    "problem_id": "P184540",
@@ -562,7 +569,7 @@
   },
   {
    "abstract": "We prove Barnette's conjecture: every finite simple cubic bipartite planar 3-vertex-connected graph has a Hamiltonian cycle.",
-   "batch_id": null,
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
    "comments": "Part of: Barnette’s Hamiltonian-cycle conjecture",
    "paper_id": "openai-math:d50f509d46b6abc5",
    "problem_id": "P184555",
@@ -571,6 +578,78 @@
    "rule": "name",
    "stage": "read",
    "title": "Paired states and Hamiltonian cycles in cubic bipartite planar graphs"
+  },
+  {
+   "abstract": "For every sufficiently large $n$, we construct two distinct binary words of length $n$ with the same letter counts. Any deterministic finite automaton that accepts exactly one of them needs at least $\\exp(c\\sqrt{\\log n})$ states, where $c>0$ is an absolute constant.",
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "comments": "122 pages",
+   "paper_id": "arxiv:2612.21244",
+   "problem_id": "P64169",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Superpolylogarithmic Lower Bound For the Separating Words Problem"
+  },
+  {
+   "abstract": "Let $A \\subset \\mathbb{R}^2$ be a set of $n$ points with minimum distance equal to 1, chosen to minimize the diameter of $A$. In 1994, Paul Erdős conjectured that for all sufficiently large $n$, there must be three points in $A$ which form an equilateral triangle of size 1. This problem later came to be known as Erdős Problem 99. We prove that there must exist three points forming an equilateral triangle of size 1 if the number of total incongruent diameter-minimizing sets of $n$ points, denoted $h(n)$, is finite and $n$ is sufficiently large. This provides a partial solution to Erdős Problem 99.",
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "comments": "",
+   "paper_id": "arxiv:2612.41492",
+   "problem_id": "P99",
+   "reading": null,
+   "retried": false,
+   "rule": "number",
+   "stage": "read",
+   "title": "Erdős Problem 99 with Finite Multiplicity"
+  },
+  {
+   "abstract": "We give two equivalent formulations of the $abc$ conjecture over $\\Q$, one on the Calkin--Wilf tree and the other in the hyperbolic plane. This paper does not prove the $abc$ conjecture. Both formulations arise from the action of $\\SL_2(\\Z)$ on signed primitive triples $a+b=c$. On the tree of positive triples, the conjecture takes the form of a bound uniform over all finite paths from the root. In the hyperbolic plane, it bounds the displacement of $i$ in terms of the primes at which a vertex of the corresponding Farey triangle has the same reduction as $[1:2]$. We identify the tree of positive triples with a component of the dual Farey tree cut along one edge. Assuming rational $abc$, we prove that $\\log c/\\log\\rad(abc)$ tends to $1/3$ on every eventually periodic branch whose repeating block contains both elementary additions. Under the same assumption, the estimates of Ribenboim and Walsh for Fibonacci and Lucas numbers give $\\log\\rad(Φ_n)/\\logΦ_n\\to 1/2$, where $Φ_n$ counts the fixed points of the $n$th iterate of Arnold's cat map. The same $Φ_n$ is the order of the torsion subgroup of the first homology of the $n$-fold cyclic cover of the figure-eight knot complement.",
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "comments": "",
+   "paper_id": "arxiv:2612.41527",
+   "problem_id": "P2130",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The action of $SL_2(\\mathbb{Z})$ on primitive integer triples $a+b=c$"
+  },
+  {
+   "abstract": "A rainbow matching in $s+1$ families $\\mathcal F_1,\\ldots,\\mathcal F_{s+1}\\subseteq\\binom{[n]}k$ consists of $s+1$ pairwise disjoint edges, one from each family. A common $s$-cover is an $s$-set meeting every edge of every family. Fix an integer $k\\ge3$ and let $s$ be sufficiently large in terms of $k$. For $n\\ge k(s+1)$, we prove that if the families have no rainbow matching and satisfy \\[ |\\mathcal F_i|\\ge\\binom{k(s+1)-1}k \\text{ and } |\\mathcal F_i|>\\binom nk-\\binom{n-s}k-\\binom{n-s-k}{k-1}+1 \\] for every $i\\in[s+1]$, then either the families have a unique common $s$-cover or $\\mathcal F_1=\\cdots=\\mathcal F_{s+1}=\\binom Qk$ for some $(k(s+1)-1)$-set $Q\\subseteq[n]$. Moreover, both bounds are sharp as $n$ varies. As a first corollary, we settle the rainbow Erdős matching conjecture of Aharoni and Howard and of Huang, Loh and Sudakov in this range and characterize all extremal systems. As a second corollary, we resolve the rainbow Hilton--Milner conjecture of Lu, Wang and Yu in the same range.",
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "comments": "",
+   "paper_id": "arxiv:2612.42160",
+   "problem_id": "P1020",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Rainbow matchings and the rainbow Hilton-Milner theorem for uniform hypergraphs"
+  },
+  {
+   "abstract": "Wilf's conjecture has remained open since 1978. The first conductor depth at which the Eliahou number $W_0(S)$ can be negative is four. In 2019, Eliahou and Fromentin made two conjectures about numerical semigroups of this depth. We prove their first conjecture by giving the stronger bound \\[ W_0(S) \\geq - \\binom{|X_1| + 1}{3} \\geq - \\binom{e_L}{3}, \\] where $X_1$ is the first nonzero Apéry slice and $e_L$ is the number of primitive elements below the conductor. We determine exactly when $W_0(S) = -\\binom{e_L}{3}$. We also disprove their second conjecture on the minimum of $W_0 - ρ$ by giving infinitely many counterexamples for every $e_L \\geq 3$.",
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "comments": "19 pages",
+   "paper_id": "arxiv:2612.42217",
+   "problem_id": "P2380",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Cubic Shadows, Eliahou Numbers, and Wilf's Conjecture"
+  },
+  {
+   "abstract": "Let $\\mathrm{JC}_2(D)$ denote the two-dimensional complex Jacobian conjecture up to degree $D$. We prove that $\\mathrm{JC}_2(100)$, $\\mathrm{JC}_2(104)$ and $\\mathrm{JC}_2(107)$ are equivalent. We give two proofs of $\\mathrm{JC}_2(100)\\Rightarrow\\mathrm{JC}_2(104)$. The first revises the author's published proof. The second avoids Heitmann's gcd bound and extends to degree $107$. We use the regular-corner theory of Valqui, Guccione and Guccione to restrict the first edge of the Newton polygon. For a standard polynomial $(m,n)$-pair $(P,Q)$ with starting triple $(A,C,(ρ,σ))$, write $A=(u,v)$ and $t=\\gcd(u,v)$. When $t$ is prime, we prove that the lattice length of the normalized segment $CA$ is coprime to $t$. We deduce that if the corresponding leading form of $P$ is an $e$th power in $\\mathbb{C}[x^{1/ρ},x^{-1/ρ},y]$, then $e$ divides $m$. Assuming $\\mathrm{JC}_2(104)$, we use this to exclude a gcd of $15$ at degree $105$ for a counterexample of minimal degree sum under the bound $107$. For such a minimal counterexample, each of the four degree pairs $(42,105)$, $(63,105)$, $(70,105)$ and $(84,105)$ forces the direction $(3,-1)$. We exclude them by hand using the multiplicity determined by two parallel edges. Our proof of the equivalence requires no additional computer-assisted computations and is independent of the 2022 preprint of Guccione, Guccione, Horruitiner and Valqui, whose stronger result implies $\\mathrm{JC}_2(107)$. Moh's degree-$100$ theorem now yields $\\mathrm{JC}_2(107)$ as a corollary.",
+   "batch_id": "msgbatch_01A9dBkU6C4QL1X9taS4FpH4",
+   "comments": "14 pages",
+   "paper_id": "arxiv:2612.42914",
+   "problem_id": "P2241",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "From degree 104 to degree 107 in the two-dimensional complex Jacobian conjecture"
   }
  ],
  "seen": {
@@ -827,6 +906,7 @@
   "arxiv:2612.20755": "53b331447c5483d4",
   "arxiv:2612.20846": "21395b2239f37d96",
   "arxiv:2612.20931": "b760fe9c99b87a8c",
+  "arxiv:2612.21244": "cf70dc163f446652",
   "arxiv:2612.21359": "1d70a74e1251f5db",
   "arxiv:2612.21364": "7d3bf61c75f702f8",
   "arxiv:2612.21368": "33aa804ce296139e",
@@ -889,6 +969,11 @@
   "arxiv:2612.39535": "e3a9e4f9fea939e2",
   "arxiv:2612.39753": "e48901f2068dd8ca",
   "arxiv:2612.40224": "aad568bbf8c17529",
+  "arxiv:2612.41492": "8b61c562e994ee3c",
+  "arxiv:2612.41527": "25f450df8da9c6d1",
+  "arxiv:2612.42160": "35e174c2d13ff79a",
+  "arxiv:2612.42217": "07128f5d91526a60",
+  "arxiv:2612.42914": "f24837cc5921b09c",
   "openai-math:01b9c2f18dc5b683 P7842": "6c83907f6d70b102",
   "openai-math:01f17afc3d7f068b P2208": "76aeda746e4c1dfc",
   "openai-math:086de04d12c8edf3 P1580": "bc86ed3ac6c20015",
