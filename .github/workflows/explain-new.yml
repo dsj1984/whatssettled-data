@@ -41,7 +41,6 @@ jobs:
       - name: Explain
         working-directory: code
         env:
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ALERTS_TOKEN: ${{ github.token }}
         run: |
@@ -51,7 +50,6 @@ jobs:
       - name: Say what the answers are
         working-directory: code
         env:
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ALERTS_TOKEN: ${{ github.token }}
         run: |

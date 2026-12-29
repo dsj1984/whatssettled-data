@@ -78,7 +78,6 @@ jobs:
         working-directory: code
         env:
           ALERTS_TOKEN: ${{ github.token }}
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: pnpm discover --data ../data
       - name: Compute disagreements and headlines
@@ -90,7 +89,6 @@ jobs:
         working-directory: code
         env:
           ALERTS_TOKEN: ${{ github.token }}
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: pnpm discover --send --data ../data
       # Once in 30 days, inside the same limit. Proposes repositories in an issue.
@@ -100,7 +98,6 @@ jobs:
         working-directory: code
         env:
           ALERTS_TOKEN: ${{ github.token }}
-          ANTHROPIC_API_KEY_DAN_ORG: ${{ secrets.ANTHROPIC_API_KEY_DAN_ORG }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: pnpm scout --data ../data
       - name: Commit
