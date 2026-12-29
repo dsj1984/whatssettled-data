@@ -21,6 +21,10 @@ on:
         description: Problems of the science lists of Left to Solve to start on. How many, or their ids with commas between
         required: false
         type: string
+      best:
+        description: Problems of curation/best-questions.yaml to start on. How many, or their ids with commas between
+        required: false
+        type: string
       trial_writers:
         description: Compare models on one-line questions instead, such as opus:low,haiku:medium. Publishes nothing
         required: false
@@ -73,10 +77,11 @@ jobs:
           ALERTS_TOKEN: ${{ github.token }}
           LIMIT: ${{ inputs.limit }}
           POSED: ${{ inputs.posed }}
+          BEST: ${{ inputs.best }}
         run: |
           set -o pipefail
           pnpm explain run --data ../data --wait 120 ${LIMIT:+--limit "$LIMIT"} \
-            ${POSED:+--posed "$POSED"} | tee -a "$GITHUB_STEP_SUMMARY"
+            ${POSED:+--posed "$POSED"} ${BEST:+--best "$BEST"} | tee -a "$GITHUB_STEP_SUMMARY"
       # After the explanations, which come first for the money they share.
       # format() because a scheduled run has no inputs, and GitHub takes null and '0' as equal.
       - name: Write one-line questions
