@@ -3627,6 +3627,90 @@
     "usd": 0.084154
    },
    "submitted_at": "2026-12-29T06:47:54.114Z"
+  },
+  {
+   "id": "msgbatch_01HZyQ3Nxxv3Jp2AKaGSYRvL",
+   "reserved_usd": 20.1015782,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:34:23.654Z",
+    "input_tokens": 681183,
+    "output_tokens": 215770,
+    "usd": 3.520066
+   },
+   "submitted_at": "2026-12-29T07:32:20.209Z"
+  },
+  {
+   "id": "msgbatch_01Mw9oQG9AxFaf9aiH12UoHU",
+   "reserved_usd": 19.702097800000008,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:36:28.674Z",
+    "input_tokens": 668844,
+    "output_tokens": 119347,
+    "usd": 2.5311579999999996
+   },
+   "submitted_at": "2026-12-29T07:34:24.986Z"
+  },
+  {
+   "id": "msgbatch_019X3vkR9fXay1PsTvUoYuvD",
+   "reserved_usd": 11.550270600000001,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:38:33.603Z",
+    "input_tokens": 436531,
+    "output_tokens": 90589,
+    "usd": 1.7789519999999994
+   },
+   "submitted_at": "2026-12-29T07:36:30.386Z"
+  },
+  {
+   "id": "msgbatch_01LrfAWXuooCN4h2FeHEoAaY",
+   "reserved_usd": 8.9502116,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:40:38.205Z",
+    "input_tokens": 315986,
+    "output_tokens": 49088,
+    "usd": 1.1228519999999997
+   },
+   "submitted_at": "2026-12-29T07:38:35.058Z"
+  },
+  {
+   "id": "msgbatch_01KsHMqFcjc914q7iEp5hsyg",
+   "reserved_usd": 3.1575104000000005,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:42:42.733Z",
+    "input_tokens": 110926,
+    "output_tokens": 25684,
+    "usd": 0.47869199999999995
+   },
+   "submitted_at": "2026-12-29T07:40:39.560Z"
+  },
+  {
+   "id": "msgbatch_01Spx23CczrWCjPp76sWtKjN",
+   "reserved_usd": 1.7756706000000002,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:44:47.862Z",
+    "input_tokens": 59405,
+    "output_tokens": 10124,
+    "usd": 0.22005
+   },
+   "submitted_at": "2026-12-29T07:42:43.932Z"
+  },
+  {
+   "id": "msgbatch_013HDUBgaYQnih2aoFZe11pk",
+   "reserved_usd": 0.1910656,
+   "round": "best-questions",
+   "settled": {
+    "at": "2026-12-29T07:46:51.791Z",
+    "input_tokens": 4723,
+    "output_tokens": 1126,
+    "usd": 0.020706
+   },
+   "submitted_at": "2026-12-29T07:44:48.827Z"
   }
  ],
  "dropped": [
@@ -7055,6 +7139,103 @@
     "unclear_question: \"If rotations come in two versions, can one number per rotation tell whether we can pick versions that fit together?\" A reader without training cannot tell what it means for a rotation to 'come in two versions' or for versions to 'fit together'. Both ideas are explained only further down, so the line has to be read twice and still gives no clear picture. The pack asks whether the character (one number for each member of a finite group of rotations) determines if the group lifts to the spin group. Say in everyday words that there is a collection of rotations, that each can be labelled in one of two ways, and that the labels must stay consistent when rotations are done one after another. Then ask whether a short list of numbers can reveal if this is possible."
    ],
    "usd": 0.18012
+  },
+  {
+   "at": "2026-12-29T07:27:41.053Z",
+   "based_on": [
+    "S28357.v1"
+   ],
+   "problem_id": "P24192",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "There is nothing to read that says what it states."
+   ],
+   "usd": 0
+  },
+  {
+   "at": "2026-12-29T07:28:30.920Z",
+   "based_on": [
+    "S35341.v1"
+   ],
+   "problem_id": "P31176",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "There is nothing to read that says what it states."
+   ],
+   "usd": 0
+  },
+  {
+   "at": "2026-12-29T07:29:17.793Z",
+   "based_on": [
+    "S3170.v1"
+   ],
+   "problem_id": "P1084",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "There is nothing to read that says what it states."
+   ],
+   "usd": 0
+  },
+  {
+   "at": "2026-12-29T07:42:42.740Z",
+   "based_on": [
+    "S31778.v1"
+   ],
+   "problem_id": "P27613",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "overclaim: \"Where a shuffle has a cutoff on ordinary cards, adding the facing would leave the moment of mixing unchanged.\" This is worded as a rule for any shuffle that has a cutoff on ordinary cards. The conjecture in the pack covers only the biased one-sided transposition shuffles and the random transposition shuffle on the hyperoctahedral group, so a yes would say nothing about other shuffles. Limit the sentence to these shuffles, e.g. 'Where one of these shuffles has a cutoff on ordinary cards, ...'."
+   ],
+   "usd": 0.115876
+  },
+  {
+   "at": "2026-12-29T07:42:42.741Z",
+   "based_on": [
+    "S34607.v1"
+   ],
+   "problem_id": "P30442",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"never give a negative weighted total\" A reader without training cannot tell what a \"weighted total\" of a number grid is, what is being weighted, or why it could be negative. The idea is only explained further down, in `what_is_asked` and `terms`. The line needs an everyday description of the property, for example that the grids always pass a certain test of being 'positive' as a whole.",
+    "reading_level: \"Both grids are linked to **Cauchy matrices** of a special kind that has the property.\" \"Cauchy matrices\" is a technical term, set in bold, but it is not explained here or in `terms`. The words \"of a special kind\" do not say what kind. The pack gives the form: grids whose entries are 1/(1 - λ_i λ_j), that is, one divided by (1 minus the product of a number for the row and a number for the column). Add a short explanation or a `terms` entry."
+   ],
+   "usd": 0.23571999999999999
+  },
+  {
+   "at": "2026-12-29T07:44:47.863Z",
+   "based_on": [
+    "S34916.v1"
+   ],
+   "problem_id": "P30751",
+   "prompt_version": "fields-exact-99975e78",
+   "reasons": [
+    "unclear_question: \"Can multiplying by the same whole number let us build certain features of related shapes from smaller shapes inside them?\" The line never says what is multiplied, and 'build certain features of related shapes from smaller shapes' is hard to picture, so an untrained reader must go over it twice. The point of the pack's question, that one number d must work for every shape in a family rather than a different one for each shape, is hidden in 'the same whole number'. Say that the features themselves are multiplied, and ask plainly whether one number works for all shapes in the family."
+   ],
+   "usd": 0.17849
+  },
+  {
+   "at": "2026-12-29T07:44:47.864Z",
+   "based_on": [
+    "S31485.v1"
+   ],
+   "problem_id": "P27320",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "unclear_question: \"Does a list describing all arrangements of labeled points on a sphere follow a smooth pattern that respects label swaps?\" A reader without training cannot tell what is asked. 'A list describing all arrangements' sounds like a catalogue of the arrangements, but the pack's sequence consists of algebraic objects (cohomology in even degrees) that record the shape of the space formed by all arrangements. 'A smooth pattern that respects label swaps' has no everyday meaning and is only understandable after reading the later definition of equivariant log-concavity. Say plainly that the list measures the shape of the space of arrangements, and describe the pattern in everyday words, for example that no entry is too small compared with its two neighbors, even when the effect of swapping labels is taken into account."
+   ],
+   "usd": 0.155344
+  },
+  {
+   "at": "2026-12-29T07:44:47.865Z",
+   "based_on": [
+    "S30698.v1"
+   ],
+   "problem_id": "P26533",
+   "prompt_version": "fields-443ce724",
+   "reasons": [
+    "wrong_statement: \"For example, which basic flows build all the others? And how complicated must their formulas be?\" The pack only says that 'many interesting questions beyond the free case remain open' and does not name any of them. The draft offers these two as examples of what is asked. The first is what the cited paper itself reports supplying: 'an explicit set of generators for the module of logarithmic derivations of a general graphic arrangement'. The draft says so too, under why_it_matters ('used separators to give a set of flows that builds all the others'). A reader would therefore take a reported result for the open problem. For the second, the paper reports bounds on the highest degree, but the pack does not list it as one of the open questions. Say that the source speaks of many questions about non-free arrangements without listing them, and present generators and degrees as topics the 2025 paper treated, not as the content of the problem."
+   ],
+   "usd": 0.136732
   }
  ],
  "items": [],
@@ -111512,6 +111693,2529 @@
    "notes": [],
    "pack_sha256": "2846bb2f61dfeac104fc0b8684e0620d08634854990b768de22149c1722bc090",
    "usd": 0.20082399999999997
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e053000294a844f9acc8ea6f41a049341303e848ec67b1c66d06ff00f207dc22",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2410.17379"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2410.17379v1",
+     "sha256": "f477da9b71e2c2bc64eb98b84c5a4535854ad687a6d2463d3ae255b52425152b",
+     "title": "arXiv: More on the optimal arrangement of $2d$ lines in $\\mathbb{C}^d$",
+     "url": "https://arxiv.org/abs/2410.17379v1"
+    }
+   ],
+   "explanation_id": "P28079.en.v1",
+   "notes": [],
+   "pack_sha256": "d3af4d96ea35382eba8f59a4164c87b0bc1b44edb46fbe85360d0cc305fc37ff",
+   "usd": 0.042834
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3f365b9bdd7d76effc986d4e44c893e165b6d700005c702a781a8ce20b219925",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/32810/are-the-eigenvalues-of-the-laplacian-of-a-generic-k%c3%a4hler-metric-simple"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1377777126",
+     "sha256": "584738c3a7f9b05d3f09639492da94fb64b41cfba24d0ebf3030ecee8f0fab9d",
+     "title": "Wikipedia: Meagre set",
+     "url": "https://en.wikipedia.org/wiki/Meagre_set"
+    }
+   ],
+   "explanation_id": "P29637.en.v1",
+   "notes": [],
+   "pack_sha256": "f3c327c68e4f3c93878fba6b0354d32ff520be90f3612f871eb12f67c8311bbe",
+   "usd": 0.06830800000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3da15b16c2ed72afa06a44f1d2f15e762b15b9458f4e11dd6e4c32ba04dcb57f",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/918.lean"
+    }
+   ],
+   "explanation_id": "P918.en.v1",
+   "notes": [],
+   "pack_sha256": "644a9582834213c4ecaeda1a561649b57159839b08b84ba49157c87757be6cf6",
+   "usd": 0.06669800000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a1c870b3c5a5f7e5cca2b7df31598ca880959a07a7bb287bc935ccfbef90cb61",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q4663326"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1383130478",
+     "sha256": "9f381a37716ae9b4e3dd2a1df6da77781c026c4115481a3bed9279c7307c47f2",
+     "title": "Wikipedia: Hirzebruch–Riemann–Roch theorem",
+     "url": "https://en.wikipedia.org/wiki/Hirzebruch%E2%80%93Riemann%E2%80%93Roch_theorem"
+    }
+   ],
+   "explanation_id": "P24317.en.v1",
+   "notes": [],
+   "pack_sha256": "580934e12b776223d49cd4f4ff491d3a19707966fe0642e7e8e862c04d06051f",
+   "usd": 0.057314
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "4293b19a435f411bf1e1d03ad9a3940122e57c0c302d2b4e35f4ae5e5af4268d",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/975.lean"
+    }
+   ],
+   "explanation_id": "P975.en.v1",
+   "notes": [],
+   "pack_sha256": "e5a916d9a4a35c47e6ea9b21432ca0eb4bbe19d0ec93253fdcc155a36c4cd380",
+   "usd": 0.053066
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "22562d80d5291d43102d78abb67a2bd08c8dd72b7b6ef2ef4d088afa051c8efc",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1720410"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1343953871",
+     "sha256": "7ff971c41b5b3dd1945160a999ce7fd6e545497abca9b643ef9b036328ce78b2",
+     "title": "Wikipedia: Hjelmslev's theorem",
+     "url": "https://en.wikipedia.org/wiki/Hjelmslev's_theorem"
+    }
+   ],
+   "explanation_id": "P24169.en.v1",
+   "notes": [],
+   "pack_sha256": "2ba7a1dc5d48723b7daf402d69247d08b7e11caaaa602bbe5d7e8678f42cc4cc",
+   "usd": 0.044944
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "061142e8551af7a381d65c780e425bb2252013ca33710203cb0ab662eb22d331",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1013.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2510.19718v3",
+     "sha256": "d44e31b0d7696f8a557984f5d439bd41c27502a1bde595dfd7a15f63b6139ad7",
+     "title": "arXiv: Improving $R(3,k)$ in just two bites",
+     "url": "https://arxiv.org/abs/2510.19718v3"
+    }
+   ],
+   "explanation_id": "P1013.en.v1",
+   "notes": [],
+   "pack_sha256": "7203e464623f8a7763215489584700ad9957b4e198fc8474c15f0c644edf1e7e",
+   "usd": 0.06182
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1521f247f6bba9b32179c590fb99477d71593105d2df262463c08ed8dc6e39e9",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1038.lean"
+    }
+   ],
+   "explanation_id": "P1038.en.v1",
+   "notes": [],
+   "pack_sha256": "37754d328bdb69accdc93b295ec78ae26e83977bed4721056e8c469d95b96fdf",
+   "usd": 0.080162
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "28365e4229493fcecf6befaeeb5b2d8a58e1ee760ac6aec138d9c1dcc5125021",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q3527095"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1374755568",
+     "sha256": "19c756de0b1be4c0a8a1dda669d7f8ca63ca9ae7cf26703dac508a26b3168cf8",
+     "title": "Wikipedia: Jacobi's four-square theorem",
+     "url": "https://en.wikipedia.org/wiki/Jacobi's_four-square_theorem"
+    }
+   ],
+   "explanation_id": "P24374.en.v1",
+   "notes": [],
+   "pack_sha256": "9ef8e8711ad9d47312792d20396c624d3defeba6ffee66188559505b0b41a081",
+   "usd": 0.039982000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "17a6715a1f13046ed858cead77a67a11fa6832e116cb922c299fa3edb6bc412e",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/322657/class-field-theory-and-the-class-group"
+    }
+   ],
+   "explanation_id": "P29634.en.v1",
+   "notes": [],
+   "pack_sha256": "b18aaf58ebe113ef072ca2fca36282d3301fa57ea41eb5f3517b51b73c380c60",
+   "usd": 0.044028
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "1eeb4b7e561194fb7e26a4dbf1c1551b22e48254bd20d5b6053aa7f89a93a073",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1047.lean"
+    }
+   ],
+   "explanation_id": "P1047.en.v1",
+   "notes": [],
+   "pack_sha256": "7a02c19ad768ef26e27b62712b5731f8bbcc58a30af90f507ed6481ed31bb038",
+   "usd": 0.055674
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "1a4527b49dd3c8225c982fb55aefb2a192e3a751b25735d82d9a30f224e532ed",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2610.05068"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2610.05068v2",
+     "sha256": "8ecdbec7ef816954f874df3166c5c3e69f7066fa97a1c37684e0531baf4cf271",
+     "title": "arXiv: Reconfiguration of Hamiltonian paths in graphs with a spanning squared path",
+     "url": "https://arxiv.org/abs/2610.05068v2"
+    }
+   ],
+   "explanation_id": "P26980.en.v1",
+   "notes": [],
+   "pack_sha256": "51d45af62c20e698399ce69693e209fc94d42ab96322ee26e57d111688571868",
+   "usd": 0.038764
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "6872df243f74e1af03fa7859c895574c0ef6cdcd6d5c4ee91a721c18aa868082",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2608.05179"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393451062",
+     "sha256": "7da8a69f23fae9dc95eb742d7057b6ba79d2d1d2d4118e491327e44ab56a7bd2",
+     "title": "Wikipedia: Large language model",
+     "url": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393603626",
+     "sha256": "7817e296491090f00ade5ebadaaf771ca840332569c6715d319cd64130d0ce5f",
+     "title": "Wikipedia: AI agent",
+     "url": "https://en.wikipedia.org/wiki/AI_agent"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1386495062",
+     "sha256": "08b0a37d9cb2fc96ddaa2113533a722caa14de4733c06e70bdabd87dfe478aa1",
+     "title": "Wikipedia: Reproducibility",
+     "url": "https://en.wikipedia.org/wiki/Reproducibility"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2608.05179v1",
+     "sha256": "6217455583d78d24df40049c5f304f576a889441ff716877d67b8fc1218fa573",
+     "title": "arXiv: Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+     "url": "https://arxiv.org/abs/2608.05179v1"
+    }
+   ],
+   "explanation_id": "P82035.en.v1",
+   "notes": [],
+   "pack_sha256": "a67296323dee19759e54bf030adfe2efcb9a96e5262e50c5aafb7d9211147547",
+   "usd": 0.077904
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "de5d1a4fe80a5efde36d7bc0bb78b191c1fb6b192870ae19672db8f0891d0604",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q495412"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1378642489",
+     "sha256": "ae65e0c9ccc74312900da30144ba6c1927fcbbfc57f91a608d13f8073c34f2d3",
+     "title": "Wikipedia: Schoenflies problem",
+     "url": "https://en.wikipedia.org/wiki/Schoenflies_problem"
+    }
+   ],
+   "explanation_id": "P24140.en.v1",
+   "notes": [
+    "reading_level: \"It says that, up to stretching, every such loop sits in the plane in the same way as a circle.\" \"Up to stretching\" is a mathematicians' idiom meaning \"if differences that stretching can remove are ignored\". It is not explained, and a reader who left school at 16 would probably misread it as a limit on the amount of stretching. Say it plainly, for example: \"It says that every such loop lies in the flat sheet in the same way as a circle, once differences that stretching can remove are ignored.\""
+   ],
+   "pack_sha256": "2fcfc001cc4309e3918da8eec2fa246c0869f603961974b22e69606f8cafd6aa",
+   "usd": 0.06740399999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "20cfcf55fd9ba633ebfac3a626d9eaad40e312186f80ccde81c553ccaa7c89ed",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/35701/characteristic-subgroups-and-direct-powers"
+    }
+   ],
+   "explanation_id": "P30488.en.v1",
+   "notes": [],
+   "pack_sha256": "10384b61ceddecf3d87fc76fde88d6c6445343b4f380eb5e59a34af9c15f77ed",
+   "usd": 0.049776
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "87c5e9de6d645d9a3bd50e38fc16ad103e2075de9518cf7ff042bd434f2d5460",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.1186/s41073-020-00092-1"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388603243",
+     "sha256": "2cc4e608555dbdb1946d14e7563e30bcf2a43aceb160e7908a51c1f7e3c0b5dc",
+     "title": "Wikipedia: Scholarly peer review",
+     "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393396274",
+     "sha256": "50c1a87b02e7ad7884ab78a0f22efbb50483048d67ffa4bedfd404ef49cbbd82",
+     "title": "Wikipedia: Open peer review",
+     "url": "https://en.wikipedia.org/wiki/Open_peer_review"
+    }
+   ],
+   "explanation_id": "P82009.en.v1",
+   "notes": [],
+   "pack_sha256": "fd3622664619a52bc08768bbd76a32b4d7df86c6ba4a75c76047a89175103431",
+   "usd": 0.063376
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "9554c8f28d6656a7f90ec90110064d809b9ac5e951710599b7ebe3001870e54b",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1154.lean"
+    }
+   ],
+   "explanation_id": "P1154.en.v1",
+   "notes": [],
+   "pack_sha256": "77df5898c1e5d7ff8bbbddcf2d386198cd216af83f6830af4e4bed2b0cb7b79e",
+   "usd": 0.058458
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "0bbb649541f5588c4722ca3df3500e198e7c29953f604395c42d623282bee9c6",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/156301/distribution-of-digits-of-pq-adic-idempotents-aka-automorphic-numbers"
+    }
+   ],
+   "explanation_id": "P29595.en.v1",
+   "notes": [],
+   "pack_sha256": "88a68f7896f5a2c854095a4d416626e2c21342b8872c97a55ab0c4959a9a6872",
+   "usd": 0.05497200000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "49083d2b3bf1c7f29c214c49449725a7b53100443639fdb3573050e75ef0c1b2",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q3154003"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1386734432",
+     "sha256": "70273a04127808fc57c197abcb139e554609dcf93552179bdb09b2126e70583c",
+     "title": "Wikipedia: Le Cam's theorem",
+     "url": "https://en.wikipedia.org/wiki/Le_Cam's_theorem"
+    }
+   ],
+   "explanation_id": "P23993.en.v1",
+   "notes": [],
+   "pack_sha256": "cc16b2b06bd62811832943f435dbbee3c13d1df2eb5bbb65db1688866df84879",
+   "usd": 0.043532
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3759c9734ebb440bbfc45c1807f5f9952c1234b0da3953c7920ab48ea6fc114c",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1204.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1407.4897v4",
+     "sha256": "bac48390644fd8665de7e2863ffcb0b56f221e158488009804c1e9b6b64de5a0",
+     "title": "arXiv: Variants of the Selberg sieve, and bounded intervals containing many primes",
+     "url": "https://arxiv.org/abs/1407.4897v4"
+    }
+   ],
+   "explanation_id": "P1204.en.v1",
+   "notes": [],
+   "pack_sha256": "1235d12d72d84ac0d1a8dc48c5fa7426fdb77f4e3f943bd0a4986229c997d418",
+   "usd": 0.06453400000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "ac6279815610a5fc40d427a1311f4f2ee1901f9b32dd42e187f793df8ede758f",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/50804/deciding-whether-a-given-power-series-is-modular-or-not"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1012.3036v3",
+     "sha256": "73fa57cbe402987916d4c819d001153843e32a6d20b9e9034767f58bcc7aca9b",
+     "title": "arXiv: From $L$-series of elliptic curves to Mahler measures",
+     "url": "https://arxiv.org/abs/1012.3036v3"
+    }
+   ],
+   "explanation_id": "P30621.en.v1",
+   "notes": [],
+   "pack_sha256": "11edfdee7b2495f4593da794d6e95dc17d004d0e505298db45caf0d9066213f2",
+   "usd": 0.05243
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d4774daa9130c39d3e6cb49e30e65cfc769d191e4269c9ecdc5f9c825de15420",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1660147"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1254662949",
+     "sha256": "6841900e34b775eb5a96a5df18dc8a75fa67e702e1076a921d9718706335d751",
+     "title": "Wikipedia: Mazur–Ulam theorem",
+     "url": "https://en.wikipedia.org/wiki/Mazur%E2%80%93Ulam_theorem"
+    }
+   ],
+   "explanation_id": "P24298.en.v1",
+   "notes": [],
+   "pack_sha256": "d80c93dce77d1d4613413e8f5d920e86aead3fc1540723e4f4e3be7c806d8680",
+   "usd": 0.039478
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "00465205473fc791c8bfc8c4b09853c01a3bf414ba33b97ca4d1f56c7ac8b35c",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/62.lean"
+    }
+   ],
+   "explanation_id": "P62.en.v1",
+   "notes": [],
+   "pack_sha256": "669ac5214e6a527c9ff61cf751166ea32ed80eeeafe4add3d1bc5389dc753b31",
+   "usd": 0.049366
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "61080032e7799a8263c22e2fa191314fccaaa350a249db449ed5153d047bc649",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/284934/does-the-pointclass-of-universally-baire-sets-always-have-the-uniformization-pro"
+    }
+   ],
+   "explanation_id": "P30571.en.v1",
+   "notes": [
+    "reading_level: \"This means it passes a certain test of good behavior, even when it is carried back to any other space by a continuous map.\" \"Carried back\", \"space\" and \"continuous map\" are technical ideas (preimage, topological space, continuous function) that are not explained here or in `terms`. A reader who left school at 16 cannot tell what is done to the shape. Say in plain words that a continuous map is a rule sending points of one space to points of another without sudden jumps, and that carrying the shape back means collecting all points that the rule sends into the shape.",
+    "reading_level: \"One place to check is a particular universe of sets called $L$.\" \"Universe of sets\" and $L$ are not explained here or in `terms`, so a lay reader cannot tell what $L$ is or why checking it would bear on whether the axioms suffice. The pack only mentions $L$ as a case the asker had not settled. Either explain that it is a model in which all the ZFC axioms hold, so that a failure there would show the axioms do not suffice, or drop the sentence."
+   ],
+   "pack_sha256": "c1908c6cb19d5b7280072d5ee71d2f3534de2f0ca4d8f0b722c2a2885e18ff04",
+   "usd": 0.051314
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "94916f59554a8783329f257905b75fc815f046924af3a36451c9108d9077bdbc",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q4454989"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1359079235",
+     "sha256": "ef6abd0f2371b8ef4a412b9d201f53ea5efa6b0fb465a6b57365ea17169d65a3",
+     "title": "Wikipedia: Meusnier's theorem",
+     "url": "https://en.wikipedia.org/wiki/Meusnier's_theorem"
+    }
+   ],
+   "explanation_id": "P23729.en.v1",
+   "notes": [],
+   "pack_sha256": "d98af40426d5f201062759d6d05c11edab2ff18524e712e692da4318eb2b73c5",
+   "usd": 0.042338
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "2421a0e7b5f2950f49e061bd21c60c716075d710545f105b49af1ee75387d36e",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2310.10000"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2310.10000v1",
+     "sha256": "284b16796c7cc02ed2b356d36bb369fd46cf43f8ddf02ee7c7f79e8378302546",
+     "title": "arXiv: The Crisscross and the Cup: Two Short 3-Twist Paper Moebius Bands",
+     "url": "https://arxiv.org/abs/2310.10000v1"
+    }
+   ],
+   "explanation_id": "P29390.en.v1",
+   "notes": [],
+   "pack_sha256": "b67ed28d6f81b9116c41db59e527097fc7403e79e03b30e06cbf772559fce018",
+   "usd": 0.036274
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "44ce6fb3151ec48d25fb37ea4177901c9dbc9714e4355a78cc297016632feaa0",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/284354/finiteness-of-etale-cohomology-for-arithmetic-schemes"
+    }
+   ],
+   "explanation_id": "P30470.en.v1",
+   "notes": [],
+   "pack_sha256": "2eca39c4ade140abd5799757f0cd017e679c2972a1ada5dbd372f354a126d7a2",
+   "usd": 0.049589999999999995
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e8de0dbb4babc53c1a54706bd09cdd4255166e3f03b0d8f16b369f86051d1d2c",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/121.lean"
+    }
+   ],
+   "explanation_id": "P121.en.v1",
+   "notes": [],
+   "pack_sha256": "f3c74045f5905b2c6fe7f38fa31f8b339eedf187e83a677f7e48d0507d1be94b",
+   "usd": 0.045088
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "5f68f63ed4cec1fb23e1f56fa5b9c1738edb167c7a5992ab8555316a48d6e71a",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2410.18269"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2410.18269v2",
+     "sha256": "6a156c7384f0a19c0fc0dba409509be004028c671fd5500da11fc77e948727fe",
+     "title": "arXiv: The diameter of random spanning trees interpolating between the UST and the MST of the complete graph",
+     "url": "https://arxiv.org/abs/2410.18269v2"
+    }
+   ],
+   "explanation_id": "P29215.en.v1",
+   "notes": [],
+   "pack_sha256": "0e6cabd71cbc5c93166cca3d5ece70a4a0fe4edb95cc7fcc96d303ffbcc6fff9",
+   "usd": 0.037674
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "cc3253fc79754f875a5f7e0884459650a23b9dd96564ec38002db8a5debbf52b",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.1038/s41559-026-03020-6"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392124129",
+     "sha256": "ad26b360ffa9c3840d3fb93493d322f5eef6fa6595787e9d7d36ef24f2fd4307",
+     "title": "Wikipedia: Blue carbon",
+     "url": "https://en.wikipedia.org/wiki/Blue_carbon"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393799214",
+     "sha256": "fa88a4b461e26fe377024e698b36ebe258ed588a2e1e6317bb7d2606c8d4f637",
+     "title": "Wikipedia: Mangrove",
+     "url": "https://en.wikipedia.org/wiki/Mangrove"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392648373",
+     "sha256": "654b998cbd6c7f21c33460819af897ad43b637e13a1020644c9e6fb2cb28b36c",
+     "title": "Wikipedia: Seagrass meadow",
+     "url": "https://en.wikipedia.org/wiki/Seagrass_meadow"
+    }
+   ],
+   "explanation_id": "P32361.en.v1",
+   "notes": [],
+   "pack_sha256": "e9170c622da7984059026e697725a5e1c261e35565f6f38f1bf7a6ae2e929b45",
+   "usd": 0.078418
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "3e5e355dae1fdede4e9f824b30233f9fb1ce55846c22ce384c061957b3482dd7",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q2621667"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391277793",
+     "sha256": "a6ba90013d098ce1ba447f30439cc1e1ab4f8cabd6a0efa90e25138e3ba449f1",
+     "title": "Wikipedia: Nagata–Smirnov metrization theorem",
+     "url": "https://en.wikipedia.org/wiki/Nagata%E2%80%93Smirnov_metrization_theorem"
+    }
+   ],
+   "explanation_id": "P24126.en.v1",
+   "notes": [],
+   "pack_sha256": "c1f967e50d15fdc4c9b8e77717239a6950dbda558f23888f29c1e4d5843d4c08",
+   "usd": 0.044932
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "218643dbf695527047ebbf3cd305f9d3aa3415c23f7758226a94357fbbe117b0",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/150.lean"
+    }
+   ],
+   "explanation_id": "P150.en.v1",
+   "notes": [],
+   "pack_sha256": "6ce0eca5cef43684054c3714c414b285d17f67bcb9b481e8e3afc2c13d0fd8c5",
+   "usd": 0.05275199999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "90aa240598dc4f0ee4c50c4c00187de6228d6889378ec0971d00290bfa817d74",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.1088/0031-8949/92/1/012501"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388301022",
+     "sha256": "6a6eed05120f2e1cc41a7c76910abd12b9abfe40d2303695218bbe43734338ab",
+     "title": "Wikipedia: Gauge theory",
+     "url": "https://en.wikipedia.org/wiki/Gauge_theory"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392402981",
+     "sha256": "d512174fd75dfab52f389cd7423e6a3d98d575d145327824d833decb272a5db2",
+     "title": "Wikipedia: Fundamental interaction",
+     "url": "https://en.wikipedia.org/wiki/Fundamental_interaction"
+    }
+   ],
+   "explanation_id": "P90816.en.v1",
+   "notes": [
+    "reading_level: \"The force that binds quarks into protons and neutrons, and whose leftover effect holds atomic nuclei together.\" \"Quarks\" is a technical term that is not explained here or anywhere else in the draft, so a reader who left school at 16 may not follow the definition. Add a short gloss, for example \"quarks, the smaller particles that protons and neutrons are made of\", which fits the pack's statement that quarks bind together to form protons and neutrons."
+   ],
+   "pack_sha256": "12589a96d1f21d7068e8d4adedcca82095d04beef57838101361ed5efe844971",
+   "usd": 0.07250599999999999
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "fadb1ba5c075596af3dd520f7967dc9fbd28492e3a74fca73edbcb998efe9715",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/127176/halls-marriage-theorem-and-intervals"
+    }
+   ],
+   "explanation_id": "P30001.en.v1",
+   "notes": [],
+   "pack_sha256": "b4b49bfa9d61debf057f463a404deec9c1f4e60660b413f7bb2036b18d0fd582",
+   "usd": 0.04852
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "5943d926400fe833102d77915e0b85298291ee25ec82417253f1d58b965fefb5",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/169.lean"
+    }
+   ],
+   "explanation_id": "P169.en.v1",
+   "notes": [],
+   "pack_sha256": "c0ecbeb177ec0e5dc787ff78f1f33495aafe3334393fc85518980cdc1577193b",
+   "usd": 0.051098000000000005
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "03e2152bc07044e70d03e16163e090a5daf816807596cc91a0ae239a036c23c0",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q3984056"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1373928374",
+     "sha256": "a27950bdba31225f6ec3b16e8d6bb1acd5400c4cc5cf6a6409b89ed75e20ede9",
+     "title": "Wikipedia: No-communication theorem",
+     "url": "https://en.wikipedia.org/wiki/No-communication_theorem"
+    }
+   ],
+   "explanation_id": "P54207.en.v1",
+   "notes": [],
+   "pack_sha256": "f6a33d7991a60ddac8007f20866bf1ea72edba13343387e6f60047e4868ca05c",
+   "usd": 0.054613999999999996
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "bfe6be12239c791c1a851f943897e2518d5e519d7b6d951cf40c6ae3d2971870",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/187.lean"
+    }
+   ],
+   "explanation_id": "P187.en.v1",
+   "notes": [],
+   "pack_sha256": "505d84546d467a8e97b88851534e6eac4aae29690a2f1b6dfa7447e147ba024b",
+   "usd": 0.06135600000000001
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "071c244d9b9981c2d910a58c0995e62f44133012c0dbd32a8c219673c305f65f",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1140200"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388616174",
+     "sha256": "b48389d187f1cf093bcc6ce9acf1a42f7810816e053af24b98ef245026aef951",
+     "title": "Wikipedia: PCP theorem",
+     "url": "https://en.wikipedia.org/wiki/PCP_theorem"
+    }
+   ],
+   "explanation_id": "P24476.en.v1",
+   "notes": [],
+   "pack_sha256": "89680cf3c50544cf49bf6d2b02bdc9f56254a16d42362375006633bcba2c19c6",
+   "usd": 0.058716000000000004
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f1d073579f9d39eee39303d38147dc8806d117bd3b0ad737d201caa8e371d100",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2209.04165"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392839816",
+     "sha256": "059414a6d2475afedc7f6ca0c54dc4f6197d52be6088822df849f2d75d82c656",
+     "title": "Wikipedia: Stellar evolution",
+     "url": "https://en.wikipedia.org/wiki/Stellar_evolution"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386767603",
+     "sha256": "344f96385926e64cd047e043e51fd566c1309933b8c1874beb2599db08669622",
+     "title": "Wikipedia: O-type star",
+     "url": "https://en.wikipedia.org/wiki/O-type_star"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1391982303",
+     "sha256": "93772e06a487700ff1f0993ba6db94301ba72b686f7226772aeade864dc16ce7",
+     "title": "Wikipedia: Supernova",
+     "url": "https://en.wikipedia.org/wiki/Supernova"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2209.04165v1",
+     "sha256": "9152e044836a0b999a763185f5a6812fdbc3f0a60a1ef7769b3c55182b3ffca2",
+     "title": "arXiv: Open questions in massive star research",
+     "url": "https://arxiv.org/abs/2209.04165v1"
+    }
+   ],
+   "explanation_id": "P81501.en.v1",
+   "notes": [],
+   "pack_sha256": "a0017f9f5af720722af5a89292eeac3e28bb5e9a452058ab630fd1fba58cc914",
+   "usd": 0.075156
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e1fbcf6eeb88e8be27a8cbe85a7d780a86f8ecc01a250c8881009a9315c943de",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/267669/if-x-times-y-is-homotopy-equivalent-to-a-finite-dimensional-cw-complex-are-x"
+    }
+   ],
+   "explanation_id": "P30251.en.v1",
+   "notes": [],
+   "pack_sha256": "c8ae3df77945f33db79945c31a92d5482187ab7e966476f03361457845c5bc5f",
+   "usd": 0.048956
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "707b067b53bb5647f740dcaaf1f1e1e9dc203b395df64d0948f433df2bda779b",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q7200963"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1374253333",
+     "sha256": "ab525c4c35a7c28f873ded142008b278c691e5ba8ae6f7d5fb9bca50ed7cd988",
+     "title": "Wikipedia: Planar separator theorem",
+     "url": "https://en.wikipedia.org/wiki/Planar_separator_theorem"
+    }
+   ],
+   "explanation_id": "P23891.en.v1",
+   "notes": [],
+   "pack_sha256": "3f2fddca08e4505a660497235a83b29e4a2d3ee8826f4462f2d6b2b79d4a1392",
+   "usd": 0.068798
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "3f6cb2a61e0794e4723be8f97c0d379c7ec4b4d6cdf5707e1a1e48de69fe7846",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/232.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2207.14179v3",
+     "sha256": "8acc35dbbce61ce83d208bc0943e0b2e3f43aacd6e428b8b1ec13f09bc0476cd",
+     "title": "arXiv: The density of planar sets avoiding unit distances",
+     "url": "https://arxiv.org/abs/2207.14179v3"
+    }
+   ],
+   "explanation_id": "P232.en.v1",
+   "notes": [],
+   "pack_sha256": "8efc15f9396ba6f53eb50bdfc4ef0b4f9ed8c15332972557bcc61d308dac0cb2",
+   "usd": 0.047768000000000005
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "21e82fe82da2fb807bc064618e6998bfe5c280a204c36860ff7d880588ee9fb6",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q7245073"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1255082547",
+     "sha256": "28ec111e4c48d204f2bde9140b184b8f5e61a12eb9290412e72aadd0036e833f",
+     "title": "Wikipedia: Principal axis theorem",
+     "url": "https://en.wikipedia.org/wiki/Principal_axis_theorem"
+    }
+   ],
+   "explanation_id": "P24276.en.v1",
+   "notes": [],
+   "pack_sha256": "27f14d62ac71c4a92505f54b36786617f7cefdacf03f61f60b6f50c08d835006",
+   "usd": 0.060053999999999996
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "b6194b0c8af4d256b7a466bd6d8a4e708572c486998666eb25955080be1f9b56",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2010.00584"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1375719931",
+     "sha256": "d8a54d8dcc17659e2f7a1a335d0356414aecaecd96eb181c5783f7464dc28914",
+     "title": "Wikipedia: Strongly correlated material",
+     "url": "https://en.wikipedia.org/wiki/Strongly_correlated_material"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393639156",
+     "sha256": "d79f074bfdd75b3e9f65d5fc1d93d6fce7ade31b8043963ef5a58ca59a529447",
+     "title": "Wikipedia: High-temperature superconductivity",
+     "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2010.00584v5",
+     "sha256": "c387d64996421e44479a054db7e6b9334d72d98358b54850a41326a453c7827e",
+     "title": "arXiv: The Future of the Correlated Electron Problem",
+     "url": "https://arxiv.org/abs/2010.00584v5"
+    }
+   ],
+   "explanation_id": "P90899.en.v1",
+   "notes": [],
+   "pack_sha256": "4e7b09a84ae6db1f9f866aa98a6f9614ba2a9bdbf35cd151a30fa700e6a985d2",
+   "usd": 0.055414000000000005
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "c7bcea68b0d317c13a5128d8da1dd25856b8578f953b6ff49f9f1928dc02d3fd",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/304.lean"
+    }
+   ],
+   "explanation_id": "P304.en.v1",
+   "notes": [
+    "reading_level: \"The subject is splitting an amount into unequal shares that are each one part of a whole.\" This sentence is hard to follow and clashes with the example after it. In the loaf example the five people get equal shares (3/5 of a loaf each); it is the pieces inside one share (1/2 and 1/10) that differ in size. 'Each one part of a whole' also does not convey 'unit fraction', since any fraction is part of a whole. Say instead that a fraction is split into pieces of different sizes, each being a half, a third, a quarter and so on of one whole."
+   ],
+   "pack_sha256": "991ec5b6d93c4c947c7bbfedda5676849494cee7c4649067fdad905ae9ebf050",
+   "usd": 0.069342
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "785d3da284d08ad1d0de7e0e7534ccba7284a1a3c3ff096b2c3fe65993004a6e",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/897.lean"
+    }
+   ],
+   "explanation_id": "P897.en.v1",
+   "notes": [],
+   "pack_sha256": "3ee3365a9a14ae067fbdd20eb649bdf6f098f542cb222277b849655ac434308b",
+   "usd": 0.118778
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "e2a4a517b4c74692ce075feeec7e52bf123c1f4cab5986217a3da5b6159954b3",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/93997/avoidable-words"
+    }
+   ],
+   "explanation_id": "P30525.en.v1",
+   "notes": [],
+   "pack_sha256": "a894ea2fb488dbe2b1092d82e5f010f96aff446c3d8861a9ca44316d86b3795a",
+   "usd": 0.074748
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "c50878d5c59d405b21568f467641868fe0d4f84d9b135e51448b112caa18c411",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1139430"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1357759167",
+     "sha256": "b17c6b9daad6e7c405bcdea467e861c29057a3dbc53d65f63dd619f4a150a0c4",
+     "title": "Wikipedia: Hurwitz's theorem (composition algebras)",
+     "url": "https://en.wikipedia.org/wiki/Hurwitz's_theorem_(composition_algebras)"
+    }
+   ],
+   "explanation_id": "P23701.en.v1",
+   "notes": [],
+   "pack_sha256": "87709a4630eaed575f16c1f9d484f1fd945c27afd06206fc326ffcc4111d1b99",
+   "usd": 0.11853
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "5794d84bf2e74a5d1cdbf2d991b105b648af12564178c31af4a30ac1c21861b4",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q744440"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388392908",
+     "sha256": "b1cbe4f9b0aca07bd2534c949fbf1e2ba058a7b660bead296400f49c5f11ccbd",
+     "title": "Wikipedia: Immerman–Szelepcsényi theorem",
+     "url": "https://en.wikipedia.org/wiki/Immerman%E2%80%93Szelepcs%C3%A9nyi_theorem"
+    }
+   ],
+   "explanation_id": "P23682.en.v1",
+   "notes": [],
+   "pack_sha256": "42612b35759a82e5f2f35467be8e30d90a4377d341b350c6c7ba14c3476ac784",
+   "usd": 0.085144
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "344b92e2b98d059d88fe19568da3df589413ba1915174b162b73d4f0f2c73178",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/107817/could-unramified-galois-groups-satisfy-a-version-of-property-tau"
+    }
+   ],
+   "explanation_id": "P30833.en.v1",
+   "notes": [],
+   "pack_sha256": "7e27c4915a370b33f4abc54247d982cb2382c152a6269182fc84de22e2570c96",
+   "usd": 0.096654
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "c7c3f12e748664b20218606af5ba209a37e3b8ad3b007b069c2cd1e8d460224d",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/61.lean"
+    }
+   ],
+   "explanation_id": "P61.en.v1",
+   "notes": [],
+   "pack_sha256": "f1b5ff270eebba235190e15053b3984735046ad0a6885d4d711d4092b7e9b52f",
+   "usd": 0.086692
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "96291eaecae8b01fd414edc1a464fd50a02295a47ff18245b0d9ccd70bbe3573",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/43900/density-of-first-order-definable-sets-in-a-directed-union-of-finite-groups"
+    }
+   ],
+   "explanation_id": "P30500.en.v1",
+   "notes": [],
+   "pack_sha256": "9eac80b48e9c67bb531adc8b9519d4dac356f5456dd0a37b20833055ef9f7000",
+   "usd": 0.080348
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "9c922b8bc53d25744a2e289eff1fb70c6a8ea7a70aa56b9a43ed38f6ff7e3ba5",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/40036/homotopy-flat-dg-modules"
+    }
+   ],
+   "explanation_id": "P30063.en.v1",
+   "notes": [
+    "reading_level: \"So do ordinary flat modules, through the Govorov-Lazard theorem.\" \"Flat modules\" is a technical term that is not explained here or in `terms`, and the theorem is only named, so a reader who left school at 16 learns nothing from the sentence. The pack says that a module over a noncommutative ring is flat if and only if it is a filtered inductive limit of finitely generated free modules. Say in plain words that flat modules are a simpler, single-object counterpart of h-flat objects, and that the theorem builds each of them by merging a system of simple free modules, or leave the sentence out."
+   ],
+   "pack_sha256": "486423cdcf87c8225dec6ec9b8bf5df4d3bf70de72c8f09df42471154c00a0ac",
+   "usd": 0.087152
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "10e89cf279f6a6f10dc3267482076562797eeb52d18925129defd40545a5d688",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/222.lean"
+    }
+   ],
+   "explanation_id": "P222.en.v1",
+   "notes": [],
+   "pack_sha256": "58c51aeaeba5e553412da6df7e8a776cfbb461dd3a9511b9231db35f17cf270d",
+   "usd": 0.10776
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "29fdae5e481e2314e3f76e3f6898a984e7357507206996ab4f926ab64d6c5deb",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/294882/isoperimetric-inequality-and-geometric-measure-theory"
+    }
+   ],
+   "explanation_id": "P30037.en.v1",
+   "notes": [],
+   "pack_sha256": "a4006920197ee1c081215d9872d57fd6e0f818fe2a96cd4f5892bfff32e573ab",
+   "usd": 0.07919000000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "e78a92377f9c8902e9add38d6228fcb9c8eea484730191bcb115bbbedd5eccb2",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/292.lean"
+    }
+   ],
+   "explanation_id": "P292.en.v1",
+   "notes": [],
+   "pack_sha256": "ef661d1ce9d7d5b68b2a5280489f93f355c5aff6776503252a5645444114f4f7",
+   "usd": 0.069546
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "b2357ea95e6e8b090dbb8c6aafb2eb12d4779d2eeb84f7dea91f1e4596b8d792",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2608.15219"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2608.15219v1",
+     "sha256": "732b8cb7d4f3e1555e25ac74be6db533e5ac2634178400676262929401452d26",
+     "title": "arXiv: Algebraic geometric framework of Rogers--Ramanujan identities",
+     "url": "https://arxiv.org/abs/2608.15219v1"
+    }
+   ],
+   "explanation_id": "P27367.en.v1",
+   "notes": [],
+   "pack_sha256": "d91555aaa8c3f216edb13f594bd1c2e84c53fa645660795dc9b4b9e9a3f21627",
+   "usd": 0.045346
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a4ff7175c23e246802bad2ed1b8f68bd4e8d561d0a1db1ba6453e29603e221f7",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q7341043"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1321322910",
+     "sha256": "fc80032e7949151af8b1bfa774e49f6ba78a231d8a09dd12cb9b8c04dc18abd7",
+     "title": "Wikipedia: Robbins' theorem",
+     "url": "https://en.wikipedia.org/wiki/Robbins'_theorem"
+    }
+   ],
+   "explanation_id": "P24398.en.v1",
+   "notes": [],
+   "pack_sha256": "467df633739121cb3c49aa4f30596c197e841979991fd1344f1d58fa6119a95b",
+   "usd": 0.041034
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "84774e32bae21042e755e2d11e249837127ec58d9ffc6ae78d0ed18bf448ce4d",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2501.00971"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390572698",
+     "sha256": "3ff6ad29f28448821ee9b2c8e50fbc810a120b88adc806916cd0b8292df6ba40",
+     "title": "Wikipedia: Titan (moon)",
+     "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1387285062",
+     "sha256": "8fab8e19e0c8c3bed7847dae2ac727f3537013ca432ebe0d880ed892ba4965b9",
+     "title": "Wikipedia: Atmosphere of Titan",
+     "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Titan"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1384687160",
+     "sha256": "af0de9caa1d254de63cb3b4b4736c5a83c287cce3cd9ada534ebb4acd61c6604",
+     "title": "Wikipedia: Lakes and rivers of Titan",
+     "url": "https://en.wikipedia.org/wiki/Lakes_and_rivers_of_Titan"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2501.00971v2",
+     "sha256": "f99c5d5ea754e76df73fa7bd7b320c3f17cb9b540a6614637866389ca47498f5",
+     "title": "arXiv: Open Questions and Future Directions in Titan Science",
+     "url": "https://arxiv.org/abs/2501.00971v2"
+    }
+   ],
+   "explanation_id": "P81490.en.v1",
+   "notes": [],
+   "pack_sha256": "04f856696873a358eda76bdc005b893419bb7a83b7dcaa715c0fa17dfc267b76",
+   "usd": 0.17010799999999998
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "8b4cccc676bfcf47313ee7e7a33c9632dcd6a7db80755da95d8e067d1387204f",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2401.08900"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393301567",
+     "sha256": "b578b78079ea36f1d8c9bdaee4117f6da026eac88b64a83df7d418ecb91dae24",
+     "title": "Wikipedia: Uranus",
+     "url": "https://en.wikipedia.org/wiki/Uranus"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1385116909",
+     "sha256": "4b3f6fb149ffa767e9b47a64dccf11bf7ce8e15fe00b5a1f075881b698838d8a",
+     "title": "Wikipedia: Atmosphere of Uranus",
+     "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Uranus"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1389999250",
+     "sha256": "9e6ad5759bb03a0b98cba3c31730f8bcdea7cddff1d56d0565aa6ad963702fc3",
+     "title": "Wikipedia: Uranus Orbiter and Probe",
+     "url": "https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2401.08900v1",
+     "sha256": "e57386fc915e75f7fca4d94c548880e4693575d5ad44bef4d7574a5213a765ad",
+     "title": "arXiv: Atmospheric Science Questions for a Uranian Probe",
+     "url": "https://arxiv.org/abs/2401.08900v1"
+    }
+   ],
+   "explanation_id": "P81508.en.v1",
+   "notes": [],
+   "pack_sha256": "a2185c1204424c738d5dc090c37ee73a302471f27a652db83cd3c418649d3770",
+   "usd": 0.165688
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "3a075f53f08f48d7e4974265331a3353794d1a73afcbae2526489c6c52f435c4",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2407.20169"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2407.20169v2",
+     "sha256": "de821155df4cd5ac56f9a542881ea20439cf3f0bb6d15b3384e77f31926fd75d",
+     "title": "arXiv: On separability in discrete geometry",
+     "url": "https://arxiv.org/abs/2407.20169v2"
+    }
+   ],
+   "explanation_id": "P28253.en.v1",
+   "notes": [],
+   "pack_sha256": "94d897252aefc86d8b6f0593d4adb188dbdcc3fd75288256a0c09d5b6efdcda4",
+   "usd": 0.07529799999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "15e63a3d0c4600ddfa918236b326ce2848f230194c92fa2cf7b58ba8846beece",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2307.06194"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2307.06194v9",
+     "sha256": "e88408eac0af5120c576d1c7315cd7dfb25aae8ca87dadb9c76ef1ad2f303bb0",
+     "title": "arXiv: On the Lau group scheme",
+     "url": "https://arxiv.org/abs/2307.06194v9"
+    }
+   ],
+   "explanation_id": "P28797.en.v1",
+   "notes": [],
+   "pack_sha256": "1415307ce8d81c11664d9de3108b098d919d0abfbf2472b59420768eae8161d7",
+   "usd": 0.08814200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "9637b22f05d99bcc3b29cc5253372bf939d14f777b643c27008168a65f6fa962",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/976.lean"
+    }
+   ],
+   "explanation_id": "P976.en.v1",
+   "notes": [],
+   "pack_sha256": "daade1aacf734fcdea48ab2f26a05e3fc0f3d353684288cb0c103c6db2fd00fb",
+   "usd": 0.120204
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "29e81e586f1c632b8338d4850081685807b3002b559d8ece4f418913b537ba08",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2107.00724"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392817402",
+     "sha256": "ca9feb396f2da69d76c14e78a5b0029b083c0a2f26b2321bbc990784b89021e8",
+     "title": "Wikipedia: Active matter",
+     "url": "https://en.wikipedia.org/wiki/Active_matter"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1388592699",
+     "sha256": "0f3afc72471c06f098c8f9d1785cf098c1c87499d85c64f89642113e861be8cd",
+     "title": "Wikipedia: Self-propelled particles",
+     "url": "https://en.wikipedia.org/wiki/Self-propelled_particles"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1385828365",
+     "sha256": "0fa39b02ff7649e517c350b3da06efc45badb7db9e090c394d726a28ae03e5f0",
+     "title": "Wikipedia: Pattern formation",
+     "url": "https://en.wikipedia.org/wiki/Pattern_formation"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2107.00724v3",
+     "sha256": "325a9bd0d41045581cdf90f2563679433662098877ce9f84d8ab4c83c0b7fd27",
+     "title": "arXiv: Symmetry, Thermodynamics and Topology in Active Matter",
+     "url": "https://arxiv.org/abs/2107.00724v3"
+    }
+   ],
+   "explanation_id": "P90796.en.v1",
+   "notes": [],
+   "pack_sha256": "f2592502f4d6d1c934cbb48964f3f5ecd6ff20322ac92f423662c61e6ccbabf4",
+   "usd": 0.11079
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e760c0d521e37bcb210b3f3ea5a3886068edafb4d8b1b21cbd90041bfe5d2769",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2404.17458"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2404.17458v1",
+     "sha256": "466beed65bf0e8e41589b1aee190fb4c313a4244e780e6783a3dc45c12cdd1f8",
+     "title": "arXiv: Pullback of symplectic forms to the space of circle patterns",
+     "url": "https://arxiv.org/abs/2404.17458v1"
+    }
+   ],
+   "explanation_id": "P26510.en.v1",
+   "notes": [],
+   "pack_sha256": "51da03883f5ab52acff561af8cb3fb222bb1e7cb521b4dce30bf98a4ef0bc7e9",
+   "usd": 0.082174
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f5e561a33268793a9a50f4d06a12649e81ef237fd6b666bafc47758df04d50cb",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2308.00162"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390471702",
+     "sha256": "b61353e4944218c8587c07b507618121c11be7590733364117b4dd9a26ab7b87",
+     "title": "Wikipedia: Soft matter",
+     "url": "https://en.wikipedia.org/wiki/Soft_matter"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392845186",
+     "sha256": "7124f6312b0ee277724d86d4e1e2787eba8504a7b647df754202389bfccd59bf",
+     "title": "Wikipedia: Soil mechanics",
+     "url": "https://en.wikipedia.org/wiki/Soil_mechanics"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1377553333",
+     "sha256": "0ae5c4cc3a8c7229a8fec597a8bfeca2628753e970184cb19f1a4954dff821dc",
+     "title": "Wikipedia: Granular material",
+     "url": "https://en.wikipedia.org/wiki/Granular_material"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2308.00162v1",
+     "sha256": "df43058417ddb7827b0517f47826826b7fd537d9af6bbf7b8d771ae015c6fa75",
+     "title": "arXiv: Soft matter physics of the ground beneath our feet",
+     "url": "https://arxiv.org/abs/2308.00162v1"
+    }
+   ],
+   "explanation_id": "P90916.en.v1",
+   "notes": [],
+   "pack_sha256": "3c74fa60e22a9eec62343a2addd286ddec2e8c9ea7d1fd6fc1cf8cae06829a50",
+   "usd": 0.15499600000000002
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "16e4f4ee2b9ded4687d11d772433143d04799e45255519090d17296b545fe2c3",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/361038/%c4%8cech-functions-and-the-axiom-of-choice"
+    }
+   ],
+   "explanation_id": "P29544.en.v1",
+   "notes": [],
+   "pack_sha256": "cf413f788532559ebccb42b42c049e2c8379672fda66ca7f5c18d68b08e8a9fd",
+   "usd": 0.102164
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "50109da4b3b6c6b71d827cbc22a73cf406b21c3c34596c23f04eeb0051e65bbf",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2404.09932"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393476621",
+     "sha256": "f421421f066fc9fdd5f8340f1240ade391794eaa4ce14d3145c918433ded5a57",
+     "title": "Wikipedia: AI alignment",
+     "url": "https://en.wikipedia.org/wiki/AI_alignment"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393451062",
+     "sha256": "b996637b766686e9d804daf69053575ad299411146278732596d1a97ff9996fb",
+     "title": "Wikipedia: Large language model",
+     "url": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1393175442",
+     "sha256": "833c1aecba5de505f549a6d063b18844b75168f9676dbdcff3a6ff13f5eb64dc",
+     "title": "Wikipedia: AI safety",
+     "url": "https://en.wikipedia.org/wiki/AI_safety"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2404.09932v2",
+     "sha256": "20b6053345105f6c0f164b2d07123d7862f40b33b3ecc2c1dc433ac39d63668d",
+     "title": "arXiv: Foundational Challenges in Assuring Alignment and Safety of Large Language Models",
+     "url": "https://arxiv.org/abs/2404.09932v2"
+    }
+   ],
+   "explanation_id": "P64186.en.v1",
+   "notes": [],
+   "pack_sha256": "d370aa950418550935cef41881874147108164b1e9501c12d222f120308ab26d",
+   "usd": 0.14124
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "874a4f96aa623e90830be182c2993ac3a6d53856b38caeef4e90720cbce73484",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q4454954"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1375171771",
+     "sha256": "6b99b74ec151001a7a248a17a32f028e299bb15dd5b742bf3a908c9b70ce782f",
+     "title": "Wikipedia: Kirszbraun theorem",
+     "url": "https://en.wikipedia.org/wiki/Kirszbraun_theorem"
+    }
+   ],
+   "explanation_id": "P23791.en.v1",
+   "notes": [],
+   "pack_sha256": "dd05c47804edd7a4dd4cda2509e0fdf11c861bc49c86d595a1866eb33e075147",
+   "usd": 0.09994199999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "1be0ced16849f031ff3fe84bb33568816341b7814a81bb6f5ba311e96a964923",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.12688/openreseurope.16804.2"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393254418",
+     "sha256": "f437937e952e2f209cbd17e046e53e0fa19eaaec0a9aa75f35027bd94fa51e52",
+     "title": "Wikipedia: Quantitative comparative linguistics",
+     "url": "https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392854201",
+     "sha256": "e489baa39ddd46227ebcf429bc7c8b8ed4e999e5ca48e69e8b64713994601b81",
+     "title": "Wikipedia: Comparative method",
+     "url": "https://en.wikipedia.org/wiki/Comparative_method"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1390736487",
+     "sha256": "a0e2e2ba3efc24fec6c901ecef25a3323bb3b1a09d291e0867cbcc84de09e24d",
+     "title": "Wikipedia: Historical linguistics",
+     "url": "https://en.wikipedia.org/wiki/Historical_linguistics"
+    }
+   ],
+   "explanation_id": "P65019.en.v1",
+   "notes": [],
+   "pack_sha256": "aae9db0d92c6e4c00e1e1d950cc6c4e2b10889a5d5a9f83d1e7026f8e4724ea4",
+   "usd": 0.147866
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "6ec1ac593a0902d6d8a22e4f16a65ff4e452be5e1705a817d75cc172859aa04e",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1109.lean"
+    }
+   ],
+   "explanation_id": "P1109.en.v1",
+   "notes": [],
+   "pack_sha256": "d39497212f975c443a278f834a8a5a4aed64959145416b5c4c5bcd9b75e1dd05",
+   "usd": 0.10938200000000001
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "5d8b3f925c7db0f57b0f71b4335ace8275ba8ab7224db2772634eee6f84ab2b9",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1180.lean"
+    }
+   ],
+   "explanation_id": "P1180.en.v1",
+   "notes": [],
+   "pack_sha256": "2e0570473d7d2411b1eec784fc44357b1a273ab8ab48bf2499481675b19f6daf",
+   "usd": 0.11965
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "fa46c2c9de821375301a520297cc388e291305e743e39d0761ec6ae1312720ae",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.5194/wes-1-1-2016"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392790778",
+     "sha256": "4f94c603132ce7278b127e9066572ec408ee9eaedc1d1575782f38ab7bf07ee9",
+     "title": "Wikipedia: Wind power",
+     "url": "https://en.wikipedia.org/wiki/Wind_power"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393699087",
+     "sha256": "8a6245c4b14f7dc5bd30cc0aa404add074527b32da7549f15b52772278da579f",
+     "title": "Wikipedia: Wind turbine",
+     "url": "https://en.wikipedia.org/wiki/Wind_turbine"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1391458603",
+     "sha256": "0cae6f9d1eb06ce1671d8ae2328012897db157cee346c4a375ae21af8d45c33b",
+     "title": "Wikipedia: Wind farm",
+     "url": "https://en.wikipedia.org/wiki/Wind_farm"
+    }
+   ],
+   "explanation_id": "P63937.en.v1",
+   "notes": [],
+   "pack_sha256": "58875a53594e2149cfcb224f3c77adfc47bc5f2726a8812b04b22059eea49142",
+   "usd": 0.149786
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "a4bcef96e6f35bf8cded2fe0822f7cfe677405112933bb8c9af94e54dfcbbbda",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2503.11610"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2503.11610v1",
+     "sha256": "2eee55677815cb2dc791e6b1c830ad9d56b914d72564ec2c5a28adce1955fed3",
+     "title": "arXiv: Singular Log Structures and Log Crepant Log Resolutions I",
+     "url": "https://arxiv.org/abs/2503.11610v1"
+    }
+   ],
+   "explanation_id": "P27508.en.v1",
+   "notes": [],
+   "pack_sha256": "2d4b1b8e609d6acc17fa3075c1026399ce817ec2dc32f452d586b1e6f02cdef9",
+   "usd": 0.065612
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "c5cb94f68a07dadf532704cd8887a67a4060d69bec0ed8799ab349745f9c1aa1",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.5194/gmd-10-359-2017"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1387316233",
+     "sha256": "f03d8d5c817c0829ec3801bf8eee9b33d3cda3cd9471a3c53ce6add565e787cd",
+     "title": "Wikipedia: Cloud feedback",
+     "url": "https://en.wikipedia.org/wiki/Cloud_feedback"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1390837548",
+     "sha256": "8bbe616e19832793475a66c9c0667f1a6446202afd8c868effa2e818f0975537",
+     "title": "Wikipedia: Climate sensitivity",
+     "url": "https://en.wikipedia.org/wiki/Climate_sensitivity"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1355562997",
+     "sha256": "d2de9de455a9069a71f8d5570c9e7f74e8e9956c3b64e8fc294c6935e5846239",
+     "title": "Wikipedia: Coupled Model Intercomparison Project",
+     "url": "https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project"
+    }
+   ],
+   "explanation_id": "P82012.en.v1",
+   "notes": [],
+   "pack_sha256": "c56c7b122c897387c0024a1a8c41646113b979a15707d1be680404f9a3c0973c",
+   "usd": 0.16097
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "4ad460a544009febc2ca7d6c610ad0dc1a48f595c017a0b9cee3e09c47687d3a",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1964537"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1348042262",
+     "sha256": "54152fd4265a9f16816057b824d123deb13218316774ed2ae5b8e3b8772080aa",
+     "title": "Wikipedia: Mergelyan's theorem",
+     "url": "https://en.wikipedia.org/wiki/Mergelyan's_theorem"
+    }
+   ],
+   "explanation_id": "P23852.en.v1",
+   "notes": [],
+   "pack_sha256": "eff1d9d31ba0dc49ef014fc8b14084036fa6721a354f80ba1f1b63a5e096d770",
+   "usd": 0.09955
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "06f287a140455c98488e6f433c91a2b61210e7bd0167a9664b243ad853a52bbe",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.5194/gmd-12-1139-2019"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393028387",
+     "sha256": "5942c595d0b5b1983ebb786b75ef89b3f55b0ece37c2362e790d8adfe4d023a7",
+     "title": "Wikipedia: Polar amplification",
+     "url": "https://en.wikipedia.org/wiki/Polar_amplification"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1393704113",
+     "sha256": "4054fdb0c894292bc8c43f42d50cd98861ff6667a77e1d778626ca9e039c8cf4",
+     "title": "Wikipedia: Arctic sea ice decline",
+     "url": "https://en.wikipedia.org/wiki/Arctic_sea_ice_decline"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392805331",
+     "sha256": "97afeeb5921b68a42b28970245f09f635f3ee1fc649938e5720b68c8aab46274",
+     "title": "Wikipedia: Jet stream",
+     "url": "https://en.wikipedia.org/wiki/Jet_stream"
+    }
+   ],
+   "explanation_id": "P82054.en.v1",
+   "notes": [],
+   "pack_sha256": "a93ac4b99dc7f9eb4611ed783892e2798c0c848f71a6281c63b154b8985be8b8",
+   "usd": 0.16810199999999997
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "8863898a1a85918f6cb59ec10459a46af3daa5f24a4c31c886bce612eae6e1d0",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/100.lean"
+    }
+   ],
+   "explanation_id": "P100.en.v1",
+   "notes": [],
+   "pack_sha256": "a25cebbc1269d705f8a267a114e307f8c4d879add3b3f4c8567d2d5bf6893687",
+   "usd": 0.09326999999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "03f4ad8433b96269db6bda57425452bbc838c32b36df386a3a1273c802cdbefa",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.5194/esd-15-1319-2024"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388918435",
+     "sha256": "021d6cd42db5bbe2163d657c8787583fdbb566ce84e742bce34b5d0e31df0483",
+     "title": "Wikipedia: Earth system science",
+     "url": "https://en.wikipedia.org/wiki/Earth_system_science"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1390662315",
+     "sha256": "21522f4bc4bac8b09b9ac2180f12221f76ffe8a233610a3358d4dd77a4d4c9d4",
+     "title": "Wikipedia: Tipping points in the climate system",
+     "url": "https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system"
+    }
+   ],
+   "explanation_id": "P82059.en.v1",
+   "notes": [],
+   "pack_sha256": "df1b91c51f70fe24e645e9deb1bff864e99e0bf373d934868036c9fcae74deee",
+   "usd": 0.119194
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "c07ec49261479123497ea522b8608d124b743b76bf0e8afc6ec76db4dac1cd8e",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/281142/hahn-banach-and-the-axiom-of-probabilistic-choice"
+    }
+   ],
+   "explanation_id": "P30137.en.v1",
+   "notes": [],
+   "pack_sha256": "b9766bdc33d9c8faafabce8d9b8d2f870468aca0b34aae07625bc5304dcdfe43",
+   "usd": 0.09572
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "7f5140039cef91e4e8a703ad56482e09f333048cd31d34b6f9a529d3b87d2b81",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2507.10266"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2507.10266v1",
+     "sha256": "add2696222c42974b20553a62b2e0df6e818b41523d7b08236d7b52220095cb4",
+     "title": "arXiv: $(Δ-1)$-dicolouring of digraphs",
+     "url": "https://arxiv.org/abs/2507.10266v1"
+    }
+   ],
+   "explanation_id": "P26940.en.v1",
+   "notes": [],
+   "pack_sha256": "43b752fd30b4c49edff8a72e73652e15b01fddfc3f755336fbcf460659e5815b",
+   "usd": 0.115674
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "9193656181de6ef0c8aac6bec5abdb08c3d89db143b99af2af9b345ad47e7a60",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.1098/rspa.2013.0299"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393626038",
+     "sha256": "7248eadb08787483758b5fbed13216a75f22419788ea949c83a77994f89d2c0f",
+     "title": "Wikipedia: Interpretations of quantum mechanics",
+     "url": "https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1386380610",
+     "sha256": "01d1ecda54eb9c21c9aa282022f958e883b8af425ab1b874f0276d5b6629edd8",
+     "title": "Wikipedia: Measurement problem",
+     "url": "https://en.wikipedia.org/wiki/Measurement_problem"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1379281678",
+     "sha256": "6936e60930af8c7ae156688186be117c0f2b0456b1a4c24af60a81e768e0b149",
+     "title": "Wikipedia: Quantum foundations",
+     "url": "https://en.wikipedia.org/wiki/Quantum_foundations"
+    }
+   ],
+   "explanation_id": "P90836.en.v1",
+   "notes": [],
+   "pack_sha256": "6f305654378cbffe3dcd8311b1ccdd15fcdba4028e29a1cd404b32e47f8a3dda",
+   "usd": 0.146038
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ab2c55d079f3ae8ae8c0e23d36e9b87c06f5accef4be5aaf13674504b59152ec",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2412.01811"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2412.01811v2",
+     "sha256": "224fec2a45ab28d96baa76856635d9759c9680cf7d21088f6abd04c4331a6115",
+     "title": "arXiv: A hyperbolicity conjecture for adjoint bundles",
+     "url": "https://arxiv.org/abs/2412.01811v2"
+    }
+   ],
+   "explanation_id": "P28261.en.v1",
+   "notes": [
+    "reading_level: \"Here $K_X$ comes from $X$ itself, and $L$ is a chosen ingredient that must be \"ample\", a kind of positivity.\" The draft never says in plain words what $K_X$ or $L$ is. \"Ingredient\" and \"a kind of positivity\" do not tell a lay reader what is positive or what a \"copy of $L$\" does, and the \"Ample\" term only repeats \"a positivity condition on $L$\". The rest of the text depends on counting copies of $L$. The pack calls $L$ an ample Cartier divisor. Say, for example, that $L$ is a piece of data on $X$ that sets which equations may be used for cutting, that adding more copies allows more complicated cuts, and that $K_X$ is a similar piece of data fixed by $X$ itself."
+   ],
+   "pack_sha256": "83aa8657be117d8a7e82cd8673f9a8ad029ab23c1956814ee94d9587eda1aab5",
+   "usd": 0.097278
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "ed7518f2444df5614add6e6fa9a41471c73cabcdc3695189cba21ba8b3640d0a",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/1803.00792"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1803.00792v1",
+     "sha256": "baef3031707b0f1b3f7e8766c454d160bf2459f7d867c886fba9c09308bac71c",
+     "title": "arXiv: A microscopic model for a one parameter class of fractional laplacians with dirichlet boundary conditions",
+     "url": "https://arxiv.org/abs/1803.00792v1"
+    }
+   ],
+   "explanation_id": "P27567.en.v1",
+   "notes": [],
+   "pack_sha256": "66891019674594a23bfc07e8bb0fdaaa872291572bd5b1a473d8cbbeeaa861f7",
+   "usd": 0.082622
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d71b81406cd551bb26e07657f09a81be0887e7ea3792a05e9e4d2ca0ad19c67f",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2412.18558"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2412.18558v1",
+     "sha256": "cccd08103dcaea7acf45809cabcfe5ce305d6a940fceb301ab23029fcb798212",
+     "title": "arXiv: A new way to prove configuration reducibility using gauge theory",
+     "url": "https://arxiv.org/abs/2412.18558v1"
+    }
+   ],
+   "explanation_id": "P29415.en.v1",
+   "notes": [
+    "reading_level: \"A small map pattern, the smallest nontrivial example among the 633 configurations.\" \"Nontrivial\" is mathematicians' jargon, copied from the abstract and not explained anywhere in the draft. A reader who left school at 16 would not know what it means here. Say it plainly, for example: \"the smallest of the 633 configurations for which showing reducibility takes real work\"."
+   ],
+   "pack_sha256": "2ec31bc746264088718a0044a78dc5ebea9005c108b2a43b3be57ce60b3810b0",
+   "usd": 0.07896
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "287b480618c2e842b8dd5dc8fce2a2b271e68c3a60771ad7f72542f31eb51daa",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/235186/is-the-dieudonne-module-actually-a-cohomology-group"
+    }
+   ],
+   "explanation_id": "P30129.en.v1",
+   "notes": [],
+   "pack_sha256": "65f97a5dc0c683248b0545fe2914cde58c3fb23b0ad074980dfdcb895eaadff0",
+   "usd": 0.11219599999999999
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e88dfa0a7fea33ebb07ee28f5d1e2df9fd9be36c4dbd40994b803db8c0cbef7c",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q7249519"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1360779176",
+     "sha256": "46ccfd31c5255f02f4fb3646f8fc7cd45be2054c896b8f0d842b8c86265c8a34",
+     "title": "Wikipedia: Prokhorov's theorem",
+     "url": "https://en.wikipedia.org/wiki/Prokhorov's_theorem"
+    }
+   ],
+   "explanation_id": "P24092.en.v1",
+   "notes": [],
+   "pack_sha256": "a71bef4ce5460b7543fc4bf6a0ea829dd76872c2f6cfacd696697327d7b4102a",
+   "usd": 0.108932
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "3c2f0cf8182977e5d9eed476b46727f4134d0dc8eac86d25a05e0dd9185ebeed",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/148622/bar-construction-vs-twisted-tensor-product"
+    }
+   ],
+   "explanation_id": "P30327.en.v1",
+   "notes": [],
+   "pack_sha256": "0bf842ed8d0e1073ff4809b614f9060e51631f29b4e9f283b731a0eccec1c227",
+   "usd": 0.14200200000000002
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "76e26e5db56592a1d4826deb2f4bfb13dac933dd7615f8908cfbb988bb858eae",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q357192"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1343634858",
+     "sha256": "994288c6ea4469c225c76057e6e6793b28912b68e4c9dd47995d3011e1cbf188",
+     "title": "Wikipedia: Holland's schema theorem",
+     "url": "https://en.wikipedia.org/wiki/Holland's_schema_theorem"
+    }
+   ],
+   "explanation_id": "P23645.en.v1",
+   "notes": [],
+   "pack_sha256": "eb4fbc35364a87826ecf144e70348b47902247e3a7d00c5fe3e37efc7de2aa7e",
+   "usd": 0.146822
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "523514222c76d99931cfe371b0111734c01d338f95ece3b4a55fbcef8d9e93ac",
+     "title": "arXiv",
+     "url": "https://arxiv.org/abs/2609.31617"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2609.31617v1",
+     "sha256": "1570304213696a0d1d27cc19e85888ec284cd9889797b088a11077eca97959e8",
+     "title": "arXiv: Singularity models for the Bernoulli free boundary problem from isoparametric hypersurfaces",
+     "url": "https://arxiv.org/abs/2609.31617v1"
+    }
+   ],
+   "explanation_id": "P28310.en.v1",
+   "notes": [],
+   "pack_sha256": "cd9858656486ce86df17e0e86b18ee4d1b07bd440ea4d2c5c97859af0dafc75b",
+   "usd": 0.108148
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "d092e69bf196af89f8b93b8fef292821b4fc3ab2de5ac4964f053853643dc961",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1148215"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1343560207",
+     "sha256": "70eda5aa397b459e3b435f3ad1d19338fb2c2b01eaa065768791768a51cd9273",
+     "title": "Wikipedia: Mitchell's embedding theorem",
+     "url": "https://en.wikipedia.org/wiki/Mitchell's_embedding_theorem"
+    }
+   ],
+   "explanation_id": "P24042.en.v1",
+   "notes": [],
+   "pack_sha256": "a07dea66bc8a782101d9a1e47e338a24c6abc9043727421ae9bbc4102bb814ec",
+   "usd": 0.13715400000000003
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "3d0b1e5baaa8a6cf3c146a4b179ca3f20caa02065ba010d17eade2ea318b6f50",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q7045226"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1388503421",
+     "sha256": "ba8dfa82a9173e9172d120be7c900bf1195fed7bd84c6b6f7efeb62a213a7d0e",
+     "title": "Wikipedia: No free lunch theorem",
+     "url": "https://en.wikipedia.org/wiki/No_free_lunch_theorem"
+    }
+   ],
+   "explanation_id": "P54199.en.v1",
+   "notes": [],
+   "pack_sha256": "2b1df966af839303812368325e2771299d669c9d7243d60808d767ee9c3ced29",
+   "usd": 0.14432999999999999
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "e9121f5a75b4fe66e412704e1c92096db3538aea0778e73f28b9420fc4499432",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2211.04474"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1392394077",
+     "sha256": "a33666ca6721737d7cc9c64b3d9cbacff6e070c242c031909f198e5e9b756bfe",
+     "title": "Wikipedia: Planetary science",
+     "url": "https://en.wikipedia.org/wiki/Planetary_science"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1392378064",
+     "sha256": "30311f5f4398c916c342074b8bd788cc3efaf3ff75aa33aa5e3550f0bd4b9ad0",
+     "title": "Wikipedia: Solar System",
+     "url": "https://en.wikipedia.org/wiki/Solar_System"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1389830953",
+     "sha256": "c2794b8196fe98aa435249abd58fb5fcc3bc5153d9a6cb146145f90ea243016c",
+     "title": "Wikipedia: Planetary habitability",
+     "url": "https://en.wikipedia.org/wiki/Planetary_habitability"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2211.04474v1",
+     "sha256": "75ae5c8e865594fae3719c3c2c2af31c598aabc6974e531b5d13ebbbc451a97c",
+     "title": "arXiv: Planetary Exploration Horizon 2061 Report, Chapter 3: From science questions to Solar System exploration",
+     "url": "https://arxiv.org/abs/2211.04474v1"
+    }
+   ],
+   "explanation_id": "P81502.en.v1",
+   "notes": [],
+   "pack_sha256": "147450e83939848f7a586feb0e1204e583cb898a8fb268926c6461e98b8b51ba",
+   "usd": 0.25028
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "21ffd2e6b77e4c3f4c83896b01c3fcfcf96699875ca7f798799f5d941ec84d33",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/977.lean"
+    }
+   ],
+   "explanation_id": "P977.en.v1",
+   "notes": [],
+   "pack_sha256": "ca392e10131c61d2c35baf8e3b608e09bdde0cb455d75aaeaa598352b27908ea",
+   "usd": 0.145428
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "db3824e27ec1a08029326e59882b0b9e1666eda65cbd76217947a4e5b1b47903",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q3526996"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1339440134",
+     "sha256": "42674272b5d0bae498ad73f49b64ab018c27eeb91e4049c6bcdd035b967fd6f6",
+     "title": "Wikipedia: Kolmogorov extension theorem",
+     "url": "https://en.wikipedia.org/wiki/Kolmogorov_extension_theorem"
+    }
+   ],
+   "explanation_id": "P24434.en.v1",
+   "notes": [
+    "unclear_question: \"If separate odds for every few moments in time agree with each other, does one random process fit them all?\" \"Every few moments\" normally means \"at regular short intervals\", so a reader will first take this as odds given again and again over time. The pack means a set of odds for each possible finite choice of moments. It is also not said what the odds are about, so the line needs a second reading. Reword it, for example: \"Suppose that for any handful of moments you pick, you are given the odds of a changing quantity's values. If all these odds agree, can one chance-driven quantity match them all?\""
+   ],
+   "pack_sha256": "f025b5dfc19fd47f257f60abe1905337e2401b731907c7d74055d6885c649f6e",
+   "usd": 0.20807199999999998
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "725ed38faa779f7479ce327cb17992415b993ebba28cf078b029dc3c6f33469f",
+     "title": "1000+ theorems",
+     "url": "https://1000-plus.github.io/all?length=-1#Q1056283"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1390269693",
+     "sha256": "108204a530f92d14a644729564480835129a20e91daec02c97b20a9160616efa",
+     "title": "Wikipedia: May's theorem",
+     "url": "https://en.wikipedia.org/wiki/May's_theorem"
+    }
+   ],
+   "explanation_id": "P54159.en.v1",
+   "notes": [],
+   "pack_sha256": "ac69f2b1b8ca59ed1f627e2e6607e3fd15be8f6e5aa2d6f006bad18e8b52e200",
+   "usd": 0.200098
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "question",
+     "revision": null,
+     "sha256": "f975f67e3d7d82e189e6f33561a3a8cc07bb34cc5aa49d7acf4d22ea93546b07",
+     "title": "Published lists of research priorities",
+     "url": "https://doi.org/10.48550/arXiv.2505.09014"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1391267358",
+     "sha256": "70ffa1a557f02d0c1b059fefeea5160270f9ff62da5c0f78d370dcefcc095f0c",
+     "title": "Wikipedia: Exotic star",
+     "url": "https://en.wikipedia.org/wiki/Exotic_star"
+    },
+    {
+     "id": "wikipedia-2",
+     "kind": "reference",
+     "revision": "1381437563",
+     "sha256": "0731c0c338f419a6bddfaead0f97afe90093cb0f40b668c7eceb856ae463e391",
+     "title": "Wikipedia: Event horizon",
+     "url": "https://en.wikipedia.org/wiki/Event_horizon"
+    },
+    {
+     "id": "wikipedia-3",
+     "kind": "reference",
+     "revision": "1392392601",
+     "sha256": "39d17f0e2b748f8be630547af23e8b7dd43a1209d7597591989bc642b59d120b",
+     "title": "Wikipedia: Black hole",
+     "url": "https://en.wikipedia.org/wiki/Black_hole"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2505.09014v1",
+     "sha256": "da45a3dd88e868aec5fb4f59adfa06cc643c5b259ed35b443087d39b5c2e42f3",
+     "title": "arXiv: Black hole mimickers: from theory to observation",
+     "url": "https://arxiv.org/abs/2505.09014v1"
+    }
+   ],
+   "explanation_id": "P90902.en.v1",
+   "notes": [],
+   "pack_sha256": "c83e9a98e71d76adb1040ed309d80012c5fc7548659a078cc956cf2cca459ca2",
+   "usd": 0.22388600000000003
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "question",
+     "kind": "brief",
+     "revision": null,
+     "sha256": "95a0db8de4bbd418110e7dfa17cf6e57b546b2e1cf75fb51b54c159a72419010",
+     "title": "MathOverflow",
+     "url": "https://mathoverflow.net/questions/68330/is-the-equivariant-cohomology-an-equivariant-cohomology"
+    }
+   ],
+   "explanation_id": "P29576.en.v1",
+   "notes": [],
+   "pack_sha256": "a91b149e226acabd1d140e6208b054a0720e630bf5bac48c9fb742dc753beba9",
+   "usd": 0.186122
   }
  ]
 }
