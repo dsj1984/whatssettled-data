@@ -532,32 +532,19 @@
   {
    "id": "msgbatch_01SRNg4nBzdHvmhzb1MMEL8Y",
    "reserved_usd": 0.051746200000000006,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-29T23:29:41.665Z",
+    "input_tokens": 2175,
+    "output_tokens": 327,
+    "usd": 0.00762
+   },
    "submitted_at": "2026-12-29T17:25:50.114Z"
   }
  ],
  "cursors": {
   "arxiv": "2026-12-29"
  },
- "leads": [
-  {
-   "abstract": "We prove that every graph with $n$ vertices and $e\\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\\mathrm{cr}(G)\\ge c e^3/n^2$ holds with every constant $c<2/27=1/13.5$ if $e/n$ is sufficiently large, for example with $c=1/24$ for $e\\ge9.2 n$. The best earlier constants were $1/27.3$ and, in a recent preprint, $1/26.42$. It is known that the constant cannot be larger than $8/(9π^2)\\approx1/11.1$. The bound follows from the inequality $\\mathrm{cr}(G)\\ge\\binom{r}{2}(e-(r+1)n+\\binom{r+2}{2})$ for all integers $r$ with $1\\le r<n$. This inequality contains both Euler's bound $e-3n+6$ and the Harary-Hill conjecture. An analogous inequality for bipartite graphs contains the Zarankiewicz conjecture, and it shows that every bipartite graph with $N$ vertices and $e$ edges has at least $(e-2N)(2e-N)^2/(27N^2)$ crossings. So for bipartite graphs every constant below $4/27$ is possible; the best earlier constants were $1/16.5$ and, in a recent preprint, $1/15.723$. As an application, we get a short proof of Albertson's conjecture for all chromatic numbers that are at least $18$. The smaller cases were known, and a recent preprint contains a different proof for all cases. This conjecture says that every graph has at least as many crossings as the complete graph with the same chromatic number. The proof of the inequalities is short. It uses a topological lemma and other ideas from OpenAI's recent proofs of the Harary-Hill and Zarankiewicz conjectures. All theorems and corollaries are proved formally in Lean 4, building on OpenAI's formal proofs. The author directed the work, and a large language model developed most of the arguments and wrote the new parts of the formal proof; see the disclosure at the end of the paper.",
-   "batch_id": "msgbatch_01SRNg4nBzdHvmhzb1MMEL8Y",
-   "comments": "21 pages, 1 figure, 2 tables. Lean 4 formalization: https://github.com/philipphungerlaender-coder/crossing-lemma and https://doi.org/10.5281/zenodo.25688183",
-   "paper_id": "arxiv:2612.44886",
-   "problem_id": "P184580",
-   "reading": {
-    "conditional": false,
-    "quote": "As an application, we get a short proof of Albertson's conjecture for all chromatic numbers that are at least $18$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A crossing lemma with constant 2/27"
-  }
- ],
+ "leads": [],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
