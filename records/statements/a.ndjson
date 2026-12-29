@@ -1024,7 +1024,7 @@
 {"id":"S11430","problem_id":"P7265","role":"main","label":"The results","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S114372","problem_id":"P110129","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S114392","problem_id":"P110149","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1144","problem_id":"P387","role":"variant","label":"Variant: schinzel","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S1144","problem_id":"P387","role":"variant","label":"Variant: schinzel","sort":5,"lifecycle":"active","successor_id":null}
 {"id":"S114413","problem_id":"P110170","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S114417","problem_id":"P110174","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S114419","problem_id":"P110176","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
@@ -6196,7 +6196,12 @@
 {"id":"S188909","problem_id":"P184625","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S188910","problem_id":"P184625","role":"variant","label":"Variant: composite","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S188911","problem_id":"P184626","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S188925","problem_id":"P457","role":"variant","label":"Variant: upper","sort":4,"lifecycle":"active","successor_id":null}
+{"id":"S188938","problem_id":"P184647","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S188942","problem_id":"P184651","role":"main","label":"C55a eq one","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18896","problem_id":"P14731","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S188960","problem_id":"P184657","role":"main","label":"Mcmullen conjecture","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S188962","problem_id":"P184658","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18899","problem_id":"P14734","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18904","problem_id":"P14739","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18919","problem_id":"P14754","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}

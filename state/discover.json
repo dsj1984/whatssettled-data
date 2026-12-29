@@ -521,8 +521,19 @@
   {
    "id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
    "reserved_usd": 0.7133698000000002,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-29T17:25:15.594Z",
+    "input_tokens": 48004,
+    "output_tokens": 1312,
+    "usd": 0.10912799999999999
+   },
    "submitted_at": "2026-12-29T11:55:19.891Z"
+  },
+  {
+   "id": "msgbatch_01SRNg4nBzdHvmhzb1MMEL8Y",
+   "reserved_usd": 0.051746200000000006,
+   "settled": null,
+   "submitted_at": "2026-12-29T17:25:50.114Z"
   }
  ],
  "cursors": {
@@ -530,191 +541,21 @@
  },
  "leads": [
   {
-   "abstract": "The Caccetta--Häggkvist conjecture states that every digraph of order $n$ with minimum out-degree at least $d\\ge 1$ contains a directed cycle of length at most $\\lceil n/d\\rceil$. A digraph is bipartite if its underlying graph is bipartite. We give an independent proof that every bipartite digraph $D$ of order $n$ with minimum out-degree at least $d\\ge 1$ satisfies $n\\ge g(D)\\,d$, where $g(D)$ is the length of a shortest directed cycle of $D$. This bound also follows from a stronger result obtained earlier by Bo Ning. No assumption is made on the orders of the two parts, and the bound is attained for every even value of $g(D)$. Hence the Caccetta--Häggkvist conjecture holds for all bipartite digraphs. This confirms a conjecture of Seymour and Spirkl on bipartite digraphs with two parts of equal order. Our proof uses a weighted counterexample of minimum order. We project two steps onto one part and bound the mass of the projection by an order estimate for digraphs of given girth, which we prove by counting the walks that return to the first few distance layers. We then compare the surpluses and the deficits of the distance layers at two complementary radii, and count pairs of vertices after excluding a set of endpoints.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "",
-   "paper_id": "arxiv:2612.37087",
-   "problem_id": "P184549",
-   "reading": {
-    "conditional": false,
-    "quote": "Hence the Caccetta--Häggkvist conjecture holds for all bipartite digraphs.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Directed girth in bipartite digraphs"
-  },
-  {
-   "abstract": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $Δ(G)\\ge 9$ satisfies $χ(G)\\le\\max\\{ω(G),Δ(G)-1\\}$. The main step is to partition a $K_9$-free graph of maximum degree at most nine into two $4$-colorable subgraphs. We do this by exchanging vertices between the parts. We choose the exchanges so that a return to an earlier $5$-critical subgraph would give an edge cut of size at most three in another $5$-critical graph. The exceptional case reduces to a list coloring problem on eleven vertices. We obtained our first Lean proof independently of Wang. The proof given here combines ideas from his endgame with ours.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "35 pages, 2 figures. Revised proof with simpler arguments for support separation, simultaneous neighbor selection, and the critical graph density bound. Appendix C gives a four-page proof skeleton. Both Lean 4 proofs are available",
-   "paper_id": "arxiv:2612.39535",
-   "problem_id": "P2018",
-   "reading": {
-    "conditional": false,
-    "quote": "We give a proof, formalized in Lean 4, that every finite simple graph $G$ with $Δ(G)\\ge 9$ satisfies $χ(G)\\le\\max\\{ω(G),Δ(G)-1\\}$.",
-    "statement_ids": [
-     "S5301"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A partition proof of the Borodin-Kostochka conjecture"
-  },
-  {
-   "abstract": "We construct counterexamples to the Dixmier conjecture for Weyl algebras of rank at least two over every field of characteristic zero. Our first example of a nonsurjective endomorphism of the second Weyl algebra, verified in Lean, sends $x$ to $x(2-3xq)$ in coordinates $x,q$. Two residues, realised as periods on a punctured Fermat cubic, determine its last two coefficients. Our second example is defined over $\\mathbb Q$. Its classical limit is a symplectic polynomial map of affine four-space identifying two distinct rational points. More generally, a polynomial $F(x,q)$ without critical points is the image of $x$ under infinitely many inequivalent nonsurjective endomorphisms, if its generic fibre carries a regular unit whose logarithmic differential vanishes nowhere. If the plane Jacobian conjecture holds over $\\mathbb C$, this condition is necessary even for one such endomorphism. Passing to division rings of fractions, we compute right indices for this family and classify intermediate division rings. Moreover, a Weyl pair commuting with $F$ extends to an endomorphism exactly when its obstruction in the relative de Rham cohomology of $F$ vanishes.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "69 pages, 5 figures, ancillary files. Lean formalisation and scripts at https://doi.org/10.5281/zenodo.25667908",
-   "paper_id": "arxiv:2612.43062",
-   "problem_id": "P1360",
-   "reading": {
-    "conditional": false,
-    "quote": "We construct counterexamples to the Dixmier conjecture for Weyl algebras of rank at least two over every field of characteristic zero.",
-    "statement_ids": [
-     "S3837"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Pencils of plane curves, relative de Rham cohomology and the failure of the Dixmier conjecture for the second Weyl algebra"
-  },
-  {
-   "abstract": "For polynomials with exactly two distinct critical points, we prove the dual mean value conjecture of Dubinin-Sugawa and Ng in every degree and determine the sharp constant in Smale's mean value problem. This result settles the dual conjecture for the simplest class in which critical points interact, by a computation-free proof. For this class, only the uniform Smale bound $2/3$ of Hinkkanen and Kayumov was known. If the critical points are $0$ and $1$, with multiplicities $m$ and $k$, then at every noncritical base point $λ$, the critical point $0$ satisfies the conjectured inequality when $\\mathrm{Re}\\,λ\\le m/(m+k)$, and the critical point $1$ does so when $\\mathrm{Re}\\,λ\\ge m/(m+k)$. The proof writes one critical quotient as $(1-\\mathbb{E}z^L)/(1-z)$ where $L$ is a random integer with an explicit distribution. A quantitative form, with the sharp constant $\\sqrt2-1$, follows from one exact computation. Via the Grace-Walsh-Szegő theorem, the result gives a half-plane criterion for any polynomial. For real critical points, the theorem suggests an inflection-strip rule, which we prove in degrees up to $9$ and in several infinite families. We also prove that the Taylor sections of $e^z$ satisfy $|k!\\,T_k(z)|>|z|^k$ for $\\mathrm{Re}\\,z\\ge k-\\sqrt k$. Exact Pólya certificates give real-part rules for multiplicities up to $39$. Near coalescence, effective rigidity holds for arbitrary configurations. On Smale's side, the extremal base point, where the smaller Smale ratio is largest, lies on the segment joining the critical points. The sharp constant is attained when one critical point is simple. This constant equals $K_n=(1+nq_n)/(n(n-1)q_n)$, with $q_n$ the positive root of $(1+q)^n=1+(n+1)q+nq^2$. The constants $K_n$ decrease strictly to $1/2$. With three critical points, Smale's constant is at least $2/3+47/(240n)$ for large $n$.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "33 pages, 2 figures. Ancillary files contain the exact and interval verification scripts and their logs",
-   "paper_id": "arxiv:2612.43618",
-   "problem_id": "P2273",
-   "reading": {
-    "conditional": false,
-    "quote": "For polynomials with exactly two distinct critical points, we prove the dual mean value conjecture of Dubinin-Sugawa and Ng in every degree and determine the sharp constant in Smale's mean value problem.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The mean value problems of Smale and Dubinin-Sugawa for polynomials with two critical points"
-  },
-  {
-   "abstract": "Erdős and Simonovits conjectured that a bipartite graph $H$ satisfies $\\operatorname{ex}(n, H) = O(n^{3/2})$ if and only if $H$ is $2$-degenerate. Janzer disproved this conjecture, and Dong, Gao, and Liu subsequently gave a shorter disproof. In this note, we present a very short, self-contained disproof combining their construction with a first-moment argument discovered by AI.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "2 pages, 2 figures",
-   "paper_id": "arxiv:2612.43846",
-   "problem_id": "P113",
-   "reading": {
-    "conditional": false,
-    "quote": "In this note, we present a very short, self-contained disproof combining their construction with a first-moment argument discovered by AI.",
-    "statement_ids": [
-     "S325"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "A very short disproof of Erdős Problem #113"
-  },
-  {
-   "abstract": "In 1986, Lovász and Plummer proposed the Lovász--Plummer conjecture in their monograph \\textit{Matching Theory} [Ann. Discrete Math. 29 (1986)]. The conjecture states that for every fixed integer $r\\geq 3$, the number of perfect matchings in an $r$-regular matching-covered graph has a uniform exponential lower bound in terms of its order. The cubic case of this conjecture was settled by Esperet et al. [Adv. Math. 227 (2011), 1646--1664]. In this paper, we disprove the conjecture by constructing counterexamples for every $r\\geq 4$. Furthermore, we prove that for every fixed integer $r\\geq 4$, $f_r(n)=\\exp(Θ_r(\\sqrt n))$ as $n$ tends to infinity through even integers, where $f_r(n)$ denoted by the minimum number of perfect matchings among all $r$-regular simple matching-covered graphs of order $n$.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "",
-   "paper_id": "arxiv:2612.37189",
-   "problem_id": "P2266",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Counterexamples to the Lovász--Plummer conjecture"
-  },
-  {
-   "abstract": "We introduce Lorentzian currents and prove that the Hodge Conjecture holds precisely when every Lorentzian current of rational class is a weak limit of rational algebraic cycles in that class. The proof combines Demailly's equivalent version of the Hodge Conjecture for currents with uniform stability of the mixed Hodge-Riemann relations near powers of Kähler forms.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "11 pages. Comments are welcome",
-   "paper_id": "arxiv:2612.39467",
-   "problem_id": "P183575",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A Note on Lorentzian Currents and the Hodge Conjecture"
-  },
-  {
-   "abstract": "To make the explicit Mertens lower bound of Bordignon, Johnston, and Starichkova practical to verify in Lean, we develop a proof using substantially fewer individually located zeta zeros than a modeled direct formalization of their argument. Under the Riemann hypothesis we prove the bound for the sum of reciprocals of primes strictly below any real cutoff above one trillion. Retaining the positive contribution of higher prime powers in Abel summation reduces the problem to a one-sided estimate. Near the lower endpoint we use backward smoothing and bound the contribution of unisolated zeros. Farther on, shifted power weights let us select individual phases, each giving a nonnegative saving over the absolute bound. The first two of five ranges use about two million and about sixty-five thousand conjugate zero pairs, respectively. The next two use two hundred fifty-six and four pairs, and the last uses none. We certify the two largest sums by four-step fast Fourier transforms in fixed-point arithmetic. We compare the cost of checking zeros with projections for two alternative proofs. The Lean~4 formalization, verification scripts, and numerical certificate archive are publicly available at https://github.com/hongxiangharry/mertens-lean-rh.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "28 pages, 5 figures, 8 tables",
-   "paper_id": "arxiv:2612.43941",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A Fewer-Zeta-Zeros Proof of an Explicit Mertens Lower Bound for Lean Using the Riemann Hypothesis"
-  },
-  {
-   "abstract": "A sample compression scheme is proper if the reconstructed hypothesis always belongs to the concept class. We prove that for every sufficiently large $d$, there is a countable binary concept class of VC dimension $d$ on a countable domain for which every proper scheme must retain $2^{Ω(d)}$ examples, even with an arbitrarily large but fixed amount of side information. The lower bound already holds for samples on which exactly one concept in the class agrees with the all-zero labeling. Together with the recent upper bound of Chernikov (2026), this gives the proper sample compression theorem: as a function of $d$, the smallest total size that suffices for proper compression of every class of VC dimension $d$ is $2^{Θ(d)}$. In particular, our result refutes the proper variant of the linear sample compression conjecture and, in answer to a question of Chernikov, rules out any polynomial bound.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "",
-   "paper_id": "arxiv:2612.44200",
-   "problem_id": "P2115",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Proper Sample Compression Requires Exponential Size"
-  },
-  {
    "abstract": "We prove that every graph with $n$ vertices and $e\\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\\mathrm{cr}(G)\\ge c e^3/n^2$ holds with every constant $c<2/27=1/13.5$ if $e/n$ is sufficiently large, for example with $c=1/24$ for $e\\ge9.2 n$. The best earlier constants were $1/27.3$ and, in a recent preprint, $1/26.42$. It is known that the constant cannot be larger than $8/(9π^2)\\approx1/11.1$. The bound follows from the inequality $\\mathrm{cr}(G)\\ge\\binom{r}{2}(e-(r+1)n+\\binom{r+2}{2})$ for all integers $r$ with $1\\le r<n$. This inequality contains both Euler's bound $e-3n+6$ and the Harary-Hill conjecture. An analogous inequality for bipartite graphs contains the Zarankiewicz conjecture, and it shows that every bipartite graph with $N$ vertices and $e$ edges has at least $(e-2N)(2e-N)^2/(27N^2)$ crossings. So for bipartite graphs every constant below $4/27$ is possible; the best earlier constants were $1/16.5$ and, in a recent preprint, $1/15.723$. As an application, we get a short proof of Albertson's conjecture for all chromatic numbers that are at least $18$. The smaller cases were known, and a recent preprint contains a different proof for all cases. This conjecture says that every graph has at least as many crossings as the complete graph with the same chromatic number. The proof of the inequalities is short. It uses a topological lemma and other ideas from OpenAI's recent proofs of the Harary-Hill and Zarankiewicz conjectures. All theorems and corollaries are proved formally in Lean 4, building on OpenAI's formal proofs. The author directed the work, and a large language model developed most of the arguments and wrote the new parts of the formal proof; see the disclosure at the end of the paper.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
+   "batch_id": "msgbatch_01SRNg4nBzdHvmhzb1MMEL8Y",
    "comments": "21 pages, 1 figure, 2 tables. Lean 4 formalization: https://github.com/philipphungerlaender-coder/crossing-lemma and https://doi.org/10.5281/zenodo.25688183",
    "paper_id": "arxiv:2612.44886",
    "problem_id": "P184580",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "As an application, we get a short proof of Albertson's conjecture for all chromatic numbers that are at least $18$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A crossing lemma with constant 2/27"
-  },
-  {
-   "abstract": "The Riemann hypothesis was proved in November and December 2026 in three Lean developments. We ask how the techniques of these proofs can be used in physics, with two aims: the design of a second proof by physical arguments, in the style of the earlier attempts or along new lines, and the derivation of results in physics that need not be related to the hypothesis. We review the proofs and the attempts made from physics. As their authors and expositors describe them, the proofs work with auxiliary objects in the manner of Stepanov and Bombieri, and we separate six techniques in them: a one-sided target, Chebyshev's principle, divisibility, amplification, cost control and nondegeneracy. For the first aim we find that a Hilbert-Pólya operator exists once the hypothesis is known, so that a spectral proof needs an a priori positivity. This positivity is narrow: by a theorem of Connes and Kastoris the infimum of Weil's form on a range of scales of length $L$ is at most of the order of $\\exp(-4πe^{L})$, up to powers of $e^L$. A design along new lines needs physical sources of divisibility at the primes and of cost control, which we do not know. At present we find no second proof by physical arguments. For the second aim we identify arguments of physics that already use some of the techniques, in the conformal bootstrap, in the area law for spin chains and in topological phases, and we state four transfer problems. One result uses the new theorems: in the primon gas of a number field, a central zero of order $m_0$ of the zeta function moves the threshold of Alkan's invariant from $2$ to $2 + 8m_0$. Two appendices contain the exact part of the thermodynamic dictionary of arithmetic tensor geometry and no-go results for a class of Hamiltonians on the primon Fock space.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "",
-   "paper_id": "arxiv:2612.45167",
-   "problem_id": "P1584",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook"
-  },
-  {
-   "abstract": "Assume the Elliott-Halberstam conjecture. For $0 \\le a<b$ and all sufficiently large $X$, a positive proportion of primes $p \\in (X,2X]$ satisfy $a\\log p < p^+-p< b\\log p$, where $p^+$ is the next prime after $p$. Therefore, every non-negative real number is a limit point of the normalised gaps between consecutive primes, answering a question of Erdős (1955) under this hypothesis. We adapt the sieve weights of OpenAI (2026) and derive a contradiction by inductively bounding weighted prime counts along two chains of intervals.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "39 pages",
-   "paper_id": "arxiv:2612.45187",
-   "problem_id": "P2188",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Limit Points of Normalised Prime Gaps Under the Elliott-Halberstam Conjecture"
-  },
-  {
-   "abstract": "We construct finite contractible $2$-complexes $X_1$ and $X_2$ with a common subcomplex $L$, such that each $X_i \\setminus L$ consists of two open $2$-cells and there is no $3$-deformation from $X_1$ to $X_2$ relative to $L$, although there is such a $4$-deformation. This disproves the relative generalized Andrews-Curtis conjecture. The fundamental group of $L$ is the free product of two copies of the group of the figure-eight knot. Our construction also shows that this group does not satisfy the generalized Andrews-Curtis conjecture of Borovik, Lubotzky and Myasnikov. The Andrews-Curtis conjecture itself remains open.",
-   "batch_id": "msgbatch_013uRB3icc7JE2kcGdTkPuPv",
-   "comments": "11 pages. Lean 4 formalization at https://github.com/isadofschi/relative-andrews-curtis",
-   "paper_id": "arxiv:2612.45227",
-   "problem_id": "P2139",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Counterexamples to the relative Andrews-Curtis conjecture"
   }
  ],
  "seen": {
