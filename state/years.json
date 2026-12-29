@@ -1,0 +1,3511 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_01Gj4bjyLqfAB2vcfw1mtTsK",
+   "key": "extra",
+   "reserved_usd": 2.6872417000000013,
+   "round": "years-trial",
+   "settled": {
+    "at": "2026-12-29T03:04:58.183Z",
+    "input_tokens": 302896,
+    "output_tokens": 36342,
+    "usd": 0.48460600000000004
+   },
+   "submitted_at": "2026-12-29T03:02:56.391Z"
+  },
+  {
+   "id": "msgbatch_01FivxLeJJxNSKnUrDprPZci",
+   "key": "extra",
+   "reserved_usd": 3.0000000000000018,
+   "round": "years-trial",
+   "settled": {
+    "at": "2026-12-29T03:07:00.336Z",
+    "input_tokens": 1043084,
+    "output_tokens": 26111,
+    "usd": 1.5436390000000002
+   },
+   "submitted_at": "2026-12-29T03:04:58.218Z"
+  },
+  {
+   "id": "msgbatch_01XXeBxTKUfQ94fkpfrDnAZ3",
+   "key": "extra",
+   "reserved_usd": 2.8800000000000017,
+   "round": "years-trial",
+   "settled": {
+    "at": "2026-12-29T03:09:19.379Z",
+    "input_tokens": 1196209,
+    "output_tokens": 28189,
+    "usd": 1.7571540000000005
+   },
+   "submitted_at": "2026-12-29T03:07:15.926Z"
+  },
+  {
+   "id": "msgbatch_014EaUiJLkHiaQZKjcNantuj",
+   "key": "extra",
+   "reserved_usd": 1.2000000000000002,
+   "round": "years-trial",
+   "settled": {
+    "at": "2026-12-29T03:11:45.649Z",
+    "input_tokens": 550364,
+    "output_tokens": 13343,
+    "usd": 0.807079
+   },
+   "submitted_at": "2026-12-29T03:09:43.963Z"
+  },
+  {
+   "id": "msgbatch_011sb5mDfQVc9NZ6tSN4y63U",
+   "key": "extra",
+   "reserved_usd": 0.36,
+   "round": "years-trial",
+   "settled": {
+    "at": "2026-12-29T03:13:57.736Z",
+    "input_tokens": 139112,
+    "output_tokens": 3345,
+    "usd": 0.215837
+   },
+   "submitted_at": "2026-12-29T03:11:56.131Z"
+  },
+  {
+   "id": "msgbatch_01EHWyUdzafsPAZZKDM8QPaF",
+   "key": "extra",
+   "reserved_usd": 0.12,
+   "round": "years-trial",
+   "settled": {
+    "at": "2026-12-29T03:17:00.969Z",
+    "input_tokens": 54986,
+    "output_tokens": 1637,
+    "usd": 0.08317100000000001
+   },
+   "submitted_at": "2026-12-29T03:13:59.094Z"
+  }
+ ],
+ "items": [
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 2004,
+     "evidence": "memory",
+     "latest": 2006,
+     "note": "Rebuttals by the American Red Cross and earthquake experts appeared around 2004; official advice favouring Drop, Cover, Hold On predates the claim.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P174217",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.002563
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1990,
+     "earliest": 1590,
+     "evidence": "hint",
+     "latest": 2004,
+     "note": "Picks early mitochondrial DNA evidence of Asian ancestry (1990, from memory); Acosta (1590) and others had rejected the theory much earlier without proof.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In the 1990s and early 2000s, Thomas Murphy and Simon Southerton interrogated the historicity of the Israelite origins narrative",
+       "url": "https://en.wikipedia.org/wiki/Jewish_Indian_theory"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P172766",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.008093
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 2026,
+     "earliest": 2026,
+     "evidence": "hint",
+     "latest": 2026,
+     "note": "Conjectures date from 2022; linked Lean proofs appear to be from 2026, but no text states the proof year.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Copyright 2026 The Formal Conjectures Authors.",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OEIS/185895.lean"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P1700",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.006764
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": null,
+     "earliest": null,
+     "evidence": "memory",
+     "latest": null,
+     "note": "A running list of many NHTSA investigations across decades, with no specific case identified, so no single year of answer exists.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P181204",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.003083
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2026,
+     "earliest": 2026,
+     "evidence": "memory",
+     "latest": 2027,
+     "note": "The supplied text only states a conjecture, posted 2026; I know of no resolution. The year is a guess from that posting date.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P29274",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.003047
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2001,
+     "earliest": 1983,
+     "evidence": "memory",
+     "latest": 2007,
+     "note": "No single settling work. Carbon budgets by the early 1980s-1990 put fossil fuels above land use; IPCC attributed most warming to greenhouse gases in 2001.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P128319",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.007387
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1910,
+     "earliest": 1909,
+     "evidence": "hint",
+     "latest": 1958,
+     "note": "From memory, Browne and Parker duplicated the summit photo on a small peak in 1910; Barrill's 1909 affidavit was paid; Washburn's work followed in the 1950s.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In late 1909, Ed Barrill, Cook's sole companion during the 1906 climb, signed an affidavit saying that they had not reached the summit.",
+       "url": "https://en.wikipedia.org/wiki/Frederick_Cook"
+      },
+      {
+       "confirmed": true,
+       "quote": "A 1910 expedition by the Mazama Club reported that Cook's map departed abruptly from the landscape at a point when the summit was still 10 miles (16 km) distant.",
+       "url": "https://en.wikipedia.org/wiki/Frederick_Cook"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P172877",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.007502
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2022,
+     "earliest": 2021,
+     "evidence": "memory",
+     "latest": 2025,
+     "note": "Low confidence: I cannot identify for certain the work that settled the conjectured bound of 9 in three dimensions; the year is a guess.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P27030",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.004605
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 2003,
+     "evidence": "memory",
+     "latest": 2014,
+     "note": "The problem's statement and solution were not supplied and I do not reliably recall them; the year is a rough guess.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P25215",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.003079
+  },
+  {
+   "batch_id": null,
+   "blind": false,
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1917,
+     "earliest": 1909,
+     "evidence": "memory",
+     "latest": 1917,
+     "note": "Borel treated independent events in 1909; Cantelli proved the general convergence statement, without independence, in 1917.",
+     "quotes": [],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P147506",
+   "prompt_version": "years-d4911311",
+   "retried": false,
+   "stage": "years-search",
+   "usd": 0.002918
+  }
+ ],
+ "results": [
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1987,
+     "earliest": 1986,
+     "evidence": "stated",
+     "latest": 1987,
+     "note": "From memory, Margulis may have announced the proof in 1986, before the 1987 Comptes Rendus publication.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The conjecture was proved in 1987 by Margulis in complete generality using methods of ergodic theory.",
+       "url": "https://en.wikipedia.org/wiki/Oppenheim_conjecture"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23427",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005891
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1996,
+     "earliest": 1996,
+     "evidence": "stated",
+     "latest": 2003,
+     "note": "Voevodsky's 1996 preprint gave the proof; the complete journal version appeared in 2003.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "It was proved by Vladimir Voevodsky (1996, 2003a, 2003b).",
+       "url": "https://en.wikipedia.org/wiki/Milnor_conjecture_(K-theory)"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23422",
+   "prompt_version": "years-d4911311",
+   "usd": 0.002907
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2003,
+     "earliest": 2002,
+     "evidence": "stated",
+     "latest": 2003,
+     "note": "Read as the 3-dimensional conjecture; Perelman's preprints began in 2002, finished 2003. Smooth 4-dimensional case remains open.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Grigori Perelman solved the case $n = 3$ (where the topological, PL, and differentiable cases all coincide) in 2003 in a sequence of three papers.",
+       "url": "https://en.wikipedia.org/wiki/Generalized_Poincar%C3%A9_conjecture"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P1582",
+   "prompt_version": "years-d4911311",
+   "usd": 0.009043
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2011,
+     "earliest": 2011,
+     "evidence": "stated",
+     "latest": 2011,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In 2011, a strengthened version of the conjecture (see below) was proved independently by Joel Friedman and by Igor Mineyev.",
+       "url": "https://en.wikipedia.org/wiki/Hanna_Neumann_conjecture"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23432",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005007
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2003,
+     "earliest": 2002,
+     "evidence": "stated",
+     "latest": 2003,
+     "note": "Perelman's first preprint (November 2002) already sketched the proof; the surgery paper completing the argument appeared in March 2003.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Grigori Perelman announced a proof of the full geometrization conjecture in 2003 using Ricci flow with surgery in two papers posted at the arxiv.org preprint server.",
+       "url": "https://en.wikipedia.org/wiki/Geometrization_conjecture"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23446",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006644
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "stated",
+     "latest": 2012,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "A proof of the conjecture was announced on March 12, 2012 by Ian Agol in a seminar lecture he gave at the Institut Henri Poincaré.",
+       "url": "https://en.wikipedia.org/wiki/Virtually_Haken_conjecture"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24682",
+   "prompt_version": "years-d4911311",
+   "usd": 0.003328
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1988,
+     "earliest": 1987,
+     "evidence": "stated",
+     "latest": 1992,
+     "note": "Xia's 1988 dissertation answers the question; journal publication came in 1992. The n=4 case followed in 2014.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The theorem was proven for n ≥ 5 in 1988 by Jeff Xia and for n = 4 in 2014 by Jinxin Xue.",
+       "url": "https://en.wikipedia.org/wiki/Painlev%C3%A9_conjecture"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24692",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005523
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1958,
+     "earliest": 1958,
+     "evidence": "stated",
+     "latest": 1959,
+     "note": "Announced in 1958; a fuller journal paper with another counterexample appeared in 1959.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Masayoshi Nagata constructed the first counterexamples in 1958, one of which he announced at the 1958 International Congress of Mathematicians",
+       "url": "https://en.wikipedia.org/wiki/Hilbert's_fourteenth_problem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24661",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006647
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1922,
+     "earliest": 1922,
+     "evidence": "stated",
+     "latest": 1925,
+     "note": "Source says \"nearly\" deciphered; Gómez-Moreno refined it later (1925, 1940s), and the dual system was found in 1968.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The northeastern script was nearly deciphered in 1922 by Manuel Gómez-Moreno Martínez, who systematically linked the syllabic signs to their occlusive values.",
+       "url": "https://en.wikipedia.org/wiki/Northeastern_Iberian_script"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24557",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005599
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1987,
+     "earliest": 1987,
+     "evidence": "stated",
+     "latest": 2007,
+     "note": "The winner depends on the dictionary and minimum word length; earlier unpublished or uncited analyses may exist.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Alan Frank, a member of the National Puzzlers' League, constructed a sample winning strategy in 1987, based on the Official Scrabble Players Dictionary.",
+       "url": "https://en.wikipedia.org/wiki/Ghost_(game)"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24620",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005727
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2016,
+     "earliest": 2016,
+     "evidence": "stated",
+     "latest": 2016,
+     "note": "Applies to the main variant; earlier partial solutions covered many of Black's replies.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "This main variant of losing chess was weakly solved by Mark Watkins in October 2016; White is able to force a win beginning with 1.e3.",
+       "url": "https://en.wikipedia.org/wiki/Losing_chess"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24617",
+   "prompt_version": "years-d4911311",
+   "usd": 0.00573
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1998,
+     "earliest": 1998,
+     "evidence": "stated",
+     "latest": 1998,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Guy L. Steele Jr. solved the game (i.e., showed what must occur if both players play perfectly) via computer in 1998 and found neither player can force a win.",
+       "url": "https://en.wikipedia.org/wiki/Teeko"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24629",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005605
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1980,
+     "earliest": 1977,
+     "evidence": "stated",
+     "latest": 1980,
+     "note": "Patashnik published in 1980; from memory, his computer proof may have been announced a few years earlier. The quoted line omits the game's name.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Weakly solved by Oren Patashnik (1980) and Victor Allis. The first player wins.",
+       "url": "https://en.wikipedia.org/wiki/Solved_game"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24624",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006842
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1993,
+     "earliest": 1992,
+     "evidence": "stated",
+     "latest": 1994,
+     "note": "The excerpt omits the game's name. Allis's report dates to 1993, his thesis to 1994; earlier computer play suggested the result.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Solved by Victor Allis (1993). The first player can force a win without opening rules.",
+       "url": "https://en.wikipedia.org/wiki/Solved_game"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24633",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006863
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "stated",
+     "latest": 2013,
+     "note": "Mechanism proposed in 1964; experimental discovery announced 2012, with confirmation of Higgs-like properties following afterwards.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "After a 40-year search, a subatomic particle with the expected properties was discovered in 2012 by the ATLAS and CMS experiments at the Large Hadron Collider (LHC)",
+       "url": "https://en.wikipedia.org/wiki/Higgs_boson"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24647",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006126
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "stated",
+     "latest": 2012,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In March 2012, the co-located ICARUS experiment refuted the OPERA results by measuring neutrino velocity to be that of light.",
+       "url": "https://en.wikipedia.org/wiki/2011_OPERA_faster-than-light_neutrino_anomaly"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24654",
+   "prompt_version": "years-d4911311",
+   "usd": 0.005629
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2016,
+     "earliest": 2016,
+     "evidence": "stated",
+     "latest": 2021,
+     "note": "Preprints appeared 2016, journal publication 2017; some count Google's 2021 demonstration. Only driven (discrete) time crystals exist; equilibrium ones were ruled out.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Discrete time crystals have in fact been observed in physics laboratories as early as 2016.",
+       "url": "https://en.wikipedia.org/wiki/Time_crystal"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24653",
+   "prompt_version": "years-d4911311",
+   "usd": 0.00659
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1955,
+     "earliest": 1954,
+     "evidence": "stated",
+     "latest": 1955,
+     "note": "Journal paper appeared 1955; from memory, Löb may have announced it at the 1954 Amsterdam Congress.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Löb's theorem is named for Martin Hugo Löb, who formulated it in 1955.",
+       "url": "https://en.wikipedia.org/wiki/L%C3%B6b's_theorem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24359",
+   "prompt_version": "years-d4911311",
+   "usd": 0.007217
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1948,
+     "earliest": 1948,
+     "evidence": "stated",
+     "latest": 1948,
+     "note": "The Euclidean special case follows from the earlier Sylvester–Gallai theorem; the general combinatorial result is dated to 1948.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "originally published by Nicolaas Govert de Bruijn and Paul Erdős in 1948, states a lower bound on the number of lines determined by n points",
+       "url": "https://en.wikipedia.org/wiki/De_Bruijn%E2%80%93Erd%C5%91s_theorem_(incidence_geometry)"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23932",
+   "prompt_version": "years-d4911311",
+   "usd": 0.004007
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1955,
+     "earliest": 1955,
+     "evidence": "stated",
+     "latest": 1955,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The Rybczynski theorem was developed in 1955 by the Polish-born English economist Tadeusz Rybczynski (1923–1998).",
+       "url": "https://en.wikipedia.org/wiki/Rybczynski_theorem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P54230",
+   "prompt_version": "years-d4911311",
+   "usd": 0.003058
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1936,
+     "earliest": 1930,
+     "evidence": "stated",
+     "latest": 1936,
+     "note": "Gödel's 1930 proof covers only countable sets; the general theorem is credited to Maltsev in 1936.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Kurt Gödel proved the countable compactness theorem in 1930. Anatoly Maltsev proved the uncountable case in 1936.",
+       "url": "https://en.wikipedia.org/wiki/Compactness_theorem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23620",
+   "prompt_version": "years-d4911311",
+   "usd": 0.007297
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1881,
+     "earliest": 1854,
+     "evidence": "stated",
+     "latest": 1881,
+     "note": "Earlier critics, such as Veuillot in 1854 (from memory), had already disputed the right; Schmidt's study is the usual scholarly landmark.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The German jurist Karl Schmidt studied the history at length and concluded in 1881 that the idea was a scholarly mistake.",
+       "url": "note:P175918"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P175918",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006923
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 2023,
+     "earliest": 2023,
+     "evidence": "stated",
+     "latest": 2023,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "De Winton's golden mole was rediscovered in 2023 using data and samples from surveys conducted in 2021, including environmental DNA, burrow traces, and sniffer dogs.",
+       "url": "https://en.wikipedia.org/wiki/De_Winton's_golden_mole"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P91298",
+   "prompt_version": "years-d4911311",
+   "usd": 0.003775
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1928,
+     "earliest": 1926,
+     "evidence": "stated",
+     "latest": 1928,
+     "note": "Published 1928 in Hamburg Abhandlungen; from memory, Schreier may have presented it slightly earlier, around 1926.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The theorem is named after the Austrian mathematician Otto Schreier who proved it in 1928.",
+       "url": "https://en.wikipedia.org/wiki/Schreier_refinement_theorem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P24458",
+   "prompt_version": "years-d4911311",
+   "usd": 0.00341
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1997,
+     "earliest": 1997,
+     "evidence": "stated",
+     "latest": 1997,
+     "note": "Based on Corry, Renn and Stachel's 1997 analysis; Wuensch (2005) and others still dispute the conclusion.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In 1997, the historians Corry, Renn and Stachel reported on the printer's proofs of his paper. The surviving parts do not state the equations explicitly",
+       "url": "note:P172932"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P172932",
+   "prompt_version": "years-d4911311",
+   "usd": 0.007388
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1975,
+     "earliest": 1974,
+     "evidence": "stated",
+     "latest": 1975,
+     "note": "Published 1975 in Crelle; Suzuki proved the complex case independently in 1974, which supports an earlier date.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "It is named after Shreeram Shankar Abhyankar and Tzuong-Tsieng Moh, who published it in 1975.",
+       "url": "https://en.wikipedia.org/wiki/Abhyankar%E2%80%93Moh_theorem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23793",
+   "prompt_version": "years-d4911311",
+   "usd": 0.002533
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "stated",
+     "best": 1941,
+     "earliest": 1941,
+     "evidence": "stated",
+     "latest": 1942,
+     "note": "Berry 1941 came first; Esseen's independent 1942 proof gave the now-standard form for non-identically distributed summands.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "it was independently discovered by two mathematicians, Andrew C. Berry (in 1941) and Carl-Gustav Esseen (1942)",
+       "url": "https://en.wikipedia.org/wiki/Berry%E2%80%93Esseen_theorem"
+      }
+     ],
+     "stage": "years"
+    }
+   ],
+   "problem_id": "P23916",
+   "prompt_version": "years-d4911311",
+   "usd": 0.006344
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1963,
+     "earliest": 1962,
+     "evidence": "memory",
+     "latest": 1963,
+     "note": "Feit and Thompson's full proof appeared in Pacific Journal of Mathematics in 1963; the result was reportedly announced around 1962.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1963,
+     "earliest": 1962,
+     "evidence": "memory",
+     "latest": 1963,
+     "note": "Full proof published 1963. nLab dates it 1962, citing a PNAS note; from memory, the result was known by 1962.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "This was conjectured by Burnside in 1911 and proved by Feit and Thomp-son in 1963",
+       "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf"
+      },
+      {
+       "confirmed": false,
+       "quote": "The question was settled by Walter Feit and John Griggs Thompson in their $1963$ paper in Pacific Journal of Mathematics.",
+       "url": "https://proofwiki.org/wiki/Feit-Thompson_Theorem"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23401",
+   "prompt_version": "years-d4911311",
+   "usd": 0.074021
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1970,
+     "earliest": 1968,
+     "evidence": "memory",
+     "latest": 1971,
+     "note": "Quillen sketched an approach in 1968; Sullivan's proof circulated around 1970; Quillen's full paper appeared in 1971.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1970,
+     "earliest": 1967,
+     "evidence": "memory",
+     "latest": 1971,
+     "note": "Quillen's 1968 sketch was conditional. Sullivan reportedly had a proof in 1967, but Friedlander's completion and Quillen's full proof date to 1970 (printed 1971).",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Quillen had sketched the first proof in 1968, modulo a nontrivial conjecture and taking a very different path through algebraic geometry. Friedlander completed this sketch in 1970.",
+       "url": "http://math.uchicago.edu/~may/REU2022/REUPapers/Niemiro.pdf"
+      },
+      {
+       "confirmed": false,
+       "quote": "Sullivan's proof of Adam's conjecture, which he obtained in 1967, is based on the construction of a functor from abstract algebraic varieties into",
+       "url": "https://arxiv.org/pdf/2204.11496"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23410",
+   "prompt_version": "years-d4911311",
+   "usd": 0.060765000000000007
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1983,
+     "earliest": 1983,
+     "evidence": "memory",
+     "latest": 1983,
+     "note": "Raynaud proved the curve case in 1983 (Inventiones); the higher-dimensional generalisation also by Raynaud appeared the same year.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1983,
+     "earliest": 1983,
+     "evidence": "memory",
+     "latest": 1983,
+     "note": "Raynaud proved the curve case in 1983 (Invent. Math.); the higher-dimensional subvariety generalisation followed soon afterwards.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "The so-called Manin-Mumford conjecture was raised independently by Manin and Mumford and first proved by Raynaud [R] in 1983",
+       "url": "https://people.maths.ox.ac.uk/pila/PilaZannier.pdf"
+      },
+      {
+       "confirmed": false,
+       "quote": "The first full proof of this conjecture was given in 1983 by Raynaud",
+       "url": "https://people.math.ethz.ch/~pinkri/ftp/previous%20files/HOC-20040812.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23463",
+   "prompt_version": "years-d4911311",
+   "usd": 0.043052
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2001,
+     "earliest": 1999,
+     "evidence": "memory",
+     "latest": 2001,
+     "note": "Frohardt and Magaard's proof appeared in Annals of Mathematics in 2001; it may have circulated as a preprint earlier.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2001,
+     "earliest": 1998,
+     "evidence": "stated",
+     "latest": 2001,
+     "note": "Frohardt–Magaard's Annals paper appeared in 2001, but it circulated earlier as a preprint (cited in 2000); I found no date for that first version.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "In 2001 the conjecture was proved by Frohardt and Magaard",
+       "url": "https://www.sciencedirect.com/science/article/pii/S0021869320300715"
+      },
+      {
+       "confirmed": true,
+       "quote": "Pages 327-345 from Volume 154 (2001), Issue 2 by Daniel Frohardt, Kay Magaard",
+       "url": "https://annals.math.princeton.edu/articles/11017"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23469",
+   "prompt_version": "years-d4911311",
+   "usd": 0.09503
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1982,
+     "earliest": 1982,
+     "evidence": "hint",
+     "latest": 1984,
+     "note": "1984 is the Annals publication; from memory, Carlsson's proof circulated as a preprint around 1982.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The conjecture was made in the mid 1970s by Graeme Segal and proved in 1984 by Gunnar Carlsson.",
+       "url": "https://en.wikipedia.org/wiki/Segal's_conjecture"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1982,
+     "earliest": 1982,
+     "evidence": "stated",
+     "latest": 1984,
+     "note": "Carlsson's preprint dates from 1982; the Annals publication was 1984, the year some references give for the proof.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Carlsson proved this conjecture in 1982.",
+       "url": "https://en.wikipedia.org/wiki/Gunnar_Carlsson"
+      },
+      {
+       "confirmed": false,
+       "quote": "stable homotopy and Segal’s Burnside ring conjecture, preprint, University of California at San Diego, 1982",
+       "url": "https://math.mit.edu/~hrm/papers/adams-gunawardena-miller-segal-conjecture.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23404",
+   "prompt_version": "years-d4911311",
+   "usd": 0.087201
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1998,
+     "earliest": 1998,
+     "evidence": "memory",
+     "latest": 2002,
+     "note": "Hales and McLaughlin posted a proof preprint in 1998; it was later revised, with journal publication in 2010.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1998,
+     "earliest": 1998,
+     "evidence": "stated",
+     "latest": 2010,
+     "note": "Hales and McLaughlin's preprint appeared in 1998 (arXiv math/9811079). It was revised later, and journal publication came in 2010.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Both problems were solved in 1998.",
+       "url": "https://arxiv.org/html/math/9811079"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23458",
+   "prompt_version": "years-d4911311",
+   "usd": 0.042644
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1929,
+     "earliest": 1928,
+     "evidence": "memory",
+     "latest": 1929,
+     "note": "Assumes Ahlfors's theorem on asymptotic values of entire functions; the analytic-capacity Denjoy conjecture (Calderón, 1977) shares the name.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1977,
+     "earliest": 1929,
+     "evidence": "hint",
+     "latest": 1977,
+     "note": "Ambiguous name: rectifiable curves and analytic capacity (Calderón, 1977) or asymptotic values of entire functions (Ahlfors, 1929). Chose the former.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Priority date: 1977; Proved by: Alberto Calderón; Former name: Denjoy's conjecture; Field: rectifiable curves",
+       "url": "https://handwiki.org/wiki/List_of_conjectures"
+      },
+      {
+       "confirmed": true,
+       "quote": "in 1929 published the first proof of this conjecture, now known as the Denjoy–Carleman–Ahlfors theorem.",
+       "url": "https://en.wikipedia.org/wiki/Lars_Ahlfors"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23419",
+   "prompt_version": "years-d4911311",
+   "usd": 0.046528
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1988,
+     "earliest": 1988,
+     "evidence": "memory",
+     "latest": 2014,
+     "note": "Number fields: Kottwitz 1988, using Chernousov's E8 Hasse principle (published 1989). Function fields: Gaitsgory–Lurie, about 2011–2014.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1989,
+     "earliest": 1988,
+     "evidence": "memory",
+     "latest": 2011,
+     "note": "Number fields: Kottwitz 1988, unconditional with Chernousov's 1989 E8 result. Function fields were announced by Gaitsgory–Lurie only in 2011.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Chernousov (1989) removed this restriction, by proving the Hasse principle for the resistant E8 case (see strong approximation in algebraic groups), thus completing the proof of Weil's conjecture.",
+       "url": "https://en.wikipedia.org/wiki/Weil's_conjecture_on_Tamagawa_numbers"
+      },
+      {
+       "confirmed": false,
+       "quote": "Using Arthur’s trace formula, Kottwitz [1988] proved Weil’s conjecture over",
+       "url": "https://msp.org/pjm/2025/338-1/pjm-v338-n1-p06-s.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23423",
+   "prompt_version": "years-d4911311",
+   "usd": 0.071367
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1984,
+     "earliest": 1984,
+     "evidence": "memory",
+     "latest": 1985,
+     "note": "De Branges proved it in 1984, circulating a preprint; the Acta Mathematica paper appeared in 1985.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1984,
+     "earliest": 1984,
+     "evidence": "stated",
+     "latest": 1985,
+     "note": "Proof verified in Leningrad and issued as a preprint in 1984; journal version in Acta Mathematica appeared 1985.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "He is best known for proving the long-standing Bieberbach conjecture in 1984, now called de Branges's theorem.",
+       "url": "https://en.wikipedia.org/wiki/Louis_de_Branges_de_Bourcia"
+      },
+      {
+       "confirmed": false,
+       "quote": "The biggest mathematical news of 1984 was the proof of the 68-year-old Bieberbach conjecture.",
+       "url": "https://sites.math.rutgers.edu/~zeilberg/purdue22/Zorn.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23431",
+   "prompt_version": "years-d4911311",
+   "usd": 0.05191199999999999
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1976,
+     "earliest": 1976,
+     "evidence": "memory",
+     "latest": 1976,
+     "note": "Quillen and Suslin independently proved it in early 1976.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1976,
+     "earliest": 1976,
+     "evidence": "memory",
+     "latest": 1976,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "D. Quillen and A. Suslin proved independently, in January of 1976, that finitely generated projective modules over k[t 1,..., t _ n ] are, indeed, free.",
+       "url": "https://link.springer.com/chapter/10.1007/978-3-540-34575-6_1"
+      },
+      {
+       "confirmed": false,
+       "quote": "Serre's Conjecture stood open for over twenty years, and was finally proved in 1976, completely independently and almost simultaneously, by D. Quillen [Qu] and A. Suslin [Su].",
+       "url": "https://arxiv.org/pdf/math/0002217"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23430",
+   "prompt_version": "years-d4911311",
+   "usd": 0.042974
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2003,
+     "earliest": 2002,
+     "evidence": "memory",
+     "latest": 2004,
+     "note": "Shestakov and Umirbaev proved the Nagata automorphism wild; PNAS announcement 2003, JAMS papers dated 2004, with possible preprint circulation in 2002.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 2002,
+     "earliest": 2002,
+     "evidence": "memory",
+     "latest": 2003,
+     "note": "The Doklady announcement is from 2002; full proofs appeared in 2003 (PNAS) and 2004 (JAMS), so some references give 2004.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Umirbaev, U. U. & Shestakov, I. P. (2002) Doklady. RAN 386, 745–748. It is proved that there exist wild coordinates in the polynomial algebra in three variables over a field of characteristic zero. This result implies the famous Nagata conjecture.",
+       "url": "https://pnas.org/content/101/13/4352.full"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23415",
+   "prompt_version": "years-d4911311",
+   "usd": 0.042829
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1983,
+     "earliest": 1983,
+     "evidence": "memory",
+     "latest": 1984,
+     "note": "Miller announced the proof in Bull. AMS 1983; Annals paper 1984. The generalized fixed-point form was settled later.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 1983,
+     "earliest": 1983,
+     "evidence": "memory",
+     "latest": 1984,
+     "note": "Assumes Miller's theorem on maps from classifying spaces (announced 1983, Annals 1984); the question gives no statement, and other Sullivan conjectures exist.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Haynes Miller \"The Sullivan conjecture,\" Bulletin (New Series) of the American Mathematical Society, Bull. Amer. Math. Soc. (N.S.) 9(1), 75-78, (July 1983)",
+       "url": "https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society-new-series/volume-9/issue-1/The-Sullivan-conjecture/bams/1183550977.full"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23471",
+   "prompt_version": "years-d4911311",
+   "usd": 0.045776000000000004
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 2003,
+     "evidence": "memory",
+     "latest": 2004,
+     "note": "Marcus and Tardos's proof appeared in JCTA in 2004; it circulated from about late 2003.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 2003,
+     "earliest": 2003,
+     "evidence": "memory",
+     "latest": 2004,
+     "note": "Marcus–Tardos preprint is dated November 2003; journal publication was 2004, which many later texts give as the proof year.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Excluded permutation matrices and the  Stanley–Wilf conjecture  Adam Marcus^*∗* G´abor Tardos^*†*  November 2003",
+       "url": "https://web.math.princeton.edu/~amarcus/papers/permmat/MarcusTardos_permmat.pdf"
+      },
+      {
+       "confirmed": false,
+       "quote": "In 2004, **Marcus and Tardos proved the Furedi-Hajnal conjecture**",
+       "url": "https://dl.acm.org/doi/abs/10.1016/j.jcta.2008.06.003"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23459",
+   "prompt_version": "years-d4911311",
+   "usd": 0.065466
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2007,
+     "earliest": 2007,
+     "evidence": "memory",
+     "latest": 2007,
+     "note": "Trahtman's proof appeared as an arXiv preprint in 2007; journal publication in Israel Journal of Mathematics followed in 2009.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2007,
+     "earliest": 2007,
+     "evidence": "memory",
+     "latest": 2007,
+     "note": "Trahtman's arXiv preprint 0709.0099 appeared in September 2007; journal publication came in 2009.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "This problem was stated in 1977 by Adler, Goodwyn and Weiss [AGW77] and **solved in 2007 by Trahtman** [Tra09].",
+       "url": "https://www.researchgate.net/publication/1762807_The_road_coloring_problem"
+      },
+      {
+       "confirmed": false,
+       "quote": "In 2007, Trahtman [24] has positively solved it.",
+       "url": "https://arxiv.org/pdf/1111.5467"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23464",
+   "prompt_version": "years-d4911311",
+   "usd": 0.041377000000000004
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2005,
+     "earliest": 2004,
+     "evidence": "memory",
+     "latest": 2010,
+     "note": "Density theorem came in steps: Brock–Bromberg partial cases, Ohshika's 2005 preprint, Namazi–Souto about 2010; relies on tameness and ending laminations.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 2005,
+     "earliest": 2004,
+     "evidence": "hint",
+     "latest": 2012,
+     "note": "2005 rests on Ohshika's arXiv identifier; I did not verify that first version's claims. Brock–Canary–Minsky announced a route in 2004; journal publications date 2011–2012.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The density conjecture was finally proved using the tameness theorem and the ending lamination theorem by Namazi & Souto (2012) and Ohshika (2011).",
+       "url": "https://en.wikipedia.org/wiki/Density_theorem_for_Kleinian_groups"
+      },
+      {
+       "confirmed": false,
+       "quote": "arXiv:math/0504546",
+       "url": "https://arxiv.org/pdf/math/0504546"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24663",
+   "prompt_version": "years-d4911311",
+   "usd": 0.093724
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "memory",
+     "latest": 2012,
+     "note": "Agol announced the closed case in 2012, building on Wise, whose earlier work (about 2009) covered many cusped cases.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "stated",
+     "latest": 2012,
+     "note": "Wise's work from 2009 covered Haken cases, including cusped ones as I recall; Agol's 2012 announcement completed the closed case.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "A proof was announced by Ian Agol in 2012, based on work by Daniel Wise.",
+       "url": "https://ncatlab.org/nlab/show/virtually+fibered+conjecture"
+      },
+      {
+       "confirmed": false,
+       "quote": "arXiv:1204.2810v1 [math.GT] 12 Apr 2012 THE VIRTUAL HAKEN CONJECTURE IAN AGOL",
+       "url": "https://arxiv.org/pdf/1204.2810"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24680",
+   "prompt_version": "years-d4911311",
+   "usd": 0.067345
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1900,
+     "earliest": 1900,
+     "evidence": "hint",
+     "latest": 1902,
+     "note": "From memory: Dehn's Göttingen note appeared 1900, fuller Mathematische Annalen paper 1901–1902. Birkenmajer's earlier solution went unpublished.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The third of Hilbert's problems presented in 1900 was the first to be solved.",
+       "url": "https://en.wikipedia.org/wiki/Hilbert's_third_problem"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1900,
+     "earliest": 1900,
+     "evidence": "stated",
+     "latest": 1902,
+     "note": "Some texts cite Dehn's fuller Annalen paper (1901/1902). Birkenmajer's 1880s solution was unpublished, and Bricard's 1896 argument was incomplete.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Max Dehn (1900) solved Hilbert’s third problem shortly after the congress.",
+       "url": "https://ems.press/content/serial-article-files/45281"
+      },
+      {
+       "confirmed": true,
+       "quote": "Dehn (1900) showed that two interdissectable polyhedra must have equal Dehn invariants, settling the third of Hilbert's problems.",
+       "url": "https://mathworld.wolfram.com/DehnInvariant.html"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24685",
+   "prompt_version": "years-d4911311",
+   "usd": 0.061794
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2005,
+     "earliest": 2005,
+     "evidence": "memory",
+     "latest": 2005,
+     "note": "From memory: Avila and Jitomirskaya preprint 2005, published in Annals 2009; earlier partial results, such as Puig's, did not cover all irrationals.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 2005,
+     "earliest": 2005,
+     "evidence": "memory",
+     "latest": 2005,
+     "note": "Avila–Jitomirskaya preprint; journal version appeared later (Annals). Earlier work covered only some frequencies and couplings.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "[Submitted on 17 Mar 2005]  # Title:The Ten Martini Problem Authors:Artur Avila, Svetlana Jitomirskaya",
+       "url": "https://arxiv.org/abs/math/0503363"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24677",
+   "prompt_version": "years-d4911311",
+   "usd": 0.054951
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "memory",
+     "latest": 2013,
+     "note": "Agol announced the proof in 2012, building on Wise and others; the journal version appeared in 2013.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "memory",
+     "latest": 2012,
+     "note": "Agol's Corollary 9.4 answers Question 15 affirmatively, building on Wise's work; announced and posted in 2012.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "arXiv:1204.2810v1 [math.GT] 12 Apr 2012 THE VIRTUAL HAKEN CONJECTURE IAN AGOL",
+       "url": "https://arxiv.org/pdf/1204.2810"
+      },
+      {
+       "confirmed": false,
+       "quote": "This note is a brief summary of my talk that I gave at RIMS Seminar “Representation spaces, twisted topological invariants and geometric structures of 3-manifolds” on May 30, 2012.",
+       "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1836-18.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24686",
+   "prompt_version": "years-d4911311",
+   "usd": 0.056659
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2006,
+     "earliest": 2006,
+     "evidence": "memory",
+     "latest": 2010,
+     "note": "Mahan Mj's preprint (arXiv 2006) was heavily revised before Annals publication in 2014; special cases were proved earlier.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 2006,
+     "earliest": 2005,
+     "evidence": "memory",
+     "latest": 2009,
+     "note": "Mj's proof spans a 2005 preprint and the 2006 arXiv:math/0607509, revised considerably before its 2014 Annals publication.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Mahan Mj. Cannon-Thurston Maps for Surface Groups II: Split Geom-etry and the Minsky Model. preprint, arXiv:math.GT/0607509, 2006.",
+       "url": "https://arxiv.org/pdf/math/0512539"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24694",
+   "prompt_version": "years-d4911311",
+   "usd": 0.088895
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 2004,
+     "evidence": "memory",
+     "latest": 2004,
+     "note": "Agol and Calegari–Gabai preprints (2004) proved tameness; Canary (1993) had linked topological to geometric tameness; Bonahon (1986) settled the indecomposable case.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 2004,
+     "earliest": 2004,
+     "evidence": "hint",
+     "latest": 2004,
+     "note": "Wikipedia gives 1986–1993 (Bonahon, Canary), but those cover special cases and an equivalence; all finitely generated groups needed the 2004 tameness theorem.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "In 2004, Ian Agol and the team of Danny Calegari and David Gabai",
+       "url": "https://websites.umich.edu/~canary//tamenessrevise.pdf"
+      },
+      {
+       "confirmed": true,
+       "quote": "The above has been a long standing conjecture of Marden, finally solved in 2004 independently by Agol",
+       "url": "https://arxiv.org/html/2008.05429v2"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24670",
+   "prompt_version": "years-d4911311",
+   "usd": 0.103995
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1989,
+     "earliest": 1908,
+     "evidence": "memory",
+     "latest": 1990,
+     "note": "Bolibrukh's 1989 counterexample settles the Fuchsian-system version; Plemelj's 1908 positive answer covers the weaker regular-singular reading.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1989,
+     "earliest": 1989,
+     "evidence": "memory",
+     "latest": 1989,
+     "note": "Depends on reading as Fuchsian systems (Bolibrukh's negative answer). Plemelj's 1908 positive result covers the weaker regular-singular reading.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "In 1989 the second author (A.B.) discovered a counterexample, thus",
+       "url": "https://link.springer.com/book/10.1007/978-3-322-92909-9"
+      },
+      {
+       "confirmed": false,
+       "quote": "But the most dramatic events occured in 1989 when Russian mathematician Andrei Bolibruch (1950-2003) constructed a conterexample to",
+       "url": "https://preprints.ihes.fr/storage/History_.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24668",
+   "prompt_version": "years-d4911311",
+   "usd": 0.066278
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1998,
+     "earliest": 1998,
+     "evidence": "memory",
+     "latest": 1999,
+     "note": "Warwick Tucker's proof: Uppsala thesis, recalled as 1998; Comptes Rendus announcement 1999; full journal article 2002.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1998,
+     "earliest": 1998,
+     "evidence": "stated",
+     "latest": 1999,
+     "note": "Tucker's 1998 thesis came first, though revised into 1999; the journal announcement is 1999 and the full article 2002.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "But the fact is that Warwick Tucker had already  1998 solved problem 14 (Lorenz attractor) [5] by using a computer-assisted proof.",
+       "url": "https://uu.diva-portal.org/smash/get/diva2:483681/FULLTEXT02.pdf"
+      },
+      {
+       "confirmed": true,
+       "quote": "The Lorenz attractor exists (Ph.D. thesis) Uppsala Dissertations in Mathematics 11, 1998, ISBN 91-506-1296-4 (revised 981207 and 990310)",
+       "url": "https://pi.math.cornell.edu/~warwick/main/papers.html"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24696",
+   "prompt_version": "years-d4911311",
+   "usd": 0.049006
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 1996,
+     "evidence": "memory",
+     "latest": 2012,
+     "note": "Open-ended question answered in stages: Anderson–Canary examples (1996), then ending lamination and density results (about 2004–2012). Attribution uncertain.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 2010,
+     "earliest": 2010,
+     "evidence": "hint",
+     "latest": 2011,
+     "note": "Year comes from arXiv identifier 1002 (February 2010). The question is open-ended; the answer relies on Otal's geometric-limit reading, with earlier partial work.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The results of this paper give a complete answer to Thurston's question 8 interpreted this way.",
+       "url": "https://arxiv.org/pdf/1002.4266"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24676",
+   "prompt_version": "years-d4911311",
+   "usd": 0.10572200000000001
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1904,
+     "earliest": 1904,
+     "evidence": "memory",
+     "latest": 1917,
+     "note": "Gradual decipherment: Sun Yirang's first study (1904), then Luo Zhenyu and Wang Guowei (1910s). Many characters remain unread.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1904,
+     "earliest": 1903,
+     "evidence": "memory",
+     "latest": 1915,
+     "note": "Decipherment was gradual and many characters remain unread: Liu E 1903, Sun Yirang 1904, then Luo Zhenyu's fuller readings around 1910–1915.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "In 1904, the Qing philologist Sun Yirang (1848–1908) wrote the first book which attempted to decipher oracle bone script, titled Qiwen Juli.",
+       "url": "http://english.cssn.cn/skw_culture/202105/t20210528_5653796.shtml"
+      },
+      {
+       "confirmed": false,
+       "quote": "in 1903, and correctly identified thirty-four characters.",
+       "url": "https://en.wikipedia.org/wiki/Oracle_bone_script"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24551",
+   "prompt_version": "years-d4911311",
+   "usd": 0.075263
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1915,
+     "earliest": 1915,
+     "evidence": "memory",
+     "latest": 1917,
+     "note": "Hrozný announced the decipherment in 1915 and published the full grammar in 1917; Knudtzon's 1902 Indo-European proposal was only partial.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1915,
+     "earliest": 1915,
+     "evidence": "stated",
+     "latest": 1917,
+     "note": "Hrozný announced it in 1915; the full book followed in 1917. The script's sign values were already largely readable; the language was what he deciphered.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "on November 24, 1915, announced his results in a lecture at the Near Eastern Society of Berlin.",
+       "url": "https://www.newworldencyclopedia.org/entry/hittites"
+      },
+      {
+       "confirmed": false,
+       "quote": "By deciphering cuneiform Hittite in 1915, Hrozný joined the firmament of the great",
+       "url": "https://ukar.ff.cuni.cz/wp-content/uploads/sites/128/2015/11/Hrozny2015-Abstracts-29.10.2015.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24549",
+   "prompt_version": "years-d4911311",
+   "usd": 0.05795
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1822,
+     "earliest": 1822,
+     "evidence": "hint",
+     "latest": 1824,
+     "note": "Champollion announced the breakthrough in 1822 (Lettre à M. Dacier, from memory); his fuller account, the Précis, appeared in 1824.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The decipherment of hieroglyphic writing was finally accomplished in the 1820s by Jean-François Champollion, with the help of the Rosetta Stone.",
+       "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1822,
+     "earliest": 1822,
+     "evidence": "stated",
+     "latest": 1824,
+     "note": "Decipherment was stepwise: Young's partial work came earlier, and Champollion's fuller account of the system appeared in 1824.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Dacier before the Académie on 27 September 1822 marked the birth of Egyptology.",
+       "url": "https://www.britishmuseum.org/blog/eureka-finding-key-ancient-egypt"
+      },
+      {
+       "confirmed": true,
+       "quote": "Champollion announced the decipherment on 27 September 1822 before the Académie des Inscriptions et Belles-Lettres",
+       "url": "https://www.egyptos.net/en/hieroglyphs/how-champollion-deciphered-hieroglyphs"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24539",
+   "prompt_version": "years-d4911311",
+   "usd": 0.072768
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1930,
+     "earliest": 1930,
+     "evidence": "memory",
+     "latest": 1932,
+     "note": "Bauer, Dhorme and Virolleaud deciphered it step by step in 1930–1931, with final letter values refined slightly later. The supplied texts give only the 1928 discovery.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1930,
+     "earliest": 1930,
+     "evidence": "two_sources",
+     "latest": 1931,
+     "note": "Bauer, Dhorme and Virolleaud solved it in stages during 1930; some sign values were settled in publications of 1931 or later.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "From the summer of 1930, the clay tablets recovered from Ras Shamra by Schaeffer’s team could be translated and read.",
+       "url": "https://cojs.org/ugaritic_alphabet_tablet-_14th-13th_century_bce/"
+      },
+      {
+       "confirmed": true,
+       "quote": "Virolleaud announced his own complete decipherment in October 1930.",
+       "url": "https://www.crazyalchemist.com/dark-history/how-was-ugarit-discovered/"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24540",
+   "prompt_version": "years-d4911311",
+   "usd": 0.098083
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1841,
+     "earliest": 1821,
+     "evidence": "memory",
+     "latest": 1900,
+     "note": "Stepwise: Saint-Martin identified letters from a bilingual in 1821, Sharpe advanced much further around 1840, and some letter values were settled later.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1841,
+     "earliest": 1821,
+     "evidence": "hint",
+     "latest": 1868,
+     "note": "Stepwise: Saint-Martin and Grotefend began, Sharpe read most letters, Schmidt completed them in the 1860s; a few values were refined later.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Sharpe 1841, 427-520. In this section, Daniel Sharpe attempts to decipher the Lycian alphabet using the",
+       "url": "http://journal.phaselis.org/wp-content/uploads/2026/04/Pha_26002-2.pdf"
+      },
+      {
+       "confirmed": true,
+       "quote": "In April 1821 he probably was the \"Saint Martin\" who published the first decipherment of an inscription in the Lycian language.",
+       "url": "https://en.wikipedia.org/wiki/Antoine-Jean_Saint-Martin"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24545",
+   "prompt_version": "years-d4911311",
+   "usd": 0.10478900000000001
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1911,
+     "earliest": 1909,
+     "evidence": "hint",
+     "latest": 1911,
+     "note": "The source gives both 1909 and 1911; Griffith's full account appeared in 1911. The Meroitic language remains largely not understood.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The script was deciphered in 1909 by Francis Llewellyn Griffith, a British Egyptologist, based on the Meroitic spellings of Egyptian names.",
+       "url": "https://en.wikipedia.org/wiki/Meroitic_script"
+      },
+      {
+       "confirmed": true,
+       "quote": "Griffith identified the essential abugida nature of Meroitic when he deciphered the script in 1911.",
+       "url": "https://en.wikipedia.org/wiki/Meroitic_script"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1911,
+     "earliest": 1909,
+     "evidence": "hint",
+     "latest": 1911,
+     "note": "Griffith's 1909 Areika chapter made the first breakthrough; his 1911 publications completed it. Only the script was deciphered; the language remains poorly understood.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "It was deciphered in 1911 by the British Egyptologist Francis Llewellyn Griffith (Griffith 1911a; Breyer 2014: 221-236).",
+       "url": "https://escholarship.org/content/qt2ts0n9p0/qt2ts0n9p0_noSplash_34d5fde86a85419f9de872d36c42bc5f.pdf?t=rdvbue"
+      },
+      {
+       "confirmed": true,
+       "quote": "The script was deciphered in 1909 by Francis Llewellyn Griffith, a British Egyptologist, based on the Meroitic spellings of Egyptian names.",
+       "url": "https://en.wikipedia.org/wiki/Meroitic_script"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24547",
+   "prompt_version": "years-d4911311",
+   "usd": 0.098368
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1993,
+     "earliest": 1993,
+     "evidence": "memory",
+     "latest": 1996,
+     "note": "Ralph Gasser's computer solution (draw) is usually dated 1993; fuller publication came in 1995–1996. The supplied texts give no year.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1993,
+     "earliest": 1993,
+     "evidence": "two_sources",
+     "latest": 1993,
+     "note": "Gasser announced the draw in 1993; the full write-up appeared in 1996, and an ETH exhibition page gives 1994.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Date:           Tue, 23 Nov 1993 12:42:10 GMT  The game of Nine Men's Morris (NMM) has been solved.",
+       "url": "https://ics.uci.edu/~eppstein/cgt/morris.html"
+      },
+      {
+       "confirmed": true,
+       "quote": "In 1993, Ralph Gasser at ETH Zurich solved the Game",
+       "url": "https://chessprogramming.org/Nine_Men%E2%80%99s_Morris"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24638",
+   "prompt_version": "years-d4911311",
+   "usd": 0.074797
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 2017,
+     "earliest": 2005,
+     "evidence": "hint",
+     "latest": 2017,
+     "note": "GW170817 with GRB 170817A gave direct confirmation in 2017; 2005 afterglows and host galaxies, and a 2013 kilonova, already strongly supported mergers.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "On October 16, 2017, the LIGO and Virgo collaborations announced the detection of GW170817, the first gravitational wave (GW) shown to have originated from the binary merger of neutron stars.",
+       "url": "https://en.wikipedia.org/wiki/Kilonova"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2017,
+     "earliest": 2005,
+     "evidence": "memory",
+     "latest": 2017,
+     "note": "2005 afterglows already favoured compact-object mergers; GW170817 in 2017 gave direct confirmation. Some short bursts have other origins, such as magnetar flares.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "The origin of short gamma-ray bursts in kilonovae was finally conclusively established in 2017, when short GRB 170817A co-occurred with the detection of gravitational wave GW170817",
+       "url": "https://en.wikipedia.org/wiki/Gamma-ray_burst"
+      },
+      {
+       "confirmed": false,
+       "quote": "In summer 2005 Swift and HETE-2, precisely located three short bursts for which afterglow observations were obtained leading to a breakthrough in our understanding of short bursts",
+       "url": "https://arxiv.org/pdf/1208.6522"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24649",
+   "prompt_version": "years-d4911311",
+   "usd": 0.08822
+  },
+  {
+   "blind": true,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2015,
+     "earliest": 2015,
+     "evidence": "memory",
+     "latest": 2017,
+     "note": "Khaire & Srianand and Shull et al. (2015) largely resolved the 2014 discrepancy; later studies through 2017 confirmed it with new low-redshift measurements.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2015,
+     "earliest": 2015,
+     "evidence": "memory",
+     "latest": 2017,
+     "note": "Khaire and Srianand answered in 2015; later Lyman-alpha forest work, around 2017, also declared the crisis resolved.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Photon underproduction crisis (2014–2015): This problem was resolved by Khaire and Srianand.",
+       "url": "https://www.wikiwand.com/en/List_of_unsolved_problems_in_physics"
+      },
+      {
+       "confirmed": false,
+       "quote": "arXiv:1503.07168v2 [astro-ph.CO] 20 Apr 2015",
+       "url": "https://arxiv.org/pdf/1503.07168"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24656",
+   "prompt_version": "years-d4911311",
+   "usd": 0.069542
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2021,
+     "earliest": 2021,
+     "evidence": "memory",
+     "latest": 2022,
+     "note": "Recalled: Charlton's late-2021 preprint evaluating t({2}^a,1,{2}^b) covers this conjecture; an earlier or other proof is possible.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "memory",
+     "best": 2021,
+     "earliest": 2021,
+     "evidence": "memory",
+     "latest": 2022,
+     "note": "From memory, Charlton's December 2021 preprint on motivic multiple t-values evaluates t(2,…,2,1). Searches did not confirm this or rule out earlier proofs.",
+     "quotes": [],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P27054",
+   "prompt_version": "years-d4911311",
+   "usd": 0.082799
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2013,
+     "earliest": 1996,
+     "evidence": "memory",
+     "latest": 2013,
+     "note": "Only the title is given, so the exact claim is unknown; the guess rests on the 2013 MathOverflow thread, though the underlying results may be older.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "memory",
+     "best": 2013,
+     "earliest": 1985,
+     "evidence": "memory",
+     "latest": 2013,
+     "note": "Very unsure: only the title is known, the page could not be opened, and searches returned nothing usable. The guess is the year of the MathOverflow thread.",
+     "quotes": [],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P29895",
+   "prompt_version": "years-d4911311",
+   "usd": 0.061231999999999995
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "paper_date",
+     "best": 2019,
+     "earliest": 2019,
+     "evidence": "paper_date",
+     "latest": 2019,
+     "note": "Assumes this 2019 paper itself settled the optimality question; the excerpt shows only the problem statement, not the resolution.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Posted: 2019-05-15",
+       "url": "https://arxiv.org/abs/1905.06030"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 2019,
+     "earliest": 2019,
+     "evidence": "paper_date",
+     "latest": 2019,
+     "note": "The same paper resolves the problem. I read v2 (July 2019), not v1; the journal version appeared later under a revised title.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Submitted:** 2019-05-15",
+       "url": "https://arxiv.org/abs/1905.06030"
+      },
+      {
+       "confirmed": true,
+       "quote": "We thus have established an ergodic sublinear convergence rate that is optimal in terms of both the order of the sublinear rate and all the constants involved.",
+       "url": "https://arxiv.org/abs/1905.06030"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P29098",
+   "prompt_version": "years-d4911311",
+   "usd": 0.06282700000000001
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1963,
+     "earliest": 1962,
+     "evidence": "memory",
+     "latest": 1963,
+     "note": "Hoeffding's JASA paper is 1963; I recall a 1962 University of North Carolina mimeograph version, unverified here.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 1962,
+     "earliest": 1962,
+     "evidence": "hint",
+     "latest": 1963,
+     "note": "Hoeffding's 1962 mimeo report preceded the 1963 journal article. Bernstein and Chernoff had earlier related or special-case bounds.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Institute of Statistics mimeo series 326  # Probability inequalities for sums of bounded random variables ## Files  ISMS_1962_326.pdf (870.88 KB)  ## Date  1962",
+       "url": "https://repository.lib.ncsu.edu/items/3f47dae6-2e27-4a2c-9935-54aa9390ffaf"
+      },
+      {
+       "confirmed": true,
+       "quote": "Hoeffding's inequality was proven by Wassily Hoeffding in 1963.",
+       "url": "https://en.wikipedia.org/wiki/Hoeffding's_inequality"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P147414",
+   "prompt_version": "years-d4911311",
+   "usd": 0.068555
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1968,
+     "earliest": 1968,
+     "evidence": "memory",
+     "latest": 1968,
+     "note": "William Henry Scott's 1968 dissertation exposed the code as José E. Marco's forgery; some doubts about Marco's documents were voiced earlier.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1968,
+     "earliest": 1968,
+     "evidence": "stated",
+     "latest": 1968,
+     "note": "William Henry Scott's 1968 dissertation, published as a book the same year. The two quoted pages may not be independent of each other.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "In his 1968 doctoral dissertation, he presented evidence showing the code as a forgery by Jose E.",
+       "url": "https://www.scribd.com/document/630622551/Kalantiaw-Code-pdf"
+      },
+      {
+       "confirmed": true,
+       "quote": "1968, historian William Henry Scott demonstrated through rigorous source criticism that the document was a deliberate forgery by Marco",
+       "url": "https://grokipedia.com/page/Kalantiaw"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P99332",
+   "prompt_version": "years-d4911311",
+   "usd": 0.052999000000000004
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "paper_date",
+     "best": 2026,
+     "earliest": 2026,
+     "evidence": "paper_date",
+     "latest": 2026,
+     "note": "Reed–Stein covers n large in terms of k; the full uniform bound relies on the Erdős–Sós theorem, whose proof date the texts don't give.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Reed, Bruce and Stein, Maya, *The Erdős-Sós conjecture in dense graphs*. [arXiv:2609.05417](https://arxiv.org/abs/2609.05417) (2026).",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/557.lean"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2026,
+     "earliest": 2026,
+     "evidence": "hint",
+     "latest": 2026,
+     "note": "Both 2026 routes agree on the year. Reed–Stein covers only large n; the uniform bound follows from the full Erdős–Sós proof. The first quote's year is in the arXiv number.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "As a corollary of our result, we obtain a solution of a 51-year-old problem of Erdős and Graham on the multicolor Ramsey numbers of trees.",
+       "url": "https://arxiv.org/html/2609.05417"
+      },
+      {
+       "confirmed": false,
+       "quote": "A short counting proof was discovered by GPT-6 Astra in 2026.",
+       "url": "https://arxiv.org/pdf/2609.32011"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P557",
+   "prompt_version": "years-d4911311",
+   "usd": 0.061869
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1955,
+     "earliest": 1955,
+     "evidence": "hint",
+     "latest": 1958,
+     "note": "Seating was known from the 1955 arrest and trial; no supplied text says when the misconception was first publicly corrected.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "She is best known for her 1955 refusal to move from her seat on a bus in Montgomery, Alabama",
+       "url": "https://en.wikipedia.org/wiki/Rosa_Parks"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1956,
+     "earliest": 1955,
+     "evidence": "hint",
+     "latest": 1956,
+     "note": "Facts were known to witnesses in December 1955, though an early newspaper said white section. The earliest explicit public correction I found is Parks's 1956 interview.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Rosa Parks 1913-2005: We Air a Rare 1956 Interview with Parks During the Montgomery Bus Boycott",
+       "url": "https://www.democracynow.org/2005/10/25/rosa_parks_1913_2005_we_air"
+      },
+      {
+       "confirmed": true,
+       "quote": "I want to make very certain that it is understood that I had not taken a seat in the white section, as has been reported in many cases.",
+       "url": "https://www.democracynow.org/2005/10/25/rosa_parks_1913_2005_we_air"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P175867",
+   "prompt_version": "years-d4911311",
+   "usd": 0.10604100000000001
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1962,
+     "earliest": 1962,
+     "evidence": "memory",
+     "latest": 1968,
+     "note": "From memory: Grothendieck's SGA 2 seminar (1961–62, circulated 1962), formally published 1968.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1962,
+     "earliest": 1962,
+     "evidence": "hint",
+     "latest": 1968,
+     "note": "Dated to the 1962 mimeographed SGA 2 seminar; the book appeared in 1968. I did not confirm that the mimeographed version already contained Exposé XIII, Theorem 2.1.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "deuxième Séminaire de Géométrie Algébrique de l'Institut des Hautes Études Scientifiques tenu en 1962 (miméographié).",
+       "url": "https://arxiv.org/pdf/math/0511279"
+      },
+      {
+       "confirmed": true,
+       "quote": "In this section we discuss Grothendieck's connectedness theorem and variants; the original version can be found as [Exposee XIII, Theorem 2.1, SGA2].",
+       "url": "https://stacks.math.columbia.edu/tag/0ECQ"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23807",
+   "prompt_version": "years-d4911311",
+   "usd": 0.08961300000000001
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1933,
+     "earliest": 1933,
+     "evidence": "memory",
+     "latest": 1958,
+     "note": "Usually credited to P. Hall's 1933 paper on prime-power groups; some credit Kaluzhnin or Hall's later work for the general subgroup form.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1950,
+     "earliest": 1933,
+     "evidence": "hint",
+     "latest": 1958,
+     "note": "Attribution to Kaluzhnin (1950 note, year from the reference list) reportedly follows Hall 1958. Hall's 1933 paper had the underlying commutator results.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "the above mentioned three subgroups lemma was proved later by L. Kaluzhnin in [19];",
+       "url": "https://arxiv.org/pdf/1811.10344"
+      },
+      {
+       "confirmed": false,
+       "quote": "[19] L. Kaloujnine, Sur quelques propri´et´es des groupes d’automorphismes d’un  groupe abstrait.",
+       "url": "https://arxiv.org/pdf/1811.10344"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P147555",
+   "prompt_version": "years-d4911311",
+   "usd": 0.069916
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1969,
+     "earliest": 1950,
+     "evidence": "memory",
+     "latest": 2012,
+     "note": "The supplied text gives no year, and I don't firmly know when the Altnickol attribution was first published; this is a rough guess.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1951,
+     "earliest": 1951,
+     "evidence": "memory",
+     "latest": 2000,
+     "note": "Year is from memory of Dürr's 1951/52 Bach-Jahrbuch authenticity study; no page dates the Altnickol attribution, which remains tentative.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "J. C. Altnickol according to Alfred Dürr attributed to Bach: BWV 217",
+       "url": "https://www.vmii.org/anh-ii-23-gedenke-herr-wie-es-uns-gehet/1-gedenke-herr-wie-es-uns-gehet"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P99317",
+   "prompt_version": "years-d4911311",
+   "usd": 0.129367
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1909,
+     "earliest": 1909,
+     "evidence": "hint",
+     "latest": 1997,
+     "note": "The 1909 ruling found the claim unproven, not false; stronger evidence against it came later, notably Bryce's 1997 research.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "in December 1909, after reviewing Cook's limited records, a commission of the University of Copenhagen ruled his claim unproven.",
+       "url": "https://en.wikipedia.org/wiki/Frederick_Cook"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1909,
+     "earliest": 1909,
+     "evidence": "memory",
+     "latest": 1997,
+     "note": "The 1909 ruling found the claim unproven, not false. Later research, notably Bryce's 1997 study, made the case against Cook much fuller.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "On December 21, 1909, a commission at the University of Copenhagen, after having examined evidence submitted by Cook, ruled that his records did not contain proof",
+       "url": "https://everything.explained.today/Frederick_Cook"
+      },
+      {
+       "confirmed": false,
+       "quote": "Eight years of concentrated research in the primary materials of the dispute culminated in the publication of his massive study in 1997",
+       "url": "http://humbug.polarhist.com/news/?page_id=2"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P172893",
+   "prompt_version": "years-d4911311",
+   "usd": 0.0733
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": -200,
+     "earliest": -220,
+     "evidence": "hint",
+     "latest": 340,
+     "note": "Attribution to Apollonius's lost Plane Loci is uncertain; the earliest surviving statement is in Pappus's Collection, about 340 AD.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "It may have been in Apollonius of Perga's lost treatise Plane Loci (c. 200 BC), and was included in Robert Simson's 1749 reconstruction of that work.",
+       "url": "https://en.wikipedia.org/wiki/Apollonius's_theorem"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": -200,
+     "earliest": -200,
+     "evidence": "hint",
+     "latest": 340,
+     "note": "Apollonius's Plane Loci is lost, so his priority is inferred; the earliest surviving statement is Pappus's Collection, c. 340 AD.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "It may have been in Apollonius of Perga's lost treatise Plane Loci (c. 200 BC), and was included in Robert Simson's 1749 reconstruction of that work.",
+       "url": "https://en.wikipedia.org/wiki/Apollonius's_theorem"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24468",
+   "prompt_version": "years-d4911311",
+   "usd": 0.050419
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1725,
+     "earliest": 1623,
+     "evidence": "memory",
+     "latest": 1790,
+     "note": "No single proof: omitted from the 1623 Folio, rejected by Pope's 1725 edition, assessed further by Malone around 1780.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1725,
+     "earliest": 1725,
+     "evidence": "memory",
+     "latest": 1780,
+     "note": "Pope's 1725 rejection was a judgement of taste, not proof. Malone's 1780 Supplement also judged it spurious. Scholarly consensus formed gradually.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "removed from the *Works* altogether by Alexander Pope in 1725, only to return in the\n\n1728 octavo reissue of Pope’s *Shakespear*.",
+       "url": "https://researchspace.auckland.ac.nz/bitstreams/37e738b7-acb4-409b-b5d4-68e7453f6447/download"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P174122",
+   "prompt_version": "years-d4911311",
+   "usd": 0.07383899999999999
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1948,
+     "earliest": 1946,
+     "evidence": "hint",
+     "latest": 1950,
+     "note": "Text gives only the late 1940s; 1948 rests on memory of Hirsch's Comptes Rendus note on fibre structures.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "It is named after Jean Leray and Guy Hirsch, who independently proved it in the late 1940s.",
+       "url": "https://en.wikipedia.org/wiki/Leray%E2%80%93Hirsch_theorem"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1948,
+     "earliest": 1946,
+     "evidence": "memory",
+     "latest": 1950,
+     "note": "Hirsch's 1948 Comptes Rendus note taken as first; not opened. Wikipedia says only late 1940s; Leray's related work spans several years.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Leray retrouve les résultats de G. Hirsch [1948]",
+       "url": "https://www.scribd.com/document/780583769/Hist-Faisceaux"
+      },
+      {
+       "confirmed": false,
+       "quote": "G. HIRSCH, Un isomorphisme attaché aux structures fibrées {C. R. Acad. Se., t. 227, 1948",
+       "url": "https://www.numdam.org/article/BSMF_1950__78__65_0.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23595",
+   "prompt_version": "years-d4911311",
+   "usd": 0.073416
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "paper_date",
+     "best": 1983,
+     "earliest": 1983,
+     "evidence": "paper_date",
+     "latest": 1983,
+     "note": "Attribution to Beck and Szemerédi–Trotter (both 1983) rests partly on memory; the supplied text only lists the references.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "[Be83] Beck, József, *On the lattice property of the plane and some problems of Dirac,\n  Motzkin and Erdős in combinatorial geometry*. Combinatorica (1983), 281-297.",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/211.lean"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1983,
+     "earliest": 1983,
+     "evidence": "stated",
+     "latest": 1983,
+     "note": "The first quote names the closely related Weak Dirac Conjecture; Beck's paper gives the kn bound. I found no earlier announcement, though I did not search specifically for preprints.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In 1983, the Weak Dirac Conjecture was proved indepedently by Beck and Szemerédi and Trotter",
+       "url": "https://arxiv.org/html/1207.3594"
+      },
+      {
+       "confirmed": false,
+       "quote": "Published: September 1983  - Volume 3, pages 281–297 (1983)",
+       "url": "https://link.springer.com/article/10.1007/BF02579184"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P211",
+   "prompt_version": "years-d4911311",
+   "usd": 0.08394599999999999
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1873,
+     "earliest": 1873,
+     "evidence": "memory",
+     "latest": 1879,
+     "note": "From memory: Castigliano's 1873 Turin thesis, expanded in 1875 and his 1879 book; Menabrea and Cotterill had earlier related results.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1873,
+     "earliest": 1873,
+     "evidence": "two_sources",
+     "latest": 1875,
+     "note": "Turin 1873 thesis; fuller journal treatment appeared 1875. Theorem numbering varies between authors, and earlier energy work (Menabrea, Cotterill) partly anticipated it.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "1873: Carlo Alberto Castigliano presented his dissertation \"Intorno ai sistemi elastici\", which contains his theorem for",
+       "url": "https://en.wikipedia.org/?title=Structural_engineering"
+      },
+      {
+       "confirmed": true,
+       "quote": "Castigliano’s principal works are his diss., *Intorno ai sistemi elastici* (Turin, 1873)",
+       "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/castigliano-carlo-alberto"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P54188",
+   "prompt_version": "years-d4911311",
+   "usd": 0.080427
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 2001,
+     "evidence": "memory",
+     "latest": 2014,
+     "note": "Assumes AProVE's equational termination proofs around 2004 settled all 35; some may come from earlier papers or later competition runs.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "memory",
+     "best": 2004,
+     "earliest": 2001,
+     "evidence": "memory",
+     "latest": 2008,
+     "note": "No text seen dates the answer for all 35 systems. The year rests on the collection's 2004 label and AProVE's AC termination proofs then.",
+     "quotes": [],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P180306",
+   "prompt_version": "years-d4911311",
+   "usd": 0.109408
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1996,
+     "earliest": 1996,
+     "evidence": "memory",
+     "latest": 2025,
+     "note": "Recalled: answer follows from Granville–Ramaré (1996) work, apparently noted explicitly only around 2025; the supplied text gives no details.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 1996,
+     "earliest": 1996,
+     "evidence": "memory",
+     "latest": 1996,
+     "note": "Granville–Ramaré, Mathematika 43 (June 1996), Theorems 1 and 5. The Cambridge passage shows the paper's venue; its abstract concerns the related central-binomial conjecture.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Record the affirmative answer and solved status from Granville–Ramaré [GrRa96], as reported by Aggarwal and Cambie.",
+       "url": "https://github.com/google-deepmind/formal-conjectures/pull/6892"
+      },
+      {
+       "confirmed": false,
+       "quote": "Mathematika: Volume 43 - Issue 1 One well-known conjecture, due to **Erdős**, is that is not **squarefree** once n > 4.",
+       "url": "https://www.cambridge.org/core/journals/mathematika/issue/4E3AD5FFE1424A3A4B72441930D253F8"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P378",
+   "prompt_version": "years-d4911311",
+   "usd": 0.072628
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1575,
+     "earliest": 1565,
+     "evidence": "memory",
+     "latest": 1971,
+     "note": "Renaissance humanists made the identification, exact first year uncertain; nineteenth-century scholarship and K. F. C. Rose (1971) strengthened the Neronian dating. Never conclusively proven.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1575,
+     "earliest": 1565,
+     "evidence": "memory",
+     "latest": 1971,
+     "note": "1575 is inferred from the Scaliger remark and memory of the 1575 edition. The link remains unproven; Rose's 1971 study is the fullest modern case.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "More than 440 years have now passed since Joseph Justus Scaliger first ascribed",
+       "url": "https://discovery.ucl.ac.uk/id/eprint/10038661/1/Schwazer_Thesis%20final%20Schwazer%20revised%20blank.pdf"
+      },
+      {
+       "confirmed": false,
+       "quote": "many scholars from the sixteenth century onwards",
+       "url": "https://content.e-bookshelf.de/media/reading/L-598813-6e2536cecf.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P174124",
+   "prompt_version": "years-d4911311",
+   "usd": 0.172307
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1954,
+     "earliest": 1954,
+     "evidence": "memory",
+     "latest": 1954,
+     "note": "Kodaira's 1954 PNAS announcement and Annals of Mathematics paper on Kähler varieties of restricted type; the supplied texts give no year for it.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1954,
+     "earliest": 1954,
+     "evidence": "stated",
+     "latest": 1954,
+     "note": "",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "The embedding theorem was proved by Kunihiko Kodaira in 1954 and appeared in his article \"On Kähler varieties of restricted type",
+       "url": "http://mcs.unife.it/alex.massarenti/files/Kodaira.pdf"
+      },
+      {
+       "confirmed": true,
+       "quote": "iff it admits a Kähler form representing an integral cohomology class (Kodaira 1954).",
+       "url": "https://mathworld.wolfram.com/KodairaEmbeddingTheorem.html"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24450",
+   "prompt_version": "years-d4911311",
+   "usd": 0.045183
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "memory",
+     "latest": 2015,
+     "note": "EPA's Safer Chemical Ingredients List appeared in 2012 and changes over time; unsure when oxidants were first listed.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 2012,
+     "earliest": 2012,
+     "evidence": "memory",
+     "latest": 2015,
+     "note": "No text seen dates the first oxidant listing. 2012 is recalled as the ingredient list's launch; the 2015 presentation only shows oxidant criteria existed by then.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Safer Choice Program (Formerly Design for the Environment) April 2015",
+       "url": "https://www.ams.usda.gov/sites/default/files/media/epa.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P183554",
+   "prompt_version": "years-d4911311",
+   "usd": 0.07742800000000001
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1953,
+     "earliest": 1936,
+     "evidence": "memory",
+     "latest": 1998,
+     "note": "A humorous label for corollaries of undecidability: Turing 1936, Rice 1953; the compiler version and name were popularised by Appel around 1998.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1998,
+     "earliest": 1953,
+     "evidence": "hint",
+     "latest": 1998,
+     "note": "1998 dates Appel's named theorem; the underlying undecidability follows from Turing (1936) and Rice (1953). No text seen states a first-proof year.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "in a “full-employment theorem” (Appel and Ginsburg, 1998) for Alice",
+       "url": "https://arxiv.org/pdf/2505.03818"
+      },
+      {
+       "confirmed": true,
+       "quote": "Modern Compiler Implementation in ML\", Andrew W. Appel, Cambridge University Press, 1998",
+       "url": "https://en-academic.com/dic.nsf/enwiki/2852302"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24323",
+   "prompt_version": "years-d4911311",
+   "usd": 0.07597899999999999
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 2023,
+     "earliest": 2019,
+     "evidence": "memory",
+     "latest": 2025,
+     "note": "Unsure which later work settled the Kodess–Lazebnik monomial digraph isomorphism conjecture; the year is a weak recollection, not confirmed by any text.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 2025,
+     "earliest": 2018,
+     "evidence": "hint",
+     "latest": 2026,
+     "note": "No resolving work found. The March 2025 survey calls the conjecture open, suggesting any settlement came later; 2025 is a guess.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Though the sufficiency of the condition in the following conjecture is easy to verify, see [65], its necessity is still to be established.",
+       "url": "https://arxiv.org/html/2503.07915v1"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P26393",
+   "prompt_version": "years-d4911311",
+   "usd": 0.076069
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1694,
+     "earliest": 1689,
+     "evidence": "hint",
+     "latest": 1740,
+     "note": "No single decisive refutation; Menestrier's critique (possibly first printed 1689, from memory) preceded Feijóo's hits-and-misses argument of 1724–1739.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "In 1694, Claude-François Menestrier argued the additional interpretive statements were not written by Ciacconius, as the prophecy was not mentioned in any of Ciacconius' works",
+       "url": "https://en.wikipedia.org/wiki/Prophecy_of_the_Popes"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1689,
+     "earliest": 1689,
+     "evidence": "stated",
+     "latest": 1694,
+     "note": "Menestrier's 1689 refutation is taken as the first full one; some pages cite 1694, and earlier doubters may exist.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Claude-François Menestrier in his Refutation of the Prophecies Falsely Attributed to Saint Malachy, published in 1689",
+       "url": "https://catholichristian.com/topics/prophecy-of-the-popes"
+      },
+      {
+       "confirmed": false,
+       "quote": "Menestrier's very detailed his- torical and philological refutation of the prophecies, first developed in two pamphlets in 1689.",
+       "url": "https://www.academia.edu/2011819/The_revelatory_function_of_the_image_text_the_prophecies_of_S_Malachy_during_and_after_the_papacy_of_Alexander_VII"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P154241",
+   "prompt_version": "years-d4911311",
+   "usd": 0.07756
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "paper_date",
+     "best": 2026,
+     "earliest": 2026,
+     "evidence": "paper_date",
+     "latest": 2026,
+     "note": "The year is the preprint date; the title indicates counterexamples at every base size. Earlier disproofs are not ruled out.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "Posted: 2026-09-01",
+       "url": "https://arxiv.org/abs/2609.01367"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 2026,
+     "earliest": 2026,
+     "evidence": "hint",
+     "latest": 2026,
+     "note": "Assumes the problem is the common neighbour conjectures, disproved by this paper; its closing conjecture on almost simple and diagonal types is separate.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Common neighbour conjectures for Saxl graphs fail at every base size 1 Sep 2026",
+       "url": "https://profiles.warwick.ac.uk/u1874681-adam-thomas/publications"
+      },
+      {
+       "confirmed": true,
+       "quote": "Burness and Giudici conjectured that any two vertices of the Saxl graph of a primitive group of base size two have a common neighbour",
+       "url": "https://arxiv.org/abs/2609.01367"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P28864",
+   "prompt_version": "years-d4911311",
+   "usd": 0.07199
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1897,
+     "earliest": 1883,
+     "evidence": "memory",
+     "latest": 1897,
+     "note": "Cantor's 1897 Beiträge, part II, gives the full proof for countable ordinals; his 1883 Grundlagen had partial forms.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 1897,
+     "earliest": 1883,
+     "evidence": "memory",
+     "latest": 1897,
+     "note": "Cantor's 1883 Grundlagen introduced these ordinals and may already contain the form (from memory); the full proof for countable ordinals is 1897, Hessenberg later for all.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "second ordinal class by G. Cantor, *Beitrdge zur Begründung der transfiniten* *Mengenlehre,* Mathematische Annalen, vol. 49 (1897), p. 237, and for all ordinals by G. Hessenberg",
+       "url": "https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society/volume-47/issue-2/Some-new-properties-of-transfinite-ordinals/bams/1183503465.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P147616",
+   "prompt_version": "years-d4911311",
+   "usd": 0.070518
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1957,
+     "earliest": 1957,
+     "evidence": "memory",
+     "latest": 1957,
+     "note": "Newlander and Nirenberg's Annals of Mathematics paper, 1957; the supplied texts give no year. Real-analytic case was known earlier.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "stated",
+     "best": 1957,
+     "earliest": 1957,
+     "evidence": "stated",
+     "latest": 1957,
+     "note": "The real-analytic case was settled earlier (Ehresmann, Eckmann–Frölicher, about 1950–1953); the full smooth theorem is Newlander–Nirenberg, Annals of Mathematics, 1957.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The extension to smooth almost complex structures, the celebrated Newlander-Nirenberg theorem, , was proved only in 1957.",
+       "url": "https://arxiv.org/html/1708.01068v1"
+      },
+      {
+       "confirmed": true,
+       "quote": "(In the smooth case, the sufficiency was proved much later, in 1957, by Louis Nirenberg and A. Newlander.)",
+       "url": "https://arxiv.org/html/1102.1410"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23721",
+   "prompt_version": "years-d4911311",
+   "usd": 0.087657
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1865,
+     "earliest": 1865,
+     "evidence": "memory",
+     "latest": 1866,
+     "note": "Riemann's \"Über das Verschwinden der Theta-Functionen\", Crelle vol. 65, is cited as 1865 or 1866. Kempf's 1973 work is a later generalisation.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 1866,
+     "earliest": 1865,
+     "evidence": "memory",
+     "latest": 1866,
+     "note": "Crelle 65 is dated 1866, though the paper may have circulated in 1865. The 1857 memoir on Abelian functions held only partial results.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "He completed the proof in his memoir Über das Verschwinden der ϑ-Functionen (On the vanishing of vartheta functions), published 1866.",
+       "url": "https://arxiv.org/html/1709.00264"
+      },
+      {
+       "confirmed": false,
+       "quote": "Göttingen, in October 1865.  In this paper Riemann resolves the exceptional case in his theta-vanishing theorem from the 1857 \"Theorie der Abel'schen Functionen\".",
+       "url": "https://readthemasters.org/works/riemann-1866-verschwinden-theta-functionen/"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P23767",
+   "prompt_version": "years-d4911311",
+   "usd": 0.059542
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "hint",
+     "best": 1903,
+     "earliest": 1903,
+     "evidence": "hint",
+     "latest": 1942,
+     "note": "1903 is the flight itself; rival claims were disputed later, and the Smithsonian only conceded the Wrights' priority in 1942.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The Wright Brothers were the first to achieve sustained, controlled, powered heavier-than-air manned flight in 1903, the longest of four covering 852 feet (260 m).",
+       "url": "https://en.wikipedia.org/wiki/Claims_to_the_first_airplane_flight"
+      }
+     ],
+     "stage": "years"
+    },
+    {
+     "basis": "hint",
+     "best": 1903,
+     "earliest": 1903,
+     "evidence": "hint",
+     "latest": 1942,
+     "note": "Flight and first news date to 1903, with the Wrights' own account in January 1904. Rival claims persisted; the Smithsonian conceded only in 1942.",
+     "quotes": [
+      {
+       "confirmed": true,
+       "quote": "The Wright Brothers were the first to achieve sustained, controlled, powered heavier-than-air manned flight in 1903",
+       "url": "https://en.wikipedia.org/wiki/Claims_to_the_first_airplane_flight"
+      },
+      {
+       "confirmed": true,
+       "quote": "The brothers’ own two-page statement to the Associated Press on January 5, 1904, was more modest.",
+       "url": "https://www.nybooks.com/articles/2003/11/06/tumult-in-the-clouds/"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P172917",
+   "prompt_version": "years-d4911311",
+   "usd": 0.08593
+  },
+  {
+   "blind": false,
+   "failed": "",
+   "guesses": [
+    {
+     "basis": "memory",
+     "best": 1965,
+     "earliest": 1964,
+     "evidence": "memory",
+     "latest": 1965,
+     "note": "Hartmanis and Stearns: journal paper 1965; their 1964 conference paper may already have contained the speedup. Supplied texts give no date.",
+     "quotes": [],
+     "stage": "years"
+    },
+    {
+     "basis": "paper_date",
+     "best": 1965,
+     "earliest": 1964,
+     "evidence": "memory",
+     "latest": 1965,
+     "note": "Hartmanis–Stearns journal paper, received 1963. Their November 1964 conference paper may already contain the theorem; I did not see its text.",
+     "quotes": [
+      {
+       "confirmed": false,
+       "quote": "Source: Transactions of the American Mathematical Society, Vol. 117 (May, 1965)",
+       "url": "https://www3.risc.jku.at/people/schreine/courses/compcomp/HartmanisStearns1965.pdf"
+      }
+     ],
+     "stage": "years-search"
+    }
+   ],
+   "problem_id": "P24376",
+   "prompt_version": "years-d4911311",
+   "usd": 0.08893700000000002
+  }
+ ]
+}
