@@ -1008,17 +1008,17 @@
      "basis": "stated",
      "best": 1963,
      "earliest": 1962,
-     "evidence": "memory",
+     "evidence": "two_sources",
      "latest": 1963,
      "note": "Full proof published 1963. nLab dates it 1962, citing a PNAS note; from memory, the result was known by 1962.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "This was conjectured by Burnside in 1911 and proved by Feit and Thomp-son in 1963",
        "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "The question was settled by Walter Feit and John Griggs Thompson in their $1963$ paper in Pacific Journal of Mathematics.",
        "url": "https://proofwiki.org/wiki/Feit-Thompson_Theorem"
       }
@@ -1048,7 +1048,7 @@
      "basis": "hint",
      "best": 1970,
      "earliest": 1967,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 1971,
      "note": "Quillen's 1968 sketch was conditional. Sullivan reportedly had a proof in 1967, but Friedlander's completion and Quillen's full proof date to 1970 (printed 1971).",
      "quotes": [
@@ -1058,7 +1058,7 @@
        "url": "http://math.uchicago.edu/~may/REU2022/REUPapers/Niemiro.pdf"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Sullivan's proof of Adam's conjecture, which he obtained in 1967, is based on the construction of a functor from abstract algebraic varieties into",
        "url": "https://arxiv.org/pdf/2204.11496"
       }
@@ -1088,17 +1088,17 @@
      "basis": "stated",
      "best": 1983,
      "earliest": 1983,
-     "evidence": "memory",
+     "evidence": "two_sources",
      "latest": 1983,
      "note": "Raynaud proved the curve case in 1983 (Invent. Math.); the higher-dimensional subvariety generalisation followed soon afterwards.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "The so-called Manin-Mumford conjecture was raised independently by Manin and Mumford and first proved by Raynaud [R] in 1983",
        "url": "https://people.maths.ox.ac.uk/pila/PilaZannier.pdf"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "The first full proof of this conjecture was given in 1983 by Raynaud",
        "url": "https://people.math.ethz.ch/~pinkri/ftp/previous%20files/HOC-20040812.pdf"
       }
@@ -1174,7 +1174,7 @@
      "basis": "stated",
      "best": 1982,
      "earliest": 1982,
-     "evidence": "stated",
+     "evidence": "two_sources",
      "latest": 1984,
      "note": "Carlsson's preprint dates from 1982; the Annals publication was 1984, the year some references give for the proof.",
      "quotes": [
@@ -1184,7 +1184,7 @@
        "url": "https://en.wikipedia.org/wiki/Gunnar_Carlsson"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "stable homotopy and Segal’s Burnside ring conjecture, preprint, University of California at San Diego, 1982",
        "url": "https://math.mit.edu/~hrm/papers/adams-gunawardena-miller-segal-conjecture.pdf"
       }
@@ -1289,7 +1289,7 @@
      "basis": "stated",
      "best": 1989,
      "earliest": 1988,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 2011,
      "note": "Number fields: Kottwitz 1988, unconditional with Chernousov's 1989 E8 result. Function fields were announced by Gaitsgory–Lurie only in 2011.",
      "quotes": [
@@ -1299,7 +1299,7 @@
        "url": "https://en.wikipedia.org/wiki/Weil's_conjecture_on_Tamagawa_numbers"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Using Arthur’s trace formula, Kottwitz [1988] proved Weil’s conjecture over",
        "url": "https://msp.org/pjm/2025/338-1/pjm-v338-n1-p06-s.pdf"
       }
@@ -1329,7 +1329,7 @@
      "basis": "stated",
      "best": 1984,
      "earliest": 1984,
-     "evidence": "stated",
+     "evidence": "two_sources",
      "latest": 1985,
      "note": "Proof verified in Leningrad and issued as a preprint in 1984; journal version in Acta Mathematica appeared 1985.",
      "quotes": [
@@ -1339,7 +1339,7 @@
        "url": "https://en.wikipedia.org/wiki/Louis_de_Branges_de_Bourcia"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "The biggest mathematical news of 1984 was the proof of the 68-year-old Bieberbach conjecture.",
        "url": "https://sites.math.rutgers.edu/~zeilberg/purdue22/Zorn.pdf"
       }
@@ -1369,7 +1369,7 @@
      "basis": "stated",
      "best": 1976,
      "earliest": 1976,
-     "evidence": "memory",
+     "evidence": "stated",
      "latest": 1976,
      "note": "",
      "quotes": [
@@ -1379,7 +1379,7 @@
        "url": "https://link.springer.com/chapter/10.1007/978-3-540-34575-6_1"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Serre's Conjecture stood open for over twenty years, and was finally proved in 1976, completely independently and almost simultaneously, by D. Quillen [Qu] and A. Suslin [Su].",
        "url": "https://arxiv.org/pdf/math/0002217"
       }
@@ -1409,7 +1409,7 @@
      "basis": "paper_date",
      "best": 2002,
      "earliest": 2002,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 2003,
      "note": "The Doklady announcement is from 2002; full proofs appeared in 2003 (PNAS) and 2004 (JAMS), so some references give 2004.",
      "quotes": [
@@ -1444,7 +1444,7 @@
      "basis": "paper_date",
      "best": 1983,
      "earliest": 1983,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 1984,
      "note": "Assumes Miller's theorem on maps from classifying spaces (announced 1983, Annals 1984); the question gives no statement, and other Sullivan conjectures exist.",
      "quotes": [
@@ -1479,12 +1479,12 @@
      "basis": "paper_date",
      "best": 2003,
      "earliest": 2003,
-     "evidence": "memory",
+     "evidence": "paper_date",
      "latest": 2004,
      "note": "Marcus–Tardos preprint is dated November 2003; journal publication was 2004, which many later texts give as the proof year.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Excluded permutation matrices and the  Stanley–Wilf conjecture  Adam Marcus^*∗* G´abor Tardos^*†*  November 2003",
        "url": "https://web.math.princeton.edu/~amarcus/papers/permmat/MarcusTardos_permmat.pdf"
       },
@@ -1519,7 +1519,7 @@
      "basis": "stated",
      "best": 2007,
      "earliest": 2007,
-     "evidence": "memory",
+     "evidence": "stated",
      "latest": 2007,
      "note": "Trahtman's arXiv preprint 0709.0099 appeared in September 2007; journal publication came in 2009.",
      "quotes": [
@@ -1529,7 +1529,7 @@
        "url": "https://www.researchgate.net/publication/1762807_The_road_coloring_problem"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "In 2007, Trahtman [24] has positively solved it.",
        "url": "https://arxiv.org/pdf/1111.5467"
       }
@@ -1569,7 +1569,7 @@
        "url": "https://en.wikipedia.org/wiki/Density_theorem_for_Kleinian_groups"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "arXiv:math/0504546",
        "url": "https://arxiv.org/pdf/math/0504546"
       }
@@ -1599,7 +1599,7 @@
      "basis": "stated",
      "best": 2012,
      "earliest": 2012,
-     "evidence": "stated",
+     "evidence": "two_sources",
      "latest": 2012,
      "note": "Wise's work from 2009 covered Haken cases, including cusped ones as I recall; Agol's 2012 announcement completed the closed case.",
      "quotes": [
@@ -1609,7 +1609,7 @@
        "url": "https://ncatlab.org/nlab/show/virtually+fibered+conjecture"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "arXiv:1204.2810v1 [math.GT] 12 Apr 2012 THE VIRTUAL HAKEN CONJECTURE IAN AGOL",
        "url": "https://arxiv.org/pdf/1204.2810"
       }
@@ -1645,12 +1645,12 @@
      "basis": "stated",
      "best": 1900,
      "earliest": 1900,
-     "evidence": "stated",
+     "evidence": "two_sources",
      "latest": 1902,
      "note": "Some texts cite Dehn's fuller Annalen paper (1901/1902). Birkenmajer's 1880s solution was unpublished, and Bricard's 1896 argument was incomplete.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Max Dehn (1900) solved Hilbert’s third problem shortly after the congress.",
        "url": "https://ems.press/content/serial-article-files/45281"
       },
@@ -1685,12 +1685,12 @@
      "basis": "paper_date",
      "best": 2005,
      "earliest": 2005,
-     "evidence": "memory",
+     "evidence": "paper_date",
      "latest": 2005,
      "note": "Avila–Jitomirskaya preprint; journal version appeared later (Annals). Earlier work covered only some frequencies and couplings.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "[Submitted on 17 Mar 2005]  # Title:The Ten Martini Problem Authors:Artur Avila, Svetlana Jitomirskaya",
        "url": "https://arxiv.org/abs/math/0503363"
       }
@@ -1720,17 +1720,17 @@
      "basis": "stated",
      "best": 2012,
      "earliest": 2012,
-     "evidence": "memory",
+     "evidence": "two_sources",
      "latest": 2012,
      "note": "Agol's Corollary 9.4 answers Question 15 affirmatively, building on Wise's work; announced and posted in 2012.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "arXiv:1204.2810v1 [math.GT] 12 Apr 2012 THE VIRTUAL HAKEN CONJECTURE IAN AGOL",
        "url": "https://arxiv.org/pdf/1204.2810"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "This note is a brief summary of my talk that I gave at RIMS Seminar “Representation spaces, twisted topological invariants and geometric structures of 3-manifolds” on May 30, 2012.",
        "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1836-18.pdf"
       }
@@ -1760,12 +1760,12 @@
      "basis": "paper_date",
      "best": 2006,
      "earliest": 2005,
-     "evidence": "memory",
+     "evidence": "paper_date",
      "latest": 2009,
      "note": "Mj's proof spans a 2005 preprint and the 2006 arXiv:math/0607509, revised considerably before its 2014 Annals publication.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Mahan Mj. Cannon-Thurston Maps for Surface Groups II: Split Geom-etry and the Minsky Model. preprint, arXiv:math.GT/0607509, 2006.",
        "url": "https://arxiv.org/pdf/math/0512539"
       }
@@ -1800,7 +1800,7 @@
      "note": "Wikipedia gives 1986–1993 (Bonahon, Canary), but those cover special cases and an equivalence; all finitely generated groups needed the 2004 tameness theorem.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "In 2004, Ian Agol and the team of Danny Calegari and David Gabai",
        "url": "https://websites.umich.edu/~canary//tamenessrevise.pdf"
       },
@@ -1835,7 +1835,7 @@
      "basis": "stated",
      "best": 1989,
      "earliest": 1989,
-     "evidence": "memory",
+     "evidence": "stated",
      "latest": 1989,
      "note": "Depends on reading as Fuchsian systems (Bolibrukh's negative answer). Plemelj's 1908 positive result covers the weaker regular-singular reading.",
      "quotes": [
@@ -1845,7 +1845,7 @@
        "url": "https://link.springer.com/book/10.1007/978-3-322-92909-9"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "But the most dramatic events occured in 1989 when Russian mathematician Andrei Bolibruch (1950-2003) constructed a conterexample to",
        "url": "https://preprints.ihes.fr/storage/History_.pdf"
       }
@@ -1875,12 +1875,12 @@
      "basis": "stated",
      "best": 1998,
      "earliest": 1998,
-     "evidence": "stated",
+     "evidence": "two_sources",
      "latest": 1999,
      "note": "Tucker's 1998 thesis came first, though revised into 1999; the journal announcement is 1999 and the full article 2002.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "But the fact is that Warwick Tucker had already  1998 solved problem 14 (Lorenz attractor) [5] by using a computer-assisted proof.",
        "url": "https://uu.diva-portal.org/smash/get/diva2:483681/FULLTEXT02.pdf"
       },
@@ -1950,7 +1950,7 @@
      "basis": "hint",
      "best": 1904,
      "earliest": 1903,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 1915,
      "note": "Decipherment was gradual and many characters remain unread: Liu E 1903, Sun Yirang 1904, then Luo Zhenyu's fuller readings around 1910–1915.",
      "quotes": [
@@ -1960,7 +1960,7 @@
        "url": "http://english.cssn.cn/skw_culture/202105/t20210528_5653796.shtml"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "in 1903, and correctly identified thirty-four characters.",
        "url": "https://en.wikipedia.org/wiki/Oracle_bone_script"
       }
@@ -1990,7 +1990,7 @@
      "basis": "stated",
      "best": 1915,
      "earliest": 1915,
-     "evidence": "stated",
+     "evidence": "two_sources",
      "latest": 1917,
      "note": "Hrozný announced it in 1915; the full book followed in 1917. The script's sign values were already largely readable; the language was what he deciphered.",
      "quotes": [
@@ -2000,7 +2000,7 @@
        "url": "https://www.newworldencyclopedia.org/entry/hittites"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "By deciphering cuneiform Hittite in 1915, Hrozný joined the firmament of the great",
        "url": "https://ukar.ff.cuni.cz/wp-content/uploads/sites/128/2015/11/Hrozny2015-Abstracts-29.10.2015.pdf"
       }
@@ -2172,7 +2172,7 @@
      "note": "Griffith's 1909 Areika chapter made the first breakthrough; his 1911 publications completed it. Only the script was deciphered; the language remains poorly understood.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "It was deciphered in 1911 by the British Egyptologist Francis Llewellyn Griffith (Griffith 1911a; Breyer 2014: 221-236).",
        "url": "https://escholarship.org/content/qt2ts0n9p0/qt2ts0n9p0_noSplash_34d5fde86a85419f9de872d36c42bc5f.pdf?t=rdvbue"
       },
@@ -2253,17 +2253,17 @@
      "basis": "stated",
      "best": 2017,
      "earliest": 2005,
-     "evidence": "memory",
+     "evidence": "stated",
      "latest": 2017,
      "note": "2005 afterglows already favoured compact-object mergers; GW170817 in 2017 gave direct confirmation. Some short bursts have other origins, such as magnetar flares.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "The origin of short gamma-ray bursts in kilonovae was finally conclusively established in 2017, when short GRB 170817A co-occurred with the detection of gravitational wave GW170817",
        "url": "https://en.wikipedia.org/wiki/Gamma-ray_burst"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "In summer 2005 Swift and HETE-2, precisely located three short bursts for which afterglow observations were obtained leading to a breakthrough in our understanding of short bursts",
        "url": "https://arxiv.org/pdf/1208.6522"
       }
@@ -2293,7 +2293,7 @@
      "basis": "stated",
      "best": 2015,
      "earliest": 2015,
-     "evidence": "memory",
+     "evidence": "stated",
      "latest": 2017,
      "note": "Khaire and Srianand answered in 2015; later Lyman-alpha forest work, around 2017, also declared the crisis resolved.",
      "quotes": [
@@ -2303,7 +2303,7 @@
        "url": "https://www.wikiwand.com/en/List_of_unsolved_problems_in_physics"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "arXiv:1503.07168v2 [astro-ph.CO] 20 Apr 2015",
        "url": "https://arxiv.org/pdf/1503.07168"
       }
@@ -2523,7 +2523,7 @@
      "basis": "stated",
      "best": 2026,
      "earliest": 2026,
-     "evidence": "hint",
+     "evidence": "stated",
      "latest": 2026,
      "note": "Both 2026 routes agree on the year. Reed–Stein covers only large n; the uniform bound follows from the full Erdős–Sós proof. The first quote's year is in the arXiv number.",
      "quotes": [
@@ -2533,7 +2533,7 @@
        "url": "https://arxiv.org/html/2609.05417"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "A short counting proof was discovered by GPT-6 Astra in 2026.",
        "url": "https://arxiv.org/pdf/2609.32011"
       }
@@ -2614,7 +2614,7 @@
      "note": "Dated to the 1962 mimeographed SGA 2 seminar; the book appeared in 1968. I did not confirm that the mimeographed version already contained Exposé XIII, Theorem 2.1.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "deuxième Séminaire de Géométrie Algébrique de l'Institut des Hautes Études Scientifiques tenu en 1962 (miméographié).",
        "url": "https://arxiv.org/pdf/math/0511279"
       },
@@ -2659,7 +2659,7 @@
        "url": "https://arxiv.org/pdf/1811.10344"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "[19] L. Kaloujnine, Sur quelques propri´et´es des groupes d’automorphismes d’un  groupe abstrait.",
        "url": "https://arxiv.org/pdf/1811.10344"
       }
@@ -2689,7 +2689,7 @@
      "basis": "hint",
      "best": 1951,
      "earliest": 1951,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 2000,
      "note": "Year is from memory of Dürr's 1951/52 Bach-Jahrbuch authenticity study; no page dates the Altnickol attribution, which remains tentative.",
      "quotes": [
@@ -2730,12 +2730,12 @@
      "basis": "hint",
      "best": 1909,
      "earliest": 1909,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 1997,
      "note": "The 1909 ruling found the claim unproven, not false. Later research, notably Bryce's 1997 study, made the case against Cook much fuller.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "On December 21, 1909, a commission at the University of Copenhagen, after having examined evidence submitted by Cook, ruled that his records did not contain proof",
        "url": "https://everything.explained.today/Frederick_Cook"
       },
@@ -2811,7 +2811,7 @@
      "basis": "hint",
      "best": 1725,
      "earliest": 1725,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 1780,
      "note": "Pope's 1725 rejection was a judgement of taste, not proof. Malone's 1780 Supplement also judged it spurious. Scholarly consensus formed gradually.",
      "quotes": [
@@ -2852,7 +2852,7 @@
      "basis": "hint",
      "best": 1948,
      "earliest": 1946,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 1950,
      "note": "Hirsch's 1948 Comptes Rendus note taken as first; not opened. Wikipedia says only late 1940s; Leray's related work spans several years.",
      "quotes": [
@@ -2862,7 +2862,7 @@
        "url": "https://www.scribd.com/document/780583769/Hist-Faisceaux"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "G. HIRSCH, Un isomorphisme attaché aux structures fibrées {C. R. Acad. Se., t. 227, 1948",
        "url": "https://www.numdam.org/article/BSMF_1950__78__65_0.pdf"
       }
@@ -3007,7 +3007,7 @@
      "basis": "paper_date",
      "best": 1996,
      "earliest": 1996,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 1996,
      "note": "Granville–Ramaré, Mathematika 43 (June 1996), Theorems 1 and 5. The Cambridge passage shows the paper's venue; its abstract concerns the related central-binomial conjecture.",
      "quotes": [
@@ -3047,17 +3047,17 @@
      "basis": "hint",
      "best": 1575,
      "earliest": 1565,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 1971,
      "note": "1575 is inferred from the Scaliger remark and memory of the 1575 edition. The link remains unproven; Rose's 1971 study is the fullest modern case.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "More than 440 years have now passed since Joseph Justus Scaliger first ascribed",
        "url": "https://discovery.ucl.ac.uk/id/eprint/10038661/1/Schwazer_Thesis%20final%20Schwazer%20revised%20blank.pdf"
       },
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "many scholars from the sixteenth century onwards",
        "url": "https://content.e-bookshelf.de/media/reading/L-598813-6e2536cecf.pdf"
       }
@@ -3127,12 +3127,12 @@
      "basis": "hint",
      "best": 2012,
      "earliest": 2012,
-     "evidence": "memory",
+     "evidence": "hint",
      "latest": 2015,
      "note": "No text seen dates the first oxidant listing. 2012 is recalled as the ingredient list's launch; the 2015 presentation only shows oxidant criteria existed by then.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Safer Choice Program (Formerly Design for the Environment) April 2015",
        "url": "https://www.ams.usda.gov/sites/default/files/media/epa.pdf"
       }
@@ -3167,7 +3167,7 @@
      "note": "1998 dates Appel's named theorem; the underlying undecidability follows from Turing (1936) and Rice (1953). No text seen states a first-proof year.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "in a “full-employment theorem” (Appel and Ginsburg, 1998) for Alice",
        "url": "https://arxiv.org/pdf/2505.03818"
       },
@@ -3329,7 +3329,7 @@
      "basis": "paper_date",
      "best": 1897,
      "earliest": 1883,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 1897,
      "note": "Cantor's 1883 Grundlagen introduced these ordinals and may already contain the form (from memory); the full proof for countable ordinals is 1897, Hessenberg later for all.",
      "quotes": [
@@ -3404,7 +3404,7 @@
      "basis": "paper_date",
      "best": 1866,
      "earliest": 1865,
-     "evidence": "memory",
+     "evidence": "unconfirmed",
      "latest": 1866,
      "note": "Crelle 65 is dated 1866, though the paper may have circulated in 1865. The 1857 memoir on Abelian functions held only partial results.",
      "quotes": [
@@ -3490,12 +3490,12 @@
      "basis": "paper_date",
      "best": 1965,
      "earliest": 1964,
-     "evidence": "memory",
+     "evidence": "paper_date",
      "latest": 1965,
      "note": "Hartmanis–Stearns journal paper, received 1963. Their November 1964 conference paper may already contain the theorem; I did not see its text.",
      "quotes": [
       {
-       "confirmed": false,
+       "confirmed": true,
        "quote": "Source: Transactions of the American Mathematical Society, Vol. 117 (May, 1965)",
        "url": "https://www3.risc.jku.at/people/schreine/courses/compcomp/HartmanisStearns1965.pdf"
       }
