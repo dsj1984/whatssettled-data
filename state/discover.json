@@ -554,85 +554,19 @@
   {
    "id": "msgbatch_018bjEoobafT2nUgKK2wLobx",
    "reserved_usd": 0.2240986,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-30T17:30:21.186Z",
+    "input_tokens": 17149,
+    "output_tokens": 723,
+    "usd": 0.041528
+   },
    "submitted_at": "2026-12-30T11:54:27.018Z"
   }
  ],
  "cursors": {
   "arxiv": "2026-12-30"
  },
- "leads": [
-  {
-   "abstract": "For a graph $G$ with $m$ edges, let $\\MaxCut(G)$ denote the maximum number of edges crossing a bipartition of $V(G)$ and define the surplus of $G$ by $\\sur(G)=\\MaxCut(G)-m/2$. We disprove a conjecture of Alon, Bollobás, Krivelevich and Sudakov on maximum cuts in \\mbox{$H$-free} graphs by showing that: for every $\\varepsilon>0$ and every sufficiently large $m$, there is an integer $k=k(\\varepsilon)\\ge3$ such that there exists a \\mbox{$K_k$-free} graph $G$ with exactly $m$ edges and \\mbox{$\\sur(G)=O_\\varepsilon(m^{2/3+\\varepsilon})$}. We also prove that the average degree $\\av$ and least adjacency eigenvalue $λ$ of every \\mbox{$K_k$-free} graph satisfy $\\av=O(k^2λ^4)$. Applying this inequality, we prove that \\mbox{$\\sur(G)=Ω_H(m^{5/8+\\varepsilon_H})$} for every \\mbox{$H$-free} graph $G$, where $\\varepsilon_H>0$ depends only on $H$. Adapting the symmetry argument in our spectral proof, we obtain the lower bound \\mbox{$-\\min_{x\\in\\R}\\sum_{a\\in S}\\cos(ax)=Ω(|S|^{1/3})$} in Chowla's cosine problem for every finite nonempty set $S$ of positive integers.",
-   "batch_id": "msgbatch_018bjEoobafT2nUgKK2wLobx",
-   "comments": "",
-   "paper_id": "arxiv:2612.45635",
-   "problem_id": "P510",
-   "reading": {
-    "conditional": false,
-    "quote": "we obtain the lower bound \\mbox{$-\\min_{x\\in\\R}\\sum_{a\\in S}\\cos(ax)=Ω(|S|^{1/3})$} in Chowla's cosine problem for every finite nonempty set $S$ of positive integers.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "MaxCut in $H$-free graphs and Chowla's cosine problem"
-  },
-  {
-   "abstract": "A finite set of points in $\\mathbb{R}^d$ is isosceles if every three of its points form an isosceles triangle. In 1946 Erdős asked how large such a set can be in the plane and in space. The largest size $\\mathrm{iso}(d)$ in $\\mathbb{R}^d$ was known for $d\\le8$ and for $d=22$. Let $g(d)$ and $M(d)$ be the largest sizes of a two-distance set and of a spherical two-distance set in $\\mathbb{R}^d$. We give another proof of Chojecki's identity $\\mathrm{iso}(d)=\\max\\{g(d),M(d)+1,M(d-1)+3\\}$ for every $d\\ge2$. With the recently determined values of $g(d)$ for $9\\le d\\le22$ it gives $\\mathrm{iso}(d)=\\binom{d+1}{2}+1$ for $9\\le d\\le21$ and $\\mathrm{iso}(22)=276$, and we show that the extremal set is unique: for $d\\le21$ it is the set of midpoints of the edges of a regular simplex together with its centroid, and for $d=22$ it is the McLaughlin configuration together with its centre. For $10\\le d\\le22$ every isosceles set with more than $\\binom d2+3$ points is a two-distance set or a spherical two-distance set together with its centre. The proofs start from Blokhuis' decomposition of isosceles sets into mutually orthogonal two-distance sets. Counting leaves one configuration open: a two-distance set with $\\binom{d+1}{2}$ points in a hyperplane, the largest number allowed by Blokhuis' bound, together with two points that are mirror images of each other. We exclude it by showing that a two-distance set $T$ attaining Blokhuis' bound in $\\mathbb{R}^n$ is unisolvent for quadratic polynomials and that, if $T$ lies on two concentric spheres, then apart from two exceptional cases its two layers are spherical $2$-designs whose sizes are determined by the radii. We also show that the squared distances of such a set are in ratio $(k-1):k$ with $(2k-1)^2\\le n+1$ if $n\\ge9$. Hence there is none for $9\\le n\\le23$, so that $g(23)\\le299$ and $\\mathrm{iso}(23)=\\max\\{g(23),278\\}\\le299$.",
-   "batch_id": "msgbatch_018bjEoobafT2nUgKK2wLobx",
-   "comments": "33 pages, 1 table. v3: credits the earlier notes of P. Chojecki and the post of K. Kitamura on Erdős Problem 503, and cites Lee and Yu and a draft of K. Russell for g(23)=277. Theorems and proofs unchanged",
-   "paper_id": "arxiv:2611.05421",
-   "problem_id": "P503",
-   "reading": {
-    "conditional": false,
-    "quote": "With the recently determined values of $g(d)$ for $9\\le d\\le22$ it gives $\\mathrm{iso}(d)=\\binom{d+1}{2}+1$ for $9\\le d\\le21$ and $\\mathrm{iso}(22)=276$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Isosceles sets and two-distance sets in Euclidean space"
-  },
-  {
-   "abstract": "We give a negative answer to Erdős Problem~521. Let $R_n$ be the number of distinct real roots of the Kac polynomial $f_n(x)=\\sum_{j=0}^n ξ_j x^j$. For independent symmetric $\\pm1$ coefficients, $R_n/\\log n$ converges in probability to $2/π$ but almost surely has no limit. More generally, suppose that the coefficients are i.i.d.\\ real random variables with mean zero and finite positive variance. We prove that, almost surely, $$ \\liminf_{n\\to\\infty}\\frac{R_n}{\\log n}=\\frac1π, \\qquad \\limsup_{n\\to\\infty}\\frac{R_n}{\\log n}=\\frac1π+d. $$ The constant $d>1/π$ is independent of the coefficient distribution. With probability one, the set of subsequential limits of $R_n/\\log n$ is exactly $[1/π,\\,1/π+d]$. For $1/π<a<d$, we also determine the almost-sure growth exponent of the number of degrees $n\\in[N,2N)$ for which $R_n/\\log n\\ge1/π+a$. Under the same assumptions, the number of real roots in $[-1,1]$ is almost surely asymptotic to $(\\log n)/π$. We further construct three examples with integrable, mean-zero coefficients of infinite variance. These examples show that both the strong law on $[-1,1]$ and the limit set formula for $R_n/\\log n$ can fail simultaneously. Nevertheless, finite variance is not necessary for either conclusion.",
-   "batch_id": "msgbatch_018bjEoobafT2nUgKK2wLobx",
-   "comments": "106 pages, no figures. Substantially revised and expanded. We extend the almost-sure limit set theorem and the strong law on $[-1,1]$ to finite variance, determine the growth exponent of exceedance counts, and construct three infinite-variance examples. Lean 4 formalizations of the main results are available at https://github.com/ppaaron/KacChapterSeven",
-   "paper_id": "arxiv:2611.16157",
-   "problem_id": "P521",
-   "reading": {
-    "conditional": false,
-    "quote": "For independent symmetric $\\pm1$ coefficients, $R_n/\\log n$ converges in probability to $2/π$ but almost surely has no limit.",
-    "statement_ids": [
-     "S1514"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "The limit point set of real roots of random polynomials: a resolution of erdős problem 521"
-  },
-  {
-   "abstract": "For each $b>2$ we prove that among $N$ points in the plane the number of unit circles containing at least $k$ points is $O_b(N^2/k^b)$ throughout a range $2\\le k\\le N^{δ_b}$, where $δ_b>0$. We give an explicit range for $b=3.02$ and deduce an upper bound of $O(n^{4/3-c})$ for the number of unit distances, with $c=1/(3.375\\cdot10^{149})$. The proof assigns a rotation to a pair of points on a circle. Too many rich circles would produce a table in which the rotations have large arithmetic height while their alternating quotients on rectangles have small height. Six chord equations rule out such a table. The proof follows the key ideas of the OpenAI proof (2026) improving the $4/3$ exponent in Erdős's unit-distance problem.",
-   "batch_id": "msgbatch_018bjEoobafT2nUgKK2wLobx",
-   "comments": "",
-   "paper_id": "arxiv:2612.46499",
-   "problem_id": "P90",
-   "reading": {
-    "conditional": false,
-    "quote": "deduce an upper bound of $O(n^{4/3-c})$ for the number of unit distances, with $c=1/(3.375\\cdot10^{149})$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Rich unit circles and planar unit distances"
-  }
- ],
+ "leads": [],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
