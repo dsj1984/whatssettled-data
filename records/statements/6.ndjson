@@ -6182,8 +6182,13 @@
 {"id":"S189049","problem_id":"P2077","role":"main","label":"H exponent","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S189051","problem_id":"P184713","role":"variant","label":"Variant: five","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S18906","problem_id":"P14741","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189066","problem_id":"P184724","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18908","problem_id":"P14743","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189099","problem_id":"P184750","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S1891","problem_id":"P657","role":"variant","label":"Variant: dim one","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S189100","problem_id":"P184750","role":"variant","label":"Variant: general","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S189114","problem_id":"P184759","role":"variant","label":"Variant: with multiplicity","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S189142","problem_id":"P184775","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18922","problem_id":"P14757","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18938","problem_id":"P14773","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18998","problem_id":"P14833","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -7316,7 +7321,7 @@
 {"id":"S35295","problem_id":"P31130","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S353","problem_id":"P123","role":"variant","label":"Variant: powers 2 3","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S35312","problem_id":"P31147","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S35320","problem_id":"P31155","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S35320","problem_id":"P31155","role":"main","label":"The question","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S35334","problem_id":"P31169","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S35343","problem_id":"P31178","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S35356","problem_id":"P31191","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
