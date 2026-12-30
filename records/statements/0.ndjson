@@ -6183,6 +6183,13 @@
 {"id":"S188983","problem_id":"P184675","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S188997","problem_id":"P184685","role":"main","label":"Variant","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S18901","problem_id":"P14736","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189012","problem_id":"P1088","role":"variant","label":"Variant: sqrt bound","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S189018","problem_id":"P184693","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189031","problem_id":"P184700","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189034","problem_id":"P184703","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189041","problem_id":"P184708","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189050","problem_id":"P184713","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189052","problem_id":"P184713","role":"variant","label":"Variant: le four","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S18910","problem_id":"P14745","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18923","problem_id":"P14758","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18950","problem_id":"P14785","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -9121,7 +9128,7 @@
 {"id":"S6130","problem_id":"P2264","role":"variant","label":"Variant: two entry modifications","sort":5,"lifecycle":"active","successor_id":null}
 {"id":"S61320","problem_id":"P57155","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S61325","problem_id":"P57160","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S6133","problem_id":"P2264","role":"variant","label":"Variant: zhang question 8 4","sort":8,"lifecycle":"active","successor_id":null}
+{"id":"S6133","problem_id":"P2264","role":"variant","label":"Variant: zhang question 8 4","sort":9,"lifecycle":"active","successor_id":null}
 {"id":"S61333","problem_id":"P57168","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S61340","problem_id":"P57175","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S61342","problem_id":"P57177","role":"main","label":"The species","sort":0,"lifecycle":"active","successor_id":null}

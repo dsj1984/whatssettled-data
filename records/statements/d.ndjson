@@ -6140,6 +6140,10 @@
 {"id":"S18895","problem_id":"P14730","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188964","problem_id":"P184660","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S188971","problem_id":"P184665","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189019","problem_id":"P184693","role":"variant","label":"Variant: long edges","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S189021","problem_id":"P184695","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189029","problem_id":"P184698","role":"variant","label":"Variant: three dimensional corners","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S189045","problem_id":"P184710","role":"main","label":"Is every nice error basis shift and multiply","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S18905","problem_id":"P14740","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18928","problem_id":"P14763","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18937","problem_id":"P14772","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -7331,7 +7335,7 @@
 {"id":"S35586","problem_id":"P31421","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S35604","problem_id":"P31439","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S35607","problem_id":"P31442","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S3561","problem_id":"P1218","role":"variant","label":"Variant: same first target","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S3561","problem_id":"P1218","role":"variant","label":"Variant: same first target","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S3563","problem_id":"P1220","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S3566","problem_id":"P1221","role":"part","label":"Part ii","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S35669","problem_id":"P31504","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}

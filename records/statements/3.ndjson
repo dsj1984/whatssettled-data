@@ -6281,7 +6281,7 @@
 {"id":"S188773","problem_id":"P184492","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188780","problem_id":"P184499","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188805","problem_id":"P184524","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S188823","problem_id":"P184542","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S188823","problem_id":"P184542","role":"main","label":"The claim","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S188830","problem_id":"P184549","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188837","problem_id":"P184556","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188845","problem_id":"P184564","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
@@ -6296,7 +6296,9 @@
 {"id":"S1890","problem_id":"P657","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S189000","problem_id":"P2312","role":"main","label":"Atkin serre conjecture","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18902","problem_id":"P14737","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189023","problem_id":"P184697","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18903","problem_id":"P14738","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189048","problem_id":"P184712","role":"variant","label":"Variant: thomas","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S18941","problem_id":"P14776","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18942","problem_id":"P14777","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18947","problem_id":"P14782","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -8776,7 +8778,7 @@
 {"id":"S54939","problem_id":"P50774","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S54945","problem_id":"P50780","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S54947","problem_id":"P50782","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S5495","problem_id":"P2077","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S5495","problem_id":"P2077","role":"main","label":"Halving lines","sort":2,"lifecycle":"active","successor_id":null}
 {"id":"S54973","problem_id":"P50808","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S550","problem_id":"P186","role":"variant","label":"Variant: pham zakharov","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S55017","problem_id":"P50852","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}

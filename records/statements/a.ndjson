@@ -6206,7 +6206,12 @@
 {"id":"S188987","problem_id":"P2001","role":"variant","label":"Variant: two qubit","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S18899","problem_id":"P14734","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S188999","problem_id":"P184686","role":"main","label":"Variant","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S189006","problem_id":"P644","role":"variant","label":"Variant: four m lower bound","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S189008","problem_id":"P644","role":"variant","label":"Variant: r eq four","sort":5,"lifecycle":"active","successor_id":null}
+{"id":"S189030","problem_id":"P184699","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189033","problem_id":"P184702","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S18904","problem_id":"P14739","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189053","problem_id":"P2145","role":"variant","label":"Variant: finite of abc","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S18919","problem_id":"P14754","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18921","problem_id":"P14756","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18927","problem_id":"P14762","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -8865,7 +8870,7 @@
 {"id":"S57605","problem_id":"P53440","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57609","problem_id":"P53444","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57635","problem_id":"P53470","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S5765","problem_id":"P2145","role":"variant","label":"Variant: seventeen seventeen five","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S5765","problem_id":"P2145","role":"variant","label":"Variant: seventeen seventeen five","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S57690","problem_id":"P53525","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57720","problem_id":"P53555","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S57726","problem_id":"P53561","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
