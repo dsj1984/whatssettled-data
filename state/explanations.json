@@ -4392,6 +4392,39 @@
     "usd": 0.01298
    },
    "submitted_at": "2026-12-30T05:32:36.269Z"
+  },
+  {
+   "id": "msgbatch_01LHxUDFcWCCjEFkPtMzug6u",
+   "reserved_usd": 0.5772756000000001,
+   "settled": {
+    "at": "2026-12-30T07:48:54.882Z",
+    "input_tokens": 20759,
+    "output_tokens": 8289,
+    "usd": 0.12440799999999999
+   },
+   "submitted_at": "2026-12-30T07:46:50.061Z"
+  },
+  {
+   "id": "msgbatch_01LMSBW77gk2uiwYUfzvUFFS",
+   "reserved_usd": 0.5893514000000001,
+   "settled": {
+    "at": "2026-12-30T07:51:00.849Z",
+    "input_tokens": 23977,
+    "output_tokens": 6116,
+    "usd": 0.10911400000000002
+   },
+   "submitted_at": "2026-12-30T07:48:56.579Z"
+  },
+  {
+   "id": "msgbatch_01HHvNTgQ6f8HsqbuSbEXr6E",
+   "reserved_usd": 0.38899740000000005,
+   "settled": {
+    "at": "2026-12-30T07:53:06.676Z",
+    "input_tokens": 13905,
+    "output_tokens": 1828,
+    "usd": 0.04609
+   },
+   "submitted_at": "2026-12-30T07:51:02.810Z"
   }
  ],
  "dropped": [
@@ -173541,6 +173574,65 @@
    "notes": [],
    "pack_sha256": "6b700832a7622672a9e61166eb7075219d623162c0a0d552aed164a46ca7a27b",
    "usd": 0.118566
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "7dfbde3f6ab694a271c717ba5cb407d014d17151cdb75c7bfe15673e09e17fa4",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Paper/DeGiorgi.lean"
+    }
+   ],
+   "explanation_id": "P2061.en.v1",
+   "notes": [],
+   "pack_sha256": "52b762a57e1b0e78ec0fa8827bd78231100ad0318250d4122f31b17a8a0be774",
+   "usd": 0.07031
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "7d8d8c0b91ab1a2dc099757f004dbbabf21fd60924200a80ac0014c3206eab2f",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/143.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "2502.09539v1",
+     "sha256": "736d2d05ac9adcb5967c63d42fa77316923e40638280c7b87167af14962e3b20",
+     "title": "arXiv: Erdős's integer dilation approximation problem and GCD graphs",
+     "url": "https://arxiv.org/abs/2502.09539v1"
+    }
+   ],
+   "explanation_id": "P143.en.v2",
+   "notes": [],
+   "pack_sha256": "cbd973cba973c8daf0200233e2290d0e2c0ad07f23c4d977d1159a7d25c6f328",
+   "usd": 0.090464
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "53841f2d323f80ce0df7791e2462271084acc89e",
+     "sha256": "e8836201cc4f1f0be076d6fcb64bbd6bd47079ccff555e431c8a5e984cb51d4e",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/21.lean"
+    }
+   ],
+   "explanation_id": "P1404.en.v2",
+   "notes": [],
+   "pack_sha256": "7a00b2ee42233588411d2b02f8bef3e7f2eb2b4d6ab8d831528066a495d60d05",
+   "usd": 0.118838
   }
  ]
 }

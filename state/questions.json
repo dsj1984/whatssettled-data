@@ -4607,6 +4607,72 @@
     "usd": 0.016466
    },
    "submitted_at": "2026-12-29T08:14:09.304Z"
+  },
+  {
+   "id": "msgbatch_01CmMch6NxDaK7UUW8SQvwxv",
+   "reserved_usd": 7.8275494,
+   "settled": {
+    "at": "2026-12-30T07:56:13.648Z",
+    "input_tokens": 297948,
+    "output_tokens": 18699,
+    "usd": 0.7828860000000001
+   },
+   "submitted_at": "2026-12-30T07:54:10.307Z"
+  },
+  {
+   "id": "msgbatch_01TTKEx9pTQY32T6U1n1vbve",
+   "reserved_usd": 7.6800504000000025,
+   "settled": {
+    "at": "2026-12-30T07:58:18.893Z",
+    "input_tokens": 270791,
+    "output_tokens": 31918,
+    "usd": 0.860762
+   },
+   "submitted_at": "2026-12-30T07:56:15.849Z"
+  },
+  {
+   "id": "msgbatch_019G3AAmkAvcs2i8e87cRvTh",
+   "reserved_usd": 3.1750950000000002,
+   "settled": {
+    "at": "2026-12-30T08:00:23.692Z",
+    "input_tokens": 121733,
+    "output_tokens": 22726,
+    "usd": 0.4707259999999999
+   },
+   "submitted_at": "2026-12-30T07:58:20.814Z"
+  },
+  {
+   "id": "msgbatch_01K5gpU2chd4HKi8DWK7kL2M",
+   "reserved_usd": 3.099492,
+   "settled": {
+    "at": "2026-12-30T08:02:27.797Z",
+    "input_tokens": 104758,
+    "output_tokens": 18562,
+    "usd": 0.395136
+   },
+   "submitted_at": "2026-12-30T08:00:24.974Z"
+  },
+  {
+   "id": "msgbatch_01Xc64hcuCvXuYVkYQRjoYcb",
+   "reserved_usd": 2.4102496,
+   "settled": {
+    "at": "2026-12-30T08:04:32.178Z",
+    "input_tokens": 91943,
+    "output_tokens": 22817,
+    "usd": 0.41205600000000014
+   },
+   "submitted_at": "2026-12-30T08:02:29.354Z"
+  },
+  {
+   "id": "msgbatch_018j7Bhur9uCboB7D1456Qcg",
+   "reserved_usd": 1.6217586000000004,
+   "settled": {
+    "at": "2026-12-30T08:06:36.869Z",
+    "input_tokens": 56217,
+    "output_tokens": 10014,
+    "usd": 0.21257399999999999
+   },
+   "submitted_at": "2026-12-30T08:04:33.839Z"
   }
  ],
  "dropped": [
@@ -7075,17 +7141,6 @@
    "prompt_version": "question-498a0ae9",
    "reasons": [
     "unclear_question: The question never says what the \"items\" are or that the property belongs to a particular group, so a reader will think of ordinary numbers and cannot tell what the \"if\" is a condition on. Name the setting, e.g. \"In a system with a reversible, possibly order-dependent multiplication (a group), if any two finite collections of its elements always have some product obtainable in exactly one way, must the same hold for three or more collections?\""
-   ]
-  },
-  {
-   "at": "2026-12-24T15:21:48.811Z",
-   "based_on": [
-    "S4413.v1"
-   ],
-   "problem_id": "P1531",
-   "prompt_version": "question-498a0ae9",
-   "reasons": [
-    "unclear_question: The phrase \"finite models of how certain shuffles of infinitely many objects combine\" is dense and never says what a \"finite model\" is, and \"one model per object\" sounds like a model of each object rather than a count, so a lay reader could not say what is being asked after one reading. Split it up: first describe a collection of shuffles of an infinite set that can be combined and undone, then say that any two can be told apart by some simplified finite system that respects combining, and then ask whether as many such systems as there are objects always suffice to tell all the shuffles apart."
    ]
   },
   {
@@ -28168,6 +28223,229 @@
    "prompt_version": "question-498a0ae9",
    "reasons": [
     "unclear_question: \"Its remainders on division by 3 moving a counter\" and \"does remainder 1 ever meet counter zero\" are too cryptic to grasp in one reading: the reader is not told that remainders 0 and 1 raise the counter while 2 lowers it, or that the meeting is what stops the process. Say that the counter goes up for remainders 0 and 1 and down for 2, and ask whether the process starting from zero ever reaches remainder 1 with the counter at zero."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:04:32.179Z",
+   "based_on": [
+    "S188897.v1"
+   ],
+   "problem_id": "P184613",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the decimal may go on forever, and its only example is the finite decimal 0.123, which is already a fraction, so a reader would think the answer is trivially yes. Say that the number is an infinite decimal and that the result is a ratio of whole numbers, e.g. \"If you replace each digit of an infinite decimal by its fourth (or higher even) power and the result is a ratio of whole numbers, must the original be one too?\""
+   ]
+  },
+  {
+   "at": "2026-12-30T08:04:32.181Z",
+   "based_on": [
+    "S188962.v1"
+   ],
+   "problem_id": "P184658",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:04:32.182Z",
+   "based_on": [
+    "S188979.v1"
+   ],
+   "problem_id": "P184672",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has 31 words. Cut it to 25 or fewer by leaving out a condition.",
+    "question has a sentence that is too long: \"For systems of reversible moves where repeating any move x times (a fixed prime) cancels out and finitely many moves generate finitely many, do finitely many equations imply all shared ones?\""
+   ]
+  },
+  {
+   "at": "2026-12-30T08:04:32.182Z",
+   "based_on": [
+    "S188980.v1"
+   ],
+   "problem_id": "P184673",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"long-run cost per repeat of building a repeated move from 'A, B, undo A, undo B'\" is too compressed: the reader is not told that the cost is the least number of such blocks needed, or that A and B can be any moves and differ from block to block, so it can sound as if one fixed pattern is being repeated. Say that a move is repeated many times and built from as few blocks of the form \"A, B, undo A, undo B\" (any A and B) as possible, then ask whether the average number of blocks per repeat always tends to a ratio of whole numbers."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:04:32.183Z",
+   "based_on": [
+    "S188983.v1"
+   ],
+   "problem_id": "P184675",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "question has more than one sentence."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:04:32.184Z",
+   "based_on": [
+    "S189035.v1"
+   ],
+   "problem_id": "P184704",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A rule\" is never described, so it reads as any rule at all, and \"the selection counts in all its cycles\" does not tell a lay reader what is being counted. Say that it is one specific rule that replaces one set of boxes with another until the sets repeat, and that the data are how many sets of each size occur in each cycle."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.871Z",
+   "based_on": [
+    "S188935.v1"
+   ],
+   "problem_id": "P184644",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: On one reading, \"sets include all their mergers\" and \"tell items apart\" are too compressed to convey that the union of any two sets is also in the collection and that any two items are separated by some set. \"Items average below 2^{n/2}\" also comes before the score is explained. Fix by saying that combining any two of the n sets gives another of them and that no two items lie in exactly the same sets, then define the score 2^k before asking whether its average can be below 2^{n/2}."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.872Z",
+   "based_on": [
+    "S188970.v1"
+   ],
+   "problem_id": "P184664",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"One special law about swapping their order\" never says what the law is, so the reader cannot tell which system is meant and may assume the moves simply commute, which is a different and already understood case. Say the law in plain words, e.g. that the net effects of \"do A, do B, undo A, undo B\" can always be performed in either order, and that no other laws are imposed."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.872Z",
+   "based_on": [
+    "S188972.v1"
+   ],
+   "problem_id": "P184666",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem asks whether some finite quotient group of the braid group, usually non-commutative, separates two non-conjugate braids. \"Arithmetic with finitely many values, like a clock's\" suggests modular arithmetic, which only sees the signed count of crossings and plainly cannot always tell such braids apart. Drop the clock comparison and speak of a finite system of states or moves in which braids are combined consistently.",
+    "unclear_question: A lay reader cannot tell how \"arithmetic\" applies to braids, what \"reveal it\" means, or that \"moving crossings from end to end\" means taking a crossing off one end and attaching it to the other. Say that the braids are strands crossing each other, describe the move plainly, and ask whether some finite simplified version of braiding always still shows the two to be different."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.873Z",
+   "based_on": [
+    "S188973.v1"
+   ],
+   "problem_id": "P184667",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Some whole cluster of similar symmetries\" does not say what makes symmetries similar or how big a cluster is, so the reader cannot tell what is being asked, and a tiny cluster would make the answer trivially yes. Say instead that the cluster is all symmetries that act the same way as one given symmetry on the first several layers of the pattern."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.873Z",
+   "based_on": [
+    "S188976.v1"
+   ],
+   "problem_id": "P184669",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The reader is never told what the moves are, and \"force it to do nothing by doing nothing themselves\" is baffling on one reading: it does not convey that if we declare one sequence to have no effect, the other must then have no effect too. Set the scene first (a few basic moves, each with an undo, and no other rules), then ask whether some sequence using one move more often than its undo can be made trivial by each of infinitely many essentially different single rules of the form \"this sequence has no effect\"."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.874Z",
+   "based_on": [
+    "S188977.v1"
+   ],
+   "problem_id": "P184670",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"can't collapse consistently onto several-element finite systems\" is opaque: a reader with school arithmetic cannot tell what collapsing, consistently, or a several-element finite system means. Say it in plain terms, e.g. that the grids cannot be sorted into finitely many (more than one) classes so that the class of a product depends only on the classes of its factors.",
+    "unclear_question: \"Varied collection\" gives no hint of the actual density condition, so the reader cannot tell what is being assumed about the collection. Replace it with something like \"satisfying no extra polynomial equation in a, b, c, d beyond those that all such grids satisfy\"."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.874Z",
+   "based_on": [
+    "S188982.v1"
+   ],
+   "problem_id": "P184674",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A reader with school arithmetic could not say what this asks after one reading: \"divide by every sum of symmetries\", coefficients \"on a clock with prime hours\" and \"any few generate finitely many\" are packed together with no explanation of how symmetries are added or divided, or what is generated. Fix it by first saying that one forms sums of a group's symmetries with coefficients counted modulo a prime, then asking plainly whether combining any finite handful of the symmetries repeatedly must give only finitely many different ones."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.874Z",
+   "based_on": [
+    "S188984.v1"
+   ],
+   "problem_id": "P184676",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what it means for \"2×2 grids of fractions\" to \"underlie\" a \"symmetry system\", or what an \"unbreakable way\" of acting is, so the yes/no claim has no graspable content. Say that the symmetries can be combined like 2×2 matrices of fractions with determinant 1 under multiplication, ask whether the system must collapse onto that one when some differences are ignored, and explain \"unbreakable\" as having no smaller space inside that is kept in place."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.875Z",
+   "based_on": [
+    "S188989.v1"
+   ],
+   "problem_id": "P184679",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that the differences are taken along the lines, one per line, so a reader cannot tell which blue-minus-red pairs count. If all pairs count, the answer is trivially yes (number the reds 1 to a and the blues a to n) and the network plays no role. Say that the blue-minus-red differences along the lines are exactly 0 to n-1, each occurring once."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.875Z",
+   "based_on": [
+    "S189018.v1"
+   ],
+   "problem_id": "P184693",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The question never says that the replacement points must also be grid points of the same shape. If any grid points are allowed, the answer is plainly yes, because one can fix the list point by point and let a partner absorb the difference; say that both lists and every replacement pair stay within one shape."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.876Z",
+   "based_on": [
+    "S189020.v1"
+   ],
+   "problem_id": "P184694",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrases \"tame near each point\", \"keep separate regions apart, with or without their edges\" and \"defy tidy covering by small patches\" are vague metaphors, so a lay reader could not say what property is being asked about; separate regions already sound apart, and the edge remark is cryptic. Say plainly what is required, e.g. that whenever two regions without their edges do not overlap, they still do not meet once their edges are added, and say in concrete words what fails about the covering, e.g. that some cover by regions cannot be refined to one where only finitely many pieces meet near each point."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.876Z",
+   "based_on": [
+    "S189022.v1"
+   ],
+   "problem_id": "P184696",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The statement says that for every n ≥ 7, any collection of disjoint loops, however large, can be matched in size by a single loop. \"Can one loop use as many dice as several loops?\" has no \"always\", \"any\" or \"maximum\", so it reads as asking whether this ever happens, which is trivially yes when the several loops are small. Ask instead whether a single loop can always include at least as many dice as any collection of separate loops with no shared dice."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.877Z",
+   "based_on": [
+    "S189024.v1"
+   ],
+   "problem_id": "P184698",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader could not say what this asks after one reading: \"sets without squares\" can be taken to mean sets without square numbers, nothing says the sets consist of points in a grid, and \"thin out by a logarithm applied a fixed number of times\" does not convey a bound on the share of points. Say that points are chosen from a finite grid with no four forming the corners of an axis-parallel square, and ask whether the largest possible share of points must shrink at least as fast as one over a repeated logarithm of the grid's size."
+   ]
+  },
+  {
+   "at": "2026-12-30T08:06:36.877Z",
+   "based_on": [
+    "S189040.v1"
+   ],
+   "problem_id": "P184707",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Shortest link-describing formula\" is never explained, so a reader cannot tell what formula is meant or how its length is measured; a plain list of links would fit the words equally well. Say that each network gives a polynomial that is 1 when two chosen dots are linked and 0 otherwise, and that the aim is the fewest terms after multiplying out and simplifying; also ask whether some network of the core-with-attached-dots shape always achieves that minimum, since not every such network does."
    ]
   }
  ],
