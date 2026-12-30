@@ -68,6 +68,15 @@ jobs:
           persist-credentials: false
       - uses: ./data/.github/actions/setup
         if: env.HAS_KEY == 'true'
+      # Free, and first, so that no money goes to a problem that volunteers have explained.
+      # When their portal does not answer, the rest goes on and the next run gets them.
+      - name: Add explanations by volunteers
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers
+        continue-on-error: true
+        working-directory: code
+        run: |
+          set -o pipefail
+          pnpm explain volunteers --data ../data | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Explain
         if: env.HAS_KEY == 'true' && !inputs.trial_writers
         working-directory: code
