@@ -1,0 +1,65 @@
+# Puts volunteers' explanations on the site during the day: once MIN of them wait, and at most once
+# in HOURS. It only counts, and lets "Explain" do the work. That one also runs every night and adds
+# what is left. Costs nothing. All scheduled jobs are described in docs/scheduled-jobs.md of
+# dsj1984/whatssettled.
+name: Publish volunteers' explanations
+
+on:
+  schedule:
+    - cron: '9,39 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: publish-volunteers
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  count:
+    name: Count what waits
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: write # looks for running jobs, and starts "Explain"
+    env:
+      MIN: 50
+      HOURS: 3
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NODE_OPTIONS: --max-old-space-size=12000
+    steps:
+      # GitHub lets one run of the group "explain" wait and cancels it when another one comes, so
+      # this keeps out of the way of every job in that group.
+      - name: See whether it may publish now
+        id: turn
+        run: |
+          since="$(date -u -d "$HOURS hours ago" +%Y-%m-%dT%H:%M:%SZ)"
+          recent="$(gh api -X GET "repos/$GH_REPO/commits" -f path=records/explanations -f since="$since" \
+            --jq '[.[] | select(.commit.message | startswith("data: explanations"))] | length')"
+          busy=0
+          for file in add-exact-statements explain explain-new find-years good-for-ai look-for-answers look-for-news name-parts; do
+            runs="$(gh api "repos/$GH_REPO/actions/workflows/$file.yml/runs?per_page=10" \
+              --jq '[.workflow_runs[] | select(.status != "completed")] | length')"
+            busy=$((busy + runs))
+          done
+          echo "Published in the last $HOURS hours: $recent. Jobs that write texts now: $busy." | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$recent" -eq 0 ] && [ "$busy" -eq 0 ]; then echo "go=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.turn.outputs.go
+        with:
+          ref: main
+          path: data
+          persist-credentials: false
+      - uses: ./data/.github/actions/setup
+        if: steps.turn.outputs.go
+      - name: Count, and start "Explain" when there are enough
+        if: steps.turn.outputs.go
+        working-directory: code
+        run: |
+          waiting="$(pnpm --silent explain volunteers --count --data ../data)"
+          echo "Waiting: $waiting. Needed: $MIN." | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$waiting" -ge "$MIN" ]; then
+            gh workflow run explain.yml --ref main -f only_volunteers=true
+          fi
