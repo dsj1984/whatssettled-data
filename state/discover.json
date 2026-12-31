@@ -565,8 +565,19 @@
   {
    "id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
    "reserved_usd": 0.340538,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-31T11:58:26.726Z",
+    "input_tokens": 27061,
+    "output_tokens": 709,
+    "usd": 0.061212
+   },
    "submitted_at": "2026-12-31T05:57:00.082Z"
+  },
+  {
+   "id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "reserved_usd": 0.404965,
+   "settled": null,
+   "submitted_at": "2026-12-31T11:59:03.106Z"
   }
  ],
  "cursors": {
@@ -574,76 +585,107 @@
  },
  "leads": [
   {
-   "abstract": "The Collatz map sends $n$ to $n/2$ when $n$ is even and to $3n+1$ when $n$ is odd. The Collatz reachability relation $R(x,y)$ holds when $x$ reaches $y$ through iteration of the map. The Collatz Conjecture, open since the 1930s, states that every positive integer reaches $1$ through iteration of the Collatz map. Since 1972, mathematicians have produced undecidability results about Collatz-like functions, though none pertain to the canonical map. To our knowledge, this paper gives the first undecidability result pertaining to the canonical Collatz map: we prove that multiplication is first-order definable in the structure $\\mathfrak{R}=(\\mathbb{N};0,1,+,\\leq,R)$. Consequently, $\\operatorname{Th}(\\mathfrak{R})$ is Turing-equivalent to true arithmetic and undecidable. This guarantees the existence of first-order sentences involving Collatz reachability that are unprovable in sound effectively axiomatized systems like Peano Arithmetic or ZFC. Since this conclusion applies to the complete theory $\\operatorname{Th}(\\mathfrak{R})$, it does not settle independence for particular sentences belonging to the theory, meaning that we do not prove the Collatz Conjecture to be undecidable. Using dynamical properties of the Collatz map, we construct logical formulas in the language of $\\mathfrak{R}$ that define both the $2$-adic valuation function and the powers of $3$. After this, we apply Bès' theorem to prove that multiplication is definable in $\\mathfrak{R}$. All of our results are unconditional: no assumptions are made about the existence of nontrivial cycles, divergent trajectories, or the truth of the Collatz Conjecture.",
-   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
-   "comments": "23 pages",
-   "paper_id": "arxiv:2612.47247",
-   "problem_id": "P2170",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Multiplication is Definable from Addition and Collatz Reachability"
-  },
-  {
-   "abstract": "The Collatz map sends $n$ to $n/2$ when $n$ is even and to $3n+1$ when $n$ is odd. The Collatz reachability relation $R(x,y)$ holds when $x$ reaches $y$ through iteration of the map. The Collatz Conjecture, open since the 1930s, states that every positive integer reaches $1$ through iteration of the Collatz map. Since 1972, mathematicians have produced undecidability results about Collatz-like functions, though none pertain to the canonical map. To our knowledge, this paper gives the first undecidability result pertaining to the canonical Collatz map: we prove that multiplication is first-order definable in the structure $\\mathfrak{R}=(\\mathbb{N};0,1,+,\\leq,R)$. Consequently, $\\operatorname{Th}(\\mathfrak{R})$ is Turing-equivalent to true arithmetic and undecidable. This guarantees the existence of first-order sentences involving Collatz reachability that are unprovable in sound effectively axiomatized systems like Peano Arithmetic or ZFC. Since this conclusion applies to the complete theory $\\operatorname{Th}(\\mathfrak{R})$, it does not settle independence for particular sentences belonging to the theory, meaning that we do not prove the Collatz Conjecture to be undecidable. Using dynamical properties of the Collatz map, we construct logical formulas in the language of $\\mathfrak{R}$ that define both the $2$-adic valuation function and the powers of $3$. After this, we apply Bès' theorem to prove that multiplication is definable in $\\mathfrak{R}$. All of our results are unconditional: no assumptions are made about the existence of nontrivial cycles, divergent trajectories, or the truth of the Collatz Conjecture.",
-   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
-   "comments": "23 pages",
-   "paper_id": "arxiv:2612.47247",
-   "problem_id": "P1135",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Multiplication is Definable from Addition and Collatz Reachability"
-  },
-  {
-   "abstract": "For a fixed elliptic curve over $\\mathbb{Q}$, the Birch and Swinnerton-Dyer conjecture admits purely first-order arithmetical formulations, under explicit computation and descent conventions. With uniformly correct procedures for central derivatives and canonical heights fixed, the rank equality has a $Π^0_2$ form. The witnessed finiteness assertion for the Tate-Shafarevich group has a $Σ^0_3$ upper bound relative to a complete Selmer-Kummer presentation and its semantic adequacy. The numerical leading-term identity is $Π^0_1$ once the required arithmetic invariants and computation data are supplied. We calibrate the foundational cost of principal ingredients (modularity, Gross-Zagier, Kolyvagin, Kato, Skinner-Urban, Serre), distinguishing statement complexity, verification of supplied packages, and their internal production. In Iwasawa theory, the structure theorem for finitely generated torsion $Λ$-modules up to pseudo-isomorphism is verified in $\\mathsf{ACA}_0$ from a witnessed torsion presentation, relative to an effective one-variable local algebra package. Supplied Poitou-Tate and Euler-characteristic certificates permit finite verification of the Greenberg-Wiles formula. From below, uniform sequential monomial stabilization is equivalent to $\\mathrm{WO}(ω^ω)$, even over a fixed finite coefficient field. Unrestricted finite-type diagonal selection and uniform production of image-stabilization witnesses for finite inverse systems are each equivalent to $\\mathsf{ACA}_0$. General valuation extension over countable fields has strength $\\mathsf{WKL}_0$. Applying these calibrations to arithmetic families requires further reductions. Arithmetic duality packages, $p$-adic Hodge comparisons, and analytic inputs to effective Chebotarev and automorphic spectral theory remain uncalibrated. We outline a programme to formalize them in second-order arithmetic.",
-   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
-   "comments": "142 pages. Accepted on October 23, 2026, for publication in Memoirs of the American Mathematical Society. The text reflects the state of the literature as of its acceptance date",
-   "paper_id": "arxiv:2612.47261",
-   "problem_id": "P1580",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Reverse mathematics and the Birch and Swinnerton-Dyer conjecture"
-  },
-  {
    "abstract": "How many edges force an $n$-vertex graph to contain a cycle with at least as many chords as vertices? Chen, Erdős and Staton studied this question in 1996. Let $f(n)$ be the maximum number of edges in an $n$-vertex graph in which every cycle has fewer chords than vertices. We prove that \\[ f(n)=\\frac{n\\mathcal{A}(n)} {\\log_2\\mathcal{A}(n)-\\log_2\\log_2\\mathcal{A}(n)+O(1)}, \\] where $\\mathcal{A}(n)$ is the inverse Ackermann function. In particular, $f(n)/n$ tends to infinity. This answers a question of Hamburger and Szegedy, who asked whether $f(n)=O(n)$. Our upper bound improves the bound of $O(n\\log^8 n)$ due to Draganić, Methuku, Munhá Correia and Sudakov.",
-   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
    "comments": "Erdős Problem #642",
    "paper_id": "arxiv:2612.28629",
    "problem_id": "P642",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "In particular, $f(n)/n$ tends to infinity. This answers a question of Hamburger and Szegedy, who asked whether $f(n)=O(n)$.",
+    "statement_ids": [
+     "S1840"
+    ],
+    "verdict": "settles"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "Cycles with many chords: an inverse Ackermann bound"
   },
   {
-   "abstract": "How does one get from two linked circles to the Lefschetz property? What is the Parseval-Rayleigh identity for volume polynomials, and why does it seem to behave like the van Kampen obstruction? We start with an oriented homology sphere over any field, and show that classes of complementary positive degrees in the face ring modulo linear parameters give cycles with exterior coefficients. Fill one and intersect the filling with the other. Their linking number is the degree of the product, up to sign. Now take the same class twice. In characteristic two, the van Kampen obstruction computes the middle square by a weighted count of crossings. In our example, $s^2\\cdot t^2=(st)^2$ relates the linking of two circles to the parity of crossings between disjoint edges of $K_{3,3}$. Over $\\mathbb{F}_2$ we obtain a formula for the middle Wu class of an even-dimensional small cover. Put the vertices on the moment curve and out comes the quadratic Parseval--Rayleigh identity. The same square arises as a cup product with local coefficients. Changing coefficients, we prove Singer vanishing for virtually residually torsion-free nilpotent fundamental groups. This recovers also Gal's conjecture as recently proven by Choi. In an appendix we survey some applications, and give some new ones. In particular, we give a sharp bound on $f_k/f_{k-1}$ for $k$-complexes embedded in $\\mathbb{R}^{2k}$ and a crossing inequality for maps of $k$-complexes into $2k$-manifolds, and prove the Grünbaum conjecture for almost and $\\mathbb{F}_2$ embeddings.",
-   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
-   "comments": "73 pages; adds an appendix on applications",
-   "paper_id": "arxiv:2612.37506",
-   "problem_id": "P1300",
+   "abstract": "We construct a finitely generated discrete group whose reduced group C∗-algebra contains a projection of irrational canonical trace. Its K0-class lies outside the image of the coefficient-free reduced Baum–Connes assembly map. This disproves the coefficient-free reduced Baum–Connes conjecture for countable discrete groups.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: Counterexamples to Baum–Connes and Kadison–Kaplansky",
+   "paper_id": "openai-math:e379de93babc4734",
+   "problem_id": "P185064",
    "reading": null,
    "retried": false,
    "rule": "name",
    "stage": "read",
-   "title": "Of links and rings"
+   "title": "An irrational-trace counterexample to reduced Baum–Connes"
   },
   {
-   "abstract": "How does one get from two linked circles to the Lefschetz property? What is the Parseval-Rayleigh identity for volume polynomials, and why does it seem to behave like the van Kampen obstruction? We start with an oriented homology sphere over any field, and show that classes of complementary positive degrees in the face ring modulo linear parameters give cycles with exterior coefficients. Fill one and intersect the filling with the other. Their linking number is the degree of the product, up to sign. Now take the same class twice. In characteristic two, the van Kampen obstruction computes the middle square by a weighted count of crossings. In our example, $s^2\\cdot t^2=(st)^2$ relates the linking of two circles to the parity of crossings between disjoint edges of $K_{3,3}$. Over $\\mathbb{F}_2$ we obtain a formula for the middle Wu class of an even-dimensional small cover. Put the vertices on the moment curve and out comes the quadratic Parseval--Rayleigh identity. The same square arises as a cup product with local coefficients. Changing coefficients, we prove Singer vanishing for virtually residually torsion-free nilpotent fundamental groups. This recovers also Gal's conjecture as recently proven by Choi. In an appendix we survey some applications, and give some new ones. In particular, we give a sharp bound on $f_k/f_{k-1}$ for $k$-complexes embedded in $\\mathbb{R}^{2k}$ and a crossing inequality for maps of $k$-complexes into $2k$-manifolds, and prove the Grünbaum conjecture for almost and $\\mathbb{F}_2$ embeddings.",
-   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
-   "comments": "73 pages; adds an appendix on applications",
-   "paper_id": "arxiv:2612.37506",
-   "problem_id": "P184567",
+   "abstract": "We prove the Mumford–Tate conjecture for abelian varieties over number fields at every prime. For such an abelian variety A, the full period matrix of H1(A) has transcendence degree over the algebraic numbers equal to the dimension of the Mumford–Tate group of A. By specialization and Jossen’s reduction to the abelian case we obtain the conjecture for 1-motives over finitely generated subfields of ℂ.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: Arithmetic tensor geometry, periods and transcendence",
+   "paper_id": "openai-math:7d7a91631d727131",
+   "problem_id": "P184896",
    "reading": null,
    "retried": false,
    "rule": "name",
    "stage": "read",
-   "title": "Of links and rings"
+   "title": "The Mumford–Tate conjecture for abelian varieties"
+  },
+  {
+   "abstract": "We prove that for every elliptic curve $E/\\mathbb Q$ the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+   "paper_id": "openai-math:e83062298849369a",
+   "problem_id": "P185050",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ"
+  },
+  {
+   "abstract": "We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+   "paper_id": "openai-math:5efe8518e48da10b",
+   "problem_id": "P185050",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields"
+  },
+  {
+   "abstract": "For every elliptic curve E over ℚ and every integer $m\\ge1$, we prove that all zeros of the completed L-function of $\\mathop{\\mathrm{Sym}}\\nolimits ^m E$ have real part $(m+1)/2$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+   "paper_id": "openai-math:6029dcae6aefe4a3",
+   "problem_id": "P185050",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers"
+  },
+  {
+   "abstract": "We prove the Tate conjecture for divisors on smooth proper varieties over finitely generated fields of positive characteristic. Over finite fields the result holds integrally at every invertible prime. We deduce the full Birch and Swinnerton-Dyer formula and finiteness of the Tate–Shafarevich group for all abelian varieties over global function fields.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+   "paper_id": "openai-math:2dcbf303b3d7d8e3",
+   "problem_id": "P185050",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "The Tate conjecture for divisors in positive characteristic"
+  },
+  {
+   "abstract": "We prove the uniform exclusion of Landau–Siegel zeros. There is an absolute constant c > 0 such that every real zero $\\beta\\in(0,1)$ of every primitive nonprincipal real Dirichlet L-function of conductor q ≥ 3 satisfies $(1-\\beta)\\log q\\ge c$.",
+   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "comments": "Part of: The quasi-Riemann hypothesis",
+   "paper_id": "openai-math:31fa5bad32be1833",
+   "problem_id": "P184935",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "Uniform exclusion of Landau–Siegel zeros"
   }
  ],
  "seen": {
@@ -1014,7 +1056,9 @@
   "openai-math:236d89c9726aefad P1580": "e4dc1b7f19d7b312",
   "openai-math:26015e2d88eea759 P1580": "d9469428b57639a5",
   "openai-math:2dcbf303b3d7d8e3 P1580": "08d15d35ec3f8fd6",
+  "openai-math:2dcbf303b3d7d8e3 P185050": "08d15d35ec3f8fd6",
   "openai-math:2fcf1762e36dfdcd P64174": "d347ea7f1798293d",
+  "openai-math:31fa5bad32be1833 P184935": "2bebc76397a09ea5",
   "openai-math:3319c12cd380e1c7 P1582": "4690510da2b4c1f7",
   "openai-math:3594fe70b0f9eae0 P28238": "8200add967327787",
   "openai-math:3645215a05b4dbe0 P7505": "885a234ae7c47f15",
@@ -1035,14 +1079,17 @@
   "openai-math:5d2fd53b11ef83bb P1580": "e1e1ebda62f0c498",
   "openai-math:5d5d9c1b245525de P64172": "4cb3295ea88f4e9d",
   "openai-math:5efe8518e48da10b P1580": "1999c57cfc3de641",
+  "openai-math:5efe8518e48da10b P185050": "1999c57cfc3de641",
   "openai-math:5fb495ba20a0f82a P7643": "66a76bfbc056096b",
   "openai-math:6029dcae6aefe4a3 P1580": "e89e9f9a18c85b92",
+  "openai-math:6029dcae6aefe4a3 P185050": "e89e9f9a18c85b92",
   "openai-math:61be4cae9ddc4a76 P1229": "f757f944110e1338",
   "openai-math:6363b2895d533f2a P2154": "6638c586fd8f4789",
   "openai-math:6467487e6c75dd85 P88444": "eb07c1e5c99c60f6",
   "openai-math:6f08c825f7899762 P2218": "6a5fb06761252853",
   "openai-math:74826a82b2b41dd7 P184548": "b33f47f6e1a91c74",
   "openai-math:74826a82b2b41dd7 P184575": "b33f47f6e1a91c74",
+  "openai-math:7d7a91631d727131 P184896": "e0096fd4eaf89b5c",
   "openai-math:80ac73334c276170 P183575": "a616a92db8f92543",
   "openai-math:80f77345a135ed91 P1580": "2c931f933c79d945",
   "openai-math:8192d1c7680006bd P1229": "720d7000703af051",
@@ -1079,7 +1126,9 @@
   "openai-math:d83fb3f55dc18978 P7509": "23fc3911ef4c56ed",
   "openai-math:da392fdd105182f0 P2080": "4cbf1ba5685df7da",
   "openai-math:de8c15da0752fe83 P2381": "10e4363fe981366e",
+  "openai-math:e379de93babc4734 P185064": "6bad534e9deb0ad1",
   "openai-math:e83062298849369a P1580": "e5aa33df35925bf4",
+  "openai-math:e83062298849369a P185050": "e5aa33df35925bf4",
   "openai-math:e831408e7a4c7fdb P64166": "a6fc60c38077b6ea",
   "openai-math:eab71c088daf7852 P64166": "327c8f2d2c88f577",
   "openai-math:eb84fe3554ee2b4d P2065": "f4f4d4e9a284f192",
