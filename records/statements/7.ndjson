@@ -837,7 +837,7 @@
 {"id":"S112404","problem_id":"P108162","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S112418","problem_id":"P108176","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S112433","problem_id":"P108191","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S1125","problem_id":"P380","role":"main","label":"The problem as a whole","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S1125","problem_id":"P380","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S112524","problem_id":"P108282","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S112525","problem_id":"P108283","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S112549","problem_id":"P108307","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
@@ -6195,6 +6195,7 @@
 {"id":"S189556","problem_id":"P185178","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S189561","problem_id":"P185183","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S189573","problem_id":"P185195","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189638","problem_id":"P185236","role":"main","label":"The planet","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18967","problem_id":"P14802","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18970","problem_id":"P14805","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18983","problem_id":"P14818","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -10105,7 +10106,7 @@
 {"id":"S73976","problem_id":"P69805","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S7398","problem_id":"P3233","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S7399","problem_id":"P3234","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S740","problem_id":"P257","role":"variant","label":"Variant: summable reciprocal support","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S740","problem_id":"P257","role":"variant","label":"Variant: summable reciprocal support","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S74002","problem_id":"P69831","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S74022","problem_id":"P69851","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S74023","problem_id":"P69852","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}

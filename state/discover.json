@@ -587,8 +587,19 @@
   {
    "id": "msgbatch_018W32dHWwSCM9FjCqwTvFwP",
    "reserved_usd": 0.0497816,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-31T23:31:06.881Z",
+    "input_tokens": 1500,
+    "output_tokens": 427,
+    "usd": 0.00727
+   },
    "submitted_at": "2026-12-31T17:30:53.878Z"
+  },
+  {
+   "id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "reserved_usd": 0.4192914000000001,
+   "settled": null,
+   "submitted_at": "2026-12-31T23:31:49.826Z"
   }
  ],
  "cursors": {
@@ -596,21 +607,100 @@
  },
  "leads": [
   {
-   "abstract": "We prove the uniform exclusion of Landau–Siegel zeros. There is an absolute constant c > 0 such that every real zero $\\beta\\in(0,1)$ of every primitive nonprincipal real Dirichlet L-function of conductor q ≥ 3 satisfies $(1-\\beta)\\log q\\ge c$.",
-   "batch_id": "msgbatch_018W32dHWwSCM9FjCqwTvFwP",
-   "comments": "Part of: The quasi-Riemann hypothesis",
-   "paper_id": "openai-math:31fa5bad32be1833",
-   "problem_id": "P184935",
-   "reading": {
-    "conditional": false,
-    "quote": "There is an absolute constant c > 0 such that every real zero $\\beta\\in(0,1)$ of every primitive nonprincipal real Dirichlet L-function of conductor q ≥ 3 satisfies $(1-\\beta)\\log q\\ge c$.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
+   "abstract": "We prove that every six-coloring of the Euclidean plane contains a monochromatic pair at distance one. Together with Isbell’s seven-color tiling this resolves the Hadwiger–Nelson problem. The proof works in ZFC for arbitrary color classes. A transfer theorem reduces the problem to measurable colorings that separate almost every unit pair. From such a coloring we construct a closed cover and use a computer-assisted classification of its boundary configurations to build a plane map. We obtain a contradiction in each of two cases, using winding numbers in one and positive curvature in the other.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: The chromatic number of the Euclidean plane is seven",
+   "paper_id": "openai-math:8c49212db08ba104",
+   "problem_id": "P508",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "The chromatic number of the Euclidean plane is seven"
+  },
+  {
+   "abstract": "For every number field F, the group of motions of the arithmetic tensor curve over F is a global Langlands group. Its irreducible unitary representations of dimension n correspond bijectively to unitary cuspidal representations of GLn(𝔸F). Restriction gives the full local Langlands parameter at every place. On the field covers of one curve this gives functoriality for algebraic operations, base change, ordinary induction and tensor induction. We prove the strong Artin conjecture and identify the cuspidal factors and root number in each degree of the Hasse–Weil functional equation for smooth proper varieties.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: The arithmetic tensor curve",
+   "paper_id": "openai-math:f61cac28e51b5b32",
+   "problem_id": "P2141",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "VIII. Langlands reciprocity and functoriality for general linear groups over number fields"
+  },
+  {
+   "abstract": "We prove the Bloch–Kato conjecture on the order of vanishing for geometric Galois representations over number fields. For such a representation X, the order at zero of the finite L-function of its Tate dual equals the dimension of the Selmer group of X minus the dimension of the Galois invariants in X. Omitting Euler factors relaxes the Selmer conditions at exactly those places. After extension of scalars to ℂ, we construct a tensor equivalence with logarithmic connections on the arithmetic tensor curve preserving the full unfiltered Weil–Deligne functors at finite places. We exhibit the freedom left in this equivalence even after identifying all first extensions of pure objects.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: The arithmetic tensor curve",
+   "paper_id": "openai-math:c325a3efc6ee2e72",
+   "problem_id": "P185130",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "XIII. Mixed reciprocity and the Bloch–Kato conjecture"
+  },
+  {
+   "abstract": "Let V be an Artin representation over a number field with coefficient field E. At every integer the leading coefficients of L(V, s) under all embeddings of E are the period and regulator evaluations of one vector over E, with their signs and phases. At each prime a single system of integral determinant bases realizes these vectors in compactly supported Galois cohomology for all V, number fields and integers.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: The arithmetic tensor curve",
+   "paper_id": "openai-math:6b5ecd42cef86216",
+   "problem_id": "P31024",
+   "reading": null,
    "retried": false,
    "rule": "title",
-   "stage": "check",
-   "title": "Uniform exclusion of Landau–Siegel zeros"
+   "stage": "read",
+   "title": "XV.A. Signed special values of Artin L-functions"
+  },
+  {
+   "abstract": "Over any number field, an irreducible geometric ℓ-adic Galois representation whose Hodge–Tate weights over all embeddings form the set {0, 1} is a summand of the rational Tate module of a simple abelian variety after extension of scalars. The variety is unique up to isogeny over the given field. In arbitrary weights we characterize tensor generation by Tate modules using the Hodge–Tate cocharacters of the monodromy group. For fixed ℓ and varying number field we reduce the remaining cases of the Fontaine–Mazur conjecture to geometric lifts of fundamental representations of individual simple groups. For rational quotients of finite type of the Betti tensor group of pure systems, we characterize adelic openness after finite extension by an integral condition on cocharacters.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: The arithmetic tensor curve",
+   "paper_id": "openai-math:090c2f03521dc2fa",
+   "problem_id": "P185235",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "XVII. The Fontaine–Mazur conjecture in Hodge–Tate weights zero and one"
+  },
+  {
+   "abstract": "We give a fully faithful derived transform of smooth p-power torsion representations of a marked inner form over a p-adic field. Over each completed residual profile, a coherent sheaf and its endomorphism order describe the integral packets. Torsion in the ordinary fibers of the sheaf controls the lifting of packet functionals. With the full Galois action we identify the quotient on which the locally analytic transform is fully faithful. With coefficients in a finite extension of ℚp, the mixed correspondence realizes every map from an analytic image to the specialization of an integral image.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: The arithmetic tensor curve",
+   "paper_id": "openai-math:b8f6f09c367bf7ed",
+   "problem_id": "P28349",
+   "reading": null,
+   "retried": false,
+   "rule": "title",
+   "stage": "read",
+   "title": "XXV. Integral packets in the p-adic local Langlands correspondence"
+  },
+  {
+   "abstract": "We prove that every continuous, irreducible, odd two-dimensional 2-adic representation of $G_{\\mathbb Q}$, unramified outside finitely many primes and de Rham at 2 with distinct Hodge–Tate weights, is modular up to Tate twist. This resolves the odd, regular two-dimensional Fontaine–Mazur conjecture over ℚ at 2, including all residual representations.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "Part of: Unrestricted pro-modularity at the prime two",
+   "paper_id": "openai-math:6a4223c0ce3d0ff2",
+   "problem_id": "P185235",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Fontaine–Mazur modularity at the prime 2"
+  },
+  {
+   "abstract": "We prove new cases of the unramified Fontaine-Mazur conjecture in dimensions two and three without assuming that $ρ$ is odd or that $\\barρ$ is geometrically irreducible. More precisely, our result in dimension three asserts that if $ρ:G_{\\mathbb{Q},\\{2,\\infty\\}}\\to \\mathrm{GL}_3(F)$ is a continuous group homomorphism where $G_{\\mathbb{Q},\\{2,\\infty\\}}$ is the Galois group of a maximal extension over $\\mathbb{Q}$ unramified at all finite places $v\\neq 2$ of $\\mathbb{Q}$, and $F$ is a local field with a finite residue field of cardinality $q\\equiv 3\\mod 2^3$, then the image of $ρ$ is a finite $2$-group.",
+   "batch_id": "msgbatch_01D6kcDTunGC8goLcePzJzTj",
+   "comments": "6 pages",
+   "paper_id": "arxiv:2612.48116",
+   "problem_id": "P185235",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "New cases of the unramified Fontaine-Mazur conjecture in dimension three"
   }
  ],
  "seen": {
@@ -958,9 +1048,11 @@
   "arxiv:2612.46731": "05e089017ae641c7",
   "arxiv:2612.47247": "3189365e5bbad7e0",
   "arxiv:2612.47261": "6c17c1b93a17eb0d",
+  "arxiv:2612.48116": "f9d6ebdb6dc6da6d",
   "openai-math:01b9c2f18dc5b683 P7842": "6c83907f6d70b102",
   "openai-math:01f17afc3d7f068b P2208": "76aeda746e4c1dfc",
   "openai-math:086de04d12c8edf3 P1580": "bc86ed3ac6c20015",
+  "openai-math:090c2f03521dc2fa P185235": "f64a8e479b98617b",
   "openai-math:0b0d10ed132cf31f P64146": "6ce8f8d4abd91a43",
   "openai-math:0d6416a13d49a999 P184540": "e97dcbf937094db3",
   "openai-math:0e9a52fc50d4d7e5 P2177": "64f6c02e9eab8dd5",
@@ -1011,6 +1103,8 @@
   "openai-math:61be4cae9ddc4a76 P1229": "f757f944110e1338",
   "openai-math:6363b2895d533f2a P2154": "6638c586fd8f4789",
   "openai-math:6467487e6c75dd85 P88444": "eb07c1e5c99c60f6",
+  "openai-math:6a4223c0ce3d0ff2 P185235": "485bc181533b18b8",
+  "openai-math:6b5ecd42cef86216 P31024": "fa4e2b8f1e21d8b2",
   "openai-math:6f08c825f7899762 P2218": "6a5fb06761252853",
   "openai-math:74826a82b2b41dd7 P184548": "b33f47f6e1a91c74",
   "openai-math:74826a82b2b41dd7 P184575": "b33f47f6e1a91c74",
@@ -1021,6 +1115,7 @@
   "openai-math:84f47309c052aca0 P2279": "15ee3ff355e32569",
   "openai-math:8553b212b19d6b98 P30896": "bb8a3f5183ada4e0",
   "openai-math:86d4e347c71954a7 P7517": "9287bc197730c595",
+  "openai-math:8c49212db08ba104 P508": "87fccaee921a576e",
   "openai-math:9052cd3cd3db752e P64174": "bf7a12d62c0e3902",
   "openai-math:9849074553e6f1d8 P2177": "790cbb07c41cf5e6",
   "openai-math:a19a7ad5a8bce8d4 P2153": "d1604b5ae56ca95e",
@@ -1032,6 +1127,7 @@
   "openai-math:b3304aff59b3d31e P2077": "00898c84062dbe97",
   "openai-math:b5d2b41b3ec8ef5f P183575": "43f3566590e8f032",
   "openai-math:b730a8f7c422b4af P26520": "489ed641c1125390",
+  "openai-math:b8f6f09c367bf7ed P28349": "96cb10d3c642c296",
   "openai-math:b9d95426162032c2 P7505": "18aaf533a4ba6ed5",
   "openai-math:bb181951d41174b9 P1775": "a7f84ac5a8995717",
   "openai-math:bb181951d41174b9 P26962": "a7f84ac5a8995717",
@@ -1041,6 +1137,7 @@
   "openai-math:bcbcabd8618590e8 P1580": "0aa36b5da8e5f482",
   "openai-math:bf6c63fd53f584fb P147630": "fa3d008ba7195ee6",
   "openai-math:c193b67285163c59 P7528": "affeaf725877c6bf",
+  "openai-math:c325a3efc6ee2e72 P185130": "d9424b8e9835da16",
   "openai-math:c40cf2b1b8e786cb P2065": "560df4aebc619265",
   "openai-math:c69289bbb11e9c4b P7528": "2559605ccbed6f9e",
   "openai-math:c7393196199f76aa P1580": "594eec08666f9929",
@@ -1064,6 +1161,7 @@
   "openai-math:f3e959e23479a80a P2208": "c20268db7f863615",
   "openai-math:f3f72811c322b447 P2342": "dcd08fc0092a877f",
   "openai-math:f421c19ea8e05610 P7457": "64bdf5dbf9b22c64",
+  "openai-math:f61cac28e51b5b32 P2141": "e0509695f7698745",
   "openai-math:f76d84c0fadefb30 P7477": "32e0d352b42a8507",
   "openai-math:f76ebc684612a924 P2143": "fe13bbc88ed2a5fe",
   "openai-math:f94febc7aa932651 P7505": "e1cf599a2e0bf395",

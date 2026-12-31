@@ -6333,6 +6333,9 @@
 {"id":"S189550","problem_id":"P185172","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18958","problem_id":"P14793","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18960","problem_id":"P14795","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189602","problem_id":"P185216","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189616","problem_id":"P185222","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189625","problem_id":"P185225","role":"main","label":"Euler existence and smoothness periodic","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S19005","problem_id":"P14840","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S19007","problem_id":"P14842","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S19013","problem_id":"P14848","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -10174,7 +10177,7 @@
 {"id":"S74045","problem_id":"P69874","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S7409","problem_id":"P3244","role":"main","label":"The finding","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S74092","problem_id":"P69921","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S741","problem_id":"P257","role":"variant","label":"Variant: tsum top","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S741","problem_id":"P257","role":"variant","label":"Variant: tsum top","sort":5,"lifecycle":"active","successor_id":null}
 {"id":"S74104","problem_id":"P69933","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S74123","problem_id":"P69952","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S74134","problem_id":"P69963","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
