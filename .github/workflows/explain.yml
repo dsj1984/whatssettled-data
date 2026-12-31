@@ -9,6 +9,10 @@ on:
     - cron: '43 7 * * *'
   workflow_dispatch:
     inputs:
+      only_volunteers:
+        description: Only add what volunteers explained. Costs nothing
+        default: false
+        type: boolean
       limit:
         description: How many problems may have an explanation in total. Empty means the limit in the code
         required: false
@@ -78,7 +82,7 @@ jobs:
           set -o pipefail
           pnpm explain volunteers --data ../data | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Explain
-        if: env.HAS_KEY == 'true' && !inputs.trial_writers
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers && !inputs.only_volunteers
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -93,7 +97,7 @@ jobs:
       # After the explanations, which come first for the money they share.
       # format() because a scheduled run has no inputs, and GitHub takes null and '0' as equal.
       - name: Write one-line questions
-        if: env.HAS_KEY == 'true' && !inputs.trial_writers && format('{0}', inputs.questions_limit) != '0'
+        if: env.HAS_KEY == 'true' && !inputs.trial_writers && format('{0}', inputs.questions_limit) != '0' && !inputs.only_volunteers
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -104,7 +108,7 @@ jobs:
           pnpm explain questions run --data ../data --wait 180 ${LIMIT:+--limit "$LIMIT"} |
             tee -a "$GITHUB_STEP_SUMMARY"
       - name: Compare models on one-line questions
-        if: env.HAS_KEY == 'true' && inputs.trial_writers
+        if: env.HAS_KEY == 'true' && inputs.trial_writers && !inputs.only_volunteers
         working-directory: code
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
