@@ -4425,6 +4425,50 @@
     "usd": 0.04609
    },
    "submitted_at": "2026-12-30T07:51:02.810Z"
+  },
+  {
+   "id": "msgbatch_01QReC8576uE446Bpxgws5fu",
+   "reserved_usd": 0.5654286,
+   "settled": {
+    "at": "2026-12-31T07:48:01.615Z",
+    "input_tokens": 14461,
+    "output_tokens": 5456,
+    "usd": 0.083482
+   },
+   "submitted_at": "2026-12-31T07:45:57.974Z"
+  },
+  {
+   "id": "msgbatch_01Nb1ZFSWv4VRB1FCiMTHaHm",
+   "reserved_usd": 0.5697648000000001,
+   "settled": {
+    "at": "2026-12-31T07:50:06.339Z",
+    "input_tokens": 13630,
+    "output_tokens": 2533,
+    "usd": 0.05259
+   },
+   "submitted_at": "2026-12-31T07:48:02.672Z"
+  },
+  {
+   "id": "msgbatch_01FFxjcjoaPN8Hdo3CYsvNjP",
+   "reserved_usd": 0.19155840000000002,
+   "settled": {
+    "at": "2026-12-31T07:52:10.633Z",
+    "input_tokens": 5886,
+    "output_tokens": 1494,
+    "usd": 0.026712
+   },
+   "submitted_at": "2026-12-31T07:50:07.326Z"
+  },
+  {
+   "id": "msgbatch_011DgqqdFM3mbS5oozkeGcPD",
+   "reserved_usd": 0.1886324,
+   "settled": {
+    "at": "2026-12-31T07:53:13.587Z",
+    "input_tokens": 4262,
+    "output_tokens": 1084,
+    "usd": 0.019364
+   },
+   "submitted_at": "2026-12-31T07:52:11.664Z"
   }
  ],
  "dropped": [
@@ -173633,6 +173677,73 @@
    "notes": [],
    "pack_sha256": "7a00b2ee42233588411d2b02f8bef3e7f2eb2b4d6ab8d831528066a495d60d05",
    "usd": 0.118838
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "384a0d0e79b08027ae992a3feda8fa75c794806a",
+     "sha256": "b8a825d939a70db374fa3d92e29c7a9072031964e7923010508e4639f59b7de9",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/212.lean"
+    }
+   ],
+   "explanation_id": "P212.en.v2",
+   "notes": [],
+   "pack_sha256": "f8dde06fcafb41b8997df61191ac3aa58fd8fd28019f2531884e94a1beb7b918",
+   "usd": 0.03265
+  },
+  {
+   "attempt": 1,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "384a0d0e79b08027ae992a3feda8fa75c794806a",
+     "sha256": "21a1eef01944201407759fc5ee3aa652305d0daa281ee99cbf67468f77ed04af",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ErdosUlamProblem.lean"
+    },
+    {
+     "id": "wikipedia",
+     "kind": "reference",
+     "revision": "1393779610",
+     "sha256": "e0b2ceec6c63266199bf1a008a759ff6fe74ce334a53af65f522af67927a5d14",
+     "title": "Wikipedia: Erdős–Ulam problem",
+     "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ulam_problem"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "0806.3095v2",
+     "sha256": "57642390d6c89297b5591b0e9484bc8ae04c5512a67d6cdb0bd77d588a970528",
+     "title": "arXiv: On a question of Erdos and Ulam",
+     "url": "https://arxiv.org/abs/0806.3095v2"
+    }
+   ],
+   "explanation_id": "P2194.en.v2",
+   "notes": [],
+   "pack_sha256": "7d09530bdc8f1c5f537a0cdcced225cf2685911ed93b8f2223c747ae80572b32",
+   "usd": 0.055695999999999996
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "384a0d0e79b08027ae992a3feda8fa75c794806a",
+     "sha256": "aa18f8537bdd77f0e1ca5c97b215b42ebf5a02a5f089e3e74423f183c2d3535b",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/60.lean"
+    }
+   ],
+   "explanation_id": "P60.en.v2",
+   "notes": [],
+   "pack_sha256": "649c568aaaae3b726201e465106885379717518ca841b16b7796aae136092941",
+   "usd": 0.093802
   }
  ]
 }

@@ -4673,6 +4673,120 @@
     "usd": 0.21257399999999999
    },
    "submitted_at": "2026-12-30T08:04:33.839Z"
+  },
+  {
+   "id": "msgbatch_011burKiEawwCtV6VdcGeWdc",
+   "reserved_usd": 7.392743600000001,
+   "settled": {
+    "at": "2026-12-31T07:56:17.915Z",
+    "input_tokens": 222916,
+    "output_tokens": 11874,
+    "usd": 0.5645720000000001
+   },
+   "submitted_at": "2026-12-31T07:54:11.564Z"
+  },
+  {
+   "id": "msgbatch_018RLmgMUdLMYLh7tCNNmz9J",
+   "reserved_usd": 0.14544200000000002,
+   "round": "lists",
+   "settled": {
+    "at": "2026-12-31T07:55:13.812Z",
+    "input_tokens": 3188,
+    "output_tokens": 54,
+    "usd": 0.006916
+   },
+   "submitted_at": "2026-12-31T07:54:12.252Z"
+  },
+  {
+   "id": "msgbatch_019UBYbM1EVzyXM4FsumnnTL",
+   "reserved_usd": 0.1440076,
+   "round": "lists",
+   "settled": {
+    "at": "2026-12-31T07:57:21.265Z",
+    "input_tokens": 2916,
+    "output_tokens": 694,
+    "usd": 0.012772
+   },
+   "submitted_at": "2026-12-31T07:55:14.864Z"
+  },
+  {
+   "id": "msgbatch_01MCQyAEsTWPYiaGA2vNQP6y",
+   "reserved_usd": 7.252641000000001,
+   "settled": {
+    "at": "2026-12-31T07:58:23.991Z",
+    "input_tokens": 197651,
+    "output_tokens": 23801,
+    "usd": 0.6333120000000001
+   },
+   "submitted_at": "2026-12-31T07:56:19.411Z"
+  },
+  {
+   "id": "msgbatch_017Y16ntS9KfwcSMXRXcDJKq",
+   "reserved_usd": 0.0739024,
+   "round": "lists",
+   "settled": {
+    "at": "2026-12-31T07:58:24.650Z",
+    "input_tokens": 1961,
+    "output_tokens": 807,
+    "usd": 0.011992
+   },
+   "submitted_at": "2026-12-31T07:57:22.610Z"
+  },
+  {
+   "id": "msgbatch_01YJERxfXSwWBRQ9D1zakdbj",
+   "reserved_usd": 1.9418608000000006,
+   "settled": {
+    "at": "2026-12-31T08:01:31.529Z",
+    "input_tokens": 66084,
+    "output_tokens": 12269,
+    "usd": 0.254858
+   },
+   "submitted_at": "2026-12-31T07:58:25.898Z"
+  },
+  {
+   "id": "msgbatch_01TR32Jg7brSFRsoSxoYT7s8",
+   "reserved_usd": 0.0714296,
+   "round": "lists",
+   "settled": {
+    "at": "2026-12-31T08:00:29.619Z",
+    "input_tokens": 1409,
+    "output_tokens": 447,
+    "usd": 0.007288
+   },
+   "submitted_at": "2026-12-31T07:58:26.488Z"
+  },
+  {
+   "id": "msgbatch_01Y8aipcbDxTHNxu3EcoqG1X",
+   "reserved_usd": 1.8302899999999998,
+   "settled": {
+    "at": "2026-12-31T08:03:35.175Z",
+    "input_tokens": 55484,
+    "output_tokens": 7875,
+    "usd": 0.18971800000000003
+   },
+   "submitted_at": "2026-12-31T08:01:32.711Z"
+  },
+  {
+   "id": "msgbatch_01PNsbXVyfwgugzvTC8mytmg",
+   "reserved_usd": 0.8851964000000001,
+   "settled": {
+    "at": "2026-12-31T08:05:38.423Z",
+    "input_tokens": 27809,
+    "output_tokens": 5167,
+    "usd": 0.10728799999999998
+   },
+   "submitted_at": "2026-12-31T08:03:35.850Z"
+  },
+  {
+   "id": "msgbatch_01G8JKA6RLaJVLXiS5ELcPnK",
+   "reserved_usd": 0.43801780000000007,
+   "settled": {
+    "at": "2026-12-31T08:07:41.839Z",
+    "input_tokens": 13324,
+    "output_tokens": 2314,
+    "usd": 0.049788000000000006
+   },
+   "submitted_at": "2026-12-31T08:05:39.117Z"
   }
  ],
  "dropped": [
@@ -28446,6 +28560,84 @@
    "prompt_version": "question-498a0ae9",
    "reasons": [
     "unclear_question: \"Shortest link-describing formula\" is never explained, so a reader cannot tell what formula is meant or how its length is measured; a plain list of links would fit the words equally well. Say that each network gives a polynomial that is 1 when two chosen dots are linked and 0 otherwise, and that the aim is the fewest terms after multiplying out and simplifying; also ask whether some network of the core-with-attached-dots shape always achieves that minimum, since not every such network does."
+   ]
+  },
+  {
+   "at": "2026-12-31T07:57:21.267Z",
+   "based_on": [
+    "S189208.v1"
+   ],
+   "problem_id": "P184830",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "stopped with refusal"
+   ]
+  },
+  {
+   "at": "2026-12-31T08:05:38.426Z",
+   "based_on": [
+    "S189107.v1"
+   ],
+   "problem_id": "P184755",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"give a square when counting solutions by remainders modulo $p$, plus one\" is hard to parse: it is not clear what is a square, or whether \"plus one\" belongs to the count, to $p$ or to the remainders. Say directly that the number of solutions $(x,y)$ modulo $p$, increased by one, is a perfect square, e.g. \"are there infinitely many primes $p$ for which one more than the number of solutions modulo $p$ is a perfect square?\""
+   ]
+  },
+  {
+   "at": "2026-12-31T08:05:38.427Z",
+   "based_on": [
+    "S189173.v1"
+   ],
+   "problem_id": "P184797",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: \"Every square number grid cut from Pascal's triangle without its top row\" reads as any square block taken from anywhere in the remaining triangle, which is a much stronger claim and is false (the block with rows 1,0 and 3,1 gives (t-1)^2, which factors). The problem has just one grid for each size n, made of the first n entries of the n rows right after the top one, with zeros filling the gaps; say that the grid of each size starts at the left edge of the second row."
+   ]
+  },
+  {
+   "at": "2026-12-31T08:05:38.428Z",
+   "based_on": [
+    "S189188.v1"
+   ],
+   "problem_id": "P184812",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The question never says that a group of a given size is being chosen from a larger total number of objects, so \"totals\" and \"counts of possible groups\" are hard to interpret, and \"totals\" could be mistaken for the sums being added. Describe the choosing explicitly, e.g. count the ways to pick a smaller number of objects from a larger number, where both numbers are cubes (or all the same higher power), and ask whether two such counts can add up to a third."
+   ]
+  },
+  {
+   "at": "2026-12-31T08:07:41.840Z",
+   "based_on": [
+    "S189146.v1"
+   ],
+   "problem_id": "P184777",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"A quantity built from its prime factors\" does not say what is added at each step, so the reader cannot tell what the process is, and the dangling \"sharing none with the multiplier\" is hard to parse. Name the rule concretely, e.g. divide the number by each of its prime factors (counted with repetition), add the results, subtract 1, multiply by a fixed k and add that to the number; then say plainly that the starting number and k share no prime factor."
+   ]
+  },
+  {
+   "at": "2026-12-31T08:07:41.841Z",
+   "based_on": [
+    "S189163.v1"
+   ],
+   "problem_id": "P184791",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Three related rules, multiplying squares and non-squares differently\" never says what the rules are or how they are related, so a reader cannot tell what is being asked; it also hides that two of the rules add 1 after multiplying. Describe one rule concretely (multiply a remainder by a if it is a square mod p, by b otherwise, with a ≠ b), then say that the same must hold after adding 1, and after swapping a and b and adding 1."
+   ]
+  },
+  {
+   "at": "2026-12-31T08:07:41.841Z",
+   "based_on": [
+    "S189164.v1"
+   ],
+   "problem_id": "P184792",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: \"Next unbroken run\" has no reference point, because the question never says the run is the next one after size 1161. State that sizes 1162 to 65538 all have nonzero determinant, and that the determinant is then zero exactly from 65539 to 131068 before becoming nonzero again.",
+    "unclear_question: A reader with school arithmetic would have to look up \"determinant\", and \"the multiplication table from the game Nim\" does not say that this is a special multiplication of whole numbers replacing the ordinary one. Say briefly that it is Conway's unusual multiplication, and express zero determinant in plain words, e.g. that some row can be built from the other rows by scaling and adding."
    ]
   }
  ],
