@@ -576,8 +576,19 @@
   {
    "id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
    "reserved_usd": 0.404965,
-   "settled": null,
+   "settled": {
+    "at": "2026-12-31T17:30:20.490Z",
+    "input_tokens": 14801,
+    "output_tokens": 1526,
+    "usd": 0.044862000000000006
+   },
    "submitted_at": "2026-12-31T11:59:03.106Z"
+  },
+  {
+   "id": "msgbatch_018W32dHWwSCM9FjCqwTvFwP",
+   "reserved_usd": 0.0497816,
+   "settled": null,
+   "submitted_at": "2026-12-31T17:30:53.878Z"
   }
  ],
  "cursors": {
@@ -585,106 +596,20 @@
  },
  "leads": [
   {
-   "abstract": "How many edges force an $n$-vertex graph to contain a cycle with at least as many chords as vertices? Chen, Erdős and Staton studied this question in 1996. Let $f(n)$ be the maximum number of edges in an $n$-vertex graph in which every cycle has fewer chords than vertices. We prove that \\[ f(n)=\\frac{n\\mathcal{A}(n)} {\\log_2\\mathcal{A}(n)-\\log_2\\log_2\\mathcal{A}(n)+O(1)}, \\] where $\\mathcal{A}(n)$ is the inverse Ackermann function. In particular, $f(n)/n$ tends to infinity. This answers a question of Hamburger and Szegedy, who asked whether $f(n)=O(n)$. Our upper bound improves the bound of $O(n\\log^8 n)$ due to Draganić, Methuku, Munhá Correia and Sudakov.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Erdős Problem #642",
-   "paper_id": "arxiv:2612.28629",
-   "problem_id": "P642",
-   "reading": {
-    "conditional": false,
-    "quote": "In particular, $f(n)/n$ tends to infinity. This answers a question of Hamburger and Szegedy, who asked whether $f(n)=O(n)$.",
-    "statement_ids": [
-     "S1840"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "Cycles with many chords: an inverse Ackermann bound"
-  },
-  {
-   "abstract": "We construct a finitely generated discrete group whose reduced group C∗-algebra contains a projection of irrational canonical trace. Its K0-class lies outside the image of the coefficient-free reduced Baum–Connes assembly map. This disproves the coefficient-free reduced Baum–Connes conjecture for countable discrete groups.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Part of: Counterexamples to Baum–Connes and Kadison–Kaplansky",
-   "paper_id": "openai-math:e379de93babc4734",
-   "problem_id": "P185064",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "An irrational-trace counterexample to reduced Baum–Connes"
-  },
-  {
-   "abstract": "We prove the Mumford–Tate conjecture for abelian varieties over number fields at every prime. For such an abelian variety A, the full period matrix of H1(A) has transcendence degree over the algebraic numbers equal to the dimension of the Mumford–Tate group of A. By specialization and Jossen’s reduction to the abelian case we obtain the conjecture for 1-motives over finitely generated subfields of ℂ.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Part of: Arithmetic tensor geometry, periods and transcendence",
-   "paper_id": "openai-math:7d7a91631d727131",
-   "problem_id": "P184896",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Mumford–Tate conjecture for abelian varieties"
-  },
-  {
-   "abstract": "We prove that for every elliptic curve $E/\\mathbb Q$ the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
-   "paper_id": "openai-math:e83062298849369a",
-   "problem_id": "P185050",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ"
-  },
-  {
-   "abstract": "We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
-   "paper_id": "openai-math:5efe8518e48da10b",
-   "problem_id": "P185050",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields"
-  },
-  {
-   "abstract": "For every elliptic curve E over ℚ and every integer $m\\ge1$, we prove that all zeros of the completed L-function of $\\mathop{\\mathrm{Sym}}\\nolimits ^m E$ have real part $(m+1)/2$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
-   "paper_id": "openai-math:6029dcae6aefe4a3",
-   "problem_id": "P185050",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers"
-  },
-  {
-   "abstract": "We prove the Tate conjecture for divisors on smooth proper varieties over finitely generated fields of positive characteristic. Over finite fields the result holds integrally at every invertible prime. We deduce the full Birch and Swinnerton-Dyer formula and finiteness of the Tate–Shafarevich group for all abelian varieties over global function fields.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
-   "comments": "Part of: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
-   "paper_id": "openai-math:2dcbf303b3d7d8e3",
-   "problem_id": "P185050",
-   "reading": null,
-   "retried": false,
-   "rule": "title",
-   "stage": "read",
-   "title": "The Tate conjecture for divisors in positive characteristic"
-  },
-  {
    "abstract": "We prove the uniform exclusion of Landau–Siegel zeros. There is an absolute constant c > 0 such that every real zero $\\beta\\in(0,1)$ of every primitive nonprincipal real Dirichlet L-function of conductor q ≥ 3 satisfies $(1-\\beta)\\log q\\ge c$.",
-   "batch_id": "msgbatch_012UyxWuANcHCCdbn2VATbuA",
+   "batch_id": "msgbatch_018W32dHWwSCM9FjCqwTvFwP",
    "comments": "Part of: The quasi-Riemann hypothesis",
    "paper_id": "openai-math:31fa5bad32be1833",
    "problem_id": "P184935",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "There is an absolute constant c > 0 such that every real zero $\\beta\\in(0,1)$ of every primitive nonprincipal real Dirichlet L-function of conductor q ≥ 3 satisfies $(1-\\beta)\\log q\\ge c$.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "title",
-   "stage": "read",
+   "stage": "check",
    "title": "Uniform exclusion of Landau–Siegel zeros"
   }
  ],
