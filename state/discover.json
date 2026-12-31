@@ -561,12 +561,91 @@
     "usd": 0.041528
    },
    "submitted_at": "2026-12-30T11:54:27.018Z"
+  },
+  {
+   "id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "reserved_usd": 0.340538,
+   "settled": null,
+   "submitted_at": "2026-12-31T05:57:00.082Z"
   }
  ],
  "cursors": {
-  "arxiv": "2026-12-30"
+  "arxiv": "2026-12-31"
  },
- "leads": [],
+ "leads": [
+  {
+   "abstract": "The Collatz map sends $n$ to $n/2$ when $n$ is even and to $3n+1$ when $n$ is odd. The Collatz reachability relation $R(x,y)$ holds when $x$ reaches $y$ through iteration of the map. The Collatz Conjecture, open since the 1930s, states that every positive integer reaches $1$ through iteration of the Collatz map. Since 1972, mathematicians have produced undecidability results about Collatz-like functions, though none pertain to the canonical map. To our knowledge, this paper gives the first undecidability result pertaining to the canonical Collatz map: we prove that multiplication is first-order definable in the structure $\\mathfrak{R}=(\\mathbb{N};0,1,+,\\leq,R)$. Consequently, $\\operatorname{Th}(\\mathfrak{R})$ is Turing-equivalent to true arithmetic and undecidable. This guarantees the existence of first-order sentences involving Collatz reachability that are unprovable in sound effectively axiomatized systems like Peano Arithmetic or ZFC. Since this conclusion applies to the complete theory $\\operatorname{Th}(\\mathfrak{R})$, it does not settle independence for particular sentences belonging to the theory, meaning that we do not prove the Collatz Conjecture to be undecidable. Using dynamical properties of the Collatz map, we construct logical formulas in the language of $\\mathfrak{R}$ that define both the $2$-adic valuation function and the powers of $3$. After this, we apply Bès' theorem to prove that multiplication is definable in $\\mathfrak{R}$. All of our results are unconditional: no assumptions are made about the existence of nontrivial cycles, divergent trajectories, or the truth of the Collatz Conjecture.",
+   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "comments": "23 pages",
+   "paper_id": "arxiv:2612.47247",
+   "problem_id": "P2170",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Multiplication is Definable from Addition and Collatz Reachability"
+  },
+  {
+   "abstract": "The Collatz map sends $n$ to $n/2$ when $n$ is even and to $3n+1$ when $n$ is odd. The Collatz reachability relation $R(x,y)$ holds when $x$ reaches $y$ through iteration of the map. The Collatz Conjecture, open since the 1930s, states that every positive integer reaches $1$ through iteration of the Collatz map. Since 1972, mathematicians have produced undecidability results about Collatz-like functions, though none pertain to the canonical map. To our knowledge, this paper gives the first undecidability result pertaining to the canonical Collatz map: we prove that multiplication is first-order definable in the structure $\\mathfrak{R}=(\\mathbb{N};0,1,+,\\leq,R)$. Consequently, $\\operatorname{Th}(\\mathfrak{R})$ is Turing-equivalent to true arithmetic and undecidable. This guarantees the existence of first-order sentences involving Collatz reachability that are unprovable in sound effectively axiomatized systems like Peano Arithmetic or ZFC. Since this conclusion applies to the complete theory $\\operatorname{Th}(\\mathfrak{R})$, it does not settle independence for particular sentences belonging to the theory, meaning that we do not prove the Collatz Conjecture to be undecidable. Using dynamical properties of the Collatz map, we construct logical formulas in the language of $\\mathfrak{R}$ that define both the $2$-adic valuation function and the powers of $3$. After this, we apply Bès' theorem to prove that multiplication is definable in $\\mathfrak{R}$. All of our results are unconditional: no assumptions are made about the existence of nontrivial cycles, divergent trajectories, or the truth of the Collatz Conjecture.",
+   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "comments": "23 pages",
+   "paper_id": "arxiv:2612.47247",
+   "problem_id": "P1135",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Multiplication is Definable from Addition and Collatz Reachability"
+  },
+  {
+   "abstract": "For a fixed elliptic curve over $\\mathbb{Q}$, the Birch and Swinnerton-Dyer conjecture admits purely first-order arithmetical formulations, under explicit computation and descent conventions. With uniformly correct procedures for central derivatives and canonical heights fixed, the rank equality has a $Π^0_2$ form. The witnessed finiteness assertion for the Tate-Shafarevich group has a $Σ^0_3$ upper bound relative to a complete Selmer-Kummer presentation and its semantic adequacy. The numerical leading-term identity is $Π^0_1$ once the required arithmetic invariants and computation data are supplied. We calibrate the foundational cost of principal ingredients (modularity, Gross-Zagier, Kolyvagin, Kato, Skinner-Urban, Serre), distinguishing statement complexity, verification of supplied packages, and their internal production. In Iwasawa theory, the structure theorem for finitely generated torsion $Λ$-modules up to pseudo-isomorphism is verified in $\\mathsf{ACA}_0$ from a witnessed torsion presentation, relative to an effective one-variable local algebra package. Supplied Poitou-Tate and Euler-characteristic certificates permit finite verification of the Greenberg-Wiles formula. From below, uniform sequential monomial stabilization is equivalent to $\\mathrm{WO}(ω^ω)$, even over a fixed finite coefficient field. Unrestricted finite-type diagonal selection and uniform production of image-stabilization witnesses for finite inverse systems are each equivalent to $\\mathsf{ACA}_0$. General valuation extension over countable fields has strength $\\mathsf{WKL}_0$. Applying these calibrations to arithmetic families requires further reductions. Arithmetic duality packages, $p$-adic Hodge comparisons, and analytic inputs to effective Chebotarev and automorphic spectral theory remain uncalibrated. We outline a programme to formalize them in second-order arithmetic.",
+   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "comments": "142 pages. Accepted on October 23, 2026, for publication in Memoirs of the American Mathematical Society. The text reflects the state of the literature as of its acceptance date",
+   "paper_id": "arxiv:2612.47261",
+   "problem_id": "P1580",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Reverse mathematics and the Birch and Swinnerton-Dyer conjecture"
+  },
+  {
+   "abstract": "How many edges force an $n$-vertex graph to contain a cycle with at least as many chords as vertices? Chen, Erdős and Staton studied this question in 1996. Let $f(n)$ be the maximum number of edges in an $n$-vertex graph in which every cycle has fewer chords than vertices. We prove that \\[ f(n)=\\frac{n\\mathcal{A}(n)} {\\log_2\\mathcal{A}(n)-\\log_2\\log_2\\mathcal{A}(n)+O(1)}, \\] where $\\mathcal{A}(n)$ is the inverse Ackermann function. In particular, $f(n)/n$ tends to infinity. This answers a question of Hamburger and Szegedy, who asked whether $f(n)=O(n)$. Our upper bound improves the bound of $O(n\\log^8 n)$ due to Draganić, Methuku, Munhá Correia and Sudakov.",
+   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "comments": "Erdős Problem #642",
+   "paper_id": "arxiv:2612.28629",
+   "problem_id": "P642",
+   "reading": null,
+   "retried": false,
+   "rule": "number",
+   "stage": "read",
+   "title": "Cycles with many chords: an inverse Ackermann bound"
+  },
+  {
+   "abstract": "How does one get from two linked circles to the Lefschetz property? What is the Parseval-Rayleigh identity for volume polynomials, and why does it seem to behave like the van Kampen obstruction? We start with an oriented homology sphere over any field, and show that classes of complementary positive degrees in the face ring modulo linear parameters give cycles with exterior coefficients. Fill one and intersect the filling with the other. Their linking number is the degree of the product, up to sign. Now take the same class twice. In characteristic two, the van Kampen obstruction computes the middle square by a weighted count of crossings. In our example, $s^2\\cdot t^2=(st)^2$ relates the linking of two circles to the parity of crossings between disjoint edges of $K_{3,3}$. Over $\\mathbb{F}_2$ we obtain a formula for the middle Wu class of an even-dimensional small cover. Put the vertices on the moment curve and out comes the quadratic Parseval--Rayleigh identity. The same square arises as a cup product with local coefficients. Changing coefficients, we prove Singer vanishing for virtually residually torsion-free nilpotent fundamental groups. This recovers also Gal's conjecture as recently proven by Choi. In an appendix we survey some applications, and give some new ones. In particular, we give a sharp bound on $f_k/f_{k-1}$ for $k$-complexes embedded in $\\mathbb{R}^{2k}$ and a crossing inequality for maps of $k$-complexes into $2k$-manifolds, and prove the Grünbaum conjecture for almost and $\\mathbb{F}_2$ embeddings.",
+   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "comments": "73 pages; adds an appendix on applications",
+   "paper_id": "arxiv:2612.37506",
+   "problem_id": "P1300",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Of links and rings"
+  },
+  {
+   "abstract": "How does one get from two linked circles to the Lefschetz property? What is the Parseval-Rayleigh identity for volume polynomials, and why does it seem to behave like the van Kampen obstruction? We start with an oriented homology sphere over any field, and show that classes of complementary positive degrees in the face ring modulo linear parameters give cycles with exterior coefficients. Fill one and intersect the filling with the other. Their linking number is the degree of the product, up to sign. Now take the same class twice. In characteristic two, the van Kampen obstruction computes the middle square by a weighted count of crossings. In our example, $s^2\\cdot t^2=(st)^2$ relates the linking of two circles to the parity of crossings between disjoint edges of $K_{3,3}$. Over $\\mathbb{F}_2$ we obtain a formula for the middle Wu class of an even-dimensional small cover. Put the vertices on the moment curve and out comes the quadratic Parseval--Rayleigh identity. The same square arises as a cup product with local coefficients. Changing coefficients, we prove Singer vanishing for virtually residually torsion-free nilpotent fundamental groups. This recovers also Gal's conjecture as recently proven by Choi. In an appendix we survey some applications, and give some new ones. In particular, we give a sharp bound on $f_k/f_{k-1}$ for $k$-complexes embedded in $\\mathbb{R}^{2k}$ and a crossing inequality for maps of $k$-complexes into $2k$-manifolds, and prove the Grünbaum conjecture for almost and $\\mathbb{F}_2$ embeddings.",
+   "batch_id": "msgbatch_011ohgLopDFw29JZMWd5yycy",
+   "comments": "73 pages; adds an appendix on applications",
+   "paper_id": "arxiv:2612.37506",
+   "problem_id": "P184567",
+   "reading": null,
+   "retried": false,
+   "rule": "name",
+   "stage": "read",
+   "title": "Of links and rings"
+  }
+ ],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
@@ -854,7 +933,7 @@
   "arxiv:2612.28414": "478e269f759b4c8c",
   "arxiv:2612.28466": "aa57183ac52aa868",
   "arxiv:2612.28560": "3a82869cad27cdc6",
-  "arxiv:2612.28629": "6dd9886dcc45f910",
+  "arxiv:2612.28629": "925285f7afb82ff0",
   "arxiv:2612.29020": "632e3bb5081303d8",
   "arxiv:2612.29650": "5de2ad584eabedf7",
   "arxiv:2612.31091": "b35f0262375f9fd9",
@@ -876,6 +955,7 @@
   "arxiv:2612.37087": "5acf385efc07151b",
   "arxiv:2612.37176": "7210bba8b4d24006",
   "arxiv:2612.37189": "598e5e564652371d",
+  "arxiv:2612.37506": "39dfb24a8f51d87f",
   "arxiv:2612.37578": "2da1a69d93c9f27f",
   "arxiv:2612.37624": "9f2ca091daafd386",
   "arxiv:2612.37955": "4546df65215fcb33",
@@ -909,6 +989,8 @@
   "arxiv:2612.46442": "c132d81657666073",
   "arxiv:2612.46499": "797d0ca9645220c1",
   "arxiv:2612.46731": "05e089017ae641c7",
+  "arxiv:2612.47247": "3189365e5bbad7e0",
+  "arxiv:2612.47261": "6c17c1b93a17eb0d",
   "openai-math:01b9c2f18dc5b683 P7842": "6c83907f6d70b102",
   "openai-math:01f17afc3d7f068b P2208": "76aeda746e4c1dfc",
   "openai-math:086de04d12c8edf3 P1580": "bc86ed3ac6c20015",
