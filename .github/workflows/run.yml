@@ -103,6 +103,15 @@ jobs:
           ALERTS_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: pnpm scout --data ../data
+      # Follows the references of the papers that our sources rest on, to others that can hold a
+      # list of questions. Free: a small part each run, inside OpenAlex's daily limit. Volunteers'
+      # agents judge what it brings.
+      - name: Look for papers with lists of questions
+        continue-on-error: true
+        working-directory: code
+        env:
+          ALERTS_TOKEN: ${{ github.token }}
+        run: pnpm leads --data ../data
       - name: Commit
         uses: ./data/.github/actions/save
         with:
