@@ -23,6 +23,9 @@ jobs:
     name: Explain
     runs-on: ubuntu-24.04
     timeout-minutes: 330
+    environment:
+      name: production # only main may use its secrets
+      deployment: false
     permissions:
       contents: write # commits the results
       issues: write # says when a spending limit is reached

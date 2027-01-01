@@ -26,6 +26,9 @@ jobs:
     # Usually half an hour. Near the start of a month most sources are due at once, and a run
     # that is cut off saves nothing.
     timeout-minutes: 150
+    environment:
+      name: production # only main may use its secrets
+      deployment: false
     permissions:
       contents: write # commits the records
       issues: write # opens and closes alerts

@@ -52,6 +52,9 @@ jobs:
     # Most batches finish within an hour, and one text needs two to four of them.
     # What is not finished is picked up by the next run.
     timeout-minutes: 330
+    environment:
+      name: production # only main may use its secrets
+      deployment: false
     permissions:
       contents: write # commits the explanations
       issues: write # says when a spending limit is reached
