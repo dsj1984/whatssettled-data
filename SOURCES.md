@@ -127,6 +127,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://wiki.bbchallenge.org/wiki/Main_Page>
 - **Kept here:** title, states, symbols, holdouts
 
+## Provocative Questions of the National Cancer Institute
+
+- **Credit:** National Cancer Institute
+- **Home:** <https://www.cancer.gov/about-nci/organization/cssi/resources/evaluation-reports/nci-pq-final-report-2020-for-web-508.pdf>
+- **License:** None stated. A work of the United States government, in the public domain. Checked 2027-01-01
+- **Terms:** <https://www.cancer.gov/policies/copyright-reuse>
+- **Kept here:** title, subfield
+
 ## US Chemical Safety Board
 
 - **Credit:** US Chemical Safety Board
@@ -1232,6 +1240,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, paper, published, subfield, topic, word, year
 
+## Prizes for primes and factors
+
+- **Credit:** Electronic Frontier Foundation, and the contributors of Wikipedia
+- **Home:** <https://www.eff.org/awards/coop>
+- **License:** CC-BY-3.0. Facts only, in our words: the awards of the Electronic Frontier Foundation (CC BY), and the RSA numbers from Wikipedia. Checked 2027-01-01
+- **Terms:** <https://www.eff.org/copyright>
+- **Kept here:** title, facts, on, question, status, subfields, topic, word
+
 ## Wikipedia’s list of proposed language families
 
 - **Credit:** Wikipedia contributors, “List of proposed language families”
@@ -1624,6 +1640,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. No license is stated for the scores. Only numbers are stored. Checked 2026-12-25
 - **Terms:** <https://sites.research.google/gr/weatherbench/faq/>
 - **Kept here:** title, ai, physics, scores, year
+
+## Problem lists of workshops and conferences
+
+- **Credit:** The American Institute of Mathematics, and the authors of each list and problem
+- **Home:** <https://aimath.org/>
+- **License:** CC-BY-SA-3.0. The problems of the American Institute of Mathematics, quoted. The collections on arXiv are CC BY 4.0. From the Conference on Learning Theory only titles, names and links are kept. The titles of the pages are in our words. Checked 2027-01-01
+- **Terms:** <https://creativecommons.org/licenses/by-sa/3.0/>
+- **Kept here:** title, asked_by, claim, license, list, names, note, papers, quote, status, subfields
 
 ## World Bank Independent Evaluation Group
 

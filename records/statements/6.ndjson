@@ -6225,6 +6225,26 @@
 {"id":"S189608","problem_id":"P185218","role":"variant","label":"Variant: qubit exact","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S189622","problem_id":"P185224","role":"variant","label":"Variant: vertex transitive","sort":4,"lifecycle":"active","successor_id":null}
 {"id":"S189629","problem_id":"P185227","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189650","problem_id":"P185246","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
+{"id":"S189656","problem_id":"P185250","role":"variant","label":"Variant: part iii","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S189674","problem_id":"P185263","role":"variant","label":"Variant: log form","sort":2,"lifecycle":"active","successor_id":null}
+{"id":"S189677","problem_id":"P185266","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189687","problem_id":"P185276","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189721","problem_id":"P185310","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189733","problem_id":"P185322","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189737","problem_id":"P185326","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189751","problem_id":"P185340","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189796","problem_id":"P185385","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189824","problem_id":"P185413","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189827","problem_id":"P185416","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189832","problem_id":"P185421","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189877","problem_id":"P185466","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189880","problem_id":"P185469","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189902","problem_id":"P185491","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189903","problem_id":"P185492","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189911","problem_id":"P185500","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189916","problem_id":"P185505","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S189938","problem_id":"P185527","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S18998","problem_id":"P14833","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S19008","problem_id":"P14843","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S19018","problem_id":"P14853","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -7351,7 +7371,7 @@
 {"id":"S35256","problem_id":"P31091","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S35265","problem_id":"P31100","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S35275","problem_id":"P31110","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S35289","problem_id":"P31124","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
+{"id":"S35289","problem_id":"P31124","role":"main","label":"The question","sort":0,"lifecycle":"removed","successor_id":null}
 {"id":"S35295","problem_id":"P31130","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S353","problem_id":"P123","role":"variant","label":"Variant: powers 2 3","sort":3,"lifecycle":"active","successor_id":null}
 {"id":"S35312","problem_id":"P31147","role":"main","label":"The question","sort":0,"lifecycle":"active","successor_id":null}

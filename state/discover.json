@@ -620,49 +620,19 @@
   {
    "id": "msgbatch_015QzmmFqg6YDi2hMwyRszX8",
    "reserved_usd": 0.11495000000000001,
-   "settled": null,
+   "settled": {
+    "at": "2027-01-01T17:38:28.591Z",
+    "input_tokens": 10034,
+    "output_tokens": 211,
+    "usd": 0.022178
+   },
    "submitted_at": "2027-01-01T11:51:08.587Z"
   }
  ],
  "cursors": {
   "arxiv": "2027-01-01"
  },
- "leads": [
-  {
-   "abstract": "The Casas-Alvero conjecture predicts that every monic univariate polynomial of degree $n+1$ over a field of characteristic $0$ sharing a non-trivial common factor with each of its first $n$ Hasse--Schmidt derivatives is a power of a linear polynomial. Over an algebraically closed field, the conjecture in degree $n+1$ is equivalent to the variety of ordered tuples of roots of such polynomials being one-dimensional. In this paper, we show that for any algebraically closed field $K$ of arbitrary characteristic, the dimension of this variety is at most $\\lfloor(n+1)/2\\rfloor$ for all $n\\geq3$. We prove this by showing that the equations corresponding to the last $\\lceil(n+1)/2\\rceil$ derivatives form a regular sequence for any choice of the common roots. More generally, we give two sufficient conditions for an arbitrary subsequence to be regular. We also study the sharpness of the dimension bounds in positive characteristic, describe the set of characteristics $p<n+1$ for which the conjecture fails and give sharp bounds on the number of distinct indices of the common roots which guarantee geometric reducedness and normality of the corresponding partial intersections.",
-   "batch_id": "msgbatch_015QzmmFqg6YDi2hMwyRszX8",
-   "comments": "",
-   "paper_id": "arxiv:2612.49558",
-   "problem_id": "P2053",
-   "reading": {
-    "conditional": false,
-    "quote": "we show that for any algebraically closed field $K$ of arbitrary characteristic, the dimension of this variety is at most $\\lfloor(n+1)/2\\rfloor$ for all $n\\geq3$",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "A partial result towards the Casas-Alvero Conjecture"
-  },
-  {
-   "abstract": "We prove that, for every $k\\ge2$ and all sufficiently large $n$ in terms of $k$, the number of edges needed to force $k$ pairwise edge-disjoint cycles with the same vertex set in an $n$-vertex graph is $Θ(k^2n\\log\\log n)$, with absolute implied constants. This settles a problem of Erdős from 1975 and answers a question of Chakraborti, Janzer, Methuku and Montgomery.",
-   "batch_id": "msgbatch_015QzmmFqg6YDi2hMwyRszX8",
-   "comments": "Erdős's problem#585",
-   "paper_id": "arxiv:2612.49783",
-   "problem_id": "P585",
-   "reading": {
-    "conditional": false,
-    "quote": "the number of edges needed to force $k$ pairwise edge-disjoint cycles with the same vertex set in an $n$-vertex graph is $Θ(k^2n\\log\\log n)$, with absolute implied constants.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "number",
-   "stage": "check",
-   "title": "A Solution to Erdős's Problem on Edge-Disjoint Cycles"
-  }
- ],
+ "leads": [],
  "seen": {
   "arxiv:2601.07421": "c1630068d5f8673e",
   "arxiv:2603.18087": "8ad3b01e8ecb3eba",
