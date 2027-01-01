@@ -4469,6 +4469,72 @@
     "usd": 0.019364
    },
    "submitted_at": "2026-12-31T07:52:11.664Z"
+  },
+  {
+   "id": "msgbatch_01MGRX7z4P7QU8scZpaaPWj7",
+   "reserved_usd": 0.3783868,
+   "settled": {
+    "at": "2027-01-01T07:48:44.829Z",
+    "input_tokens": 10666,
+    "output_tokens": 4921,
+    "usd": 0.070542
+   },
+   "submitted_at": "2027-01-01T07:46:41.030Z"
+  },
+  {
+   "id": "msgbatch_01F6tRh2JdToMu3BrsLrGQmv",
+   "reserved_usd": 0.38166920000000004,
+   "settled": {
+    "at": "2027-01-01T07:50:50.216Z",
+    "input_tokens": 10335,
+    "output_tokens": 3130,
+    "usd": 0.05197
+   },
+   "submitted_at": "2027-01-01T07:48:46.214Z"
+  },
+  {
+   "id": "msgbatch_01EeRQdydJeJaLZo6vr7S6KL",
+   "reserved_usd": 0.3882978,
+   "settled": {
+    "at": "2027-01-01T07:52:55.244Z",
+    "input_tokens": 13897,
+    "output_tokens": 4033,
+    "usd": 0.06812399999999999
+   },
+   "submitted_at": "2027-01-01T07:50:51.521Z"
+  },
+  {
+   "id": "msgbatch_012CdzqNJNJuAnBVEeJdPNjK",
+   "reserved_usd": 0.38152620000000004,
+   "settled": {
+    "at": "2027-01-01T07:55:00.298Z",
+    "input_tokens": 10301,
+    "output_tokens": 2142,
+    "usd": 0.042022000000000004
+   },
+   "submitted_at": "2027-01-01T07:52:56.539Z"
+  },
+  {
+   "id": "msgbatch_01LbUTYVh6gzF5sHf248TZkS",
+   "reserved_usd": 0.192896,
+   "settled": {
+    "at": "2027-01-01T07:57:05.410Z",
+    "input_tokens": 6111,
+    "output_tokens": 1843,
+    "usd": 0.030652
+   },
+   "submitted_at": "2027-01-01T07:55:01.678Z"
+  },
+  {
+   "id": "msgbatch_016dEx1M6WNPbscCwmEsxTW7",
+   "reserved_usd": 0.1900954,
+   "settled": {
+    "at": "2027-01-01T07:59:10.828Z",
+    "input_tokens": 4486,
+    "output_tokens": 935,
+    "usd": 0.018322
+   },
+   "submitted_at": "2027-01-01T07:57:07.037Z"
   }
  ],
  "dropped": [
@@ -173744,6 +173810,56 @@
    "notes": [],
    "pack_sha256": "649c568aaaae3b726201e465106885379717518ca841b16b7796aae136092941",
    "usd": 0.093802
+  },
+  {
+   "attempt": 2,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "374e25f372e307c1ba4b994f8cceec6167619b39",
+     "sha256": "94914f1c96f1fcd2dc3cd3b4ae3274e11d3c1713a553dd7a4161d27199f714f0",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OEIS/157237.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "0901.3075v3",
+     "sha256": "72af6aa37dc7985f202feec2e5e075ae1aaa403cd839413a691c445d598f65e6",
+     "title": "arXiv: Mixed sums of primes and other terms",
+     "url": "https://arxiv.org/abs/0901.3075v3"
+    }
+   ],
+   "explanation_id": "P1670.en.v2",
+   "notes": [],
+   "pack_sha256": "7392f934574864e0ca64b0c0da8a614af9488c360474ebddac8de211003a8f23",
+   "usd": 0.120488
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "e0fc400b1cac0ea1fe28463a0f98848337c88849",
+     "sha256": "78c817786c640a82be89c50dfa84e60674d3cfe45f0a148168a557245ef5b90a",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/1701.08900/SecondMoment.lean"
+    },
+    {
+     "id": "arxiv",
+     "kind": "reference",
+     "revision": "1701.08900v2",
+     "sha256": "84bd089f1f115d7053dd919d25693a1bdb25f664c9eda4108087c1f661adb1f3",
+     "title": "arXiv: On likely solutions of the stable matching problem with unequal numbers of men and women",
+     "url": "https://arxiv.org/abs/1701.08900v2"
+    }
+   ],
+   "explanation_id": "P1239.en.v2",
+   "notes": [],
+   "pack_sha256": "101c0d9c65fdad9f16522d95d318d9fae18b9e0a3e6ed38f7a09d14560eba7a0",
+   "usd": 0.161144
   }
  ]
 }
