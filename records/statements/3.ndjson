@@ -6336,6 +6336,7 @@
 {"id":"S189602","problem_id":"P185216","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S189616","problem_id":"P185222","role":"main","label":"Main statement","sort":1,"lifecycle":"active","successor_id":null}
 {"id":"S189625","problem_id":"P185225","role":"main","label":"Euler existence and smoothness periodic","sort":3,"lifecycle":"active","successor_id":null}
+{"id":"S189642","problem_id":"P263","role":"variant","label":"Variant: log2 perturbation all real","sort":6,"lifecycle":"active","successor_id":null}
 {"id":"S19005","problem_id":"P14840","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S19007","problem_id":"P14842","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S19013","problem_id":"P14848","role":"main","label":"The link","sort":0,"lifecycle":"active","successor_id":null}
@@ -10307,7 +10308,7 @@
 {"id":"S75891","problem_id":"P71720","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S75914","problem_id":"P71743","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S75935","problem_id":"P71764","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
-{"id":"S760","problem_id":"P263","role":"variant","label":"Variant: super doubly exponential","sort":6,"lifecycle":"active","successor_id":null}
+{"id":"S760","problem_id":"P263","role":"variant","label":"Variant: super doubly exponential","sort":8,"lifecycle":"active","successor_id":null}
 {"id":"S76017","problem_id":"P71846","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S76049","problem_id":"P71878","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
 {"id":"S76059","problem_id":"P71888","role":"main","label":"The claim","sort":0,"lifecycle":"active","successor_id":null}
