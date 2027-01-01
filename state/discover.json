@@ -609,8 +609,19 @@
   {
    "id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
    "reserved_usd": 0.8120486000000001,
-   "settled": null,
+   "settled": {
+    "at": "2027-01-01T11:50:35.003Z",
+    "input_tokens": 51851,
+    "output_tokens": 2257,
+    "usd": 0.126272
+   },
    "submitted_at": "2027-01-01T05:32:16.264Z"
+  },
+  {
+   "id": "msgbatch_015QzmmFqg6YDi2hMwyRszX8",
+   "reserved_usd": 0.11495000000000001,
+   "settled": null,
+   "submitted_at": "2027-01-01T11:51:08.587Z"
   }
  ],
  "cursors": {
@@ -618,214 +629,38 @@
  },
  "leads": [
   {
-   "abstract": "We prove that every six-coloring of the Euclidean plane contains a monochromatic pair at distance one. Together with Isbell’s seven-color tiling this resolves the Hadwiger–Nelson problem. The proof works in ZFC for arbitrary color classes. A transfer theorem reduces the problem to measurable colorings that separate almost every unit pair. From such a coloring we construct a closed cover and use a computer-assisted classification of its boundary configurations to build a plane map. We obtain a contradiction in each of two cases, using winding numbers in one and positive curvature in the other.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "Part of: The chromatic number of the Euclidean plane is seven",
-   "paper_id": "openai-math:8c49212db08ba104",
-   "problem_id": "P508",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove that every six-coloring of the Euclidean plane contains a monochromatic pair at distance one. Together with Isbell’s seven-color tiling this resolves the Hadwiger–Nelson problem.",
-    "statement_ids": [
-     "S1482",
-     "S1483",
-     "S1484",
-     "S1485"
-    ],
-    "verdict": "settles"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "The chromatic number of the Euclidean plane is seven"
-  },
-  {
-   "abstract": "Let V be an Artin representation over a number field with coefficient field E. At every integer the leading coefficients of L(V, s) under all embeddings of E are the period and regulator evaluations of one vector over E, with their signs and phases. At each prime a single system of integral determinant bases realizes these vectors in compactly supported Galois cohomology for all V, number fields and integers.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "Part of: The arithmetic tensor curve",
-   "paper_id": "openai-math:6b5ecd42cef86216",
-   "problem_id": "P31024",
-   "reading": {
-    "conditional": false,
-    "quote": "At every integer the leading coefficients of L(V, s) under all embeddings of E are the period and regulator evaluations of one vector over E, with their signs and phases.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "title",
-   "stage": "check",
-   "title": "XV.A. Signed special values of Artin L-functions"
-  },
-  {
-   "abstract": "Over any number field, an irreducible geometric ℓ-adic Galois representation whose Hodge–Tate weights over all embeddings form the set {0, 1} is a summand of the rational Tate module of a simple abelian variety after extension of scalars. The variety is unique up to isogeny over the given field. In arbitrary weights we characterize tensor generation by Tate modules using the Hodge–Tate cocharacters of the monodromy group. For fixed ℓ and varying number field we reduce the remaining cases of the Fontaine–Mazur conjecture to geometric lifts of fundamental representations of individual simple groups. For rational quotients of finite type of the Betti tensor group of pure systems, we characterize adelic openness after finite extension by an integral condition on cocharacters.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "Part of: The arithmetic tensor curve",
-   "paper_id": "openai-math:090c2f03521dc2fa",
-   "problem_id": "P185235",
-   "reading": {
-    "conditional": false,
-    "quote": "Over any number field, an irreducible geometric ℓ-adic Galois representation whose Hodge–Tate weights over all embeddings form the set {0, 1} is a summand of the rational Tate module of a simple abelian variety after extension of scalars.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "XVII. The Fontaine–Mazur conjecture in Hodge–Tate weights zero and one"
-  },
-  {
-   "abstract": "We prove that every continuous, irreducible, odd two-dimensional 2-adic representation of $G_{\\mathbb Q}$, unramified outside finitely many primes and de Rham at 2 with distinct Hodge–Tate weights, is modular up to Tate twist. This resolves the odd, regular two-dimensional Fontaine–Mazur conjecture over ℚ at 2, including all residual representations.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "Part of: Unrestricted pro-modularity at the prime two",
-   "paper_id": "openai-math:6a4223c0ce3d0ff2",
-   "problem_id": "P185235",
-   "reading": {
-    "conditional": false,
-    "quote": "This resolves the odd, regular two-dimensional Fontaine–Mazur conjecture over ℚ at 2, including all residual representations.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "Fontaine–Mazur modularity at the prime 2"
-  },
-  {
-   "abstract": "We prove new cases of the unramified Fontaine-Mazur conjecture in dimensions two and three without assuming that $ρ$ is odd or that $\\barρ$ is geometrically irreducible. More precisely, our result in dimension three asserts that if $ρ:G_{\\mathbb{Q},\\{2,\\infty\\}}\\to \\mathrm{GL}_3(F)$ is a continuous group homomorphism where $G_{\\mathbb{Q},\\{2,\\infty\\}}$ is the Galois group of a maximal extension over $\\mathbb{Q}$ unramified at all finite places $v\\neq 2$ of $\\mathbb{Q}$, and $F$ is a local field with a finite residue field of cardinality $q\\equiv 3\\mod 2^3$, then the image of $ρ$ is a finite $2$-group.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "6 pages",
-   "paper_id": "arxiv:2612.48116",
-   "problem_id": "P185235",
-   "reading": {
-    "conditional": false,
-    "quote": "We prove new cases of the unramified Fontaine-Mazur conjecture in dimensions two and three without assuming that $ρ$ is odd or that $\\barρ$ is geometrically irreducible.",
-    "statement_ids": [],
-    "verdict": "partial"
-   },
-   "retried": false,
-   "rule": "name",
-   "stage": "check",
-   "title": "New cases of the unramified Fontaine-Mazur conjecture in dimension three"
-  },
-  {
-   "abstract": "We show that Pólya's conjecture for the Dirichlet eigenvalues is satisfied in every dimension by all geodesic balls of the unit sphere with radius at most $t_{c}:=\\arcsin(1/\\sqrt{3})$. This constant is shown to be optimal, in the sense that for any larger radius the conjecture fails in all sufficiently high dimensions. The eigenvalues responsible for this correspond to whispering gallery modes whose degree grows with the dimension, whereas for each fixed eigenvalue the critical radius converges to $\\arccos(2/e)>t_{c}$. When the dimension lies between two and fifteen we determine the exact range of radii for which the conjecture holds, by proving that a geodesic ball satisfies Pólya's inequality for all eigenvalues if and only if it does so for the first -- in dimension two these are the balls contained in a hemisphere. This is no longer the case from dimension sixteen onwards. The proofs are based on a sharp bound for the phase of Ferrers functions and, in dimensions three and higher, on an upper bound for the counting function of geodesic balls in spaces of constant curvature, where the effect of the curvature is explicit.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "19 pages, 1 figure",
-   "paper_id": "arxiv:2612.49309",
-   "problem_id": "P185223",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Critical radii for Pólya's conjecture on spherical geodesic balls"
-  },
-  {
-   "abstract": "Let $P$ be a complex polynomial of degree $n\\ge2$ with zeros $z_j$, centroid $c_P$ and critical points $ξ_i$, counted with multiplicity. For each simple zero $a$ we prove $$ \\left(\\frac{1}{n}\\sum_{j=0}^{n-1}|z_j-c_P|^2\\right) \\left(\\frac{1}{n-1}\\sum_{i=1}^{n-1}|a-ξ_i|^{-2}\\right)\\ge1. $$ Equality holds precisely when the zeros form a regular $n$-gon up to similarity. We conjecture that the $L^q$ deviation of the zeros from an optimal centre times the $L^p$ norm of the reciprocal critical distances is at least one whenever $1/p+1/q=1$. The endpoint cases are the Tang--Zhang and Borcea inequalities. The result above proves the self-dual case. A coupling of the empirical laws of the zeros and critical points gives a common pairing for the two endpoints. The proof bounds cancellation in a primitive of the normalised derivative using variance contraction and centred complex moments. The proof is analytic in degrees $2\\le n\\le6$ and $n\\ge41$. The latter range uses a uniform argument with a fixed set of numerical inequalities. For $7\\le n\\le40$ we supplement the analytic estimates with computer-assisted verification in exact rational arithmetic.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "95 pages, 2 figures. The ancillary files include the exact arithmetic verification programs and data for Sections 9-11",
-   "paper_id": "arxiv:2612.49545",
-   "problem_id": "P2332",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The Statistical Laws of Polynomial Differentiation: Hölder Duality and a Sharp Quadratic Inequality Beyond Sendov's Conjecture"
-  },
-  {
    "abstract": "The Casas-Alvero conjecture predicts that every monic univariate polynomial of degree $n+1$ over a field of characteristic $0$ sharing a non-trivial common factor with each of its first $n$ Hasse--Schmidt derivatives is a power of a linear polynomial. Over an algebraically closed field, the conjecture in degree $n+1$ is equivalent to the variety of ordered tuples of roots of such polynomials being one-dimensional. In this paper, we show that for any algebraically closed field $K$ of arbitrary characteristic, the dimension of this variety is at most $\\lfloor(n+1)/2\\rfloor$ for all $n\\geq3$. We prove this by showing that the equations corresponding to the last $\\lceil(n+1)/2\\rceil$ derivatives form a regular sequence for any choice of the common roots. More generally, we give two sufficient conditions for an arbitrary subsequence to be regular. We also study the sharpness of the dimension bounds in positive characteristic, describe the set of characteristics $p<n+1$ for which the conjecture fails and give sharp bounds on the number of distinct indices of the common roots which guarantee geometric reducedness and normality of the corresponding partial intersections.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
+   "batch_id": "msgbatch_015QzmmFqg6YDi2hMwyRszX8",
    "comments": "",
    "paper_id": "arxiv:2612.49558",
    "problem_id": "P2053",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "we show that for any algebraically closed field $K$ of arbitrary characteristic, the dimension of this variety is at most $\\lfloor(n+1)/2\\rfloor$ for all $n\\geq3$",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "name",
-   "stage": "read",
+   "stage": "check",
    "title": "A partial result towards the Casas-Alvero Conjecture"
   },
   {
-   "abstract": "Let $H$ be a real or complex Hilbert space and let $E\\subseteq H$ be a Borel set with $\\mathcal{H}^1(E) < \\infty$. We prove that $E$ is countably $1$-rectifiable if \\[ \\liminf_{r\\downarrow 0} \\frac{\\mathcal{H}^1(E\\cap B_r(\\mathbf{x}))}{2r} > \\frac{1}{2} \\quad\\text{for }\\mathcal{H}^1\\text{-almost every }\\mathbf{x}\\in E. \\] In particular, this settles Besicovitch's $1/2$ conjecture in the plane.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "",
-   "paper_id": "arxiv:2612.46731",
-   "problem_id": "P89096",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Besicovitch's 1/2 problem in Hilbert spaces"
-  },
-  {
    "abstract": "We prove that, for every $k\\ge2$ and all sufficiently large $n$ in terms of $k$, the number of edges needed to force $k$ pairwise edge-disjoint cycles with the same vertex set in an $n$-vertex graph is $Θ(k^2n\\log\\log n)$, with absolute implied constants. This settles a problem of Erdős from 1975 and answers a question of Chakraborti, Janzer, Methuku and Montgomery.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
+   "batch_id": "msgbatch_015QzmmFqg6YDi2hMwyRszX8",
    "comments": "Erdős's problem#585",
    "paper_id": "arxiv:2612.49783",
    "problem_id": "P585",
-   "reading": null,
+   "reading": {
+    "conditional": false,
+    "quote": "the number of edges needed to force $k$ pairwise edge-disjoint cycles with the same vertex set in an $n$-vertex graph is $Θ(k^2n\\log\\log n)$, with absolute implied constants.",
+    "statement_ids": [],
+    "verdict": "partial"
+   },
    "retried": false,
    "rule": "number",
-   "stage": "read",
+   "stage": "check",
    "title": "A Solution to Erdős's Problem on Edge-Disjoint Cycles"
-  },
-  {
-   "abstract": "Let $\\mathcal E=\\{4,6,8,\\ldots\\}$, let $R(N)$ count ordered pairs of primes with sum $N$, and let $π(x)$ count primes up to $x$. For each $N\\in\\mathcal E$ we construct a real plane $X_N\\subset\\ell_4(\\mathbb Z)$ whose James and von Neumann--Jordan constants satisfy \\[ J(X_N)^4=J(X_N^*)^4 =4C_{\\mathrm{NJ}}(X_N)^2 =2+6\\sqrt{\\frac{2-t_N}{2+7t_N}}, \\qquad t_N=\\frac{R(N)}{π(N-1)}. \\] Either constant thus determines the proportion of primes $p<N$ for which $N-p$ is prime. We also construct two vectors $Y_N,F^{(N)}$ in a Gowers $U^2$ space and two coordinate subspaces $E_N,F_N$ over $\\mathbb Q_2$. We prove that the binary Goldbach conjecture, $R(N)>0$ for every $N\\in\\mathcal E$, is equivalent to each of the following statements. \\item[\\textup{(I)}] The James constants of the plane and its dual satisfy \\[ J(X_N)=J(X_N^*)<2^{3/4} \\qquad (N\\in\\mathcal E). \\] \\item[\\textup{(II)}] The von Neumann--Jordan constant of the plane satisfies \\[ C_{\\mathrm{NJ}}(X_N)<\\sqrt{2} \\qquad (N\\in\\mathcal E). \\] \\item[\\textup{(III)}] Birkhoff--James orthogonality is asymmetric for the two real vectors, \\[ Y_N\\perp_{\\!B}F^{(N)} \\quad\\text{and}\\quad F^{(N)}\\not\\perp_{\\!B}Y_N \\qquad (N\\in\\mathcal E). \\] \\item[\\textup{(IV)}] The two $2$-adic subspaces have a nonzero intersection, \\[ \\dim_{\\mathbb Q_2}(E_N\\cap F_N)>0 \\qquad (N\\in\\mathcal E). \\] \\item[\\textup{(V)}] The relative lower von Neumann--Jordan quotient satisfies \\[ c(E_N,F_N)=\\tfrac{1}{16} \\qquad (N\\in\\mathcal E). \\] \\item[\\textup{(VI)}] Neither $2$-adic subspace is Birkhoff--James orthogonal to the other, \\[ E_N\\not\\perp_{\\!B}F_N \\quad\\text{and}\\quad F_N\\not\\perp_{\\!B}E_N \\qquad (N\\in\\mathcal E). \\]",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "",
-   "paper_id": "arxiv:2612.50095",
-   "problem_id": "P2218",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "What Can Banach Space Geometry Tell Us about the Goldbach Problem?"
-  },
-  {
-   "abstract": "In 2004 Tsuchimura used 38 CPUs at 1.4 GHz for about 80 hours to determine how far one could travel from zero among the Gaussian primes in steps of at most $\\sqrt{32}$. On one RTX 4090 and its host CPU we recovered his farthest prime and his count of 103,711,268,594 reachable primes in one octant. Our fixed-radius census took 9.4 minutes, a roughly 500-fold difference in elapsed time between the two systems. Tsuchimura had parallelised prime generation. Connectivity was the bottleneck. We divide the connectivity calculation itself into independent jobs. Each can generate its part of the graph, compute local connectivity and discard the graph before any neighbour has begun. Neighbours independently find and order the connected groups in their common strip. Our Tile Operator reports how these groups connect within each job. We join reports by matching list entries, without exchanging vertex coordinates or testing further adjacencies in the original graph. We prove that the local and streaming reductions preserve the answer to the annular crossing question and formalise the proof in Lean 4. At $\\sqrt{32}$ the crossing reports averaged 0.704 bits per distinct prime. For jumps of at most $\\sqrt{40}$ we found a separating annulus in May 2026, giving the upper bound $|z|<855262145-\\sqrt{40}$ for every point reachable from zero. Tinsman later determined the exact reach. Our December repeat covered an estimated 5.45 trillion primes in 8.62 hours. The host processed 688.6 GB of reports with observed peak resident memory below 449 MiB. We also explore the structure of connectivity beyond the reach of zero. For jumps of at most six units we traced an entire component of 215,967,229 unreachable primes. Its nearest prime lies some 23,615 units inside the circle through the farthest reachable prime.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "175 pages, 55 numbered figures, 3 worked examples. Code, computational records and independent checkers at https://github.com/buildoak/gaussian-moat-cuda",
-   "paper_id": "arxiv:2612.50591",
-   "problem_id": "P952",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "Global Connectivity in Implicit Graphs via Independent Local Computations: The Gaussian Moat Problem at Trillion-Prime Scale"
-  },
-  {
-   "abstract": "Aboulker, Charbit and Naserasr conjectured that, for every oriented forest $T$, there exists a function $f$ such that every oriented graph $D$ containing no induced copy of $T$ satisfies $\\vecχ(D)\\leq f(ω(D))$. We disprove this conjecture. More precisely, we construct an oriented tree $T$ on $11$ vertices with maximum degree 3 such that, for every positive integer $k$, there exists an oriented graph $D$ containing no induced copy of $T$ with $ω(D)=2$ and $\\vecχ(D)>k$.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "5 pages, 1 figure",
-   "paper_id": "arxiv:2612.50626",
-   "problem_id": "P2226",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "A Counterexample to the Directed Gyárfás-Sumner Conjecture"
-  },
-  {
-   "abstract": "We prove various new statements regarding the Krzyż conjecture, continuing earlier work by four of the authors. These results refer to the coefficients of extremal functions for the normalized problem. Our findings include an equivalent asymptotic formulation of the conjecture, a study of the boundary values of the Wiener symmetrization of extremal functions, coefficient inequalities for such functions obtained by variational methods, and new insights into the coefficient regions. \\par We have included only results originally obtained without the help of AI. In some cases there are overlaps with several recent results by other authors but our methods often seem to be different from those typically employed in the literature. In view of various recent announcements regarding important advances on the conjecture, we think that these methods may still deserve attention since perhaps they could be used in other related problems.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "22 pages",
-   "paper_id": "arxiv:2612.50953",
-   "problem_id": "P1340",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "On extremal functions for the Krzyż conjecture"
-  },
-  {
-   "abstract": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971. Our starting point is the observation that the graph of the exponential function is a horizontal leaf for two different principal connections on $\\mathbb{A}^1\\times\\mathbb{G}_m$. Interchanging the projections changes the structure group from $\\mathbb{G}_m$ to $\\mathbb{G}_a$ while preserving the horizontal leaves. We show that the Ax--Schanuel theorem of Blázquez-Sanz, Casale, Freitag and Nagloo, even when restricted to trivial principal bundles with vector structure groups, yields both a proof of Schanuel's conjecture for power series and a proof of Ax's analytic intersection theorem. We also announce the two main results of a forthcoming joint paper with Jakub Gogolok, the Displacement Theorem and the Formal Orbit Theorem. Both hold in arbitrary characteristic. A consequence of the latter describes the local image of an algebraic variety in horizontal coordinates and yields our first proof of Ax's theorem for power series.",
-   "batch_id": "msgbatch_01AGu98hDCkrs7wH1UVz4thj",
-   "comments": "30 pages",
-   "paper_id": "arxiv:2612.50980",
-   "problem_id": "P2327",
-   "reading": null,
-   "retried": false,
-   "rule": "name",
-   "stage": "read",
-   "title": "The exponential connection and Schanuel's conjecture for power series"
   }
  ],
  "seen": {
