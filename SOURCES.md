@@ -254,6 +254,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://archive.org/details/c79ca878-a17e-4ca5-929f-3b417bcc8d9c>
 - **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
 
+## CPIC
+
+- **Credit:** CPIC, Clinical Pharmacogenetics Implementation Consortium, cpicpgx.org
+- **Home:** <https://cpicpgx.org/genes-drugs/>
+- **License:** CC0-1.0. Only the pairs and their levels are read, and nothing about doses. Checked 2027-01-02
+- **Terms:** <https://github.com/cpicpgx/cpic-data/blob/main/LICENSE.md>
+- **Kept here:** title, drug, drug_id, gene, guideline, level, provisional
+
 ## Crescent Claim Index
 
 - **Credit:** Crescent Claim Index, crescentmath.org
@@ -324,6 +332,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Checked 2026-12-25
 - **Terms:** <https://doi.org/10.5281/zenodo.15722219>
 - **Kept here:** title, about, bound, designers
+
+## FDA medical device recalls
+
+- **Credit:** U.S. Food and Drug Administration, openFDA. Its results are not validated
+- **Home:** <https://open.fda.gov/apis/device/recall/>
+- **License:** CC0-1.0. openFDA gives its data to the public domain. Checked 2027-01-02
+- **Terms:** <https://open.fda.gov/terms/>
+- **Kept here:** title, causes, device, ended, entries, firm, products, reason, started, status
 
 ## US Dietary Guidelines Advisory Committee
 
@@ -468,6 +484,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-26
 - **Terms:** <https://www.fws.gov/disclaimer>
 - **Kept here:** group, listed_on, name, reason, species, title, where
+
+## US Fish and Wildlife Service
+
+- **Credit:** US Fish and Wildlife Service, Environmental Conservation Online System
+- **Home:** <https://ecos.fws.gov/ecp/report/table/petitions-received.html>
+- **License:** None stated. Public domain, as a work of the United States government. The names of petitioners are not kept. Checked 2027-01-02
+- **Terms:** <https://www.fws.gov/disclaimer>
+- **Kept here:** title, decided, group, name, species, status, where
 
 ## EU Register of Health Claims
 
@@ -614,6 +638,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://doi.org/10.1038/s41562-025-02325-z>
 - **Kept here:** title, by, changedTogether, claim, correlated, doi, languages, published
 
+## FDA reviews of food ingredients
+
+- **Credit:** U.S. Food and Drug Administration, GRAS Notice Inventory
+- **Home:** <https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2027-01-02
+- **Terms:** <https://www.fda.gov/about-fda/about-website/website-policies>
+- **Kept here:** title, notices, substance
+
 ## LIGO, Virgo and KAGRA
 
 - **Credit:** Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration and KAGRA
@@ -730,6 +762,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://gwosc.org/acknowledgement/>
 - **Kept here:** title, list, lists, probability
 
+## International Council for the Exploration of the Sea
+
+- **Credit:** ICES Stock Assessment Graphs database, CC BY 4.0
+- **Home:** <https://standardgraphs.ices.dk/>
+- **License:** CC-BY-4.0. All public data of ICES. Checked 2027-01-02
+- **Terms:** <https://www.ices.dk/data/guidelines-and-policy/Pages/ICES-data-policy.aspx>
+- **Kept here:** title, area, assessed, sizes, species, stock
+
 ## International Commission on Stratigraphy
 
 - **Credit:** ICS International Chronostratigraphic Chart, International Commission on Stratigraphy
@@ -834,6 +874,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, effect, finding, published, result, review, studies, subfield, topic, word
+
+## Interventions Testing Program
+
+- **Credit:** Interventions Testing Program of the US National Institute on Aging, in the Mouse Phenome Database of The Jackson Laboratory
+- **Home:** <https://phenome.jax.org/projects/ITP1>
+- **License:** None stated. The people who contribute data waive their copyright, so that it may be reused for any purpose. Checked 2027-01-02
+- **Terms:** <https://phenome.jax.org/about/termsofuse>
+- **Kept here:** title, compound, tests
 
 ## LiverTox
 
@@ -1049,6 +1097,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** CC0-1.0. The report gives its content away in Appendix 1. Figures are not read. Checked 2026-12-24
 - **Terms:** <https://nca5.climate.us/robots.txt>
 - **Kept here:** title, chapter, message, text, ratings
+
+## NUBASE2020
+
+- **Credit:** F.G. Kondev, M. Wang, W.J. Huang, S. Naimi and G. Audi, The NUBASE2020 evaluation of nuclear physics properties, Chinese Physics C 45, 030001 (2021)
+- **Home:** <https://doi.org/10.1088/1674-1137/abddae>
+- **License:** CC-BY-3.0. The license of the article that the table belongs to. The sentences are ours. Checked 2027-01-02
+- **Terms:** <https://doi.org/10.1088/1674-1137/abddae>
+- **Kept here:** title, abundance, decay, element, half_life, nuclide, symbol
 
 ## Verification of Neural Networks Competition
 
@@ -1485,6 +1541,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://en.wikipedia.org/robots.txt>
 - **Kept here:** title, years, section
 
+## Lists of plants, fungi, reptiles and fish
+
+- **Credit:** World Checklist of Vascular Plants (Royal Botanic Gardens, Kew); WFO Plant List, doi.org/10.5281/zenodo.7460141; The Reptile Database and FishBase, through the Catalogue of Life and GBIF; Species Fungorum Plus, Dyntaxa and Nortaxa, through GBIF; Integrated Taxonomic Information System (ITIS), doi.org/10.5066/F7KH0KBK
+- **Home:** <https://github.com/dsj1984/whatssettled/tree/main/packages/adapters/species-lists>
+- **License:** CC-BY-4.0. The names from World Flora Online, Dyntaxa and ITIS are CC0. Checked 2027-01-02
+- **Terms:** <https://github.com/dsj1984/whatssettled/blob/main/docs/design/data-source-audit.md#plants-fungi-reptiles-and-fish-that-two-lists-do-not-agree-on>
+- **Kept here:** title, authority, family, group, key, kind, list, name, says, updated
+
 ## UK Spoliation Advisory Panel
 
 - **Credit:** Spoliation Advisory Panel. Contains public sector information licensed under the Open Government Licence v3.0
@@ -1553,6 +1617,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02151>
 - **Kept here:** title, validity, cause, country, year, month, day, height, namesake
 
+## UK accident investigation branches
+
+- **Credit:** Air, Marine and Rail Accident Investigation Branches. Contains public sector information licensed under the Open Government Licence v3.0
+- **Home:** <https://www.gov.uk/aaib-reports>
+- **License:** OGL-UK-3.0. One sentence of each summary is kept, the one that gives the cause. Checked 2027-01-02
+- **Terms:** <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>
+- **Kept here:** title, branch, cause, certainty, happened, published, report, topic
+
 ## UK Competition and Markets Authority
 
 - **Credit:** Competition and Markets Authority. Contains public sector information licensed under the Open Government Licence v3.0
@@ -1592,6 +1664,30 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **License:** None stated. Public domain, as a work of the United States government. Checked 2026-12-25
 - **Terms:** <https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits>
 - **Kept here:** title, class, places, age, sense, namesake
+
+## NOAA Fisheries
+
+- **Credit:** NOAA Fisheries, Status of Stocks 2025
+- **Home:** <https://www.fisheries.noaa.gov/national/population-assessments/fishery-stock-status-updates>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2027-01-02
+- **Terms:** <https://www.noaa.gov/disclaimer>
+- **Kept here:** title, overfished, overfishing, plan, ratio, stock
+
+## Supreme Court of the United States
+
+- **Credit:** Supreme Court of the United States
+- **Home:** <https://www.supremecourt.gov/opinions/opinions.aspx>
+- **License:** None stated. Public domain, as a work of the United States government. Checked 2027-01-02
+- **Terms:** <https://www.supremecourt.gov/policies/web_policies_and_notices.aspx>
+- **Kept here:** title, argued, case, decided, docket, holding
+
+## US Environmental Protection Agency
+
+- **Credit:** US Environmental Protection Agency, ATTAINS, from reports of the states
+- **Home:** <https://www.epa.gov/waterdata/attains>
+- **License:** None stated. Public domain, as a work of the United States government. The names of the lists are ours. Checked 2027-01-02
+- **Terms:** <https://edg.epa.gov/EPA_Data_License.html>
+- **Kept here:** title, base, decided, details, group, heading, list, lists, note, subfield, word
 
 ## US Preventive Services Task Force
 
