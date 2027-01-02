@@ -715,6 +715,7 @@
 {"problem_id":"P109248","field_id":"physics/measurement"}
 {"problem_id":"P109249","field_id":"physics/measurement"}
 {"problem_id":"P109250","field_id":"physics/measurement"}
+{"problem_id":"P109251","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P109262","field_id":"civil-engineering/structures"}
 {"problem_id":"P109263","field_id":"physics/measurement"}
 {"problem_id":"P10927","field_id":"genetic-conditions"}
@@ -748,7 +749,9 @@
 {"problem_id":"P109579","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
 {"problem_id":"P109600","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
 {"problem_id":"P109603","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
+{"problem_id":"P109619","field_id":"electrical-engineering/semiconductors"}
 {"problem_id":"P10962","field_id":"genetic-conditions"}
+{"problem_id":"P109621","field_id":"electrical-engineering/semiconductors"}
 {"problem_id":"P109635","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
 {"problem_id":"P109638","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
 {"problem_id":"P109667","field_id":"weather/extreme-weather"}
@@ -4350,6 +4353,7 @@
 {"problem_id":"P14277","field_id":"biology/genetics"}
 {"problem_id":"P142780","field_id":"materials/surfaces-coatings-and-films"}
 {"problem_id":"P142801","field_id":"agriculture-and-biology/food-science"}
+{"problem_id":"P142810","field_id":"engineering/nanotechnology"}
 {"problem_id":"P142839","field_id":"environment/pollution"}
 {"problem_id":"P142841","field_id":"agriculture-and-biology/agronomy-and-crop-science"}
 {"problem_id":"P142848","field_id":"agriculture-and-biology/soil-science"}
@@ -6753,6 +6757,7 @@
 {"problem_id":"P174322","field_id":"ancient-life"}
 {"problem_id":"P174329","field_id":"ancient-life"}
 {"problem_id":"P174335","field_id":"ancient-life"}
+{"problem_id":"P174339","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P174350","field_id":"ancient-life"}
 {"problem_id":"P174355","field_id":"ancient-life"}
 {"problem_id":"P174369","field_id":"physics/measurement"}
@@ -6867,11 +6872,13 @@
 {"problem_id":"P175717","field_id":"medicine/nursing"}
 {"problem_id":"P175733","field_id":"medicine/orthopedics-and-sports-medicine"}
 {"problem_id":"P175738","field_id":"medicine/rehabilitation"}
+{"problem_id":"P175756","field_id":"engineering/biomedical-engineering"}
 {"problem_id":"P175762","field_id":"medicine/sleep"}
 {"problem_id":"P175779","field_id":"medicine/orthopedics-and-sports-medicine"}
 {"problem_id":"P175796","field_id":"medicine/dentistry"}
 {"problem_id":"P175810","field_id":"medicine/dentistry"}
 {"problem_id":"P175823","field_id":"medicine/health-professions"}
+{"problem_id":"P175834","field_id":"engineering/biomedical-engineering"}
 {"problem_id":"P175838","field_id":"medicine/rehabilitation"}
 {"problem_id":"P175850","field_id":"medicine/dentistry"}
 {"problem_id":"P175856","field_id":"public-health/population-health"}
@@ -7088,6 +7095,7 @@
 {"problem_id":"P178573","field_id":"medicine/rehabilitation"}
 {"problem_id":"P178579","field_id":"medicine/pediatrics-perinatology-and-child-health"}
 {"problem_id":"P178580","field_id":"medicine/pediatrics-perinatology-and-child-health"}
+{"problem_id":"P178584","field_id":"engineering/biomedical-engineering"}
 {"problem_id":"P178598","field_id":"medicine/emergency-medicine"}
 {"problem_id":"P17861","field_id":"astronomy/exoplanets"}
 {"problem_id":"P17862","field_id":"astronomy/exoplanets"}
@@ -7277,6 +7285,7 @@
 {"problem_id":"P181289","field_id":"psychology/experimental-and-cognitive-psychology"}
 {"problem_id":"P181303","field_id":"social-sciences/families"}
 {"problem_id":"P18131","field_id":"astronomy/exoplanets"}
+{"problem_id":"P181310","field_id":"computer-science/cyber-threats"}
 {"problem_id":"P181331","field_id":"sociology/gender-studies"}
 {"problem_id":"P181336","field_id":"labor/industrial-relations"}
 {"problem_id":"P181341","field_id":"labor/industrial-relations"}
@@ -7408,8 +7417,10 @@
 {"problem_id":"P183416","field_id":"mental-health/psychiatry"}
 {"problem_id":"P183430","field_id":"social-sciences/cultural-studies"}
 {"problem_id":"P183438","field_id":"mathematics/biology-and-other-natural-sciences"}
+{"problem_id":"P183469","field_id":"engineering/nanotechnology"}
 {"problem_id":"P183507","field_id":"natural-hazards/tsunamis"}
 {"problem_id":"P18351","field_id":"astronomy/exoplanets"}
+{"problem_id":"P183524","field_id":"physics/fluids"}
 {"problem_id":"P183541","field_id":"astronomy/life-beyond-earth"}
 {"problem_id":"P183551","field_id":"chemical-engineering/chemical-health-and-safety"}
 {"problem_id":"P183580","field_id":"materials/electronic-optical-and-magnetic-materials"}
@@ -7654,6 +7665,7 @@
 {"problem_id":"P185889","field_id":"conservation/nature-conservation"}
 {"problem_id":"P185892","field_id":"conservation/nature-conservation"}
 {"problem_id":"P185907","field_id":"zoology/animals"}
+{"problem_id":"P185912","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P185916","field_id":"ecology/ecosystems"}
 {"problem_id":"P18592","field_id":"astronomy/exoplanets"}
 {"problem_id":"P185933","field_id":"conservation/nature-conservation"}
@@ -7670,6 +7682,7 @@
 {"problem_id":"P186059","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186064","field_id":"zoology/birds"}
 {"problem_id":"P186067","field_id":"conservation/nature-conservation"}
+{"problem_id":"P186083","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P186090","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186094","field_id":"zoology/species"}
 {"problem_id":"P186102","field_id":"zoology/species"}
@@ -7738,16 +7751,19 @@
 {"problem_id":"P186621","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186623","field_id":"zoology/species"}
 {"problem_id":"P186631","field_id":"conservation/nature-conservation"}
+{"problem_id":"P186638","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P18664","field_id":"astronomy/exoplanets"}
 {"problem_id":"P186653","field_id":"zoology/species"}
 {"problem_id":"P186654","field_id":"zoology/species"}
 {"problem_id":"P186659","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186660","field_id":"zoology/fisheries"}
 {"problem_id":"P186674","field_id":"conservation/nature-conservation"}
+{"problem_id":"P186676","field_id":"agriculture-and-biology/soil-science"}
 {"problem_id":"P186692","field_id":"zoology/birds"}
 {"problem_id":"P186698","field_id":"zoology/birds"}
 {"problem_id":"P186737","field_id":"zoology/species"}
 {"problem_id":"P186740","field_id":"conservation/nature-conservation"}
+{"problem_id":"P186747","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P186751","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186755","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186762","field_id":"conservation/nature-conservation"}
@@ -7771,6 +7787,7 @@
 {"problem_id":"P186910","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186922","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186924","field_id":"conservation/nature-conservation"}
+{"problem_id":"P186926","field_id":"agriculture-and-biology/soil-science"}
 {"problem_id":"P186945","field_id":"conservation/nature-conservation"}
 {"problem_id":"P186977","field_id":"zoology/species"}
 {"problem_id":"P187023","field_id":"conservation/nature-conservation"}
@@ -7788,6 +7805,8 @@
 {"problem_id":"P187115","field_id":"zoology/birds"}
 {"problem_id":"P187122","field_id":"zoology/birds"}
 {"problem_id":"P187131","field_id":"conservation/nature-conservation"}
+{"problem_id":"P187140","field_id":"agriculture-and-biology/forestry"}
+{"problem_id":"P187144","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P187149","field_id":"zoology/species"}
 {"problem_id":"P187178","field_id":"conservation/nature-conservation"}
 {"problem_id":"P187192","field_id":"conservation/nature-conservation"}
@@ -7816,7 +7835,13 @@
 {"problem_id":"P187392","field_id":"medicine/cardiology-and-cardiovascular-medicine"}
 {"problem_id":"P187402","field_id":"environment/management-monitoring-policy-and-law"}
 {"problem_id":"P187437","field_id":"medicine/obstetrics-and-gynecology"}
+{"problem_id":"P187461","field_id":"computer-science/cyber-threats"}
 {"problem_id":"P18749","field_id":"astronomy/exoplanets"}
+{"problem_id":"P187491","field_id":"physics/acoustics-and-ultrasonics"}
+{"problem_id":"P187495","field_id":"astronomy/life-beyond-earth"}
+{"problem_id":"P187512","field_id":"computer-science/human-computer-interaction"}
+{"problem_id":"P187516","field_id":"astronomy/life-beyond-earth"}
+{"problem_id":"P187534","field_id":"astronomy/life-beyond-earth"}
 {"problem_id":"P18762","field_id":"astronomy/exoplanets"}
 {"problem_id":"P18765","field_id":"astronomy/exoplanets"}
 {"problem_id":"P18776","field_id":"astronomy/exoplanets"}
@@ -8466,6 +8491,7 @@
 {"problem_id":"P26909","field_id":"mathematics/dynamical-systems"}
 {"problem_id":"P26921","field_id":"statistics/probability"}
 {"problem_id":"P26923","field_id":"mathematics/algebraic-geometry"}
+{"problem_id":"P2693","field_id":"social-sciences/migration"}
 {"problem_id":"P26941","field_id":"mathematics/probability"}
 {"problem_id":"P26947","field_id":"mathematics/combinatorics"}
 {"problem_id":"P26959","field_id":"mathematics/number-theory"}
@@ -9180,6 +9206,7 @@
 {"problem_id":"P35468","field_id":"biology/molecular-biology"}
 {"problem_id":"P3549","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P35496","field_id":"biology/molecular-biology"}
+{"problem_id":"P3550","field_id":"social-sciences/communication"}
 {"problem_id":"P35522","field_id":"biology/molecular-biology"}
 {"problem_id":"P35532","field_id":"biology/molecular-biology"}
 {"problem_id":"P35546","field_id":"biology/molecular-biology"}
@@ -9407,6 +9434,7 @@
 {"problem_id":"P38609","field_id":"biology/molecular-biology"}
 {"problem_id":"P38620","field_id":"biology/molecular-biology"}
 {"problem_id":"P38629","field_id":"biology/molecular-biology"}
+{"problem_id":"P3863","field_id":"social-sciences/communication"}
 {"problem_id":"P3864","field_id":"social-sciences/communication"}
 {"problem_id":"P38644","field_id":"biology/molecular-biology"}
 {"problem_id":"P38655","field_id":"biology/molecular-biology"}
@@ -9772,6 +9800,7 @@
 {"problem_id":"P44151","field_id":"biology/molecular-biology"}
 {"problem_id":"P44187","field_id":"biology/molecular-biology"}
 {"problem_id":"P44188","field_id":"biology/molecular-biology"}
+{"problem_id":"P4419","field_id":"social-sciences/migration"}
 {"problem_id":"P44193","field_id":"biology/molecular-biology"}
 {"problem_id":"P44194","field_id":"biology/molecular-biology"}
 {"problem_id":"P44198","field_id":"biology/molecular-biology"}
@@ -11370,6 +11399,7 @@
 {"problem_id":"P63867","field_id":"robotics"}
 {"problem_id":"P63869","field_id":"aerospace"}
 {"problem_id":"P63871","field_id":"aerospace"}
+{"problem_id":"P63878","field_id":"astronomy/life-beyond-earth"}
 {"problem_id":"P63882","field_id":"aerospace"}
 {"problem_id":"P63895","field_id":"aerospace"}
 {"problem_id":"P63899","field_id":"aerospace"}
@@ -11394,6 +11424,7 @@
 {"problem_id":"P64191","field_id":"artificial-intelligence/ai-safety"}
 {"problem_id":"P64201","field_id":"artificial-intelligence/ai-abilities"}
 {"problem_id":"P64223","field_id":"artificial-intelligence/ai-safety"}
+{"problem_id":"P64223","field_id":"computer-science/cyber-threats"}
 {"problem_id":"P64224","field_id":"artificial-intelligence/ai-in-society"}
 {"problem_id":"P64229","field_id":"artificial-intelligence/ai-inner-workings"}
 {"problem_id":"P64238","field_id":"artificial-intelligence/ai-abilities"}
@@ -13137,6 +13168,7 @@
 {"problem_id":"P88242","field_id":"climate/climate-change"}
 {"problem_id":"P88253","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
 {"problem_id":"P88254","field_id":"criminology/crime"}
+{"problem_id":"P88258","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P88261","field_id":"ecology/ecosystems"}
 {"problem_id":"P88279","field_id":"climate/climate-change"}
 {"problem_id":"P8829","field_id":"biology/genetics"}
@@ -13325,6 +13357,7 @@
 {"problem_id":"P90329","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P90330","field_id":"plant-science"}
 {"problem_id":"P90336","field_id":"neuroscience/sensory-systems"}
+{"problem_id":"P90337","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P90338","field_id":"neuroscience/cellular-and-molecular-neuroscience"}
 {"problem_id":"P90370","field_id":"immunology-and-microbiology/immunology"}
 {"problem_id":"P90380","field_id":"ecology/evolution"}
@@ -13342,6 +13375,7 @@
 {"problem_id":"P90580","field_id":"condensed-matter-and-optics/condensed-matter"}
 {"problem_id":"P90595","field_id":"physics/plasma"}
 {"problem_id":"P90604","field_id":"physics/plasma"}
+{"problem_id":"P90616","field_id":"engineering/nanotechnology"}
 {"problem_id":"P90629","field_id":"condensed-matter-and-optics/condensed-matter"}
 {"problem_id":"P90656","field_id":"physics/plasma"}
 {"problem_id":"P90660","field_id":"condensed-matter-and-optics/condensed-matter"}
@@ -13465,8 +13499,10 @@
 {"problem_id":"P91797","field_id":"statistics/statistical-methods"}
 {"problem_id":"P91800","field_id":"statistics/statistical-methods"}
 {"problem_id":"P91812","field_id":"artificial-intelligence/ai-safety"}
+{"problem_id":"P91828","field_id":"computer-science/human-computer-interaction"}
 {"problem_id":"P91829","field_id":"computer-science/security"}
 {"problem_id":"P91847","field_id":"artificial-intelligence/ai-in-society"}
+{"problem_id":"P91848","field_id":"computer-science/cyber-threats"}
 {"problem_id":"P91851","field_id":"computer-science/theory"}
 {"problem_id":"P91863","field_id":"artificial-intelligence/ai-safety"}
 {"problem_id":"P91877","field_id":"decision-sciences/information-systems-and-management"}
@@ -13474,6 +13510,7 @@
 {"problem_id":"P91901","field_id":"artificial-intelligence/ai-in-society"}
 {"problem_id":"P9191","field_id":"biology/genetics"}
 {"problem_id":"P91913","field_id":"artificial-intelligence/machine-learning"}
+{"problem_id":"P91918","field_id":"computer-science/cyber-threats"}
 {"problem_id":"P91931","field_id":"software/software-engineering"}
 {"problem_id":"P91948","field_id":"robotics"}
 {"problem_id":"P91949","field_id":"statistics/statistical-methods"}
@@ -13492,6 +13529,7 @@
 {"problem_id":"P92092","field_id":"computer-science/theory"}
 {"problem_id":"P92109","field_id":"computer-science/security"}
 {"problem_id":"P92123","field_id":"mathematics/numerical-analysis"}
+{"problem_id":"P92136","field_id":"computer-science/human-computer-interaction"}
 {"problem_id":"P9215","field_id":"biology/genetics"}
 {"problem_id":"P92151","field_id":"computer-science/databases"}
 {"problem_id":"P92154","field_id":"computer-science/computer-graphics-and-computer-aided-design"}
@@ -13501,6 +13539,7 @@
 {"problem_id":"P92175","field_id":"artificial-intelligence/machine-learning"}
 {"problem_id":"P92176","field_id":"software/software-engineering"}
 {"problem_id":"P9219","field_id":"genetic-conditions"}
+{"problem_id":"P92200","field_id":"computer-science/human-computer-interaction"}
 {"problem_id":"P92219","field_id":"robotics"}
 {"problem_id":"P92222","field_id":"software/software-engineering"}
 {"problem_id":"P92225","field_id":"computer-science/theory"}
@@ -13588,6 +13627,7 @@
 {"problem_id":"P9313","field_id":"genetic-conditions"}
 {"problem_id":"P93136","field_id":"mechanical-and-manufacturing/manufacturing"}
 {"problem_id":"P93170","field_id":"civil-engineering/structures"}
+{"problem_id":"P93178","field_id":"electrical-engineering/semiconductors"}
 {"problem_id":"P9318","field_id":"biology/genetics"}
 {"problem_id":"P93187","field_id":"energy/renewable-energy-sustainability-and-the-environment"}
 {"problem_id":"P93196","field_id":"engineering/mechanics-of-materials"}
@@ -13597,6 +13637,7 @@
 {"problem_id":"P93249","field_id":"materials/metals-and-alloys"}
 {"problem_id":"P93279","field_id":"oceanography"}
 {"problem_id":"P93305","field_id":"agriculture-and-biology/soil-science"}
+{"problem_id":"P93310","field_id":"agriculture-and-biology/forestry"}
 {"problem_id":"P93320","field_id":"earth-science/impact-craters"}
 {"problem_id":"P93332","field_id":"earth-science/impact-craters"}
 {"problem_id":"P93348","field_id":"earth-science/impact-craters"}

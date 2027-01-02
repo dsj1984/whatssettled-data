@@ -240,7 +240,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of AI, software, forecasts and decisions
 
-- **Credit:** The authors of 134 papers, each named on its page
+- **Credit:** The authors of 142 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its review. Checked 2026-12-25
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1187,7 +1187,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Studies of water, materials, forensics and measurement
 
-- **Credit:** The authors of 153 papers, each named on its page
+- **Credit:** The authors of 167 papers, each named on its page
 - **Home:** <https://europepmc.org/>
 - **License:** CC-BY-4.0. Each page names and links its paper. Checked 2026-12-26
 - **Terms:** <https://europepmc.org/Copyright>
@@ -1439,7 +1439,7 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 
 ## Reviews of studies on work, money, cities, media and politics
 
-- **Credit:** The authors of 337 reviews, each named on its page
+- **Credit:** The authors of 345 reviews, each named on its page
 - **Home:** <https://openalex.org>
 - **License:** CC-BY-4.0. The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Words in square brackets replace an abbreviation. Checked 2026-12-26
 - **Terms:** <https://www.crossref.org/documentation/retrieve-metadata/rest-api/>
