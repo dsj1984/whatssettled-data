@@ -4535,6 +4535,72 @@
     "usd": 0.018322
    },
    "submitted_at": "2027-01-01T07:57:07.037Z"
+  },
+  {
+   "id": "msgbatch_01WmKo26pzvwvET9JLB6X1PN",
+   "reserved_usd": 0.1873476,
+   "settled": {
+    "at": "2027-01-02T07:48:06.454Z",
+    "input_tokens": 4536,
+    "output_tokens": 2275,
+    "usd": 0.031822
+   },
+   "submitted_at": "2027-01-02T07:46:02.339Z"
+  },
+  {
+   "id": "msgbatch_01H5fymU5acBkxKHffWmy2LZ",
+   "reserved_usd": 0.18879520000000002,
+   "settled": {
+    "at": "2027-01-02T07:49:10.190Z",
+    "input_tokens": 4324,
+    "output_tokens": 1591,
+    "usd": 0.024558
+   },
+   "submitted_at": "2027-01-02T07:48:07.995Z"
+  },
+  {
+   "id": "msgbatch_01Sds4JLYZSGFx8cDgcUKyBZ",
+   "reserved_usd": 0.1924846,
+   "settled": {
+    "at": "2027-01-02T07:51:15.546Z",
+    "input_tokens": 6169,
+    "output_tokens": 4013,
+    "usd": 0.052468
+   },
+   "submitted_at": "2027-01-02T07:49:11.610Z"
+  },
+  {
+   "id": "msgbatch_0153v8sGSM52VyNLPM1oHVsz",
+   "reserved_usd": 0.1890174,
+   "settled": {
+    "at": "2027-01-02T07:52:19.355Z",
+    "input_tokens": 4431,
+    "output_tokens": 1603,
+    "usd": 0.024892
+   },
+   "submitted_at": "2027-01-02T07:51:16.996Z"
+  },
+  {
+   "id": "msgbatch_01K9rffULFeMzxkj1EHp6y5P",
+   "reserved_usd": 0.19203800000000004,
+   "settled": {
+    "at": "2027-01-02T07:54:24.745Z",
+    "input_tokens": 6140,
+    "output_tokens": 3512,
+    "usd": 0.0474
+   },
+   "submitted_at": "2027-01-02T07:52:20.803Z"
+  },
+  {
+   "id": "msgbatch_01FppbfEhjq6RVx1PA26MyEW",
+   "reserved_usd": 0.18903280000000003,
+   "settled": {
+    "at": "2027-01-02T07:55:28.490Z",
+    "input_tokens": 4440,
+    "output_tokens": 1081,
+    "usd": 0.01969
+   },
+   "submitted_at": "2027-01-02T07:54:26.222Z"
   }
  ],
  "dropped": [
@@ -173860,6 +173926,23 @@
    "notes": [],
    "pack_sha256": "101c0d9c65fdad9f16522d95d318d9fae18b9e0a3e6ed38f7a09d14560eba7a0",
    "usd": 0.161144
+  },
+  {
+   "attempt": 3,
+   "entries": [
+    {
+     "id": "formal",
+     "kind": "formal",
+     "revision": "254ca33618802ccb20be5586b45458097a07bdff",
+     "sha256": "b7528c081e7c5aec525ad1b6b3d9c5cb4c95a38f4ceb62518e1821f105483093",
+     "title": "Formal Conjectures",
+     "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/883.lean"
+    }
+   ],
+   "explanation_id": "P883.en.v1",
+   "notes": [],
+   "pack_sha256": "239746d7db9483d03ce9d418b81fd28f686f072321d323d2c62db544d6fcbf1d",
+   "usd": 0.20083
   }
  ]
 }

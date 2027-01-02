@@ -5369,6 +5369,72 @@
     "usd": 0.004256
    },
    "submitted_at": "2027-01-01T09:06:37.833Z"
+  },
+  {
+   "id": "msgbatch_01HzAFxGFYFQeiR7tnZLfNeA",
+   "reserved_usd": 2.157815,
+   "settled": {
+    "at": "2027-01-02T07:58:03.493Z",
+    "input_tokens": 71110,
+    "output_tokens": 4650,
+    "usd": 0.18872
+   },
+   "submitted_at": "2027-01-02T07:56:00.112Z"
+  },
+  {
+   "id": "msgbatch_01EFPNpzuqNd83X3fMENKxQz",
+   "reserved_usd": 2.1191346,
+   "settled": {
+    "at": "2027-01-02T07:59:05.983Z",
+    "input_tokens": 64137,
+    "output_tokens": 8628,
+    "usd": 0.214554
+   },
+   "submitted_at": "2027-01-02T07:58:04.708Z"
+  },
+  {
+   "id": "msgbatch_01WsegF6wqBQ48pSX5zqVEFd",
+   "reserved_usd": 0.6832122,
+   "settled": {
+    "at": "2027-01-02T08:01:11.733Z",
+    "input_tokens": 28291,
+    "output_tokens": 4607,
+    "usd": 0.102652
+   },
+   "submitted_at": "2027-01-02T07:59:07.519Z"
+  },
+  {
+   "id": "msgbatch_01G25pgyRFwyW9KkWzYzUYx3",
+   "reserved_usd": 0.5923676,
+   "settled": {
+    "at": "2027-01-02T08:02:14.400Z",
+    "input_tokens": 22199,
+    "output_tokens": 3124,
+    "usd": 0.07563800000000001
+   },
+   "submitted_at": "2027-01-02T08:01:13.201Z"
+  },
+  {
+   "id": "msgbatch_014teLCtW2SziUDS5CB9kRDh",
+   "reserved_usd": 0.3800874000000001,
+   "settled": {
+    "at": "2027-01-02T08:04:18.561Z",
+    "input_tokens": 15571,
+    "output_tokens": 2978,
+    "usd": 0.060922000000000004
+   },
+   "submitted_at": "2027-01-02T08:02:15.535Z"
+  },
+  {
+   "id": "msgbatch_01EwZZpytCtyxMqMU4jpNp45",
+   "reserved_usd": 0.36886520000000006,
+   "settled": {
+    "at": "2027-01-02T08:06:22.811Z",
+    "input_tokens": 13097,
+    "output_tokens": 2799,
+    "usd": 0.054184
+   },
+   "submitted_at": "2027-01-02T08:04:19.529Z"
   }
  ],
  "dropped": [
@@ -29515,6 +29581,62 @@
    "prompt_version": "question-498a0ae9",
    "reasons": [
     "unclear_question: The phrase \"freely prescribe the list of all possible member counts for unextendable groups of mutually incomparable infinities\" is too dense to follow in one reading, and nothing explains how anyone could \"prescribe\" such facts about infinities. Say that the setting is set theory without the axiom of choice, where different versions (models) are possible, and ask more plainly whether for any chosen set of whole numbers including 1 some version has exactly those sizes for collections of mutually incomparable set sizes that cannot be enlarged."
+   ]
+  },
+  {
+   "at": "2027-01-02T07:59:05.986Z",
+   "based_on": [
+    "S189651.v1"
+   ],
+   "problem_id": "P185247",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "stopped with refusal"
+   ]
+  },
+  {
+   "at": "2027-01-02T08:06:22.812Z",
+   "based_on": [
+    "S189654.v1"
+   ],
+   "problem_id": "P185250",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: The phrase \"a number computed from a grid of remainder patterns\" does not say what fills the grid or how the number is obtained, so a reader cannot tell what is claimed to equal $(p-1)^2x$ times a square. Say that it is the determinant of a $p\\times p$ grid of 0, 1 and -1 entries recording whether $i^2+3ij+2j^2$ leaves the same remainder as a perfect square on division by $p$."
+   ]
+  },
+  {
+   "at": "2027-01-02T08:06:22.813Z",
+   "based_on": [
+    "S189659.v1"
+   ],
+   "problem_id": "P185251",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "wrong_statement: The problem lets the number field K be chosen freely along with the curve for each n, but \"coordinates like 1/2+√2\" suggests one fixed number system (numbers a+b√2) or all such surds at once. The fixed-field version is a different question, which the file says is expected to have a negative answer; the question should say that the number system, such as the rationals extended by some roots, may be chosen to suit each number.",
+    "unclear_question: A reader with school maths could not tell how \"drawing lines\" reaches points from \"starting points\", or which points \"with coordinates like 1/2+√2\" are meant. Say briefly that a line through two known points gives a new point on the curve, and state plainly which coordinates are allowed."
+   ]
+  },
+  {
+   "at": "2027-01-02T08:06:22.813Z",
+   "based_on": [
+    "S189672.v1"
+   ],
+   "problem_id": "P185262",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what it means for symmetries to \"factor into three sets\": it sounds like splitting them into groups, and \"sizes multiplying to the total\" then makes no sense. Say that every symmetry is obtained by performing one from each set in turn, and make clear that this must work for every choice of three sizes with the right product but fail for some longer list of prime sizes."
+   ]
+  },
+  {
+   "at": "2027-01-02T08:06:22.814Z",
+   "based_on": [
+    "S189943.v1"
+   ],
+   "problem_id": "P185532",
+   "prompt_version": "question-498a0ae9",
+   "reasons": [
+    "unclear_question: A lay reader cannot tell what \"some basic way the collection moves space\" means: \"space\" suggests ordinary 3D space, so dividing by \"dimension\" makes no sense, and the bracketed \"distinct motions ÷ dimension\" is left unexplained. Say that the finite symmetry system can act on spaces of various dimensions, that \"basic\" actions are those that cannot be split into smaller ones, and state in plain words that the number of different motions divided by the dimension should be a multiple of $m$."
    ]
   }
  ],
