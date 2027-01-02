@@ -27,12 +27,10 @@
 {"problem_id":"P10038","field_id":"genetic-conditions"}
 {"problem_id":"P100423","field_id":"film"}
 {"problem_id":"P100430","field_id":"film"}
-{"problem_id":"P100444","field_id":"urban-planning/phantom-islands"}
-{"problem_id":"P100459","field_id":"urban-planning/phantom-islands"}
 {"problem_id":"P10046","field_id":"biology/genetics"}
-{"problem_id":"P100461","field_id":"urban-planning/phantom-islands"}
-{"problem_id":"P100465","field_id":"urban-planning/phantom-islands"}
-{"problem_id":"P100501","field_id":"urban-planning/phantom-islands"}
+{"problem_id":"P100468","field_id":"history/phantom-islands"}
+{"problem_id":"P100470","field_id":"history/phantom-islands"}
+{"problem_id":"P100497","field_id":"history/phantom-islands"}
 {"problem_id":"P100524","field_id":"archaeology/lost-places"}
 {"problem_id":"P100531","field_id":"archaeology/lost-places"}
 {"problem_id":"P100533","field_id":"archaeology/lost-places"}
@@ -2437,10 +2435,14 @@
 {"problem_id":"P128234","field_id":"electrical-engineering/power"}
 {"problem_id":"P128235","field_id":"hydrology/water-use"}
 {"problem_id":"P128238","field_id":"chemical-engineering/chemical-health-and-safety"}
+{"problem_id":"P128267","field_id":"climate/ice-and-sea-level"}
 {"problem_id":"P12828","field_id":"biology/genetics"}
-{"problem_id":"P128284","field_id":"climate/climate-change"}
 {"problem_id":"P128287","field_id":"weather/atmosphere"}
+{"problem_id":"P128289","field_id":"climate/warming"}
 {"problem_id":"P128295","field_id":"natural-hazards/floods"}
+{"problem_id":"P128296","field_id":"climate/warming"}
+{"problem_id":"P128313","field_id":"climate/warming"}
+{"problem_id":"P128319","field_id":"climate/warming"}
 {"problem_id":"P128322","field_id":"genetic-conditions"}
 {"problem_id":"P128336","field_id":"biology/genetics"}
 {"problem_id":"P12834","field_id":"biology/genetics"}
@@ -4522,9 +4524,8 @@
 {"problem_id":"P14284","field_id":"genetic-conditions"}
 {"problem_id":"P142848","field_id":"soil-and-forestry/soil-science"}
 {"problem_id":"P142849","field_id":"plant-science"}
-{"problem_id":"P142852","field_id":"climate/climate-change"}
 {"problem_id":"P142872","field_id":"ecology/ecosystems"}
-{"problem_id":"P142881","field_id":"climate/climate-change"}
+{"problem_id":"P142881","field_id":"climate/climate-effects"}
 {"problem_id":"P142884","field_id":"conservation/nature-conservation"}
 {"problem_id":"P142887","field_id":"soil-and-forestry/forestry"}
 {"problem_id":"P142901","field_id":"pharmacology/chemical-hazards"}
@@ -4876,7 +4877,6 @@
 {"problem_id":"P147199","field_id":"education/achievement"}
 {"problem_id":"P147204","field_id":"social-sciences/development"}
 {"problem_id":"P147209","field_id":"economics/economics-and-econometrics"}
-{"problem_id":"P147255","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P147268","field_id":"sociology/society"}
 {"problem_id":"P147278","field_id":"psychology/experimental-and-cognitive-psychology"}
 {"problem_id":"P147288","field_id":"psychology/experimental-and-cognitive-psychology"}
@@ -7710,6 +7710,7 @@
 {"problem_id":"P184475","field_id":"cancer/cancer-research"}
 {"problem_id":"P184476","field_id":"linguistics/grammar"}
 {"problem_id":"P184483","field_id":"environment/pollution"}
+{"problem_id":"P184494","field_id":"climate/warming"}
 {"problem_id":"P184529","field_id":"law-and-politics/law"}
 {"problem_id":"P184543","field_id":"mathematics/convex-and-discrete-geometry"}
 {"problem_id":"P184547","field_id":"mathematics/combinatorics"}
@@ -7790,6 +7791,7 @@
 {"problem_id":"P18548","field_id":"astronomy/exoplanets"}
 {"problem_id":"P185484","field_id":"mathematics/differential-geometry"}
 {"problem_id":"P18552","field_id":"astronomy/exoplanets"}
+{"problem_id":"P185562","field_id":"climate/climate-effects"}
 {"problem_id":"P185569","field_id":"medicine/hematology"}
 {"problem_id":"P185571","field_id":"ecology/ecosystems"}
 {"problem_id":"P185590","field_id":"psychology/applied-psychology"}
@@ -7804,6 +7806,7 @@
 {"problem_id":"P185782","field_id":"hydrology/water-use"}
 {"problem_id":"P18579","field_id":"astronomy/exoplanets"}
 {"problem_id":"P18582","field_id":"astronomy/exoplanets"}
+{"problem_id":"P185836","field_id":"metascience/trials-and-surveys"}
 {"problem_id":"P185840","field_id":"zoology/species"}
 {"problem_id":"P185849","field_id":"urban-planning/cities"}
 {"problem_id":"P185851","field_id":"immunology-and-microbiology/immunology"}
@@ -8430,6 +8433,7 @@
 {"problem_id":"P24514","field_id":"mathematics/calculus-of-variations-and-optimal-control"}
 {"problem_id":"P24526","field_id":"mathematics/geometry"}
 {"problem_id":"P24555","field_id":"decipherment/writing-systems"}
+{"problem_id":"P24562","field_id":"history/phantom-islands"}
 {"problem_id":"P24588","field_id":"earth-science/geology"}
 {"problem_id":"P24604","field_id":"earth-science/geology"}
 {"problem_id":"P24609","field_id":"earth-science/geology"}
@@ -8516,9 +8520,11 @@
 {"problem_id":"P25736","field_id":"particle-physics"}
 {"problem_id":"P25745","field_id":"weather/atmosphere"}
 {"problem_id":"P25771","field_id":"particle-physics"}
+{"problem_id":"P25791","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P25792","field_id":"physics/plasma"}
 {"problem_id":"P25795","field_id":"neuroscience/cellular-and-molecular-neuroscience"}
 {"problem_id":"P25810","field_id":"arts-and-humanities/ethics"}
+{"problem_id":"P25811","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P25817","field_id":"astronomy/cosmology"}
 {"problem_id":"P25825","field_id":"astronomy/cosmology"}
 {"problem_id":"P25828","field_id":"physics/general-physics"}
@@ -8545,7 +8551,6 @@
 {"problem_id":"P26058","field_id":"business/tourism-leisure-and-hospitality-management"}
 {"problem_id":"P26061","field_id":"artificial-intelligence/ai-in-society"}
 {"problem_id":"P26061","field_id":"public-health/social-care"}
-{"problem_id":"P26085","field_id":"climate/climate-change"}
 {"problem_id":"P26112","field_id":"public-health/social-care"}
 {"problem_id":"P26113","field_id":"public-health/social-care"}
 {"problem_id":"P26149","field_id":"media-and-communication/misinformation"}
@@ -8575,8 +8580,8 @@
 {"problem_id":"P26465","field_id":"mathematics/dynamical-systems"}
 {"problem_id":"P26504","field_id":"mathematics/combinatorics"}
 {"problem_id":"P26508","field_id":"mathematics/probability"}
+{"problem_id":"P2652","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P26553","field_id":"mathematics/number-theory"}
-{"problem_id":"P2656","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P2659","field_id":"mental-health/clinical-psychology"}
 {"problem_id":"P26638","field_id":"mathematics/number-theory"}
 {"problem_id":"P26639","field_id":"mathematics/convex-and-discrete-geometry"}
@@ -8601,7 +8606,6 @@
 {"problem_id":"P26872","field_id":"mathematics/partial-differential-equations"}
 {"problem_id":"P26877","field_id":"mathematics/probability"}
 {"problem_id":"P26882","field_id":"mathematics/combinatorics"}
-{"problem_id":"P2689","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P26907","field_id":"mathematics/number-theory"}
 {"problem_id":"P26908","field_id":"mathematics/number-theory"}
 {"problem_id":"P26915","field_id":"mathematics/number-theory"}
@@ -8621,6 +8625,7 @@
 {"problem_id":"P27060","field_id":"mathematics/combinatorics"}
 {"problem_id":"P27067","field_id":"mathematics/combinatorics"}
 {"problem_id":"P27076","field_id":"mathematics/combinatorics"}
+{"problem_id":"P2708","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P27087","field_id":"mathematics/group-theory"}
 {"problem_id":"P27107","field_id":"mathematics/manifolds-and-cell-complexes"}
 {"problem_id":"P2712","field_id":"sociology/society"}
@@ -8628,7 +8633,7 @@
 {"problem_id":"P27162","field_id":"mathematics/combinatorics"}
 {"problem_id":"P27172","field_id":"mathematics/number-theory"}
 {"problem_id":"P27175","field_id":"decision-sciences/optimization"}
-{"problem_id":"P2718","field_id":"psychology/cognitive-neuroscience"}
+{"problem_id":"P2718","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P27181","field_id":"mathematics/calculus-of-variations-and-optimal-control"}
 {"problem_id":"P27210","field_id":"mathematics/combinatorics"}
 {"problem_id":"P27211","field_id":"statistics/probability"}
@@ -8660,10 +8665,12 @@
 {"problem_id":"P27463","field_id":"mathematics/probability"}
 {"problem_id":"P27469","field_id":"mathematics/nonassociative-rings-and-algebras"}
 {"problem_id":"P27477","field_id":"mathematics/combinatorics"}
+{"problem_id":"P2750","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P27500","field_id":"mathematics/dynamical-systems"}
 {"problem_id":"P27518","field_id":"mathematics/group-theory"}
 {"problem_id":"P27525","field_id":"mathematics/functions-of-a-complex-variable"}
 {"problem_id":"P27531","field_id":"mathematics/number-theory"}
+{"problem_id":"P2754","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P27559","field_id":"mathematics/topological-groups-and-lie-groups"}
 {"problem_id":"P27564","field_id":"mathematics/combinatorics"}
 {"problem_id":"P27568","field_id":"mathematics/probability"}
@@ -8687,7 +8694,6 @@
 {"problem_id":"P2774","field_id":"psychology/experimental-and-cognitive-psychology"}
 {"problem_id":"P27743","field_id":"mathematics/associative-rings-and-algebras"}
 {"problem_id":"P27745","field_id":"mathematics/statistics"}
-{"problem_id":"P2775","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P27759","field_id":"mathematics/number-theory"}
 {"problem_id":"P27779","field_id":"mathematics/combinatorics"}
 {"problem_id":"P27786","field_id":"mathematics/algebraic-geometry"}
@@ -8698,7 +8704,6 @@
 {"problem_id":"P27846","field_id":"mathematics/algebraic-geometry"}
 {"problem_id":"P27857","field_id":"mathematics/manifolds-and-cell-complexes"}
 {"problem_id":"P27858","field_id":"mathematics/number-theory"}
-{"problem_id":"P2787","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P27871","field_id":"mathematics/numerical-analysis"}
 {"problem_id":"P27872","field_id":"mathematics/manifolds-and-cell-complexes"}
 {"problem_id":"P27880","field_id":"decision-sciences/optimization"}
@@ -8742,6 +8747,7 @@
 {"problem_id":"P28323","field_id":"statistics/probability"}
 {"problem_id":"P2835","field_id":"business/marketing"}
 {"problem_id":"P28394","field_id":"mathematics/combinatorics"}
+{"problem_id":"P2840","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P28400","field_id":"mathematics/manifolds-and-cell-complexes"}
 {"problem_id":"P28426","field_id":"mathematics/relativity-and-gravitation"}
 {"problem_id":"P28433","field_id":"mathematics/several-complex-variables"}
@@ -8794,6 +8800,7 @@
 {"problem_id":"P29055","field_id":"mathematics/convex-and-discrete-geometry"}
 {"problem_id":"P29060","field_id":"mathematics/differential-geometry"}
 {"problem_id":"P29098","field_id":"mathematics/calculus-of-variations-and-optimal-control"}
+{"problem_id":"P2911","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P29110","field_id":"mathematics/combinatorics"}
 {"problem_id":"P29139","field_id":"mathematics/number-theory"}
 {"problem_id":"P29165","field_id":"mathematics/number-theory"}
@@ -8822,7 +8829,6 @@
 {"problem_id":"P29436","field_id":"mathematics/fluid-mechanics"}
 {"problem_id":"P29460","field_id":"mathematics/logic-and-foundations"}
 {"problem_id":"P29465","field_id":"mathematics/combinatorics"}
-{"problem_id":"P2948","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P29496","field_id":"mathematics/convex-and-discrete-geometry"}
 {"problem_id":"P29503","field_id":"mathematics/algebraic-geometry"}
 {"problem_id":"P29518","field_id":"mathematics/number-theory"}
@@ -8878,8 +8884,8 @@
 {"problem_id":"P30036","field_id":"mathematics/dynamical-systems"}
 {"problem_id":"P30047","field_id":"mathematics/group-theory"}
 {"problem_id":"P30056","field_id":"mathematics/order-and-lattices"}
+{"problem_id":"P3006","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P30060","field_id":"mathematics/algebraic-geometry"}
-{"problem_id":"P3007","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P30090","field_id":"mathematics/algebraic-topology"}
 {"problem_id":"P30103","field_id":"statistics/probability"}
 {"problem_id":"P30104","field_id":"mathematics/general-mathematics"}
@@ -8898,7 +8904,6 @@
 {"problem_id":"P3028","field_id":"economics/economics-and-econometrics"}
 {"problem_id":"P30284","field_id":"mathematics/manifolds-and-cell-complexes"}
 {"problem_id":"P30290","field_id":"mathematics/combinatorics"}
-{"problem_id":"P3030","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P30300","field_id":"mathematics/commutative-algebra"}
 {"problem_id":"P30309","field_id":"mathematics/topological-groups-and-lie-groups"}
 {"problem_id":"P30339","field_id":"decision-sciences/optimization"}
@@ -9095,7 +9100,6 @@
 {"problem_id":"P32438","field_id":"cancer/oncology"}
 {"problem_id":"P32447","field_id":"medicine/pediatrics-perinatology-and-child-health"}
 {"problem_id":"P32450","field_id":"medicine/rheumatology"}
-{"problem_id":"P3246","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P32468","field_id":"medicine/emergency-medicine"}
 {"problem_id":"P32486","field_id":"public-health/population-health"}
 {"problem_id":"P32497","field_id":"medicine/obstetrics-and-gynecology"}
@@ -9105,7 +9109,6 @@
 {"problem_id":"P32536","field_id":"computer-science/theory"}
 {"problem_id":"P32536","field_id":"mathematics/computer-science"}
 {"problem_id":"P32536","field_id":"mathematics/logic-and-foundations"}
-{"problem_id":"P3254","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P32546","field_id":"earth-science/geology"}
 {"problem_id":"P32574","field_id":"earth-science/geology"}
 {"problem_id":"P32632","field_id":"earth-science/geology"}
@@ -9182,6 +9185,7 @@
 {"problem_id":"P33642","field_id":"natural-hazards/volcanoes"}
 {"problem_id":"P33648","field_id":"natural-hazards/volcanoes"}
 {"problem_id":"P33649","field_id":"natural-hazards/volcanoes"}
+{"problem_id":"P3367","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P33675","field_id":"natural-hazards/volcanoes"}
 {"problem_id":"P33687","field_id":"biology/molecular-biology"}
 {"problem_id":"P33691","field_id":"biology/molecular-biology"}
@@ -9199,7 +9203,6 @@
 {"problem_id":"P3381","field_id":"psychology/social-psychology"}
 {"problem_id":"P33810","field_id":"biology/molecular-biology"}
 {"problem_id":"P33811","field_id":"biology/molecular-biology"}
-{"problem_id":"P3386","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P33877","field_id":"biology/molecular-biology"}
 {"problem_id":"P33881","field_id":"biology/molecular-biology"}
 {"problem_id":"P33903","field_id":"biology/molecular-biology"}
@@ -9229,6 +9232,7 @@
 {"problem_id":"P34291","field_id":"biology/molecular-biology"}
 {"problem_id":"P34301","field_id":"biology/molecular-biology"}
 {"problem_id":"P34334","field_id":"biology/molecular-biology"}
+{"problem_id":"P3434","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P34359","field_id":"biology/molecular-biology"}
 {"problem_id":"P34372","field_id":"biology/molecular-biology"}
 {"problem_id":"P34395","field_id":"biology/molecular-biology"}
@@ -9240,8 +9244,10 @@
 {"problem_id":"P34457","field_id":"biology/molecular-biology"}
 {"problem_id":"P34469","field_id":"biology/molecular-biology"}
 {"problem_id":"P34487","field_id":"biology/molecular-biology"}
+{"problem_id":"P3449","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P34491","field_id":"biology/molecular-biology"}
-{"problem_id":"P3452","field_id":"psychology/cognitive-neuroscience"}
+{"problem_id":"P3451","field_id":"psychology/memory-and-perception"}
+{"problem_id":"P3453","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P34542","field_id":"biology/molecular-biology"}
 {"problem_id":"P34570","field_id":"biology/molecular-biology"}
 {"problem_id":"P34596","field_id":"biology/molecular-biology"}
@@ -9268,7 +9274,6 @@
 {"problem_id":"P34927","field_id":"biology/molecular-biology"}
 {"problem_id":"P34938","field_id":"biology/molecular-biology"}
 {"problem_id":"P34941","field_id":"biology/molecular-biology"}
-{"problem_id":"P3498","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P34985","field_id":"biology/molecular-biology"}
 {"problem_id":"P350","field_id":"mathematics/combinatorics"}
 {"problem_id":"P35009","field_id":"biology/molecular-biology"}
@@ -9298,6 +9303,7 @@
 {"problem_id":"P353","field_id":"mathematics/measure-and-integration"}
 {"problem_id":"P35303","field_id":"biology/molecular-biology"}
 {"problem_id":"P35318","field_id":"biology/molecular-biology"}
+{"problem_id":"P3535","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P35384","field_id":"biology/molecular-biology"}
 {"problem_id":"P35386","field_id":"biology/molecular-biology"}
 {"problem_id":"P35402","field_id":"biology/molecular-biology"}
@@ -9329,14 +9335,12 @@
 {"problem_id":"P35748","field_id":"biology/molecular-biology"}
 {"problem_id":"P35761","field_id":"biology/molecular-biology"}
 {"problem_id":"P35770","field_id":"biology/molecular-biology"}
-{"problem_id":"P3578","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P35780","field_id":"biology/molecular-biology"}
 {"problem_id":"P35796","field_id":"biology/molecular-biology"}
 {"problem_id":"P35799","field_id":"biology/molecular-biology"}
 {"problem_id":"P35811","field_id":"biology/molecular-biology"}
 {"problem_id":"P35827","field_id":"biology/molecular-biology"}
 {"problem_id":"P35850","field_id":"biology/molecular-biology"}
-{"problem_id":"P3586","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P35891","field_id":"biology/molecular-biology"}
 {"problem_id":"P35896","field_id":"biology/molecular-biology"}
 {"problem_id":"P35901","field_id":"biology/molecular-biology"}
@@ -9353,7 +9357,6 @@
 {"problem_id":"P36005","field_id":"biology/molecular-biology"}
 {"problem_id":"P36012","field_id":"biology/molecular-biology"}
 {"problem_id":"P36024","field_id":"biology/molecular-biology"}
-{"problem_id":"P3605","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P36069","field_id":"biology/molecular-biology"}
 {"problem_id":"P36077","field_id":"biology/molecular-biology"}
 {"problem_id":"P36088","field_id":"biology/molecular-biology"}
@@ -9431,7 +9434,6 @@
 {"problem_id":"P37169","field_id":"biology/molecular-biology"}
 {"problem_id":"P37173","field_id":"biology/molecular-biology"}
 {"problem_id":"P37180","field_id":"biology/molecular-biology"}
-{"problem_id":"P3719","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P37192","field_id":"biology/molecular-biology"}
 {"problem_id":"P3720","field_id":"neuroscience/neurology"}
 {"problem_id":"P37208","field_id":"biology/molecular-biology"}
@@ -9497,6 +9499,7 @@
 {"problem_id":"P38063","field_id":"biology/molecular-biology"}
 {"problem_id":"P38075","field_id":"biology/molecular-biology"}
 {"problem_id":"P38087","field_id":"biology/molecular-biology"}
+{"problem_id":"P3809","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P38109","field_id":"biology/molecular-biology"}
 {"problem_id":"P38112","field_id":"biology/molecular-biology"}
 {"problem_id":"P38115","field_id":"biology/molecular-biology"}
@@ -9577,7 +9580,6 @@
 {"problem_id":"P39136","field_id":"biology/molecular-biology"}
 {"problem_id":"P39184","field_id":"biology/molecular-biology"}
 {"problem_id":"P39186","field_id":"biology/molecular-biology"}
-{"problem_id":"P3919","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P39238","field_id":"biology/molecular-biology"}
 {"problem_id":"P39239","field_id":"biology/molecular-biology"}
 {"problem_id":"P39254","field_id":"biology/molecular-biology"}
@@ -9696,7 +9698,7 @@
 {"problem_id":"P40893","field_id":"biology/molecular-biology"}
 {"problem_id":"P40904","field_id":"biology/molecular-biology"}
 {"problem_id":"P40907","field_id":"biology/molecular-biology"}
-{"problem_id":"P4092","field_id":"psychology/cognitive-neuroscience"}
+{"problem_id":"P4091","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P40920","field_id":"biology/molecular-biology"}
 {"problem_id":"P4097","field_id":"business/organizational-behavior-and-human-resource-management"}
 {"problem_id":"P40974","field_id":"biology/molecular-biology"}
@@ -9768,7 +9770,6 @@
 {"problem_id":"P41798","field_id":"biology/molecular-biology"}
 {"problem_id":"P418","field_id":"mathematics/number-theory"}
 {"problem_id":"P41807","field_id":"biology/molecular-biology"}
-{"problem_id":"P4181","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P41837","field_id":"biology/molecular-biology"}
 {"problem_id":"P41842","field_id":"biology/molecular-biology"}
 {"problem_id":"P41875","field_id":"biology/molecular-biology"}
@@ -9818,9 +9819,9 @@
 {"problem_id":"P42308","field_id":"biology/molecular-biology"}
 {"problem_id":"P42316","field_id":"biology/molecular-biology"}
 {"problem_id":"P42319","field_id":"biology/molecular-biology"}
+{"problem_id":"P4233","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P4234","field_id":"sociology/society"}
 {"problem_id":"P42354","field_id":"biology/molecular-biology"}
-{"problem_id":"P4236","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P42385","field_id":"biology/molecular-biology"}
 {"problem_id":"P42387","field_id":"biology/molecular-biology"}
 {"problem_id":"P42396","field_id":"biology/molecular-biology"}
@@ -9833,7 +9834,6 @@
 {"problem_id":"P42587","field_id":"biology/molecular-biology"}
 {"problem_id":"P42599","field_id":"biology/molecular-biology"}
 {"problem_id":"P42627","field_id":"biology/molecular-biology"}
-{"problem_id":"P4263","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P42645","field_id":"biology/molecular-biology"}
 {"problem_id":"P42665","field_id":"biology/molecular-biology"}
 {"problem_id":"P42710","field_id":"biology/molecular-biology"}
@@ -9887,7 +9887,6 @@
 {"problem_id":"P433","field_id":"mathematics/number-theory"}
 {"problem_id":"P43301","field_id":"biology/molecular-biology"}
 {"problem_id":"P43319","field_id":"biology/molecular-biology"}
-{"problem_id":"P4332","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P43339","field_id":"biology/molecular-biology"}
 {"problem_id":"P43371","field_id":"biology/molecular-biology"}
 {"problem_id":"P43396","field_id":"biology/molecular-biology"}
@@ -9966,12 +9965,14 @@
 {"problem_id":"P44521","field_id":"biology/molecular-biology"}
 {"problem_id":"P44530","field_id":"biology/molecular-biology"}
 {"problem_id":"P44558","field_id":"biology/molecular-biology"}
+{"problem_id":"P4457","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P44572","field_id":"biology/molecular-biology"}
 {"problem_id":"P44581","field_id":"biology/molecular-biology"}
 {"problem_id":"P4459","field_id":"decision-sciences/information-systems-and-management"}
 {"problem_id":"P44603","field_id":"biology/molecular-biology"}
 {"problem_id":"P44616","field_id":"biology/molecular-biology"}
 {"problem_id":"P44626","field_id":"biology/molecular-biology"}
+{"problem_id":"P4464","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P44646","field_id":"biology/molecular-biology"}
 {"problem_id":"P44661","field_id":"biology/molecular-biology"}
 {"problem_id":"P44663","field_id":"biology/molecular-biology"}
@@ -9983,6 +9984,7 @@
 {"problem_id":"P44728","field_id":"biology/molecular-biology"}
 {"problem_id":"P44733","field_id":"biology/molecular-biology"}
 {"problem_id":"P44749","field_id":"biology/molecular-biology"}
+{"problem_id":"P4476","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P44779","field_id":"biology/molecular-biology"}
 {"problem_id":"P44794","field_id":"biology/molecular-biology"}
 {"problem_id":"P44800","field_id":"biology/molecular-biology"}
@@ -10002,8 +10004,8 @@
 {"problem_id":"P44982","field_id":"biology/molecular-biology"}
 {"problem_id":"P44987","field_id":"biology/molecular-biology"}
 {"problem_id":"P44999","field_id":"biology/molecular-biology"}
-{"problem_id":"P4500","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P45008","field_id":"biology/molecular-biology"}
+{"problem_id":"P4501","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P45015","field_id":"biology/molecular-biology"}
 {"problem_id":"P45022","field_id":"biology/molecular-biology"}
 {"problem_id":"P45036","field_id":"biology/molecular-biology"}
@@ -10034,6 +10036,7 @@
 {"problem_id":"P45329","field_id":"biology/molecular-biology"}
 {"problem_id":"P4534","field_id":"psychology/experimental-and-cognitive-psychology"}
 {"problem_id":"P45342","field_id":"biology/molecular-biology"}
+{"problem_id":"P4535","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P45366","field_id":"biology/molecular-biology"}
 {"problem_id":"P45377","field_id":"biology/molecular-biology"}
 {"problem_id":"P45389","field_id":"biology/molecular-biology"}
@@ -10085,11 +10088,9 @@
 {"problem_id":"P4609","field_id":"linguistics/language-use"}
 {"problem_id":"P4610","field_id":"economics/economics-and-econometrics"}
 {"problem_id":"P46100","field_id":"biology/molecular-biology"}
-{"problem_id":"P4611","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P46110","field_id":"biology/molecular-biology"}
 {"problem_id":"P46121","field_id":"biology/molecular-biology"}
 {"problem_id":"P4613","field_id":"psychology/applied-psychology"}
-{"problem_id":"P4615","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P4616","field_id":"mental-health/clinical-psychology"}
 {"problem_id":"P46170","field_id":"biology/molecular-biology"}
 {"problem_id":"P46171","field_id":"biology/molecular-biology"}
@@ -10111,11 +10112,10 @@
 {"problem_id":"P46401","field_id":"biology/molecular-biology"}
 {"problem_id":"P46430","field_id":"biology/molecular-biology"}
 {"problem_id":"P46435","field_id":"biology/molecular-biology"}
-{"problem_id":"P4644","field_id":"psychology/cognitive-neuroscience"}
+{"problem_id":"P4644","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P46441","field_id":"biology/molecular-biology"}
 {"problem_id":"P46442","field_id":"biology/molecular-biology"}
 {"problem_id":"P46446","field_id":"biology/molecular-biology"}
-{"problem_id":"P4647","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P46475","field_id":"biology/molecular-biology"}
 {"problem_id":"P46477","field_id":"biology/molecular-biology"}
 {"problem_id":"P46482","field_id":"biology/molecular-biology"}
@@ -10159,7 +10159,6 @@
 {"problem_id":"P46936","field_id":"biology/molecular-biology"}
 {"problem_id":"P46939","field_id":"biology/molecular-biology"}
 {"problem_id":"P46941","field_id":"biology/molecular-biology"}
-{"problem_id":"P4695","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P4697","field_id":"neuroscience/cognitive-neuroscience"}
 {"problem_id":"P46998","field_id":"biology/molecular-biology"}
 {"problem_id":"P47002","field_id":"biology/molecular-biology"}
@@ -10210,7 +10209,6 @@
 {"problem_id":"P47433","field_id":"biology/molecular-biology"}
 {"problem_id":"P47459","field_id":"biology/molecular-biology"}
 {"problem_id":"P47465","field_id":"biology/molecular-biology"}
-{"problem_id":"P4748","field_id":"climate/climate-change"}
 {"problem_id":"P47485","field_id":"biology/molecular-biology"}
 {"problem_id":"P4752","field_id":"agriculture-and-biology/agronomy-and-crop-science"}
 {"problem_id":"P47520","field_id":"biology/molecular-biology"}
@@ -10219,15 +10217,14 @@
 {"problem_id":"P47543","field_id":"biology/molecular-biology"}
 {"problem_id":"P47551","field_id":"biology/molecular-biology"}
 {"problem_id":"P47553","field_id":"biology/molecular-biology"}
-{"problem_id":"P4757","field_id":"climate/climate-change"}
 {"problem_id":"P47585","field_id":"biology/molecular-biology"}
 {"problem_id":"P47603","field_id":"biology/molecular-biology"}
-{"problem_id":"P4763","field_id":"climate/climate-change"}
+{"problem_id":"P4762","field_id":"climate/climate-effects"}
+{"problem_id":"P4765","field_id":"climate/climate-effects"}
 {"problem_id":"P47667","field_id":"biology/molecular-biology"}
 {"problem_id":"P47679","field_id":"biology/molecular-biology"}
 {"problem_id":"P47685","field_id":"biology/molecular-biology"}
 {"problem_id":"P47690","field_id":"biology/molecular-biology"}
-{"problem_id":"P4773","field_id":"climate/climate-change"}
 {"problem_id":"P47742","field_id":"biology/molecular-biology"}
 {"problem_id":"P47762","field_id":"biology/molecular-biology"}
 {"problem_id":"P47769","field_id":"biology/molecular-biology"}
@@ -10235,12 +10232,13 @@
 {"problem_id":"P47838","field_id":"biology/molecular-biology"}
 {"problem_id":"P47846","field_id":"biology/molecular-biology"}
 {"problem_id":"P47866","field_id":"biology/molecular-biology"}
+{"problem_id":"P4787","field_id":"climate/climate-effects"}
 {"problem_id":"P47870","field_id":"biology/molecular-biology"}
 {"problem_id":"P47872","field_id":"biology/molecular-biology"}
 {"problem_id":"P47906","field_id":"biology/molecular-biology"}
+{"problem_id":"P4791","field_id":"climate/climate-effects"}
 {"problem_id":"P47922","field_id":"biology/molecular-biology"}
 {"problem_id":"P47928","field_id":"biology/molecular-biology"}
-{"problem_id":"P4795","field_id":"climate/climate-change"}
 {"problem_id":"P47971","field_id":"biology/molecular-biology"}
 {"problem_id":"P47974","field_id":"biology/molecular-biology"}
 {"problem_id":"P47983","field_id":"biology/molecular-biology"}
@@ -10249,6 +10247,7 @@
 {"problem_id":"P48","field_id":"mathematics/number-theory"}
 {"problem_id":"P48043","field_id":"biology/molecular-biology"}
 {"problem_id":"P48076","field_id":"biology/molecular-biology"}
+{"problem_id":"P4808","field_id":"climate/climate-effects"}
 {"problem_id":"P48082","field_id":"biology/molecular-biology"}
 {"problem_id":"P48110","field_id":"biology/molecular-biology"}
 {"problem_id":"P48112","field_id":"biology/molecular-biology"}
@@ -10263,11 +10262,12 @@
 {"problem_id":"P48222","field_id":"biology/molecular-biology"}
 {"problem_id":"P48235","field_id":"biology/molecular-biology"}
 {"problem_id":"P4825","field_id":"hydrology/water-use"}
-{"problem_id":"P4826","field_id":"climate/climate-change"}
 {"problem_id":"P4826","field_id":"natural-hazards/floods"}
 {"problem_id":"P48262","field_id":"biology/molecular-biology"}
+{"problem_id":"P4827","field_id":"climate/climate-effects"}
 {"problem_id":"P48272","field_id":"biology/molecular-biology"}
 {"problem_id":"P48296","field_id":"biology/molecular-biology"}
+{"problem_id":"P4830","field_id":"climate/climate-effects"}
 {"problem_id":"P48369","field_id":"biology/molecular-biology"}
 {"problem_id":"P48375","field_id":"biology/molecular-biology"}
 {"problem_id":"P48377","field_id":"biology/molecular-biology"}
@@ -11135,17 +11135,15 @@
 {"problem_id":"P58741","field_id":"zoology/species"}
 {"problem_id":"P58756","field_id":"zoology/species"}
 {"problem_id":"P58760","field_id":"zoology/species"}
-{"problem_id":"P5878","field_id":"climate/climate-change"}
+{"problem_id":"P5880","field_id":"climate/climate-effects"}
 {"problem_id":"P58801","field_id":"zoology/species"}
 {"problem_id":"P58810","field_id":"zoology/species"}
 {"problem_id":"P58815","field_id":"zoology/species"}
 {"problem_id":"P58822","field_id":"zoology/species"}
-{"problem_id":"P5884","field_id":"climate/climate-change"}
 {"problem_id":"P5885","field_id":"weather/atmosphere"}
 {"problem_id":"P58850","field_id":"zoology/species"}
 {"problem_id":"P58860","field_id":"zoology/species"}
 {"problem_id":"P58861","field_id":"zoology/species"}
-{"problem_id":"P5887","field_id":"climate/climate-change"}
 {"problem_id":"P58875","field_id":"zoology/species"}
 {"problem_id":"P589","field_id":"mathematics/convex-and-discrete-geometry"}
 {"problem_id":"P58905","field_id":"zoology/species"}
@@ -11159,7 +11157,6 @@
 {"problem_id":"P59045","field_id":"zoology/species"}
 {"problem_id":"P59082","field_id":"zoology/species"}
 {"problem_id":"P59102","field_id":"zoology/species"}
-{"problem_id":"P5912","field_id":"climate/climate-change"}
 {"problem_id":"P59130","field_id":"zoology/species"}
 {"problem_id":"P5915","field_id":"natural-hazards/floods"}
 {"problem_id":"P59151","field_id":"zoology/species"}
@@ -11171,7 +11168,6 @@
 {"problem_id":"P59187","field_id":"zoology/species"}
 {"problem_id":"P59217","field_id":"zoology/species"}
 {"problem_id":"P59227","field_id":"zoology/species"}
-{"problem_id":"P5923","field_id":"climate/climate-change"}
 {"problem_id":"P59238","field_id":"zoology/species"}
 {"problem_id":"P59242","field_id":"zoology/species"}
 {"problem_id":"P59265","field_id":"zoology/species"}
@@ -11179,7 +11175,6 @@
 {"problem_id":"P59278","field_id":"zoology/species"}
 {"problem_id":"P59282","field_id":"zoology/species"}
 {"problem_id":"P59288","field_id":"zoology/species"}
-{"problem_id":"P5929","field_id":"climate/climate-change"}
 {"problem_id":"P59295","field_id":"zoology/species"}
 {"problem_id":"P59307","field_id":"zoology/species"}
 {"problem_id":"P59330","field_id":"zoology/species"}
@@ -12833,19 +12828,25 @@
 {"problem_id":"P81881","field_id":"materials/materials-chemistry"}
 {"problem_id":"P81886","field_id":"materials/materials-chemistry"}
 {"problem_id":"P8191","field_id":"medicine/surgery"}
-{"problem_id":"P81921","field_id":"social-sciences/research-on-research"}
 {"problem_id":"P81926","field_id":"weather/atmosphere"}
+{"problem_id":"P81931","field_id":"metascience/peer-review"}
+{"problem_id":"P81952","field_id":"metascience/trials-and-surveys"}
 {"problem_id":"P81972","field_id":"artificial-intelligence/ai-in-society"}
+{"problem_id":"P81972","field_id":"metascience/reproducibility"}
 {"problem_id":"P81985","field_id":"weather/atmosphere"}
-{"problem_id":"P81993","field_id":"social-sciences/research-on-research"}
+{"problem_id":"P81996","field_id":"metascience/trials-and-surveys"}
+{"problem_id":"P81997","field_id":"metascience/trials-and-surveys"}
 {"problem_id":"P82","field_id":"mathematics/combinatorics"}
+{"problem_id":"P82004","field_id":"metascience/reproducibility"}
+{"problem_id":"P82011","field_id":"metascience/peer-review"}
+{"problem_id":"P82017","field_id":"metascience/peer-review"}
 {"problem_id":"P82028","field_id":"weather/atmosphere"}
 {"problem_id":"P8203","field_id":"cancer/oncology"}
-{"problem_id":"P82053","field_id":"social-sciences/research-on-research"}
+{"problem_id":"P82050","field_id":"metascience/peer-review"}
+{"problem_id":"P82051","field_id":"metascience/peer-review"}
 {"problem_id":"P82054","field_id":"weather/atmosphere"}
-{"problem_id":"P82063","field_id":"social-sciences/research-on-research"}
-{"problem_id":"P82064","field_id":"social-sciences/research-on-research"}
-{"problem_id":"P82087","field_id":"social-sciences/research-on-research"}
+{"problem_id":"P82068","field_id":"metascience/trials-and-surveys"}
+{"problem_id":"P82094","field_id":"metascience/peer-review"}
 {"problem_id":"P8210","field_id":"medicine/rheumatology"}
 {"problem_id":"P82105","field_id":"mathematics/number-theory"}
 {"problem_id":"P8212","field_id":"neuroscience/biological-psychiatry"}
@@ -13451,6 +13452,7 @@
 {"problem_id":"P89521","field_id":"plant-science"}
 {"problem_id":"P8953","field_id":"biology/genetics"}
 {"problem_id":"P89539","field_id":"agriculture-and-biology/aquatic-science"}
+{"problem_id":"P89551","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P89553","field_id":"plant-science"}
 {"problem_id":"P89599","field_id":"agriculture-and-biology/aquatic-science"}
 {"problem_id":"P89606","field_id":"zoology/animals"}
@@ -13458,9 +13460,7 @@
 {"problem_id":"P89631","field_id":"plant-science"}
 {"problem_id":"P89639","field_id":"ecology/evolution"}
 {"problem_id":"P89641","field_id":"cell-biology/cells"}
-{"problem_id":"P89646","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P8965","field_id":"genetic-conditions"}
-{"problem_id":"P89650","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P89652","field_id":"biology/endocrinology"}
 {"problem_id":"P89654","field_id":"plant-science"}
 {"problem_id":"P89683","field_id":"aging-and-longevity/aging"}
@@ -13485,8 +13485,8 @@
 {"problem_id":"P8994","field_id":"genetic-conditions"}
 {"problem_id":"P89955","field_id":"ecology/evolution"}
 {"problem_id":"P8996","field_id":"genetic-conditions"}
+{"problem_id":"P89964","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P89969","field_id":"immunology-and-microbiology/immunology"}
-{"problem_id":"P89971","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P89979","field_id":"plant-science"}
 {"problem_id":"P89988","field_id":"zoology/animals"}
 {"problem_id":"P8999","field_id":"genetic-conditions"}
@@ -13510,9 +13510,9 @@
 {"problem_id":"P9024","field_id":"genetic-conditions"}
 {"problem_id":"P90242","field_id":"zoology/animals"}
 {"problem_id":"P90261","field_id":"immunology-and-microbiology/parasitology"}
-{"problem_id":"P90273","field_id":"psychology/cognitive-neuroscience"}
 {"problem_id":"P90275","field_id":"biology/endocrinology"}
 {"problem_id":"P90291","field_id":"immunology-and-microbiology/microbiology"}
+{"problem_id":"P90335","field_id":"psychology/memory-and-perception"}
 {"problem_id":"P90337","field_id":"ecology/ecosystems"}
 {"problem_id":"P90360","field_id":"plant-science"}
 {"problem_id":"P90372","field_id":"immunology-and-microbiology/immunology"}
@@ -13686,6 +13686,7 @@
 {"problem_id":"P92429","field_id":"computer-science/systems"}
 {"problem_id":"P92435","field_id":"plant-science"}
 {"problem_id":"P92438","field_id":"soil-and-forestry/forestry"}
+{"problem_id":"P92445","field_id":"urban-planning/cities"}
 {"problem_id":"P92448","field_id":"agriculture-and-biology/aquatic-science"}
 {"problem_id":"P92456","field_id":"zoology/animals"}
 {"problem_id":"P92494","field_id":"agriculture-and-biology/agronomy-and-crop-science"}

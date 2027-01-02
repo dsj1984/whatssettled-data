@@ -88,8 +88,11 @@
 {"id":"civil-engineering/architecture","parent_id":"civil-engineering","name":"Architecture","scheme_code":null,"openalex_id":"subfields/2216","tier":"empirical"}
 {"id":"civil-engineering/buildings","parent_id":"civil-engineering","name":"Buildings and Construction","scheme_code":null,"openalex_id":"subfields/2215","tier":"empirical"}
 {"id":"civil-engineering/structures","parent_id":"civil-engineering","name":"Civil and Structural Engineering","scheme_code":null,"openalex_id":"subfields/2205","tier":"empirical"}
-{"id":"climate","parent_id":null,"name":"Climate Science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
-{"id":"climate/climate-change","parent_id":"climate","name":"Climate Change","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
+{"id":"climate","parent_id":null,"name":"Climate Science","scheme_code":null,"openalex_id":"subfields/2306","tier":"empirical"}
+{"id":"climate/climate-action","parent_id":"climate","name":"Carbon Storage and Climate Action","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"climate/climate-effects","parent_id":"climate","name":"Risks and Effects","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"climate/ice-and-sea-level","parent_id":"climate","name":"Ice and Sea Level","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"climate/warming","parent_id":"climate","name":"Warming and Its Causes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"computer-science","parent_id":null,"name":"Computer Science","scheme_code":null,"openalex_id":"fields/17","tier":"empirical"}
 {"id":"computer-science/computational-science","parent_id":"computer-science","name":"Simulation and Computational Science","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"computer-science/computer-graphics-and-computer-aided-design","parent_id":"computer-science","name":"Computer Graphics and Computer-Aided Design","scheme_code":null,"openalex_id":"subfields/1704","tier":"empirical"}
@@ -187,6 +190,7 @@
 {"id":"history/doubtful-finds","parent_id":"history","name":"Doubtful Finds","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"history/lost-things","parent_id":"history","name":"Lost Ships and Treasures","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
 {"id":"history/manuscripts","parent_id":"history","name":"Manuscripts and Textual Criticism","scheme_code":null,"openalex_id":null,"tier":"interpretive"}
+{"id":"history/phantom-islands","parent_id":"history","name":"Phantom Islands and Lands","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"human-computer-interaction","parent_id":null,"name":"Human-Computer Interaction","scheme_code":null,"openalex_id":"subfields/1709","tier":"empirical"}
 {"id":"hydrology","parent_id":null,"name":"Water Science","scheme_code":null,"openalex_id":"subfields/2312","tier":"empirical"}
 {"id":"hydrology/droughts","parent_id":"hydrology","name":"Droughts","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -279,7 +283,6 @@
 {"id":"mathematics/special-functions","parent_id":"mathematics","name":"Special Functions","scheme_code":"33","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/statistical-mechanics","parent_id":"mathematics","name":"Statistical Mechanics","scheme_code":"82","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/statistics","parent_id":"mathematics","name":"Statistics","scheme_code":"62","openalex_id":null,"tier":"formal"}
-{"id":"mathematics/statistics-and-probability","parent_id":"mathematics","name":"Statistics and Probability","scheme_code":null,"openalex_id":"subfields/2613","tier":"formal"}
 {"id":"mathematics/systems-theory-and-control","parent_id":"mathematics","name":"Systems Theory and Control","scheme_code":"93","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/thermodynamics-and-heat-transfer","parent_id":"mathematics","name":"Thermodynamics and Heat Transfer","scheme_code":"80","openalex_id":null,"tier":"formal"}
 {"id":"mathematics/topological-groups-and-lie-groups","parent_id":"mathematics","name":"Topological Groups and Lie Groups","scheme_code":"22","openalex_id":null,"tier":"formal"}
@@ -330,6 +333,10 @@
 {"id":"mental-health","parent_id":null,"name":"Mental Health","scheme_code":null,"openalex_id":"subfields/2738","tier":"empirical"}
 {"id":"mental-health/clinical-psychology","parent_id":"mental-health","name":"Clinical Psychology","scheme_code":null,"openalex_id":"subfields/3203","tier":"empirical"}
 {"id":"mental-health/psychiatry","parent_id":"mental-health","name":"Psychiatry","scheme_code":null,"openalex_id":"subfields/2738","tier":"empirical"}
+{"id":"metascience","parent_id":null,"name":"Metascience","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"metascience/peer-review","parent_id":"metascience","name":"Peer Review and Publishing","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"metascience/reproducibility","parent_id":"metascience","name":"Evidence and Reproducibility","scheme_code":null,"openalex_id":null,"tier":"empirical"}
+{"id":"metascience/trials-and-surveys","parent_id":"metascience","name":"Running Trials and Surveys","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"music","parent_id":null,"name":"Music","scheme_code":null,"openalex_id":"subfields/1210","tier":"interpretive"}
 {"id":"natural-hazards","parent_id":null,"name":"Natural Hazards","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"natural-hazards/disaster-prevention","parent_id":"natural-hazards","name":"Disaster Prevention","scheme_code":null,"openalex_id":null,"tier":"empirical"}
@@ -370,9 +377,9 @@
 {"id":"psychology","parent_id":null,"name":"Psychology","scheme_code":null,"openalex_id":"fields/32","tier":"empirical"}
 {"id":"psychology/applied-psychology","parent_id":"psychology","name":"Applied Psychology","scheme_code":null,"openalex_id":"subfields/3202","tier":"empirical"}
 {"id":"psychology/clinical-psychology","parent_id":"psychology","name":"Clinical Psychology","scheme_code":null,"openalex_id":"subfields/3203","tier":"empirical"}
-{"id":"psychology/cognitive-neuroscience","parent_id":"psychology","name":"Cognitive Neuroscience","scheme_code":null,"openalex_id":"subfields/2805","tier":"empirical"}
 {"id":"psychology/developmental-and-educational-psychology","parent_id":"psychology","name":"Developmental and Educational Psychology","scheme_code":null,"openalex_id":"subfields/3204","tier":"empirical"}
 {"id":"psychology/experimental-and-cognitive-psychology","parent_id":"psychology","name":"Experimental and Cognitive Psychology","scheme_code":null,"openalex_id":"subfields/3205","tier":"empirical"}
+{"id":"psychology/memory-and-perception","parent_id":"psychology","name":"Memory, Perception and Judgment","scheme_code":null,"openalex_id":"subfields/2805","tier":"empirical"}
 {"id":"psychology/social-psychology","parent_id":"psychology","name":"Social Psychology","scheme_code":null,"openalex_id":"subfields/3207","tier":"empirical"}
 {"id":"public-health","parent_id":null,"name":"Public Health and Nutrition","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"public-health/epidemiology","parent_id":"public-health","name":"Epidemiology","scheme_code":null,"openalex_id":"subfields/2713","tier":"empirical"}
@@ -392,7 +399,6 @@
 {"id":"social-sciences/human-factors-and-ergonomics","parent_id":"social-sciences","name":"Human Factors and Ergonomics","scheme_code":null,"openalex_id":"subfields/3307","tier":"empirical"}
 {"id":"social-sciences/library-and-information-sciences","parent_id":"social-sciences","name":"Library and Information Sciences","scheme_code":null,"openalex_id":"subfields/3309","tier":"empirical"}
 {"id":"social-sciences/life-span-and-life-course-studies","parent_id":"social-sciences","name":"Life-Span and Life-Course Studies","scheme_code":null,"openalex_id":"subfields/3319","tier":"empirical"}
-{"id":"social-sciences/research-on-research","parent_id":"social-sciences","name":"Research on Research","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"social-sciences/safety-research","parent_id":"social-sciences","name":"Safety Research","scheme_code":null,"openalex_id":"subfields/3311","tier":"empirical"}
 {"id":"social-sciences/urban-studies","parent_id":"social-sciences","name":"Urban Studies","scheme_code":null,"openalex_id":"subfields/3322","tier":"empirical"}
 {"id":"sociology","parent_id":null,"name":"Sociology and Inequality","scheme_code":null,"openalex_id":"subfields/3312","tier":"empirical"}
@@ -415,7 +421,6 @@
 {"id":"urban-planning","parent_id":null,"name":"Urban Planning and Geography","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"urban-planning/cities","parent_id":"urban-planning","name":"Cities and Planning","scheme_code":null,"openalex_id":"subfields/3322","tier":"empirical"}
 {"id":"urban-planning/geography","parent_id":"urban-planning","name":"Geography","scheme_code":null,"openalex_id":"subfields/3305","tier":"empirical"}
-{"id":"urban-planning/phantom-islands","parent_id":"urban-planning","name":"Phantom Islands and Lands","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"weather","parent_id":null,"name":"Weather and Atmosphere","scheme_code":null,"openalex_id":null,"tier":"empirical"}
 {"id":"weather/atmosphere","parent_id":"weather","name":"Forecasts and the Atmosphere","scheme_code":null,"openalex_id":"subfields/1902","tier":"empirical"}
 {"id":"weather/extreme-weather","parent_id":"weather","name":"Extreme Weather and Its Causes","scheme_code":null,"openalex_id":null,"tier":"empirical"}
