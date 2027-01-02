@@ -1745,11 +1745,11 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://sites.research.google/gr/weatherbench/faq/>
 - **Kept here:** title, ai, physics, scores, year
 
-## Problem lists of workshops and conferences
+## Problem lists of workshops, conferences and surveys
 
 - **Credit:** The American Institute of Mathematics, and the authors of each list and problem
 - **Home:** <https://aimath.org/>
-- **License:** CC-BY-SA-3.0. The problems of the American Institute of Mathematics, quoted. The collections on arXiv are CC BY 4.0. From the Conference on Learning Theory only titles, names and links are kept. The titles of the pages are in our words. Checked 2027-01-01
+- **License:** CC-BY-SA-3.0. The problems of the American Institute of Mathematics, quoted. The collections on arXiv are CC BY 4.0. From the Conference on Learning Theory and from surveys only titles, names and links are kept. The titles of the pages are in our words. Checked 2027-01-01
 - **Terms:** <https://creativecommons.org/licenses/by-sa/3.0/>
 - **Kept here:** title, asked_by, claim, license, list, names, note, papers, quote, status, subfields
 
