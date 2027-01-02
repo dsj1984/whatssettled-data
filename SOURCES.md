@@ -246,6 +246,14 @@ Written by the pipeline from the source manifests. Changes made here are overwri
 - **Terms:** <https://europepmc.org/Copyright>
 - **Kept here:** title, authors, doi, effect, finding, participants, published, result, review, studies, subfield, topic, word
 
+## What Works in Conservation 2021
+
+- **Credit:** Sutherland, W.J., Dicks, L.V., Petrovan, S.O., and Smith, R.K. What Works in Conservation 2021. Cambridge, UK: Open Book Publishers, 2021. https://doi.org/10.11647/OBP.0267
+- **Home:** <https://doi.org/10.11647/OBP.0267>
+- **License:** CC-BY-4.0. Stated on the copyright page of the book. We wrote the questions and shortened the summaries. Checked 2027-01-01
+- **Terms:** <https://archive.org/details/c79ca878-a17e-4ca5-929f-3b417bcc8d9c>
+- **Kept here:** title, agency, agency_id, decided, details, entry, list, quote, subfield, topic, verdict, word
+
 ## Crescent Claim Index
 
 - **Credit:** Crescent Claim Index, crescentmath.org
